@@ -1,0 +1,11 @@
+{
+  "sourceRepositoryCommit": "7ac2f7d5a1dc866ffa61078801398d1e4bb9c8f4",
+  "sourceFile": "keiba-data.json.zip",
+  "masterZipSha256": "f55a99e45c8d431b1e9b6e5e21a034093c8b0e509fa757c9141a7a860a8973d8",
+  "masterExportedAt": "2026-11-28T15:03:23.680Z",
+  "masterJsonSha256": "ed0062a5d90f1702cfd8b66614b1f629950c552d80329b0fe741068131debbae",
+  "selectionSha256": "d638882d1056e148d6f7cf03378ec2fdfe21d9389aac4acc322ac026accce41a",
+  "selectedHorseRecords": 29,
+  "selectedRaceDays": 234,
+  "note": "Preserves raw normalized-name collisions and whole race cards, including trailing-space entries. No normalization/merge is applied to source records."
+}

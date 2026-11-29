@@ -1,0 +1,1363 @@
+[
+  {
+    "horse": "アツキヤマト",
+    "index": 0,
+    "run": {
+      "comment": "出遅れて二の足で中団後ろにつけて伸びきれず12着。位置悪かったがジリ足。",
+      "name": "1勝クラス",
+      "eval": "D",
+      "track": "新潟ダ1200稍重"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "アツキヤマト",
+    "index": 1,
+    "run": {
+      "name": "1勝クラス",
+      "eval": "D",
+      "comment": "スタート早くなく二の足で中団につけて伸びきれず5着。内をうまく進出できたが上位と差を詰めれず。止まってはいないがスタート不安",
+      "track": "中山ダ1200"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2026/4/19",
+      "2025/9/21",
+      "2025/3/30"
+    ]
+  },
+  {
+    "horse": "アツキヤマト",
+    "index": 5,
+    "run": {
+      "name": "1勝クラス",
+      "eval": "B",
+      "comment": "後方から伸びきれず。後ろすぎた。",
+      "track": "東京ダ1400"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/11/15"
+    ]
+  },
+  {
+    "horse": "アツキヤマト",
+    "index": 7,
+    "run": {
+      "eval": "A",
+      "name": "1勝クラス",
+      "track": "中山ダ1200",
+      "comment": "出遅れて後方から伸びきれず5着。致命的な出遅れで後ろすぎた。足は使えており評価下げず。足は溜まった印象。"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2026/4/19",
+      "2025/9/21",
+      "2025/3/30"
+    ]
+  },
+  {
+    "horse": "アツキヤマト",
+    "index": 10,
+    "run": {
+      "eval": "D",
+      "name": "1勝クラス",
+      "track": "中山ダ1200",
+      "comment": "二の足で先行して伸びきれず8着。前残りの展開が向いたがじり足"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2025/4/20",
+      "2025/3/1"
+    ]
+  },
+  {
+    "horse": "アツキヤマト",
+    "index": 12,
+    "run": {
+      "eval": "D",
+      "name": "1勝クラス",
+      "comment": "行き足つかず中団後方から伸びきれず8着。止まってはいないが上位にキレ負け。",
+      "track": "中山ダ1200"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2025/4/20",
+      "2025/3/1"
+    ]
+  },
+  {
+    "horse": "アツキヤマト",
+    "index": 13,
+    "run": {
+      "comment": "ほぼ大敗",
+      "track": "札幌ダ1700",
+      "eval": "D",
+      "name": "未勝利"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/7/21"
+    ]
+  },
+  {
+    "horse": "アツキヤマト",
+    "index": 14,
+    "run": {
+      "name": "未勝利",
+      "eval": "D",
+      "track": "東京ダ2100重",
+      "comment": "スタート行き足つかず後方まま。"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/6/2"
+    ]
+  },
+  {
+    "horse": "アツキヤマト",
+    "index": 15,
+    "run": {
+      "eval": "D",
+      "name": "未勝利",
+      "track": "東京ダ1600稍重",
+      "comment": "スタート出遅れて後方まま。"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/4/27"
+    ]
+  },
+  {
+    "horse": "コルヴィル",
+    "index": 2,
+    "run": {
+      "track": "東京ダ1600",
+      "comment": "スタート悪くなく4番手から伸びきれず4着。スムーズな競馬で揉まれず走れたが上位とは着差つけられた。ハマる必要あり。",
+      "name": "1勝クラス",
+      "eval": "D"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "コルヴィル",
+    "index": 4,
+    "run": {
+      "name": "1勝クラス",
+      "eval": "F",
+      "track": "中山ダ1800",
+      "comment": "競走除外"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2026/3/22"
+    ]
+  },
+  {
+    "horse": "コルヴィル",
+    "index": 10,
+    "run": {
+      "eval": "C",
+      "name": "1勝クラス",
+      "comment": "中団からのびきれず4着。早めに仕掛ける馬が多く直線馬群の中だった。止まってはいないが着差ある",
+      "track": "新潟1800稍重"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "コルヴィル",
+    "index": 12,
+    "run": {
+      "track": "新潟ダ1800",
+      "comment": "先行してズルズル後退。",
+      "name": "未勝利",
+      "eval": "C"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/8/18"
+    ]
+  },
+  {
+    "horse": "コルヴィル",
+    "index": 15,
+    "run": {
+      "name": "未勝利",
+      "eval": "C",
+      "track": "東京ダ1400",
+      "comment": "中断後方から伸びず。"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/2/17"
+    ]
+  },
+  {
+    "horse": "ジャンビ",
+    "index": 4,
+    "run": {
+      "comment": "後方まま。ジリ足",
+      "track": "新潟芝2000",
+      "name": "信濃川特別",
+      "eval": "D"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2026/5/17"
+    ]
+  },
+  {
+    "horse": "ジャンビ",
+    "index": 6,
+    "run": {
+      "comment": "スタートイマイチも二の足でまくって逃げて粘れず。流石に厳しい。",
+      "name": "オリエンタル賞",
+      "eval": "F",
+      "track": "東京芝2000"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ジャンビ",
+    "index": 8,
+    "run": {
+      "track": "新潟芝2000",
+      "name": "1勝クラス",
+      "comment": "後方まま。",
+      "eval": "D"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/8/31"
+    ]
+  },
+  {
+    "horse": "ジャンビ",
+    "index": 10,
+    "run": {
+      "comment": "先行して失速。",
+      "name": "1勝クラス",
+      "eval": "C",
+      "track": "福島ダ1700"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/4/12"
+    ]
+  },
+  {
+    "horse": "ジャンビ",
+    "index": 12,
+    "run": {
+      "track": "中山ダ1800",
+      "name": "1勝クラス",
+      "eval": "C",
+      "comment": "中団前目から伸びず。伸びにかける"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/1/19"
+    ]
+  },
+  {
+    "horse": "ジャンビ",
+    "index": 15,
+    "run": {
+      "name": "未勝利",
+      "eval": "D",
+      "track": "函館芝2600",
+      "comment": "大敗"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/6/9"
+    ]
+  },
+  {
+    "horse": "ジャンビ",
+    "index": 17,
+    "run": {
+      "track": "中京芝2000",
+      "eval": "D",
+      "name": "未勝利",
+      "comment": "スタート悪くなかったが後方まま。向正面でやや不利があった？？"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/3/17"
+    ]
+  },
+  {
+    "horse": "チュウワチーフ",
+    "index": 9,
+    "run": {
+      "eval": "D",
+      "name": "1勝クラス",
+      "comment": "後方から早めに仕掛けて伸びきれず。ジリ足。スタート。",
+      "track": "東京ダ1600稍重"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/4/26"
+    ]
+  },
+  {
+    "horse": "チュウワチーフ",
+    "index": 13,
+    "run": {
+      "comment": "逃げて粘って2着。スローペースの展開向いた。スムーズな競馬で3着以下は離している。",
+      "name": "2歳未勝利",
+      "eval": "B",
+      "track": "京都ダ1800"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2024/12/15",
+      "2024/11/23"
+    ]
+  },
+  {
+    "horse": "チュウワチーフ",
+    "index": 14,
+    "run": {
+      "track": "京都ダ1800",
+      "name": "2歳未勝利",
+      "eval": "S",
+      "comment": "先行して伸びて2着。前残りの展開向いた。勝ち馬とは差があるが完璧すぎた。"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2024/12/15",
+      "2024/11/23"
+    ]
+  },
+  {
+    "horse": "コラソンビート",
+    "index": 0,
+    "run": {
+      "track": "中山芝1200",
+      "name": "ラピスラズリS",
+      "eval": "F",
+      "comment": "先行して伸びず。詰まって度外視"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "コラソンビート",
+    "index": 8,
+    "run": {
+      "track": "阪神芝1600",
+      "comment": "スタート良かったが折り合いかいて失速。度外視可能。おそらく調整失敗。",
+      "name": "桜花賞",
+      "eval": "F"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2024/4/7"
+    ]
+  },
+  {
+    "horse": "コラソンビート",
+    "index": 9,
+    "run": {
+      "name": "フィリーズレビュー",
+      "eval": "A",
+      "track": "阪神芝1400",
+      "comment": "スタートよく先行して直線内から伸びたが2着。内でロスなく足をためることができたため素直に高評価はできない。叩きの一線で自力の高さは見ることができたが差し切ることができなかったのは気になる"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "コラソンビート",
+    "index": 10,
+    "run": {
+      "eval": "C",
+      "name": "阪神JF",
+      "comment": "中団外を追走し直線伸びたが一頭分内で足をためていた馬に伸び負け。やはり能力は高い。桜花賞でも有力候補の一頭。ただ本質的には1400くらいがベストっぽい。",
+      "track": "芝1600"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "コラソンビート",
+    "index": 11,
+    "run": {
+      "name": "京王杯２歳S",
+      "eval": "C",
+      "track": "東京1400m 良",
+      "comment": "直線よく伸びて１着。展開はハマったため高評価はできない。"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ウインカーネリアン",
+    "index": 0,
+    "run": {
+      "comment": "スタートよかったが控えて中団前目から動いて伸びきれず6着。外枠で外回すロスあり内を走った馬しか来ない馬場。先行し切って良馬場ベスト",
+      "track": "中山芝1200稍重",
+      "eval": "F",
+      "name": "スプリンターズS"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ウインカーネリアン",
+    "index": 1,
+    "run": {
+      "comment": "逃げて粘って3着。マイペースで走れて内前有利の展開は向いた。休み明けで59キロの中地力は見せた。高速馬場がベスト。",
+      "track": "札幌芝1200",
+      "name": "キーンランドC",
+      "eval": "A"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ウインカーネリアン",
+    "index": 3,
+    "run": {
+      "track": "中山芝1200",
+      "name": "スプリンターズS",
+      "eval": "S",
+      "comment": "先行して伸びて1着。大外枠もいいスタートきれて内前残りの展開が向いた。完璧にはまった。"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ウインカーネリアン",
+    "index": 4,
+    "run": {
+      "comment": "逃げて粘りきれず5着。スムーズな競馬で展開向いたが競り負け。休み明けかつ海外帰りで差のない走りはできている。",
+      "eval": "B",
+      "name": "キーンランドC",
+      "track": "札幌芝1200"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ウインカーネリアン",
+    "index": 5,
+    "run": {
+      "comment": "先行して伸びて3着。差しの届く展開の中しっかり粘った。59キロで地力示した。展開はまればどこかでチャンスあり。",
+      "track": "京都芝1200稍重",
+      "eval": "B",
+      "name": "シルクロードS"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ウインカーネリアン",
+    "index": 7,
+    "run": {
+      "comment": "スタートよく逃げて粘りきれず6着。外差し有利の馬場と展開が向いていないため見直し可能。先行馬はほぼ全滅。",
+      "name": "スワンS",
+      "eval": "C",
+      "track": "京都芝1400 次走小注目"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ウインカーネリアン",
+    "index": 8,
+    "run": {
+      "comment": "スタートよく先行して番手から粘れず14着。馬場も良くなかったが、この馬の競馬でなかったため度外視可能。ペース落とさずミドルペースで逃げたい。後ろの馬に息を入れさせない展開が理想。",
+      "track": "東京芝1600稍重",
+      "name": "安田記念",
+      "eval": "F"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2024/6/2"
+    ]
+  },
+  {
+    "horse": "ウインカーネリアン",
+    "index": 9,
+    "run": {
+      "name": "高松宮記念",
+      "eval": "C",
+      "track": "中京芝1200重",
+      "comment": "スタートよく先行して直線伸びきれず4着。終始外を回すロスがあり、うちが伸びる馬場であったため大きく評価を下げる必要はない。1200でも全然走れた。高速馬場の方がベストな印象のため見直したい。スプリンターズS逃げればチャンスアリかも。ペースが早くなってどうかみたい"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2024/3/24"
+    ]
+  },
+  {
+    "horse": "ウインカーネリアン",
+    "index": 10,
+    "run": {
+      "eval": "A",
+      "name": "東京新聞杯",
+      "comment": "逃げて粘って2着。前有利の馬場が向いていたため素直に高評価はできないがやはり渋とい。人気していない時の方が狙いたい。",
+      "track": "東京芝1600"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2024/2/4"
+    ]
+  },
+  {
+    "horse": "フタイテンロック",
+    "index": 1,
+    "run": {
+      "eval": "C",
+      "track": "東京ダ2100",
+      "name": "スレイプニルS",
+      "comment": "スタート五分で中団から伸びきれず7着。渋った馬場で前目の馬が上位の展開も差を詰めれず。勝ち馬の後ろ走れて離された。"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "フタイテンロック",
+    "index": 5,
+    "run": {
+      "track": "中山ダ1800重",
+      "name": "イサ殿下御来場記念",
+      "eval": "D",
+      "comment": "中団前目から伸びきれず9着。直線時点で前の馬が上位も着差つけられて伸び負け。中京で。馬場も良馬場の方が良い。"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "フタイテンロック",
+    "index": 7,
+    "run": {
+      "track": "東京ダ2100",
+      "eval": "D",
+      "name": "スレイプニルS",
+      "comment": "スタート悪くなく4番手から伸びきれず7着。タフなペースで差し有利の展開だったが前の馬にも粘り負けしている。距離ギリギリか。"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "フタイテンロック",
+    "index": 8,
+    "run": {
+      "comment": "後方まま。",
+      "track": "東京芝3400",
+      "name": "ダイヤモンドS",
+      "eval": "D"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "フタイテンロック",
+    "index": 11,
+    "run": {
+      "eval": "C",
+      "name": "晩秋S",
+      "comment": "ペース遅くきれ負け。終始馬群の中でプレッシャーかかる。スタート悪くなかった。自身の中での上がりは最速でもう少し上がりかかってほしい。",
+      "track": "東京ダ2100"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2024/11/16"
+    ]
+  },
+  {
+    "horse": "デュガ",
+    "index": 5,
+    "run": {
+      "eval": "S",
+      "name": "タンザナイトS",
+      "comment": "逃げて押し切って1着。マイペースで走れて内前有利の展開が向いた。時計悪くないが力出し切った。",
+      "track": "阪神芝1200"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "デュガ",
+    "index": 8,
+    "run": {
+      "comment": "中団から伸びきれず8着。終始外を回すロスがあり足たまらなかったか。外回して伸びている馬もいたため高評価はできないか。内枠で完璧なら。",
+      "eval": "S",
+      "name": "モルガナイトS",
+      "track": "福島芝1200"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "デュガ",
+    "index": 10,
+    "run": {
+      "track": "東京ダ1400",
+      "name": "バレンタインS",
+      "eval": "D",
+      "comment": "ほぼ大敗"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "デュガ",
+    "index": 13,
+    "run": {
+      "track": "福島芝1200",
+      "name": "福島テレビOP",
+      "eval": "S",
+      "comment": "スタート早くなかったが二の足で中団につけて直線内から伸びて3着。折り合い欠き気味の競馬だったが内をロスなく立ち回れて完璧な競馬だった。うまく走れれば力はある。スタートは早くない"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "デュガ",
+    "index": 14,
+    "run": {
+      "name": "阪急杯",
+      "eval": "F",
+      "track": "阪神芝1400重",
+      "comment": "スタート大きく出遅れて後方外から伸びきれず11着。出遅れと内前有利の展開と馬場が向いていないため度外視可能。最後まで止まってはいなかった。やはりスプリント路線の方が良さそうだがスタートは課題。"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2024/2/25"
+    ]
+  },
+  {
+    "horse": "デュガ",
+    "index": 16,
+    "run": {
+      "eval": "B",
+      "name": "スワンS",
+      "track": "京都1400 良",
+      "comment": "スタートが良かったことは高評価も末脚が伸びきらず。途中首を上げてるようにみえるところもありスムーズなら違ったか。評価はそこまで下げなくて良い。今後スタートが良くなるなら1200で買いたい。"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ガーデンカメリア",
+    "index": 2,
+    "run": {
+      "name": "1勝クラス",
+      "comment": "後方まま",
+      "eval": "D",
+      "track": "阪神ダ1800稍重"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2026/6/7"
+    ]
+  },
+  {
+    "horse": "ガーデンカメリア",
+    "index": 5,
+    "run": {
+      "comment": "スタート悪くなかったが行き足つかず中団後方から伸びきれず5着。前有利の展開が向かず後ろすぎた。足は使えているが展開待ち。",
+      "track": "中京ダ1800",
+      "name": "1勝クラス",
+      "eval": "B"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2026/3/15"
+    ]
+  },
+  {
+    "horse": "ガーデンカメリア",
+    "index": 9,
+    "run": {
+      "track": "中京芝1600",
+      "comment": "後方まま。後ろすぎたがジリ足。",
+      "name": "1勝クラス",
+      "eval": "D"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/8/31"
+    ]
+  },
+  {
+    "horse": "ガーデンカメリア",
+    "index": 11,
+    "run": {
+      "comment": "スタートよく先行して直線粘って3着。終始外を回しながらのため大きく評価を下げる必要はない。ベストはもう少し短い距離",
+      "track": "中京ダ1800重",
+      "name": "未勝利",
+      "eval": "C"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2024/3/24"
+    ]
+  },
+  {
+    "horse": "イリフィ",
+    "index": 10,
+    "run": {
+      "name": "1勝クラス",
+      "track": "中京芝1400",
+      "eval": "D",
+      "comment": "後方まま。"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/8/3"
+    ]
+  },
+  {
+    "horse": "イリフィ",
+    "index": 12,
+    "run": {
+      "comment": "大敗",
+      "track": "阪神芝1200",
+      "name": "1勝クラス",
+      "eval": "D"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/4/12"
+    ]
+  },
+  {
+    "horse": "イリフィ",
+    "index": 13,
+    "run": {
+      "track": "阪神芝1400",
+      "eval": "C",
+      "name": "フィリーズレビュー",
+      "comment": "後方から伸び切れず。直線進路切り替えるロスはあったが差し有利の展開は向いていた。"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "イデアイゴッソウ",
+    "index": 11,
+    "run": {
+      "comment": "スタート行き足つかず後方から早めに仕掛けたが直線伸び切れず。前残りの展開が向いておらずロスの多い競馬のため度外視可能。スタート",
+      "eval": "F",
+      "name": "未勝利",
+      "track": "東京ダ2100"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2024/6/8",
+      "2024/5/11",
+      "2024/4/20"
+    ]
+  },
+  {
+    "horse": "イデアイゴッソウ",
+    "index": 12,
+    "run": {
+      "eval": "F",
+      "track": "中山芝2000稍重",
+      "name": "未勝利",
+      "comment": "スタート出遅れて後方まま。展開向いていないため度外視可能だが伸びに欠ける"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2024/4/6",
+      "2024/3/10",
+      "2024/2/24"
+    ]
+  },
+  {
+    "horse": "イデアイゴッソウ",
+    "index": 14,
+    "run": {
+      "eval": "F",
+      "comment": "行き足つかず後方内からのびきれず。最後伸びてはいたが展開が向いていないため度外視可能。スタートが良くならないと厳しい。",
+      "name": "未勝利",
+      "track": "中山芝2000"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2024/4/6",
+      "2024/3/10",
+      "2024/2/24"
+    ]
+  },
+  {
+    "horse": "ゲッティヴィラ",
+    "index": 2,
+    "run": {
+      "eval": "D",
+      "name": "栗東S",
+      "track": "京都ダ1400",
+      "comment": "スタート五分で中団から伸びきれず10着。上位と着差つけられてジリ足。"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2026/5/17"
+    ]
+  },
+  {
+    "horse": "ゲッティヴィラ",
+    "index": 13,
+    "run": {
+      "name": "2歳未勝利",
+      "eval": "C",
+      "comment": "出遅れて後方から伸びきれず。伸びに欠ける。",
+      "track": "京都芝1200"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2024/12/14",
+      "2024/11/17"
+    ]
+  },
+  {
+    "horse": "サディーク",
+    "index": 7,
+    "run": {
+      "comment": "逃げて粘れず。かなり着差つけられた。休み明けプラス10キロもやや負けすぎ。渋った方が良い？",
+      "eval": "C",
+      "track": "京都ダ1400",
+      "name": "1勝クラス"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2026/1/17",
+      "2025/11/23",
+      "2025/2/16"
+    ]
+  },
+  {
+    "horse": "シンビリーブ",
+    "index": 5,
+    "run": {
+      "name": "下鴨S",
+      "eval": "B",
+      "comment": "行き足ついて先行して伸びて3着。スムーズな競馬で前有利の展開が向いた。勝ち馬かなり詰まっていたが強引に差し切られた。ハマればチャンスはあるがいつも惜しい",
+      "track": "京都ダ1900"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2026/1/24"
+    ]
+  },
+  {
+    "horse": "シンビリーブ",
+    "index": 14,
+    "run": {
+      "track": "中京ダ1800",
+      "eval": "F",
+      "name": "1勝クラス",
+      "comment": "後方から早めに仕掛けて伸びず。ハイペースだったが外を回して足たまらず。度外視可能。"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/1/6"
+    ]
+  },
+  {
+    "horse": "ジューンエオス",
+    "index": 5,
+    "run": {
+      "track": "中山ダ1800",
+      "eval": "F",
+      "comment": "逃げたがまくられて伸びず。マイペースで走れず度外視可能。",
+      "name": "ハッピーエンドC"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ジューンエオス",
+    "index": 9,
+    "run": {
+      "comment": "逃げて失速。スローペースで負けすぎ。",
+      "eval": "D",
+      "name": "スイートピーS",
+      "track": "東京芝1800"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ジューンエオス",
+    "index": 12,
+    "run": {
+      "eval": "D",
+      "name": "阪神JF",
+      "track": "京都芝1600",
+      "comment": "後方まま。伸びない内を走っていた。"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2024/12/8"
+    ]
+  },
+  {
+    "horse": "デルアヴァー",
+    "index": 5,
+    "run": {
+      "name": "雅S",
+      "eval": "D",
+      "comment": "後方から伸びきれず8着。後ろすぎて大外に持ち出すロス。展開待ちで馬場渋った方が足使える。",
+      "track": "京都ダ1800"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2026/1/12"
+    ]
+  },
+  {
+    "horse": "デルアヴァー",
+    "index": 8,
+    "run": {
+      "eval": "C",
+      "name": "2勝クラス",
+      "comment": "中断後ろからまくって伸びきれず6ちゃう。上位は差し馬で結果的にいきすぎた。脚ためて末脚活かす方が良さそう。",
+      "track": "京都芝2000重"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/10/4"
+    ]
+  },
+  {
+    "horse": "デルアヴァー",
+    "index": 15,
+    "run": {
+      "comment": "出遅れて後方から伸びきれず5着。スローペースの展開向かず。スタート",
+      "name": "東スポ杯2歳S",
+      "eval": "C",
+      "track": "東京芝1800"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ピコテンダー",
+    "index": 6,
+    "run": {
+      "comment": "スタート悪くなく5,6番手から伸びて2着。スムーズには走れたが勝ち馬が大逃げしておりマイペースで力出し切られた。この馬も力は出せた。",
+      "track": "中山ダ1200",
+      "eval": "A",
+      "name": "1勝クラス"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2025/12/20",
+      "2025/12/6"
+    ]
+  },
+  {
+    "horse": "ピコテンダー",
+    "index": 7,
+    "run": {
+      "comment": "先行して伸びて2着。スムーズな競馬も抜け出し早かった。後ろと着差つけているためスムーズならチャンスあり。中山合う。",
+      "track": "中山ダ1200",
+      "eval": "B",
+      "name": "1勝クラス"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2025/12/20",
+      "2025/12/6"
+    ]
+  },
+  {
+    "horse": "ブライトアゲイン",
+    "index": 12,
+    "run": {
+      "comment": "スタート五分で中団につけたが伸びず。４コーナーまでに位置を大きく落としており度外視可能。足は使えている。",
+      "track": "",
+      "name": "1勝クラス阪神ダ1200不",
+      "eval": "F"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ブライトアゲイン",
+    "index": 13,
+    "run": {
+      "comment": "スタートよく中団前目につけて直線内から伸びず。前残りの展開で後ろに伸び負けているため評価できない。",
+      "eval": "C",
+      "name": "1勝クラス",
+      "track": "阪神ダ1400"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/3/10"
+    ]
+  },
+  {
+    "horse": "ブライトアゲイン",
+    "index": 14,
+    "run": {
+      "eval": "C",
+      "name": "クイーンC",
+      "track": "東京芝1600",
+      "comment": "先行したが失速。内前有利の展開と馬場が向いていたため評価できない。"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2024/2/10"
+    ]
+  },
+  {
+    "horse": "ユーヴェリア",
+    "index": 3,
+    "run": {
+      "eval": "D",
+      "name": "1勝クラス",
+      "track": "阪神ダ1400",
+      "comment": "逃げて粘れず。ジリ足。足たまらず"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2026/6/6",
+      "2025/6/7"
+    ]
+  },
+  {
+    "horse": "ユーヴェリア",
+    "index": 4,
+    "run": {
+      "track": "京都ダ1200",
+      "eval": "F",
+      "name": "1勝クラス",
+      "comment": "後方まま。後ろすぎてどん詰まり。度外視可能。"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2026/1/4"
+    ]
+  },
+  {
+    "horse": "ユーヴェリア",
+    "index": 6,
+    "run": {
+      "comment": "中団から伸びず。伸びに欠ける。",
+      "name": "1勝クラス",
+      "eval": "C",
+      "track": "阪神ダ1200"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/9/28"
+    ]
+  },
+  {
+    "horse": "ユーヴェリア",
+    "index": 12,
+    "run": {
+      "name": "未勝利",
+      "eval": "S",
+      "track": "札幌ダ1700",
+      "comment": "スタート五分で中団から3着。やや外を回すロスはあったがほぼスムーズな競馬だった。距離延長には対応できた。勝ち馬の完璧な展開だったため悲観する必要はないが後ろの馬に伸び負けているため展開恩恵は欲しい。"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2024/8/31",
+      "2024/7/27"
+    ]
+  },
+  {
+    "horse": "レーティッシュ",
+    "index": 12,
+    "run": {
+      "name": "1勝クラス",
+      "eval": "C",
+      "comment": "逃げて失速。競り合ってハイペースの展開が向かず。やや粘りに欠ける印象も？",
+      "track": "阪神ダ1400"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2025/9/6",
+      "2025/4/13"
+    ]
+  },
+  {
+    "horse": "レーティッシュ",
+    "index": 14,
+    "run": {
+      "comment": "逃げて圧勝。マイペースで楽な競馬。馬群の中でどうか。",
+      "eval": "S",
+      "name": "3歳未勝利",
+      "track": "中京ダ1400"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/1/12"
+    ]
+  },
+  {
+    "horse": "ロジカルワーズ",
+    "index": 7,
+    "run": {
+      "comment": "後方から伸びきれず。後ろすぎた。思ったより走れていた。展開待ち。",
+      "eval": "C",
+      "name": "2勝クラス",
+      "track": "京都芝1600"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/12/14"
+    ]
+  },
+  {
+    "horse": "オフトレイル",
+    "index": 1,
+    "run": {
+      "comment": "中団後ろから伸びて3着。外出してスムーズに追えたが勝ち馬ロスなく走っていた。2着馬はハマった印象もキレ負け。休み明けで得意馬体舞台",
+      "track": "京都芝1400",
+      "name": "スワンS",
+      "eval": "B"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "オフトレイル",
+    "index": 2,
+    "run": {
+      "comment": "中団から伸びきれず6着。ロスなく走れて足ためることはできたが直線外が伸びる馬場。東京でも足使えたがベストは京都",
+      "track": "東京芝1600",
+      "name": "安田記念",
+      "eval": "D"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2026/6/7"
+    ]
+  },
+  {
+    "horse": "オフトレイル",
+    "index": 4,
+    "run": {
+      "track": "京都芝1600",
+      "name": "マイルCS",
+      "eval": "A",
+      "comment": "中団後ろから伸びきれず4着。いい足使えたが後ろすぎた。京都あっている。"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2026/11/22",
+      "2025/11/23"
+    ]
+  },
+  {
+    "horse": "オフトレイル",
+    "index": 5,
+    "run": {
+      "eval": "S",
+      "name": "スワンS",
+      "comment": "スタートイマイチで中団後方から伸びて1着。ハイペースの展開が向いて馬群をうまく捌けた。時計は非常に優秀でレコード。末脚は素晴らしい",
+      "track": "京都芝1400"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "オフトレイル",
+    "index": 10,
+    "run": {
+      "comment": "後方から伸びて3着。内から伸びてきた。うまく伸びてきたが末脚は良い。",
+      "eval": "B",
+      "name": "阪神C",
+      "track": "京都芝1400"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2024/12/21"
+    ]
+  },
+  {
+    "horse": "オフトレイル",
+    "index": 11,
+    "run": {
+      "comment": "後方から伸びて2着。馬場展開が向いていた。末脚は良い。広いコースで",
+      "name": "スワンS",
+      "eval": "A",
+      "track": "京都芝1400"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "オフトレイル",
+    "index": 13,
+    "run": {
+      "track": "福島芝1800",
+      "name": "ラジオNIKKEI賞",
+      "eval": "A",
+      "comment": "やや出遅れて後方から直線一気で1着。流れたペースが向いており直線スムーズに外に出せたため展開ははまった印象も末脚は光っていた。小回りイマイチかと思ったが走れていた。広いコースで瞬発力勝負よりも流れたペースでタフな足で追い込んでくる方があっていそう。スタートは悪いため展開待ちにはなる。"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "オフトレイル",
+    "index": 15,
+    "run": {
+      "comment": "スタート五分で中団外につけて直線伸び切れず6着。スローペースで終始外を回すロスがあったため悲観する必要はない。最後まで足は使えているため展開、馬場が向けばチャンスなくはない。",
+      "eval": "A",
+      "name": "アーリントンC",
+      "track": "阪神芝1600"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "キュクヌス",
+    "index": 6,
+    "run": {
+      "name": "バーデンバーデンC",
+      "eval": "D",
+      "comment": "先行して伸びきれず5着。スムーズな競馬でやや伸び負け。止まってはいないが開幕週。大きくは負けていないがこのクラスで2000ではハマる必要あり。ベストは1800の可能性",
+      "track": "福島芝2000"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "キュクヌス",
+    "index": 16,
+    "run": {
+      "name": "未勝利",
+      "eval": "B",
+      "track": "中京芝2000",
+      "comment": "すたーとやや行き足つかず中団やや後ろ内につけて、直線外に出してから伸びたが4着。内前有利な展開がややむいてはいないが前の馬が刻んだラップが優秀。次走どうか"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2024/3/16"
+    ]
+  },
+  {
+    "horse": "ラセーヌシュメール",
+    "index": 0,
+    "run": {
+      "eval": "C",
+      "name": "2勝クラス",
+      "track": "中山芝1200",
+      "comment": "行き足つかず後方まま後ろすぎたがジリ足。休み明けプラス12キロ。"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2026/1/17"
+    ]
+  },
+  {
+    "horse": "ラセーヌシュメール",
+    "index": 2,
+    "run": {
+      "track": "札幌芝1200",
+      "comment": "中団後ろまま。",
+      "eval": "C",
+      "name": "札幌スポニチ杯"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ラセーヌシュメール",
+    "index": 3,
+    "run": {
+      "comment": "スタート悪くなく5番手から伸びて1着。ロスなく走れてスムーズな競馬。大逃げする馬を差しきれた。最内枠",
+      "track": "札幌芝2000",
+      "name": "1勝クラス",
+      "eval": "A"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ラセーヌシュメール",
+    "index": 8,
+    "run": {
+      "eval": "D",
+      "name": "1勝クラス",
+      "comment": "中団後ろまま。外枠のため位置取れず外を回したがジリ足。",
+      "track": "中山ダ1200稍重"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/4/5"
+    ]
+  },
+  {
+    "horse": "ラセーヌシュメール",
+    "index": 12,
+    "run": {
+      "comment": "スタート早くなく中断後ろから伸びきれず5着。直線時点で後ろすぎたため評価を下げる必要はない。足は使えている。もう少し出られるとチャンスありそうだが時計は早くない。",
+      "track": "函館ダ1000",
+      "name": "未勝利",
+      "eval": "C"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ラセーヌシュメール",
+    "index": 13,
+    "run": {
+      "track": "東京ダ1400重",
+      "eval": "D",
+      "name": "未勝利",
+      "comment": "スタート早くなかったが二の足で先行したが直線失速。終始やや外を回すロスはあったが前の馬が上位でやや負けすぎな印象。渋った馬場か、距離か？"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/6/1"
+    ]
+  },
+  {
+    "horse": "ラセーヌシュメール",
+    "index": 15,
+    "run": {
+      "comment": "スタート悪くなかったが折り合いを欠いたかフリを受けたか後方に下がってしまい直線伸びきれず。スムーズでなく展開も向いていないため度外視可能",
+      "name": "未勝利",
+      "eval": "F",
+      "track": "中京芝1600"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/3/9"
+    ]
+  },
+  {
+    "horse": "リアルペガサス",
+    "index": 2,
+    "run": {
+      "comment": "中団後ろまま。位置悪かったがジリ足。スタート課題",
+      "track": "小倉ダ1700",
+      "eval": "D",
+      "name": "3歳以上1勝クラス"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2026/7/12"
+    ]
+  },
+  {
+    "horse": "リアルペガサス",
+    "index": 15,
+    "run": {
+      "track": "",
+      "comment": "先行して粘って４着。内前有利の展開が向いたため高評価はできない。若干距離が長いかも。",
+      "eval": "C",
+      "name": "未勝利阪神ダ1800"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  }
+]

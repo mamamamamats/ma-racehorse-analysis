@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "officialHistoriesReplayed": 27,
+  "complete": 27,
+  "matchingCandidatesReplayed": 275,
+  "planSha256": "e7cbe668bc889abf061528521362fca384311c1110eed17521f02473c0a85935",
+  "proofArchiveSha256": "a058648de559748a7614f3010100da90cf314f3bdc9670e5ac95bfde7b8cc49a",
+  "masterSelectionSha256": "d638882d1056e148d6f7cf03378ec2fdfe21d9389aac4acc322ac026accce41a",
+  "verifications": [
+    "Raw official responses reproduce each complete history",
+    "Selected master preserves every race card for target horses",
+    "Replanned race IDs, original review text/grade/order and official evidence match",
+    "No database or public data mutation"
+  ],
+  "dbReads": 0,
+  "dbWrites": 0
+}

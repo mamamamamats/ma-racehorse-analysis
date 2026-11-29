@@ -1,0 +1,435 @@
+{
+  "sourceRepositoryCommit": "7ac2f7d5a1dc866ffa61078801398d1e4bb9c8f4",
+  "sourceFile": "keiba-data.json.zip",
+  "masterZipSha256": "f55a99e45c8d431b1e9b6e5e21a034093c8b0e509fa757c9141a7a860a8973d8",
+  "masterExportedAt": "2026-11-28T15:03:23.680Z",
+  "masterJsonSha256": "ed0062a5d90f1702cfd8b66614b1f629950c552d80329b0fe741068131debbae",
+  "selectionSha256": "d638882d1056e148d6f7cf03378ec2fdfe21d9389aac4acc322ac026accce41a",
+  "selectedHorseRecords": 29,
+  "selectedRaceDays": 234,
+  "note": "Only named official horse headers and complete consistent tables support links. Discovery failures and alias holds are archived separately, never used as matching proof.",
+  "schemaVersion": 1,
+  "files": 103,
+  "sourceArchiveSha256": "a058648de559748a7614f3010100da90cf314f3bdc9670e5ac95bfde7b8cc49a",
+  "sourceJsonCanonicalization": "UTF-8 JSON ensure_ascii=False, separators=(comma,colon)",
+  "masterSelection": "master-selection.json.gz",
+  "masterSelectionSha256": "d638882d1056e148d6f7cf03378ec2fdfe21d9389aac4acc322ac026accce41a",
+  "officialHistories": 27,
+  "completeOfficialHistories": 27,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "fileHashes": [
+    {
+      "name": "sources/%E3%82%A2%E3%83%84%E3%82%AD%E3%83%A4%E3%83%9E%E3%83%88-profile.json",
+      "sha256": "7b0860f9802843e47e9fd3fddb694b1c106c2e9d346cb020d0a19e858d661b76"
+    },
+    {
+      "name": "sources/%E3%82%B3%E3%83%AB%E3%83%B4%E3%82%A3%E3%83%AB-profile.json",
+      "sha256": "35cad09ddf90768fdceec5a1df306c3477bce3f264a8f7c72ae40853bf305d4c"
+    },
+    {
+      "name": "sources/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%93-profile.json",
+      "sha256": "cf8757bf49d882d6cf102a89038be4268590531d71b4d29d60fd8f302ca03173"
+    },
+    {
+      "name": "sources/%E3%83%81%E3%83%A5%E3%82%A6%E3%83%AF%E3%83%81%E3%83%BC%E3%83%95-profile.json",
+      "sha256": "d21b1bbf8755098cf1553d8cfab89bebcac0a95b5046481dab6cae9e4a7d2189"
+    },
+    {
+      "name": "sources/corazon-win-head.json",
+      "sha256": "19de49fdac954eda8cab7e15aef849ad061b8bcc4dd9ba58f62afe326dcdf661"
+    },
+    {
+      "name": "sources/corazon-win-tail.json",
+      "sha256": "a9788dd68c7915f59067e6b4f7afc617c093c9d71544f5134e81e2a2a109411e"
+    },
+    {
+      "name": "sources/futaiten-duga-tail.json",
+      "sha256": "1ab8767a432b5fc211f00859252161ed7018711baaa7aaf2ba829cd13834ac6c"
+    },
+    {
+      "name": "sources/garden-daddys-full.json",
+      "sha256": "6dce7483cc6e7d021cb7849e29e950a15b866bce0adbb179c0da6ac696caf78d"
+    },
+    {
+      "name": "sources/garden-daddys-tail.json",
+      "sha256": "6b0ed9e658e174bcc94d293625f33dd7dad3f301b9b68fa09ba95cfb54cb8fad"
+    },
+    {
+      "name": "sources/irifi-head.json",
+      "sha256": "7ff3b2a0fb0535b3576528feb761464ab6e1001d797c0f0ceeb38790bfe971d3"
+    },
+    {
+      "name": "sources/next-%E3%82%A4%E3%83%87%E3%82%A2%E3%82%A4%E3%82%B4%E3%83%83%E3%82%BD%E3%82%A6-profile.json",
+      "sha256": "4e681c71252d739c82bb190390d97aa8f2555f9422f309d664169557187edf95"
+    },
+    {
+      "name": "sources/next-%E3%82%B1%E3%83%BC%E3%83%97%E3%82%A2%E3%82%B0%E3%83%A9%E3%82%B9-profile.json",
+      "sha256": "51734146fe24ca64c0083bd76347cc9bc5a58dea940f78e7d3a7962deab44d9b"
+    },
+    {
+      "name": "sources/next-%E3%82%B2%E3%83%83%E3%83%86%E3%82%A3%E3%83%B4%E3%82%A3%E3%83%A9-profile.json",
+      "sha256": "8e5ef7264fc89e43e212c80e2cf317fedc0a045725842b4158f5fe47faa0f3a1"
+    },
+    {
+      "name": "sources/next-%E3%82%B5%E3%83%87%E3%82%A3%E3%83%BC%E3%82%AF-profile.json",
+      "sha256": "62a36e38ce90a2f3e8606b053f4ed788d70bc84f04e86c8e053449344338abca"
+    },
+    {
+      "name": "sources/next-%E3%82%B7%E3%83%B3%E3%83%93%E3%83%AA%E3%83%BC%E3%83%96-profile.json",
+      "sha256": "448654ea5a99543ba62bc90c6a53c3f29ed93d619fdabd6b9686671040b0774c"
+    },
+    {
+      "name": "sources/next-%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%B3%E3%82%A8%E3%82%AA%E3%82%B9-profile.json",
+      "sha256": "e7f46a3c41819b6dd0b9b94349e62f00f5fb98328099a3fe909191d7dbc35e0d"
+    },
+    {
+      "name": "sources/next-%E3%83%87%E3%83%AB%E3%82%A2%E3%83%B4%E3%82%A1%E3%83%BC-profile.json",
+      "sha256": "59db46e7de2ba709607c2597785bc52ef31e1f594995228474e7ebd825950427"
+    },
+    {
+      "name": "sources/next-%E3%83%94%E3%82%B3%E3%83%86%E3%83%B3%E3%83%80%E3%83%BC-profile.json",
+      "sha256": "275a6cb50c631fdad2ae2efb22f7fba00dc56bb74d91a1df7b99eb34c96bda9e"
+    },
+    {
+      "name": "sources/next-%E3%83%95%E3%82%BF%E3%82%A4%E3%83%86%E3%83%B3%E3%83%AD%E3%83%83%E3%82%AF-profile.json",
+      "sha256": "a77d10274821f526dd51cd2fa4643f3bc9be6c092d3d1ff06af8b533de377a1b"
+    },
+    {
+      "name": "sources/next-%E3%83%96%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%82%B2%E3%82%A4%E3%83%B3-profile.json",
+      "sha256": "4104c042505579b436467e81c3816229f5715c07e9c8576bfc52b697ec867732"
+    },
+    {
+      "name": "sources/next-%E3%83%A6%E3%83%BC%E3%83%B4%E3%82%A7%E3%83%AA%E3%82%A2-profile.json",
+      "sha256": "9c49cb1dcf420602a4260f8e7975e0133cda89d3ec92796e0b6e56ed1cfa8344"
+    },
+    {
+      "name": "sources/next-%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5-profile.json",
+      "sha256": "f2b2928901d70bd5b3db4848885823d8b8e64d4b3921bcbd3cc86cc924dd6a09"
+    },
+    {
+      "name": "sources/next-%E3%83%AD%E3%82%B8%E3%82%AB%E3%83%AB%E3%83%AF%E3%83%BC%E3%82%BA-profile.json",
+      "sha256": "447fb60fdc36871b894e8f6ab0bcf67c39ae961402505882482366d0638e3da0"
+    },
+    {
+      "name": "sources/oft-initial.json",
+      "sha256": "51e3bbbb9e7bebb3d5afbfc032e3c20d20aba50b7526e8bab2dc7c18b44a4d49"
+    },
+    {
+      "name": "sources/retry-%E3%82%AD%E3%83%A5%E3%82%AF%E3%83%8C%E3%82%B9-profile.json",
+      "sha256": "92128bc09c7ca474f464d15c840eb8894b0b3b00bf126f75924c731d521d730d"
+    },
+    {
+      "name": "sources/retry-%E3%83%87%E3%83%A5%E3%82%AC-profile.json",
+      "sha256": "0121c6ebb9ec92f0587246e9e883744e7cda0bed074e16973b7692e147b25a51"
+    },
+    {
+      "name": "sources/retry-%E3%83%A9%E3%82%BB%E3%83%BC%E3%83%8C%E3%82%B7%E3%83%A5%E3%83%A1%E3%83%BC%E3%83%AB-profile.json",
+      "sha256": "e5375fdf69ccff53c5ee9ddb671030fc84c64251347a0fb4ead41a25c7eb8e59"
+    },
+    {
+      "name": "sources/retry-%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9-profile.json",
+      "sha256": "afbc570f463ef1e7ad437ad33261a919cd55d2a157918d09efbcb10799404409"
+    },
+    {
+      "name": "sources/win-end.json",
+      "sha256": "1ac8cbc59fe239b54ba0bbdfcc3bd6805df5fa3a971d6219ffedaa1704b1a12c"
+    },
+    {
+      "name": "discovery/%E3%82%A2%E3%83%84%E3%82%AD%E3%83%A4%E3%83%9E%E3%83%88-driver.json",
+      "sha256": "9a682df11b136ecb85e11de6bcaf9010c5d7a1757020e36309ab1d30fb78d897"
+    },
+    {
+      "name": "discovery/%E3%82%A2%E3%83%84%E3%82%AD%E3%83%A4%E3%83%9E%E3%83%88-race.json",
+      "sha256": "ef8a289df11640523cd6d15fd0fb6c972cebd7a2f62954215844a72ebdc9990f"
+    },
+    {
+      "name": "discovery/%E3%82%AD%E3%83%A5%E3%82%AF%E3%83%8C%E3%82%B9-driver.json",
+      "sha256": "1894e6835293d54a0aa6b2abc02e44929ae6ab0889346d5434834471fd1ea217"
+    },
+    {
+      "name": "discovery/%E3%82%AD%E3%83%A5%E3%82%AF%E3%83%8C%E3%82%B9-race.json",
+      "sha256": "dce7c5d29244e6b50f1fabdb768e455915ba15b0a2944b178ad257b4fde68ce9"
+    },
+    {
+      "name": "discovery/%E3%82%B3%E3%83%AB%E3%83%B4%E3%82%A3%E3%83%AB-driver.json",
+      "sha256": "9c1763e873c8086775b822aae9b21cfb0edf7bfae82747304f4adc6118d2e29a"
+    },
+    {
+      "name": "discovery/%E3%82%B3%E3%83%AB%E3%83%B4%E3%82%A3%E3%83%AB-race.json",
+      "sha256": "c5b260e47c892d1d0032c89032e864a472c5b2d19b67c41d88caaa345af18f4c"
+    },
+    {
+      "name": "discovery/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%93-driver.json",
+      "sha256": "fb2a2c1632332c3b05bb1839b463793454289d0b38e1758f06984638225340c0"
+    },
+    {
+      "name": "discovery/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%93-race.json",
+      "sha256": "984ad51eeebd0210bd82f608d61238174e98c70ff4115827a230116cfdf7032f"
+    },
+    {
+      "name": "discovery/%E3%83%81%E3%83%A5%E3%82%A6%E3%83%AF%E3%83%81%E3%83%BC%E3%83%95-driver.json",
+      "sha256": "bca08a1eb6792c5b6677e44ae2ec88537efedc0233e0a64528273bd14474c1a0"
+    },
+    {
+      "name": "discovery/%E3%83%81%E3%83%A5%E3%82%A6%E3%83%AF%E3%83%81%E3%83%BC%E3%83%95-race.json",
+      "sha256": "cd39b713c45a911b9039001786fa6ea47c101bf9aeee63a9521fbcfdb31d00f4"
+    },
+    {
+      "name": "discovery/%E3%83%87%E3%83%A5%E3%82%AC-driver.json",
+      "sha256": "dce7c5d29244e6b50f1fabdb768e455915ba15b0a2944b178ad257b4fde68ce9"
+    },
+    {
+      "name": "discovery/%E3%83%A9%E3%82%BB%E3%83%BC%E3%83%8C%E3%82%B7%E3%83%A5%E3%83%A1%E3%83%BC%E3%83%AB-driver.json",
+      "sha256": "dce7c5d29244e6b50f1fabdb768e455915ba15b0a2944b178ad257b4fde68ce9"
+    },
+    {
+      "name": "discovery/%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9-driver.json",
+      "sha256": "dce7c5d29244e6b50f1fabdb768e455915ba15b0a2944b178ad257b4fde68ce9"
+    },
+    {
+      "name": "discovery/astar-discovery.json",
+      "sha256": "10241ee86ee71969fc6c0f21f88b35db62f09b93df2860d73cea8e6c3d5c7cf9"
+    },
+    {
+      "name": "discovery/foreign_profiles.json",
+      "sha256": "eec9fe66aadd1f8d6ce6dbb1f31e7624585750c1ac07ed15a77203b0258176e3"
+    },
+    {
+      "name": "discovery/fruits-discovery.json",
+      "sha256": "5906db0bbd877871c682cb84d8bfe600931fb1a4b279a99a0474ef29666590da"
+    },
+    {
+      "name": "discovery/initial_jra_search.json",
+      "sha256": "2c308288c37d231764f338164edb32cffd692909a31e376306eca249b593743b"
+    },
+    {
+      "name": "discovery/invalid-request-daddys.json",
+      "sha256": "099a0012b19ec40133c49b654bf4378107b95bccb7c1e50508636ce491b23737"
+    },
+    {
+      "name": "discovery/invalid-request-garden.json",
+      "sha256": "b0b39998ba9861996bb65775af1d2710c2fa9ec0971eda5b02b9d3290b7b501d"
+    },
+    {
+      "name": "discovery/jra_exact_search.json",
+      "sha256": "c4713055ea7fc85eb8291aa9e71bba93e5980ee6f8c0786f608d444ebc2eaedf"
+    },
+    {
+      "name": "discovery/jra_search_more.json",
+      "sha256": "d063c5556b230380011785a38aa66ad88abb971a9c7d86ca0501901c4cbf1630"
+    },
+    {
+      "name": "discovery/jra_search_next.json",
+      "sha256": "1e0f75d8e179198a3168dd72271b25e9fb58b48596ca1804e36a290c2fcd8aaf"
+    },
+    {
+      "name": "discovery/lookup0.json",
+      "sha256": "79bc5ccd04fc9a986f50aeafe2d347d27f15442b8be70bc56b0befe58e02b523"
+    },
+    {
+      "name": "discovery/lookup1.json",
+      "sha256": "b6e549fa97f7adad96c4ded18ec199c2844a5b81a00e2e690bc753a659759f6c"
+    },
+    {
+      "name": "discovery/next-%E3%82%A4%E3%83%87%E3%82%A2%E3%82%A4%E3%82%B4%E3%83%83%E3%82%BD%E3%82%A6-driver.json",
+      "sha256": "c756251d251395ce707e1fa5e3e3cccfed4d3c5c37645e9f1919ecb3fb09b481"
+    },
+    {
+      "name": "discovery/next-%E3%82%A4%E3%83%87%E3%82%A2%E3%82%A4%E3%82%B4%E3%83%83%E3%82%BD%E3%82%A6-race.json",
+      "sha256": "cef7e072f784a6edaba7561be32d1705fff5547941ed3f0a67df44d12c76c225"
+    },
+    {
+      "name": "discovery/next-%E3%82%B1%E3%83%BC%E3%83%97%E3%82%A2%E3%82%B0%E3%83%A9%E3%82%B9-driver.json",
+      "sha256": "79e194543960f15c91084f6bb4b72e65de48ecca97c8d5d4b66a348475472d1e"
+    },
+    {
+      "name": "discovery/next-%E3%82%B1%E3%83%BC%E3%83%97%E3%82%A2%E3%82%B0%E3%83%A9%E3%82%B9-race.json",
+      "sha256": "99c738409ad1aff02edea82ed983c823b6f63a6ea55632e58541b3c12f9f54cc"
+    },
+    {
+      "name": "discovery/next-%E3%82%B2%E3%83%83%E3%83%86%E3%82%A3%E3%83%B4%E3%82%A3%E3%83%A9-driver.json",
+      "sha256": "996d6ccb30b4e0b38813227f0640a943cad5d8dbcab1179a33b4606d911e3cb6"
+    },
+    {
+      "name": "discovery/next-%E3%82%B2%E3%83%83%E3%83%86%E3%82%A3%E3%83%B4%E3%82%A3%E3%83%A9-race.json",
+      "sha256": "0239a6bb97ed82ae2bc1d9db44920c23b45f3b1da6b3fea1bfd240a3215be766"
+    },
+    {
+      "name": "discovery/next-%E3%82%B5%E3%83%87%E3%82%A3%E3%83%BC%E3%82%AF-driver.json",
+      "sha256": "1c64a5745c0df11b3393c21a9a00c29649514e6ba1a4b4d6c46f7b6afc0222ce"
+    },
+    {
+      "name": "discovery/next-%E3%82%B5%E3%83%87%E3%82%A3%E3%83%BC%E3%82%AF-race.json",
+      "sha256": "9d92ab21973b9e7cea809a16ab873863cc15decef49fce9f51806ba1547bfdc1"
+    },
+    {
+      "name": "discovery/next-%E3%82%B7%E3%83%B3%E3%83%93%E3%83%AA%E3%83%BC%E3%83%96-driver.json",
+      "sha256": "d32da08458c168133737d6c6d446f387c9b457d04cf65e525b81bc746e328f3e"
+    },
+    {
+      "name": "discovery/next-%E3%82%B7%E3%83%B3%E3%83%93%E3%83%AA%E3%83%BC%E3%83%96-race.json",
+      "sha256": "853c7ff2b48fc1eb77dae8727e24610af1e0f9bb5f1587c7553dee45a29ac591"
+    },
+    {
+      "name": "discovery/next-%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%B3%E3%82%A8%E3%82%AA%E3%82%B9-driver.json",
+      "sha256": "6990bebfd612dbc9f184515f346c4131380b48fabe9b21980f7aa40037bca317"
+    },
+    {
+      "name": "discovery/next-%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%B3%E3%82%A8%E3%82%AA%E3%82%B9-race.json",
+      "sha256": "26b3905590f6233cc37c2cb3fd1d5d54319d842cda5308459f24b937c55fdead"
+    },
+    {
+      "name": "discovery/next-%E3%83%87%E3%83%AB%E3%82%A2%E3%83%B4%E3%82%A1%E3%83%BC-driver.json",
+      "sha256": "6eb368bc6bfdf9192ba89983e482a59716a28591f2d843f13d4d502c4b7f05d9"
+    },
+    {
+      "name": "discovery/next-%E3%83%87%E3%83%AB%E3%82%A2%E3%83%B4%E3%82%A1%E3%83%BC-race.json",
+      "sha256": "dcdb42d48069bdcdf8b81e6e921bc7d156af17bd4f1e66189b372c44a1be32e1"
+    },
+    {
+      "name": "discovery/next-%E3%83%94%E3%82%B3%E3%83%86%E3%83%B3%E3%83%80%E3%83%BC-driver.json",
+      "sha256": "c8390c2d5bd243d83637bd94981dd45e3b2746d001fc651a2d7354d41b60591c"
+    },
+    {
+      "name": "discovery/next-%E3%83%94%E3%82%B3%E3%83%86%E3%83%B3%E3%83%80%E3%83%BC-race.json",
+      "sha256": "6868b1a0bf8d2f2cd2a3ee42ed00f0c9f267a1dbe85bd82ce31e7b5e9ca5fd8a"
+    },
+    {
+      "name": "discovery/next-%E3%83%95%E3%82%BF%E3%82%A4%E3%83%86%E3%83%B3%E3%83%AD%E3%83%83%E3%82%AF-driver.json",
+      "sha256": "336c6060487aaa8fb2a743498088c096c4dde7aacca3dc9b37746bbfdfdc6a50"
+    },
+    {
+      "name": "discovery/next-%E3%83%95%E3%82%BF%E3%82%A4%E3%83%86%E3%83%B3%E3%83%AD%E3%83%83%E3%82%AF-race.json",
+      "sha256": "bc51d0665c4a8ca8f0e6451f512ace3e63c134326f3cc8565bf4757e5bd5f909"
+    },
+    {
+      "name": "discovery/next-%E3%83%96%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%82%B2%E3%82%A4%E3%83%B3-driver.json",
+      "sha256": "ac73c3906a2b5ba7907d7fc33937d4eae1b3e65b4f8e030b8c53a3e57ac856f7"
+    },
+    {
+      "name": "discovery/next-%E3%83%96%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%82%B2%E3%82%A4%E3%83%B3-race.json",
+      "sha256": "4064d7713b0c392c6d790ad89be3ff0fee0d71c7b85e8c412f8850f9d55b432c"
+    },
+    {
+      "name": "discovery/next-%E3%83%A6%E3%83%BC%E3%83%B4%E3%82%A7%E3%83%AA%E3%82%A2-driver.json",
+      "sha256": "f786c05f23a9c697941bf84bf6b97cc575083b209bdb69ec9d254db66bb9a3c8"
+    },
+    {
+      "name": "discovery/next-%E3%83%A6%E3%83%BC%E3%83%B4%E3%82%A7%E3%83%AA%E3%82%A2-race.json",
+      "sha256": "674e9f1b1c5ba4597b3a3d5ef5825c552d9ed63368b23173ff4a063fc23b5692"
+    },
+    {
+      "name": "discovery/next-%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5-driver.json",
+      "sha256": "30e8a98b6d94dc78dc78adc5a1e6a19cb1b1cfaed5656e596488cb025729fe0f"
+    },
+    {
+      "name": "discovery/next-%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5-race.json",
+      "sha256": "8b23f3ea6aa658eee990a7d185aa0f7606c418bcbdbb43e687113c7b219deb53"
+    },
+    {
+      "name": "discovery/next-%E3%83%AD%E3%82%B8%E3%82%AB%E3%83%AB%E3%83%AF%E3%83%BC%E3%82%BA-driver.json",
+      "sha256": "0d449ccef988bcbc99c812dc6d89a8db45ea15cd287d36a543625fdae27272af"
+    },
+    {
+      "name": "discovery/next-%E3%83%AD%E3%82%B8%E3%82%AB%E3%83%AB%E3%83%AF%E3%83%BC%E3%82%BA-race.json",
+      "sha256": "9c9818d9594ab79f43b0a86561d49b3276b1fcc4c95da1784ffb0d793a7f1de2"
+    },
+    {
+      "name": "discovery/outcome-%E3%82%A4%E3%83%87%E3%82%A2%E3%82%A4%E3%82%B4%E3%83%83%E3%82%BD%E3%82%A6.json",
+      "sha256": "26491ca7e18836c93d379c9740354e1c267321a81e2966e989ba575a6772d7e5"
+    },
+    {
+      "name": "discovery/outcome-%E3%82%B1%E3%83%BC%E3%83%97%E3%82%A2%E3%82%B0%E3%83%A9%E3%82%B9.json",
+      "sha256": "96d51b347a970cee519491ad4f7fab5c718fd088b3a0a5271c0ef3f97cccbc72"
+    },
+    {
+      "name": "discovery/outcome-%E3%82%B2%E3%83%83%E3%83%86%E3%82%A3%E3%83%B4%E3%82%A3%E3%83%A9.json",
+      "sha256": "16a782e75a48cacfd045007d29f16c8aabf9e8358df8e49337720981b3b72c87"
+    },
+    {
+      "name": "discovery/outcome-%E3%82%B5%E3%83%87%E3%82%A3%E3%83%BC%E3%82%AF.json",
+      "sha256": "1d50e82e8c1cafab8e68ce29713a1cb61845f26da609295d1c3a0af9b7cdde05"
+    },
+    {
+      "name": "discovery/outcome-%E3%82%B7%E3%83%B3%E3%83%93%E3%83%AA%E3%83%BC%E3%83%96.json",
+      "sha256": "bd5d286585d5cee6eb56c684c540261618078decb865711c8c4a6f884ce79325"
+    },
+    {
+      "name": "discovery/outcome-%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%B3%E3%82%A8%E3%82%AA%E3%82%B9.json",
+      "sha256": "ffd221153c9aac8090e608babf8494b429150efac3482773053c696fddf64cea"
+    },
+    {
+      "name": "discovery/outcome-%E3%83%87%E3%83%AB%E3%82%A2%E3%83%B4%E3%82%A1%E3%83%BC.json",
+      "sha256": "b4954d20c5e0acd8d1989335aaa30adf82bddadc92ff2ee99365bf8cb08f97a8"
+    },
+    {
+      "name": "discovery/outcome-%E3%83%94%E3%82%B3%E3%83%86%E3%83%B3%E3%83%80%E3%83%BC.json",
+      "sha256": "40a05fc16c849cf91f0b85b3c1a9613076638c5d91c5ca03c0bce1731d75a4ad"
+    },
+    {
+      "name": "discovery/outcome-%E3%83%95%E3%82%BF%E3%82%A4%E3%83%86%E3%83%B3%E3%83%AD%E3%83%83%E3%82%AF.json",
+      "sha256": "c3f9fd7910bfe4456acccc2068c1c6e3ca89415c1c493e54af6ea3f4d0b8070a"
+    },
+    {
+      "name": "discovery/outcome-%E3%83%96%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%82%B2%E3%82%A4%E3%83%B3.json",
+      "sha256": "a2d32d74e0ac27da7a8d032caa243f49fdd72b933e97363de1f8eeaf8855a9db"
+    },
+    {
+      "name": "discovery/outcome-%E3%83%A6%E3%83%BC%E3%83%B4%E3%82%A7%E3%83%AA%E3%82%A2.json",
+      "sha256": "53c5662c850b00ba424b1fa59a2b423d135560c4b551c7e722ae3fa97e8af763"
+    },
+    {
+      "name": "discovery/outcome-%E3%83%AC%E3%83%BC%E3%83%86%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5.json",
+      "sha256": "c288817fadc905edf3f0ff754ae34e3e43e71c271108d26e5cf37fe9c97f8e1b"
+    },
+    {
+      "name": "discovery/outcome-%E3%83%AD%E3%82%B8%E3%82%AB%E3%83%AB%E3%83%AF%E3%83%BC%E3%82%BA.json",
+      "sha256": "f424a77d46898423da7668b38815ccfd9c4b3fd544917f3e544ecae8eed3a9d5"
+    },
+    {
+      "name": "discovery/popular2.json",
+      "sha256": "538bebef25b8291f38eb3932fcf062017fc653ad020b5eebd0a345e520f077d0"
+    },
+    {
+      "name": "discovery/popular_search.json",
+      "sha256": "41ad2fcd3559f6a2d18eab66b7443bd1f84abae36875d4c8a0e56675324dd161"
+    },
+    {
+      "name": "discovery/race_previews.json",
+      "sha256": "bac889015372cf195a914a5d3d2704ab29d5f64b1f0be213b0d5909792bcab39"
+    },
+    {
+      "name": "discovery/retry-%E3%82%AD%E3%83%A5%E3%82%AF%E3%83%8C%E3%82%B9-driver.json",
+      "sha256": "117dc918657ab769405a66aeedd963ca603a83fbc1be46a426764d0c545c322b"
+    },
+    {
+      "name": "discovery/retry-%E3%82%AD%E3%83%A5%E3%82%AF%E3%83%8C%E3%82%B9-race.json",
+      "sha256": "d59b076400f66c21c08d3c9fb0c846919cbb18f0776c1a3f6423184ed3f7e66c"
+    },
+    {
+      "name": "discovery/retry-%E3%83%87%E3%83%A5%E3%82%AC-driver.json",
+      "sha256": "b43b3b416a947b0e685eed802fff84b7fbc0d111fdef96dfc62f9673ccfc55a4"
+    },
+    {
+      "name": "discovery/retry-%E3%83%87%E3%83%A5%E3%82%AC-race.json",
+      "sha256": "282808c7398657e799b5d79ef7fa2b1851a104523dc0b5a76044d44d30c5b665"
+    },
+    {
+      "name": "discovery/retry-%E3%83%A9%E3%82%BB%E3%83%BC%E3%83%8C%E3%82%B7%E3%83%A5%E3%83%A1%E3%83%BC%E3%83%AB-driver.json",
+      "sha256": "52bb0215a69b73abbee60cbd911e44de398048c6aa73724fc85d4c22e2889ff0"
+    },
+    {
+      "name": "discovery/retry-%E3%83%A9%E3%82%BB%E3%83%BC%E3%83%8C%E3%82%B7%E3%83%A5%E3%83%A1%E3%83%BC%E3%83%AB-race.json",
+      "sha256": "b80de0ba8893dc3589a5b75ce32aeac390b6364000544e5901d1ea001a064af5"
+    },
+    {
+      "name": "discovery/retry-%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9-driver.json",
+      "sha256": "4d1b5b1aa7956e01d8f3a8273015b4721f491c5c2cc5fa1bf584b2e49d42da4c"
+    },
+    {
+      "name": "discovery/retry-%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%9A%E3%82%AC%E3%82%B5%E3%82%B9-race.json",
+      "sha256": "14882bac828f0367e70035c9c34b8274e5cc28f0cae1659ac8e557d6c689f952"
+    }
+  ]
+}
