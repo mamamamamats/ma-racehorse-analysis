@@ -174194,14 +174194,12 @@ async function initApp() {
 
   // データソースの切り替え：
   //   一般ユーザー（通常URL）→ GitHubのJSONを起動時に取得（Firestoreアクセスなし・無料枠を消費しない）
-  //   編集者（?edit）        → Firestoreで読み書き（GitHubのJSONは使わない）
+  //   編集者（?edit）        → 公開JSONで古いキャッシュを更新し、編集時はFirestoreを使用
   if (!isEditMode) {
     await fetchGitHubData(); // GitHubのJSONを取得してIndexedDBを更新
   }
 
-  // 管理者モードでは、旧バージョンで共有キャッシュが欠けた場合だけ
-  // GitHub公開データから「存在しないレコードのみ」復旧する。既存の管理者データは上書きしない。
-  // 公開JSONは最新のFirestoreより古い場合があるため、最新化は従来のDB取得ボタンを使う。
+  // 管理者も公開済みの修正を反映。公開版より新しいローカル編集・DB確認結果は保持する。
   if (isEditMode) await restoreMissingAdminRecordsSafely();
 
   // raceDaysをロード
@@ -174549,14 +174547,13 @@ async function restoreMissingAdminRecordsSafely() {
     const [localH, localD] = await Promise.all([idbGetAll('horses'), idbGetAll('raceDays')]);
     const payload = await _fetchPayload();
     if (!payload || !Array.isArray(payload.horses) || !Array.isArray(payload.raceDays)) return;
-    const knownH = new Set(localH.map(h => h.name));
-    const knownD = new Set(localD.map(d => d.id));
     const deleted = getDeletedHorseNames();
-    const missingH = payload.horses.filter(h => h?.name && !h.deleted && !deleted.has(h.name) && !knownH.has(h.name));
-    const missingD = payload.raceDays.filter(d => d?.id && !knownD.has(d.id));
-    if (missingH.length) await idbPutAll('horses', missingH);
-    if (missingD.length) await idbPutAll('raceDays', missingD);
-    if (missingH.length || missingD.length) console.warn('[keiba] 管理者キャッシュの不足分を公開データから補完:', missingH.length, '頭 /', missingD.length, '日。最新データはFirestore取得が必要です。');
+    const validHorses = payload.horses.filter(h => h?.name && !h.deleted && !deleted.has(h.name));
+    const horseUpdates = publicCacheUpdates(validHorses, localH, 'name', payload.exportedAt);
+    const dayUpdates = publicCacheUpdates(payload.raceDays.filter(d => d?.id), localD, 'id', payload.exportedAt);
+    if (horseUpdates.length) await idbPutAll('horses', horseUpdates);
+    if (dayUpdates.length) await idbPutAll('raceDays', dayUpdates);
+    if (horseUpdates.length || dayUpdates.length) console.log('[keiba] 管理者キャッシュを公開データと照合:', horseUpdates.length, '頭 /', dayUpdates.length, '日');
   } catch(e) { console.warn('[keiba] 管理者キャッシュ補完をスキップ:', e); }
 }
 

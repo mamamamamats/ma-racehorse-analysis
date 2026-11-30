@@ -48,3 +48,13 @@ test('individual verified grade patches refresh only that horse and preserve lat
  const verified='2026-11-28T08:30:27Z',patch={...latest,_publicSnapshotAt:verified},later={...latest,name:'別馬'},local=[{...latest,races:[{eval:'S'}],_publicSnapshotAt:'2026-11-28T07:50:00Z'},{...later,_localSavedAt:'2026-11-28T07:50:00Z'}];
  const changed=env.publicCacheUpdates([patch,later],local,'name',exportedAt);assert.equal(changed.length,1);assert.equal(changed[0].name,latest.name);assert.equal(changed[0]._publicSnapshotAt,verified);assert.equal(env.publicCacheUpdates([patch],[{...latest,_localSavedAt:'2026-11-28T09:00:00Z'}],'name',exportedAt).length,0);
 });
+test('admin startup updates stale grades from public snapshot and preserves newer local edits without DB reads',async()=>{
+ const newer={name:'新しい編集',races:[{eval:'A'}],_localSavedAt:'2026-11-30T12:00:00Z'};
+ const writes=[];
+ const e={_fetchPayload:async()=>({exportedAt,horses:[latest,{name:newer.name,races:[{eval:'S'}]}],raceDays:[{id:'day',value:'new'}]}),idbGetAll:async s=>s==='horses'?[{name:latest.name,races:[{eval:'S'}]},newer]:[{id:'day',value:'old'}],getDeletedHorseNames:()=>new Set(),idbPutAll:async(s,rows)=>writes.push([s,rows]),console};
+ vm.runInNewContext(helpers+html.slice(html.indexOf('async function restoreMissingAdminRecordsSafely('),html.indexOf('// 公開キャッシュは最新版で更新する')),e);
+ await e.restoreMissingAdminRecordsSafely();
+ assert.equal(writes.find(([s])=>s==='horses')[1].length,1);
+ assert.equal(writes.find(([s])=>s==='horses')[1][0].races[0].eval,'B');
+ assert.equal(writes.find(([s])=>s==='raceDays')[1][0].value,'new');
+});
