@@ -1,0 +1,1708 @@
+{
+  "schemaVersion": 1,
+  "targetDate": "2026/12/5",
+  "source": "maintenance/review-grade-audit/20261205/source-selection.json.gz",
+  "sourceSha256": "19f1f34954e4ee5eda22b9d198e5b17912dd9839637495b7f782a594f267b409",
+  "authorization": "ユーザー：これは対応してくださいDB更新。他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。",
+  "updates": [
+    {
+      "id": "DEC5-01",
+      "horseName": "エーリアル",
+      "sourceIndex": 4,
+      "original": {
+        "name": "2勝クラス",
+        "eval": "S",
+        "linkVerification": {
+          "officialFieldSize": 16,
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-27T05:15:33.464Z",
+          "officialDate": "2026/2/14",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021104856/90",
+          "officialFinish": 5,
+          "officialGoing": "良",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        },
+        "raceId": "race_day-2026-02-14_%E6%9D%B1%E4%BA%AC_8",
+        "comment": "行き足ついて先行して伸びきれず5着。ロスなく走れてスムーズな競馬でやや伸び負け。ほぼ完璧な競馬で力出しきれた。",
+        "track": "東京ダ1600",
+        "raceRef": {
+          "distance": 1600,
+          "raceNumber": 8,
+          "dayId": "day-2026-02-14",
+          "raceName": "4歳以上2勝クラス",
+          "r": 8,
+          "track": "ダート1600",
+          "venue": "東京",
+          "name": "4歳以上2勝クラス",
+          "grade": "2s",
+          "date": "2026/2/14",
+          "surface": "ダート",
+          "trackCondition": "良"
+        }
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "ほぼ完璧な競馬で5着・やや伸び負け。Sを裏付ける不利・強い内容が本文にない。",
+      "entry": {
+        "venue": "中山",
+        "r": 10,
+        "race": "鹿島特別",
+        "num": 5,
+        "name": "エーリアル",
+        "frame": 5
+      }
+    },
+    {
+      "id": "DEC5-02",
+      "horseName": "ルージュマローネ",
+      "sourceIndex": 11,
+      "original": {
+        "linkVerification": {
+          "officialDate": "2024/8/17",
+          "verifiedAt": "2026-11-27T02:14:59.783Z",
+          "officialGoing": "良",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "source": "jra-official-history",
+          "officialFinish": 1,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022105569/C8",
+          "officialFieldSize": 14
+        },
+        "raceId": "race_day-2024-08-17_%E6%9C%AD%E5%B9%8C_2",
+        "track": "札幌ダ1700",
+        "eval": "S",
+        "name": "2歳未勝利",
+        "raceRef": {
+          "surface": "ダート",
+          "date": "2024/8/17",
+          "raceNumber": 2,
+          "grade": "un",
+          "r": 2,
+          "track": "ダート1700",
+          "venue": "札幌",
+          "trackCondition": "良",
+          "raceName": "2歳未勝利",
+          "name": "2歳未勝利",
+          "dayId": "day-2024-08-17",
+          "distance": 1700
+        },
+        "comment": "スタートよく逃げて押し切って1着。ペース早くなく楽に逃げることができたため素直に高評価はできない。スムーズだった。"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "楽に逃げられて高評価できない、と明記。Sと本文が直接矛盾。",
+      "entry": {
+        "venue": "中山",
+        "r": 10,
+        "race": "鹿島特別",
+        "num": 7,
+        "name": "ルージュマローネ",
+        "frame": 6
+      }
+    },
+    {
+      "id": "DEC5-03",
+      "horseName": "コスモブッドレア",
+      "sourceIndex": 15,
+      "original": {
+        "comment": "番手から粘って３着。展開と馬場を完璧に味方につけていたため高評価はできない。上位の馬には力負け。重賞では今後は厳しいか。",
+        "track": "",
+        "name": "京成杯中山芝2000",
+        "eval": "S"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "馬場展開を味方につけ高評価できない・上位に力負け、と明記。コース欄も未入力。",
+      "entry": {
+        "venue": "中山",
+        "r": 11,
+        "race": "ステイヤーズS",
+        "num": 15,
+        "frame": 8,
+        "name": "コスモブッドレア"
+      }
+    },
+    {
+      "id": "DEC5-04",
+      "horseName": "セルヴァンス",
+      "sourceIndex": 4,
+      "original": {
+        "comment": "スタートよく先行して伸びて1着。ロスなく走れてスムーズで完璧な競馬。時計優秀なわけではない。",
+        "track": "中京ダ1200",
+        "raceRef": {
+          "distance": 1200,
+          "dayId": "day-2025-12-06",
+          "name": "3歳以上1勝クラス",
+          "raceName": "3歳以上1勝クラス",
+          "trackCondition": "良",
+          "track": "ダート1200",
+          "venue": "中京",
+          "date": "2025/12/6",
+          "grade": "1s",
+          "surface": "ダート",
+          "raceNumber": 2,
+          "r": 2
+        },
+        "linkVerification": {
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-26T23:00:45.874Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022100654/18",
+          "officialDate": "2025/12/6",
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFieldSize": 13
+        },
+        "name": "1勝クラス",
+        "raceId": "race_day-2025-12-06_%E4%B8%AD%E4%BA%AC_2",
+        "eval": "S"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "完璧な競馬で時計が優秀ではないとの本文。Sには追加の根拠が必要。",
+      "entry": {
+        "venue": "阪神",
+        "r": 9,
+        "race": "3歳以上2勝クラス",
+        "name": "セルヴァンス",
+        "num": 3,
+        "frame": 2
+      }
+    },
+    {
+      "id": "DEC5-05",
+      "horseName": "ハリーケーン",
+      "sourceIndex": 14,
+      "original": {
+        "eval": "S",
+        "name": "新馬2024/8/31",
+        "comment": "スタートよく逃げて押し切って1着。前残りの展開と馬場が向いていたため素直に高評価はできない。良馬場でどうか。",
+        "track": "中京ダ1400不良"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "前残りの展開と馬場が向き、高評価できないとの本文。",
+      "entry": {
+        "venue": "阪神",
+        "r": 10,
+        "race": "妙見山ステークス",
+        "name": "ハリーケーン",
+        "frame": 5,
+        "num": 8
+      }
+    },
+    {
+      "id": "DEC5-06",
+      "horseName": "レザンノワール",
+      "sourceIndex": 9,
+      "original": {
+        "name": "1勝クラス",
+        "comment": "スタートよく先行して直線伸びて1着。内をロスなく立ち回れており完璧な競馬だったため素直に高評価はできない。",
+        "eval": "S",
+        "raceRef": {
+          "venue": "札幌",
+          "track": "芝1200",
+          "date": "2024/9/1",
+          "dayId": "day-2024-09-01",
+          "raceNumber": 6,
+          "name": "3歳以上1勝クラス",
+          "distance": 1200,
+          "trackCondition": "稍重",
+          "grade": "1s",
+          "surface": "芝",
+          "r": 6,
+          "raceName": "3歳以上1勝クラス"
+        },
+        "track": "札幌芝1200稍重",
+        "raceId": "race_day-2024-09-01_%E6%9C%AD%E5%B9%8C_6",
+        "linkVerification": {
+          "verifiedAt": "2026-11-26T10:56:48.092Z",
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021104665/CB",
+          "officialFieldSize": 16,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialFinish": 1,
+          "officialDate": "2024/9/1"
+        }
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "完璧な立ち回りで高評価できないと明記。",
+      "entry": {
+        "venue": "中山",
+        "r": 12,
+        "race": "3歳以上2勝クラス",
+        "num": 1,
+        "frame": 1,
+        "name": "レザンノワール"
+      }
+    },
+    {
+      "id": "DEC5-07",
+      "horseName": "リアルセンター",
+      "sourceIndex": 11,
+      "original": {
+        "eval": "S",
+        "name": "未勝利",
+        "track": "福島芝2000",
+        "linkVerification": {
+          "officialFinish": 1,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021103518/B4",
+          "officialFieldSize": 16,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-26T10:56:48.070Z",
+          "officialDate": "2024/7/21"
+        },
+        "raceId": "race_day-2024-07-21_%E7%A6%8F%E5%B3%B6_7",
+        "raceRef": {
+          "date": "2024/7/21",
+          "trackCondition": "良",
+          "raceName": "3歳未勝利",
+          "surface": "芝",
+          "grade": "un",
+          "distance": 2000,
+          "raceNumber": 7,
+          "r": 7,
+          "venue": "福島",
+          "track": "芝2000",
+          "name": "3歳未勝利",
+          "dayId": "day-2024-07-21"
+        },
+        "comment": "スタートよくにげて1着。マイペースで単騎逃げのため素直に好評価はできない。完璧な競馬だった。"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "単騎のマイペース逃げで高評価できないとの本文。",
+      "entry": {
+        "venue": "中京",
+        "r": 8,
+        "race": "3歳以上1勝クラス",
+        "name": "リアルセンター",
+        "frame": 2,
+        "num": 3
+      }
+    },
+    {
+      "id": "DEC5-08",
+      "horseName": "コムユンプリュム",
+      "sourceIndex": 5,
+      "original": {
+        "name": "鷹巣山特別",
+        "raceId": "race_day-2025-10-12_%E6%9D%B1%E4%BA%AC_9",
+        "eval": "S",
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 4,
+          "verifiedAt": "2026-11-26T22:41:33.974Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105318/BC",
+          "officialDate": "2025/10/12",
+          "officialFieldSize": 16,
+          "source": "jra-official-history"
+        },
+        "raceRef": {
+          "raceNumber": 9,
+          "trackCondition": "良",
+          "grade": "op",
+          "date": "2025/10/12",
+          "r": 9,
+          "name": "鷹巣山特別",
+          "track": "芝1600",
+          "venue": "東京",
+          "distance": 1600,
+          "raceName": "鷹巣山特別",
+          "dayId": "day-2025-10-12",
+          "surface": "芝"
+        },
+        "track": "東京芝1600",
+        "comment": "中団前目から伸びきれず4着。スムーズな競馬でほぼ完璧な競馬も上位が強かった。きれ勝負にならなかったのが良かった印象。"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "ほぼ完璧な競馬で4着、上位が強かったとの内容。Sには根拠不足。",
+      "entry": {
+        "venue": "中京",
+        "r": 11,
+        "race": "飛騨ステークス",
+        "name": "コムユンプリュム",
+        "frame": 7,
+        "num": 10
+      }
+    },
+    {
+      "id": "DEC5-09",
+      "horseName": "カーリキュー",
+      "sourceIndex": 3,
+      "original": {
+        "track": "京都ダ1200",
+        "comment": "逃げて押し切って1着。マイペースでスローペースの展開が向いた。なんとか押し切れた",
+        "eval": "S",
+        "name": "未勝利"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "スローの展開が向き、なんとか押し切った勝利。Sに必要な強さの記述が薄い。",
+      "entry": {
+        "venue": "阪神",
+        "r": 9,
+        "race": "3歳以上2勝クラス",
+        "num": 14,
+        "name": "カーリキュー",
+        "frame": 7
+      }
+    },
+    {
+      "id": "DEC5-10",
+      "horseName": "ドゥマーヴェリック",
+      "sourceIndex": 3,
+      "original": {
+        "eval": "S",
+        "comment": "行き足ついて先行して伸びて2着。スムーズな競馬で前有利の展開が向いた。抜け出し早すぎて勝ち馬の目標になったか。完璧な競馬も同じような展開なら。",
+        "name": "1勝クラス",
+        "raceRef": {
+          "distance": 1800,
+          "dayId": "day-2026-01-11",
+          "r": 7,
+          "trackCondition": "良",
+          "surface": "ダート",
+          "raceName": "4歳以上1勝クラス",
+          "track": "ダート1800",
+          "venue": "中山",
+          "name": "4歳以上1勝クラス",
+          "grade": "1s",
+          "date": "2026/1/11",
+          "raceNumber": 7
+        },
+        "track": "中山ダ1800",
+        "raceId": "race_day-2026-01-11_%E4%B8%AD%E5%B1%B1_7",
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022103232/1B",
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 2,
+          "officialGoing": "良",
+          "verifiedAt": "2026-11-27T05:32:35.153Z",
+          "officialFieldSize": 16,
+          "officialDate": "2026/1/11"
+        }
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "前有利の展開が向いた完璧な競馬で2着。早仕掛けの影響・着差は再確認。",
+      "entry": {
+        "venue": "中山",
+        "r": 10,
+        "race": "鹿島特別",
+        "frame": 1,
+        "num": 1,
+        "name": "ドゥマーヴェリック"
+      }
+    },
+    {
+      "id": "DEC5-11",
+      "horseName": "チャックネイト",
+      "sourceIndex": 3,
+      "original": {
+        "comment": "中団後ろ内から伸びきれず4着。ロスなく立ち回って完璧な競馬。馬場展開ともに向いた印象。",
+        "name": "宝塚記念",
+        "track": "阪神芝2200稍重",
+        "eval": "S"
+      },
+      "proposedGrade": "A",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "馬場・展開とも向いた完璧な競馬で4着。G1での能力評価とレース内容評価を分けて確認。",
+      "entry": {
+        "venue": "中山",
+        "r": 11,
+        "race": "ステイヤーズS",
+        "frame": 5,
+        "num": 8,
+        "name": "チャックネイト"
+      }
+    },
+    {
+      "id": "DEC5-12",
+      "horseName": "レイヤードレッド",
+      "sourceIndex": 10,
+      "original": {
+        "comment": "先行して伸びて1着。内をロスなく走れて完璧な競馬。展開向いた。上がりがややかかる方がベスト",
+        "track": "中山芝2000",
+        "raceRef": {
+          "distance": 2000,
+          "venue": "中山",
+          "track": "芝2000",
+          "dayId": "day-2025-09-20",
+          "raceName": "3歳以上1勝クラス",
+          "trackCondition": "良",
+          "date": "2025/9/20",
+          "name": "3歳以上1勝クラス",
+          "grade": "1s",
+          "surface": "芝",
+          "raceNumber": 7,
+          "r": 7
+        },
+        "raceId": "race_day-2025-09-20_%E4%B8%AD%E5%B1%B1_7",
+        "eval": "S",
+        "linkVerification": {
+          "officialFieldSize": 18,
+          "officialFinish": 1,
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022103310/46",
+          "verifiedAt": "2026-11-26T10:27:08.727Z",
+          "officialDate": "2025/9/20"
+        },
+        "name": "1勝クラス"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "ロスなく完璧、展開が向いた勝利。時計・相手水準など別のS根拠は本文にない。",
+      "entry": {
+        "venue": "中山",
+        "r": 10,
+        "race": "鹿島特別",
+        "num": 10,
+        "name": "レイヤードレッド",
+        "frame": 8
+      }
+    },
+    {
+      "id": "DEC5-13",
+      "horseName": "レイヤードレッド",
+      "sourceIndex": 12,
+      "original": {
+        "name": "未勝利",
+        "raceId": "race_day-2025-06-29_%E7%A6%8F%E5%B3%B6_4",
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022103310/46",
+          "source": "jra-official-history",
+          "officialFinish": 1,
+          "officialDate": "2025/6/29",
+          "officialFieldSize": 15,
+          "verifiedAt": "2026-11-26T10:27:08.727Z",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        },
+        "eval": "S",
+        "raceRef": {
+          "raceNumber": 4,
+          "grade": "un",
+          "name": "3歳未勝利",
+          "trackCondition": "良",
+          "date": "2025/6/29",
+          "distance": 2000,
+          "r": 4,
+          "dayId": "day-2025-06-29",
+          "raceName": "3歳未勝利",
+          "surface": "芝",
+          "venue": "福島",
+          "track": "芝2000"
+        },
+        "track": "福島芝2000",
+        "comment": "スタートよく先行して伸びて1着。ロスなく走って完璧な競馬。ドスロー"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "完璧な競馬・ドスローとの本文。加速ラップ等の追加根拠なしではSを支持しにくい。",
+      "entry": {
+        "venue": "中山",
+        "r": 10,
+        "race": "鹿島特別",
+        "num": 10,
+        "name": "レイヤードレッド",
+        "frame": 8
+      }
+    },
+    {
+      "id": "DEC5-14",
+      "horseName": "チュウワメロディー",
+      "sourceIndex": 1,
+      "original": {
+        "comment": "先行して粘って2着。スムーズな競馬で内前有利の展開が向いた。勝ち馬には完敗。完璧な競馬",
+        "name": "2歳未勝利",
+        "track": "中京芝1600",
+        "eval": "S"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "前有利の展開で完璧に走り、勝ち馬には完敗と記載。",
+      "entry": {
+        "venue": "中京",
+        "r": 12,
+        "race": "3歳以上1勝クラス",
+        "name": "チュウワメロディー",
+        "num": 11,
+        "frame": 6
+      }
+    },
+    {
+      "id": "DEC5-15",
+      "horseName": "テルケンレンスキー",
+      "sourceIndex": 4,
+      "original": {
+        "track": "中山芝1800",
+        "eval": "S",
+        "comment": "逃げて押し切って1着。スローペースで前有利の展開が向いた。なんとか押し切れた",
+        "name": "2歳未勝利",
+        "raceId": "race_day-2025-12-07_%E4%B8%AD%E5%B1%B1_2",
+        "linkVerification": {
+          "officialFinish": 1,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023100954/1E",
+          "officialDate": "2025/12/7",
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-27T05:32:35.152Z",
+          "officialFieldSize": 16,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialGoing": "良"
+        },
+        "raceRef": {
+          "surface": "芝",
+          "grade": "un",
+          "name": "2歳未勝利",
+          "trackCondition": "良",
+          "date": "2025/12/7",
+          "raceNumber": 2,
+          "distance": 1800,
+          "dayId": "day-2025-12-07",
+          "r": 2,
+          "raceName": "2歳未勝利",
+          "venue": "中山",
+          "track": "芝1800"
+        }
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "スロー前有利でなんとか押し切った勝利。",
+      "entry": {
+        "venue": "中京",
+        "r": 12,
+        "race": "3歳以上1勝クラス",
+        "num": 2,
+        "name": "テルケンレンスキー",
+        "frame": 1
+      }
+    },
+    {
+      "id": "DEC5-16",
+      "horseName": "ヴォーカライズ",
+      "sourceIndex": 6,
+      "original": {
+        "track": "阪神ダ1800",
+        "eval": "S",
+        "name": "2歳未勝利",
+        "raceId": "race_day-2025-12-06_%E9%98%AA%E7%A5%9E_2",
+        "linkVerification": {
+          "officialFieldSize": 16,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023103783/46",
+          "verifiedAt": "2026-11-27T05:38:57.879Z",
+          "source": "jra-official-history",
+          "officialDate": "2025/12/6",
+          "officialGoing": "良",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 1
+        },
+        "raceRef": {
+          "date": "2025/12/6",
+          "grade": "un",
+          "trackCondition": "良",
+          "r": 2,
+          "surface": "ダート",
+          "raceNumber": 2,
+          "distance": 1800,
+          "track": "ダート1800",
+          "venue": "阪神",
+          "name": "2歳未勝利",
+          "dayId": "day-2025-12-06",
+          "raceName": "2歳未勝利"
+        },
+        "comment": "逃げて押し切って1着。マイペースで前残りの展開が向いた。スタートでれたがハマった。"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "マイペースの前残りが向き、ハマったとの本文。",
+      "entry": {
+        "venue": "中京",
+        "r": 11,
+        "race": "飛騨ステークス",
+        "frame": 5,
+        "name": "ヴォーカライズ",
+        "num": 5
+      }
+    },
+    {
+      "id": "DEC5-17",
+      "horseName": "センツブラッド",
+      "sourceIndex": 11,
+      "original": {
+        "track": "中京芝2000",
+        "eval": "S",
+        "name": "2歳未勝利",
+        "comment": "スタート良かったが控えて4番手から伸びて2着。スローペースで内前有利の展開が向いていたため素直に高評価はできない。ほぼ完璧だった。"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "スロー内前有利で高評価できない、ほぼ完璧との本文。",
+      "entry": {
+        "venue": "阪神",
+        "r": 11,
+        "race": "鳴尾記念",
+        "name": "センツブラッド",
+        "frame": 1,
+        "num": 2
+      }
+    },
+    {
+      "id": "DEC5-18",
+      "horseName": "モンテディアーナ",
+      "sourceIndex": 8,
+      "original": {
+        "track": "阪神ダ1200稍重",
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "verifiedAt": "2026-11-27T02:04:50.563Z",
+          "officialGoing": "稍重",
+          "source": "jra-official-history",
+          "officialFinish": 1,
+          "officialDate": "2025/3/16",
+          "officialFieldSize": 16,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022104597/23"
+        },
+        "comment": "逃げて押し切って1着。マイペースで完勝。楽な競馬で時計は早くない。",
+        "eval": "S",
+        "raceId": "race_day-2025-03-16_%E9%98%AA%E7%A5%9E_1",
+        "raceRef": {
+          "r": 1,
+          "grade": "un",
+          "name": "3歳未勝利",
+          "date": "2025/3/16",
+          "distance": 1200,
+          "dayId": "day-2025-03-16",
+          "raceNumber": 1,
+          "surface": "ダート",
+          "raceName": "3歳未勝利",
+          "track": "ダート1200",
+          "venue": "阪神",
+          "trackCondition": "稍重"
+        },
+        "name": "未勝利"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "楽な競馬で時計が早くない勝利。",
+      "entry": {
+        "venue": "阪神",
+        "r": 9,
+        "race": "3歳以上2勝クラス",
+        "name": "モンテディアーナ",
+        "frame": 5,
+        "num": 9
+      }
+    },
+    {
+      "id": "DEC5-19",
+      "horseName": "インディゴ",
+      "sourceIndex": 10,
+      "original": {
+        "name": "新馬2025/1/25",
+        "eval": "S",
+        "track": "中京ダ1800",
+        "comment": "先行して伸びて1着。スムーズな競馬で前有利の展開が向いていた。完勝も時計早くはない。ペース流れてどうか。"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "前有利・スムーズで完勝も時計が早くない。Sの根拠が弱い。",
+      "entry": {
+        "venue": "中京",
+        "r": 3,
+        "race": "3歳以上1勝クラス",
+        "name": "インディゴ",
+        "frame": 5,
+        "num": 10
+      }
+    },
+    {
+      "id": "DEC5-20",
+      "horseName": "ネーヴェフレスカ",
+      "sourceIndex": 15,
+      "original": {
+        "name": "新馬2024/6/22",
+        "eval": "D",
+        "comment": "スタート五分で中団につけたが内で動けず位置を下げ直線は中断後ろ外から伸びきれず5着。外に出してからはよく伸びていたがスローペースの展開の中やや追い出しが遅すぎた印象。評価を下げる必要はない。もう少し前につけられれば。",
+        "track": "京都芝1400"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "内で動けず追い出しが遅れ、外へ出してよく伸びた。評価を下げる必要はないとの本文。",
+      "entry": {
+        "venue": "中京",
+        "r": 11,
+        "race": "飛騨ステークス",
+        "frame": 5,
+        "num": 6,
+        "name": "ネーヴェフレスカ"
+      }
+    },
+    {
+      "id": "DEC5-21",
+      "horseName": "リアルセンター",
+      "sourceIndex": 10,
+      "original": {
+        "linkVerification": {
+          "source": "jra-official-history",
+          "officialFieldSize": 17,
+          "officialDate": "2024/9/15",
+          "officialFinish": 4,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-26T10:56:48.070Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021103518/B4"
+        },
+        "track": "中山芝2000",
+        "name": "1勝クラス",
+        "eval": "D",
+        "raceId": "race_day-2024-09-15_%E4%B8%AD%E5%B1%B1_8",
+        "raceRef": {
+          "name": "3歳以上1勝クラス",
+          "raceNumber": 8,
+          "r": 8,
+          "dayId": "day-2024-09-15",
+          "track": "芝2000",
+          "venue": "中山",
+          "raceName": "3歳以上1勝クラス",
+          "grade": "1s",
+          "trackCondition": "良",
+          "distance": 2000,
+          "surface": "芝",
+          "date": "2024/9/15"
+        },
+        "comment": "行き足つかず中団後方から早めに仕掛けて伸びきれず4着。最後まで伸びていたがペース流れて直線時点で前と離れすぎていた。評価を下げる必要はない。スタート。"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "4着で最後まで伸び、評価を下げる必要はないと明記。",
+      "entry": {
+        "venue": "中京",
+        "r": 8,
+        "race": "3歳以上1勝クラス",
+        "name": "リアルセンター",
+        "frame": 2,
+        "num": 3
+      }
+    },
+    {
+      "id": "DEC5-22",
+      "horseName": "ルージュミレネール",
+      "sourceIndex": 11,
+      "original": {
+        "track": "札幌芝1800",
+        "eval": "D",
+        "name": "新馬2024/7/21",
+        "comment": "やや出遅れて後方からまくっていって伸びきれず4着。ロスの多い競馬で評価を下げる必要はないがうまく動けていた。スタート直後やや折り合い欠いていたか。スタート"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "これは対応してくださいDB更新。範囲がある候補は保守的にB、チャックネイトはAを選択。Dの3件はB。"
+      },
+      "reason": "出遅れ・まくりのロスを挙げ、評価を下げる必要はないとの本文。",
+      "entry": {
+        "venue": "中京",
+        "r": 12,
+        "race": "3歳以上1勝クラス",
+        "name": "ルージュミレネール",
+        "frame": 6,
+        "num": 12
+      }
+    },
+    {
+      "id": "DEC5-ADD-01",
+      "horseName": "レーンアジリティ",
+      "sourceIndex": 15,
+      "original": {
+        "comment": "先行して伸びて1着。スムーズな競馬で完勝。先行馬のレベル高くなかったか？時計は普通か",
+        "track": "京都ダ1200",
+        "raceRef": {
+          "date": "2024/11/24",
+          "trackCondition": "良",
+          "grade": "un",
+          "r": 1,
+          "distance": 1200,
+          "track": "ダート1200",
+          "venue": "京都",
+          "name": "2歳未勝利",
+          "raceName": "2歳未勝利",
+          "raceNumber": 1,
+          "surface": "ダート",
+          "dayId": "day-2024-11-24"
+        },
+        "name": "2歳未勝利",
+        "linkVerification": {
+          "verifiedAt": "2026-11-26T10:27:08.727Z",
+          "officialDate": "2024/11/24",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022107325/38",
+          "officialFieldSize": 16,
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 1
+        },
+        "eval": "S",
+        "raceId": "race_day-2024-11-24_%E4%BA%AC%E9%83%BD_1"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sのみ修正。"
+      },
+      "reason": "スムーズで時計普通、相手関係にも疑問との記載。",
+      "entry": {
+        "venue": "阪神",
+        "r": 7,
+        "race": "3歳以上1勝クラス",
+        "frame": 7,
+        "num": 10,
+        "name": "レーンアジリティ"
+      }
+    },
+    {
+      "id": "DEC5-ADD-02",
+      "horseName": "メイショウドライブ",
+      "sourceIndex": 8,
+      "original": {
+        "comment": "逃げて押し切って1着。スムーズな競馬で内前有利の展開と馬場が向いた。ペース楽",
+        "linkVerification": {
+          "verifiedAt": "2026-11-27T02:14:59.788Z",
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022102574/E5",
+          "officialDate": "2025/6/15",
+          "officialFinish": 1,
+          "officialGoing": "不良",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialFieldSize": 16
+        },
+        "raceRef": {
+          "trackCondition": "不良",
+          "surface": "ダート",
+          "grade": "un",
+          "name": "3歳未勝利",
+          "r": 1,
+          "date": "2025/6/15",
+          "dayId": "day-2025-06-15",
+          "distance": 1200,
+          "raceNumber": 1,
+          "raceName": "3歳未勝利",
+          "venue": "阪神",
+          "track": "ダート1200"
+        },
+        "eval": "S",
+        "name": "未勝利",
+        "track": "阪神ダ1200不良",
+        "raceId": "race_day-2025-06-15_%E9%98%AA%E7%A5%9E_1"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sのみ修正。"
+      },
+      "reason": "内前有利な馬場と展開でペースも楽な逃げ切り。",
+      "entry": {
+        "venue": "阪神",
+        "r": 9,
+        "race": "3歳以上2勝クラス",
+        "frame": 4,
+        "num": 8,
+        "name": "メイショウドライブ"
+      }
+    },
+    {
+      "id": "DEC5-ADD-03",
+      "horseName": "ベルイストワール",
+      "sourceIndex": 17,
+      "original": {
+        "comment": "スタート行き足つかず中断から早めに進出して直線伸びて1着。道中スムーズに進出して終始内をロスなく立ち回れて完璧な競馬であったため素直に高評価はできない。距離伸びて良かったか。スタート改善したい。",
+        "raceId": "race_day-2024-06-08_%E6%9D%B1%E4%BA%AC_3",
+        "raceRef": {
+          "track": "ダート2100",
+          "venue": "東京",
+          "surface": "ダート",
+          "distance": 2100,
+          "r": 3,
+          "trackCondition": "良",
+          "dayId": "day-2024-06-08",
+          "date": "2024/6/8",
+          "raceName": "3歳未勝利",
+          "name": "3歳未勝利",
+          "raceNumber": 3,
+          "grade": "un"
+        },
+        "name": "未勝利",
+        "eval": "S",
+        "track": "東京ダ2100",
+        "linkVerification": {
+          "officialFinish": 1,
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021100606/22",
+          "officialDate": "2024/6/8",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-25T23:44:13.206Z",
+          "officialFieldSize": 16
+        }
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sのみ修正。"
+      },
+      "reason": "完璧な立ち回りで素直に高評価できないと明記。",
+      "entry": {
+        "venue": "中京",
+        "r": 10,
+        "race": "中京日経賞",
+        "name": "ベルイストワール",
+        "frame": 6,
+        "num": 11
+      }
+    },
+    {
+      "id": "DEC5-ADD-04",
+      "horseName": "フォーオール",
+      "sourceIndex": 0,
+      "original": {
+        "comment": "逃げて押し切って1着。マイペースで走れてまあ有利な展開と馬場が向いた。ペース楽で力出しきれた。",
+        "track": "京都ダ1800稍重",
+        "name": "未勝利",
+        "eval": "S"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sのみ修正。"
+      },
+      "reason": "楽なペースで馬場・展開が向き力を出し切った勝利。",
+      "entry": {
+        "venue": "中京",
+        "r": 6,
+        "race": "3歳以上1勝クラス",
+        "frame": 3,
+        "num": 3,
+        "name": "フォーオール"
+      }
+    },
+    {
+      "id": "DEC5-ADD-05",
+      "horseName": "ワンウェイトゥヘル",
+      "sourceIndex": 8,
+      "original": {
+        "raceId": "race_day-2025-08-16_%E4%B8%AD%E4%BA%AC_5",
+        "raceRef": {
+          "name": "3歳未勝利",
+          "dayId": "day-2025-08-16",
+          "r": 5,
+          "raceName": "3歳未勝利",
+          "surface": "ダート",
+          "trackCondition": "良",
+          "track": "ダート1400",
+          "venue": "中京",
+          "distance": 1400,
+          "raceNumber": 5,
+          "grade": "un",
+          "date": "2025/8/16"
+        },
+        "comment": "逃げて押し切って1着。スムーズな競馬で内前有利の展開が向いた。ペース早くなかった",
+        "linkVerification": {
+          "officialFinish": 1,
+          "source": "jra-official-history",
+          "officialDate": "2025/8/16",
+          "verifiedAt": "2026-11-26T10:27:08.681Z",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFieldSize": 16,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022102701/7E"
+        },
+        "name": "未勝利",
+        "track": "中京ダ1400",
+        "eval": "S"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sのみ修正。"
+      },
+      "reason": "内前有利でスムーズ、ペースも早くない勝利。",
+      "entry": {
+        "venue": "中京",
+        "r": 7,
+        "race": "3歳以上1勝クラス",
+        "frame": 2,
+        "name": "ワンウェイトゥヘル",
+        "num": 2
+      }
+    },
+    {
+      "id": "DEC5-ADD-06",
+      "horseName": "ディヴァインスカイ",
+      "sourceIndex": 4,
+      "original": {
+        "track": "福島芝1200",
+        "comment": "スタートよく先行して伸びて1着。前有利の展開が向いた。後ろと差はない",
+        "name": "新馬2025/11/8",
+        "eval": "S"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sのみ修正。"
+      },
+      "reason": "前有利の展開が向き、後続と差がない勝利。",
+      "entry": {
+        "venue": "中京",
+        "r": 7,
+        "race": "3歳以上1勝クラス",
+        "name": "ディヴァインスカイ",
+        "num": 7,
+        "frame": 5
+      }
+    },
+    {
+      "id": "DEC5-ADD-07",
+      "horseName": "ハヤブサオヒメサマ",
+      "sourceIndex": 7,
+      "original": {
+        "eval": "S",
+        "comment": "逃げて押し切って1着。スムーズな競馬で前有利な展開が向いた。斤量軽く、最後かなり上がりかかっている。",
+        "name": "未勝利",
+        "track": "中京ダ1400",
+        "linkVerification": {
+          "verifiedAt": "2026-11-27T04:00:48.544Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022105973/EA",
+          "officialGoing": "良",
+          "source": "jra-official-history",
+          "officialDate": "2025/7/26",
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFieldSize": 16
+        },
+        "raceRef": {
+          "raceNumber": 5,
+          "track": "ダート1400",
+          "venue": "中京",
+          "surface": "ダート",
+          "raceName": "3歳未勝利",
+          "dayId": "day-2025-07-26",
+          "date": "2025/7/26",
+          "distance": 1400,
+          "r": 5,
+          "name": "3歳未勝利",
+          "grade": "un",
+          "trackCondition": "良"
+        },
+        "raceId": "race_day-2025-07-26_%E4%B8%AD%E4%BA%AC_5"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sのみ修正。"
+      },
+      "reason": "前有利・軽斤量の恩恵があり、最後かなり上がりがかかる勝利。",
+      "entry": {
+        "venue": "中京",
+        "r": 10,
+        "race": "中京日経賞",
+        "name": "ハヤブサオヒメサマ",
+        "num": 15,
+        "frame": 8
+      }
+    },
+    {
+      "id": "DEC5-ADD-08",
+      "horseName": "ソングコレクター",
+      "sourceIndex": 8,
+      "original": {
+        "raceRef": {
+          "trackCondition": "良",
+          "distance": 1800,
+          "venue": "阪神",
+          "track": "ダート1800",
+          "r": 3,
+          "raceNumber": 3,
+          "dayId": "day-2025-03-01",
+          "date": "2025/3/1",
+          "raceName": "3歳未勝利",
+          "name": "3歳未勝利",
+          "surface": "ダート",
+          "grade": "un"
+        },
+        "raceId": "race_day-2025-03-01_%E9%98%AA%E7%A5%9E_3",
+        "comment": "スタートよく逃げて押し切って1着。スムーズな競馬でマイペースの競馬。最後のラップは失速しているためペース上がってどうか。",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "officialFieldSize": 16,
+          "officialGoing": "良",
+          "officialDate": "2025/3/1",
+          "verifiedAt": "2026-11-27T05:07:13.164Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022110143/55",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 1
+        },
+        "track": "阪神ダ1800",
+        "name": "3歳未勝利",
+        "eval": "S"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sのみ修正。"
+      },
+      "reason": "スムーズなマイペースで最後は失速、ペース上昇への懸念が記載。",
+      "entry": {
+        "venue": "中京",
+        "r": 2,
+        "race": "3歳以上1勝クラス",
+        "name": "ソングコレクター",
+        "frame": 3,
+        "num": 4
+      }
+    },
+    {
+      "id": "DEC5-ADD-09",
+      "horseName": "ネーヴェフレスカ",
+      "sourceIndex": 14,
+      "original": {
+        "raceId": "race_day-2024-07-28_%E6%96%B0%E6%BD%9F_1",
+        "linkVerification": {
+          "officialFinish": 2,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105783/B1",
+          "source": "jra-official-history",
+          "officialFieldSize": 11,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialDate": "2024/7/28",
+          "verifiedAt": "2026-11-26T23:04:08.508Z"
+        },
+        "eval": "S",
+        "raceRef": {
+          "date": "2024/7/28",
+          "raceNumber": 1,
+          "venue": "新潟",
+          "track": "芝1400",
+          "r": 1,
+          "dayId": "day-2024-07-28",
+          "surface": "芝",
+          "distance": 1400,
+          "name": "2歳未勝利",
+          "trackCondition": "良",
+          "raceName": "2歳未勝利",
+          "grade": "un"
+        },
+        "name": "2歳未勝利",
+        "comment": "スタート五分で中団前目につけて直線伸びて2着。スムーズな競馬ではあったが高速馬場に対応できた。勝ち馬は完璧な競馬で位置取りの差もスピード負け。",
+        "track": "新潟芝1400"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sのみ修正。"
+      },
+      "reason": "スムーズで2着、勝ち馬とはスピード負けとの記載。",
+      "entry": {
+        "venue": "中京",
+        "r": 11,
+        "race": "飛騨ステークス",
+        "frame": 5,
+        "num": 6,
+        "name": "ネーヴェフレスカ"
+      }
+    },
+    {
+      "id": "DEC5-ADD-10",
+      "horseName": "テルケンレンスキー",
+      "sourceIndex": 5,
+      "original": {
+        "linkVerification": {
+          "officialGoing": "良",
+          "officialFinish": 2,
+          "officialDate": "2025/11/8",
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-27T05:32:35.152Z",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFieldSize": 16,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023100954/1E"
+        },
+        "track": "福島芝1800",
+        "raceId": "race_day-2025-11-08_%E7%A6%8F%E5%B3%B6_2",
+        "raceRef": {
+          "raceName": "2歳未勝利",
+          "r": 2,
+          "trackCondition": "良",
+          "grade": "un",
+          "distance": 1800,
+          "raceNumber": 2,
+          "name": "2歳未勝利",
+          "dayId": "day-2025-11-08",
+          "date": "2025/11/8",
+          "track": "芝1800",
+          "venue": "福島",
+          "surface": "芝"
+        },
+        "name": "2歳未勝利",
+        "eval": "S",
+        "comment": "逃げて粘って2着。マイペースの展開が向いた。内前有利の馬場が向いた。大外枠からスタートは良い"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sのみ修正。"
+      },
+      "reason": "マイペース・内前有利が向いた2着。",
+      "entry": {
+        "venue": "中京",
+        "r": 12,
+        "race": "3歳以上1勝クラス",
+        "num": 2,
+        "name": "テルケンレンスキー",
+        "frame": 1
+      }
+    },
+    {
+      "id": "DEC5-ADD-11",
+      "horseName": "ゴッドアイ",
+      "sourceIndex": 2,
+      "original": {
+        "eval": "S",
+        "name": "新馬2025/8/23",
+        "track": "中京芝1400",
+        "comment": "逃げて粘って2着。スムーズな競馬で内前有利の展開が向いた。勝ち馬加速ラップ。"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sのみ修正。"
+      },
+      "reason": "内前有利の展開でスムーズな2着。",
+      "entry": {
+        "venue": "中京",
+        "r": 12,
+        "race": "3歳以上1勝クラス",
+        "num": 4,
+        "frame": 2,
+        "name": "ゴッドアイ"
+      }
+    },
+    {
+      "id": "DEC5-ADD-12",
+      "horseName": "ビップディラン",
+      "sourceIndex": 10,
+      "original": {
+        "raceId": "race_day-2025-03-22_%E4%B8%AD%E4%BA%AC_5",
+        "raceRef": {
+          "date": "2025/3/22",
+          "grade": "un",
+          "r": 5,
+          "track": "芝1600",
+          "venue": "中京",
+          "distance": 1600,
+          "name": "3歳未勝利",
+          "raceName": "3歳未勝利",
+          "surface": "芝",
+          "trackCondition": "良",
+          "dayId": "day-2025-03-22",
+          "raceNumber": 5
+        },
+        "eval": "S",
+        "name": "3歳未勝利",
+        "linkVerification": {
+          "officialFinish": 2,
+          "verifiedAt": "2026-11-27T02:13:05.863Z",
+          "officialDate": "2025/3/22",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "source": "jra-official-history",
+          "officialFieldSize": 16,
+          "officialGoing": "良",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022100382/CF"
+        },
+        "comment": "二の足で先行して伸びて2着。前有利の展開が向いた。勝ち馬がマイペース。大きな差はない。",
+        "track": "中京芝1600"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sのみ修正。"
+      },
+      "reason": "前有利が向いた2着。勝ち馬もマイペースで差がないと記載。",
+      "entry": {
+        "venue": "中京",
+        "r": 11,
+        "race": "飛騨ステークス",
+        "name": "ビップディラン",
+        "frame": 7,
+        "num": 9
+      }
+    },
+    {
+      "id": "DEC5-ADD-13",
+      "horseName": "ウィングブルー",
+      "sourceIndex": 7,
+      "original": {
+        "comment": "逃げて押し切って1着。マイペースで走れて前残りの展開が向いた。最後かなり上がりかかっている。",
+        "track": "福島ダ1700",
+        "raceRef": {
+          "trackCondition": "良",
+          "date": "2025/11/22",
+          "grade": "un",
+          "raceNumber": 1,
+          "name": "2歳未勝利",
+          "track": "ダート1700",
+          "venue": "福島",
+          "surface": "ダート",
+          "distance": 1700,
+          "r": 1,
+          "dayId": "day-2025-11-22",
+          "raceName": "2歳未勝利"
+        },
+        "linkVerification": {
+          "officialGoing": "良",
+          "verifiedAt": "2026-11-27T02:06:32.198Z",
+          "officialDate": "2025/11/22",
+          "officialFieldSize": 14,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 1,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023105317/BC",
+          "source": "jra-official-history"
+        },
+        "raceId": "race_day-2025-11-22_%E7%A6%8F%E5%B3%B6_1",
+        "eval": "S",
+        "name": "2歳未勝利"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sのみ修正。"
+      },
+      "reason": "マイペースの前残りが向き、最後の上がりがかかる勝利。",
+      "entry": {
+        "venue": "中山",
+        "r": 12,
+        "race": "3歳以上2勝クラス",
+        "num": 16,
+        "frame": 8,
+        "name": "ウィングブルー"
+      }
+    },
+    {
+      "id": "DEC5-ADD-14",
+      "horseName": "レッドスティンガー",
+      "sourceIndex": 9,
+      "original": {
+        "name": "2歳未勝利",
+        "comment": "先行して伸びて1着。内をロスなく走って完璧な競馬。別の距離、競馬場でどうか。",
+        "eval": "S",
+        "track": "札幌芝1500"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sのみ修正。"
+      },
+      "reason": "内をロスなく走った完璧な競馬。Sの追加根拠が本文にない。",
+      "entry": {
+        "venue": "阪神",
+        "r": 9,
+        "race": "3歳以上2勝クラス",
+        "num": 6,
+        "name": "レッドスティンガー",
+        "frame": 3
+      }
+    },
+    {
+      "id": "DEC5-ADD-15",
+      "horseName": "コンティオ",
+      "sourceIndex": 0,
+      "original": {
+        "raceId": "race_day-2025-12-21_%E4%B8%AD%E5%B1%B1_8",
+        "name": "1勝クラス",
+        "eval": "S",
+        "raceRef": {
+          "raceNumber": 8,
+          "surface": "ダート",
+          "r": 8,
+          "grade": "1s",
+          "name": "3歳以上1勝クラス",
+          "trackCondition": "重",
+          "date": "2025/12/21",
+          "distance": 1800,
+          "dayId": "day-2025-12-21",
+          "raceName": "3歳以上1勝クラス",
+          "venue": "中山",
+          "track": "ダート1800"
+        },
+        "track": "中山ダ1800重",
+        "linkVerification": {
+          "verifiedAt": "2026-11-27T06:08:27.966Z",
+          "source": "jra-official-history",
+          "officialGoing": "重",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022100629/27",
+          "officialFieldSize": 15,
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialDate": "2025/12/21"
+        },
+        "comment": "先行して内から伸びて1着。ロスなく走って足ためることができた。完璧な競馬で馬場向いた。良馬場どうか"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sのみ修正。"
+      },
+      "reason": "ロスなく足をため、完璧な競馬で馬場も向いた勝利。",
+      "entry": {
+        "venue": "中山",
+        "r": 10,
+        "race": "鹿島特別",
+        "frame": 7,
+        "name": "コンティオ",
+        "num": 8
+      }
+    }
+  ]
+}

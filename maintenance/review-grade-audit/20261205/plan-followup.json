@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "targetDate": "2026/12/5",
+  "source": "maintenance/review-grade-audit/20261205/source-followup.json.gz",
+  "sourceSha256": "51a7c181054d1890f58c28c62692d8779acd1e94e157cafc2eecfa088012c73c",
+  "authorization": "同じユーザー指示に基づく追加確認分2件。既存37件の計画は不変。",
+  "updates": [
+    {
+      "id": "DEC5-ADD-16",
+      "horseName": "セレーノ",
+      "sourceIndex": 3,
+      "original": {
+        "eval": "S",
+        "comment": "二の足で逃げて押し切って1着。ペース落とせてマイペースで走れて展開が向いた。斤量軽く揉まれてどうか",
+        "name": "未勝利",
+        "track": "中京ダ1800"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sを修正。"
+      },
+      "reason": "スローでマイペース、軽斤量・展開の恩恵を受けた勝利。Sを支持する別根拠なし。",
+      "entry": {
+        "venue": "中京",
+        "r": 10,
+        "race": "中京日経賞",
+        "num": 4,
+        "frame": 2,
+        "name": "セレーノ"
+      }
+    },
+    {
+      "id": "DEC5-ADD-17",
+      "horseName": "ミスターマーボー",
+      "sourceIndex": 4,
+      "original": {
+        "comment": "先行して伸びて2着。勝ち馬とは位置取の差。差はないが前残りの展開は向いた。",
+        "raceRef": {
+          "dayId": "day-2025-11-24",
+          "r": 6,
+          "trackCondition": "良",
+          "venue": "福島",
+          "track": "芝1200",
+          "name": "2歳未勝利",
+          "distance": 1200,
+          "grade": "un",
+          "raceNumber": 6,
+          "date": "2025/11/24",
+          "surface": "芝",
+          "raceName": "2歳未勝利"
+        },
+        "track": "福島芝1200",
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023100831/74",
+          "verifiedAt": "2026-11-27T05:36:53.563Z",
+          "officialFinish": 2,
+          "officialFieldSize": 16,
+          "officialDate": "2025/11/24",
+          "officialGoing": "良"
+        },
+        "name": "2歳未勝利",
+        "eval": "S",
+        "raceId": "race_day-2025-11-24_%E7%A6%8F%E5%B3%B6_6"
+      },
+      "proposedGrade": "B",
+      "status": "apply",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他にもあるはず未勝利勝ちでSついてるやつとかいっぱいある。追加点検で明らかな過大Sを修正。"
+      },
+      "reason": "前残りの展開が向いた2着で勝ち馬と差がないとの本文。Sの追加根拠がない。",
+      "entry": {
+        "venue": "中京",
+        "r": 12,
+        "race": "3歳以上1勝クラス",
+        "frame": 8,
+        "num": 16,
+        "name": "ミスターマーボー"
+      }
+    }
+  ]
+}
