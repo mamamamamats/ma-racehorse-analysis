@@ -1,0 +1,16 @@
+{
+  "rawSourceHashesVerified": true,
+  "replayedOfficialHistories": 8,
+  "reproducedNewLinks": 11,
+  "allQueueOfficialProofsRechecked": 24744,
+  "originalTextGradeAndOrderUnchanged": true,
+  "restored75and76RawHistoriesReproduced": true,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "verifiedAt": "2026-12-07T06:07:18.364693+00:00",
+  "tests": {
+    "command": "node --test tests/historical-review-matcher.test.mjs tests/historical-review-backlog.test.mjs tests/horse-review-link.test.mjs",
+    "passed": 21,
+    "failed": 0
+  }
+}

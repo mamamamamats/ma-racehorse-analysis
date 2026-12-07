@@ -594,10 +594,34 @@
       "pendingReviews": 275,
       "pendingHorses": 25,
       "plan": "maintenance/historical-review-links/batch-074/plan.json"
+    },
+    {
+      "id": "batch-075",
+      "confirmedReviews": 142,
+      "completedReviews": 0,
+      "pendingReviews": 142,
+      "pendingHorses": 16,
+      "plan": "maintenance/historical-review-links/batch-075/plan.json"
+    },
+    {
+      "id": "batch-076",
+      "confirmedReviews": 18,
+      "completedReviews": 0,
+      "pendingReviews": 18,
+      "pendingHorses": 2,
+      "plan": "maintenance/historical-review-links/batch-076/plan.json"
+    },
+    {
+      "id": "batch-077",
+      "confirmedReviews": 11,
+      "completedReviews": 0,
+      "pendingReviews": 11,
+      "pendingHorses": 1,
+      "plan": "maintenance/historical-review-links/batch-077/plan.json"
     }
   ],
-  "confirmedReviews": 24573,
+  "confirmedReviews": 24744,
   "completedReviews": 24296,
-  "pendingReviews": 277,
-  "pendingHorses": 26
+  "pendingReviews": 448,
+  "pendingHorses": 45
 }

@@ -518,6 +518,24 @@
       "sha256": "e7cbe668bc889abf061528521362fca384311c1110eed17521f02473c0a85935",
       "checkpoint": ".local/historical-review-links/batch-074/checkpoint.json",
       "completed": "maintenance/historical-review-links/batch-074/completed.json"
+    },
+    {
+      "id": "batch-075",
+      "plan": "maintenance/historical-review-links/batch-075/plan.json",
+      "sha256": "c5f6ab48f80c543e424eced2769e168d5896502cca656ef9fb0ce5c2c78335e0",
+      "checkpoint": ".local/historical-review-links/batch-075/checkpoint.json"
+    },
+    {
+      "id": "batch-076",
+      "plan": "maintenance/historical-review-links/batch-076/plan.json",
+      "sha256": "e2e2012b0d9149c6ad41de12bfd2a1b779ebb68784ddf02b3af6fad516ca84eb",
+      "checkpoint": ".local/historical-review-links/batch-076/checkpoint.json"
+    },
+    {
+      "id": "batch-077",
+      "plan": "maintenance/historical-review-links/batch-077/plan.json",
+      "sha256": "ca330eeef693242b4dd77b8f8130b5d15edbe6b6632624290a1e37caee74ce10",
+      "checkpoint": ".local/historical-review-links/batch-077/checkpoint.json"
     }
   ]
 }

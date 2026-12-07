@@ -1,0 +1,43 @@
+[
+  {
+    "batch": "batch-074",
+    "counts": {
+      "same-link-in-public-json": 272,
+      "review-content-or-grade-changed": 3
+    },
+    "exceptions": [
+      {
+        "horseName": "ジューンエオス",
+        "raceId": "race_day-2025-07-06_%E5%B0%8F%E5%80%89_12",
+        "state": "review-content-or-grade-changed"
+      },
+      {
+        "horseName": "ジューンエオス",
+        "raceId": "race_day-2025-02-02_%E5%B0%8F%E5%80%89_8",
+        "state": "review-content-or-grade-changed"
+      },
+      {
+        "horseName": "ジューンエオス",
+        "raceId": "race_day-2024-10-26_%E4%BA%AC%E9%83%BD_2",
+        "state": "review-content-or-grade-changed"
+      }
+    ],
+    "notDbReceipt": true
+  },
+  {
+    "batch": "batch-075",
+    "counts": {
+      "same-link-in-public-json": 142
+    },
+    "exceptions": [],
+    "notDbReceipt": true
+  },
+  {
+    "batch": "batch-076",
+    "counts": {
+      "same-link-in-public-json": 18
+    },
+    "exceptions": [],
+    "notDbReceipt": true
+  }
+]

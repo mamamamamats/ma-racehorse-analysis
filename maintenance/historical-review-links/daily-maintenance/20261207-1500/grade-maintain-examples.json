@@ -1,0 +1,99 @@
+[
+  {
+    "horseName": "ロードクロンヌ",
+    "sourceIndex": 1,
+    "original": {
+      "linkVerification": {
+        "officialFinish": 1,
+        "officialFieldSize": 16,
+        "verifiedAt": "2026-11-27T00:17:28.190Z",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "going"
+        ],
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021100169/E6",
+        "officialDate": "2026/5/23",
+        "source": "jra-official-history"
+      },
+      "track": "京都ダ1900稍重",
+      "raceId": "race_day-2026-05-23_%E4%BA%AC%E9%83%BD_11",
+      "comment": "行き足ついて先行して早めに抜け出して1着。スムーズな競馬で馬場は向いたが着差つけて完勝。2,3着は差し馬で時計も優秀。スムーズなら自力ある。",
+      "name": "平安S",
+      "eval": "S",
+      "raceRef": {
+        "trackCondition": "稍重",
+        "distance": 1900,
+        "r": 11,
+        "raceNumber": 11,
+        "track": "ダート1900",
+        "grade": "g3",
+        "venue": "京都",
+        "raceName": "平安S",
+        "date": "2026/5/23",
+        "name": "平安S",
+        "dayId": "day-2026-05-23",
+        "surface": "ダート"
+      }
+    },
+    "decision": "no-change-proposed",
+    "reason": "2,3着は差し馬・優秀な時計・着差つけて完勝の追加根拠がある。スムーズの単語だけで下げない。"
+  },
+  {
+    "horseName": "ロードクロンヌ",
+    "sourceIndex": 7,
+    "original": {
+      "track": "京都ダ1900",
+      "comment": "スタートよく先行して伸びて1着。スムーズな競馬もタフなペースを完勝。逃げ馬と競り合う場面もあった。距離延長も問題なかった。馬群の中になってどうか。",
+      "eval": "S",
+      "name": "花見小路特別",
+      "raceRef": {
+        "track": "ダート1900",
+        "grade": "op",
+        "date": "2024/12/7",
+        "surface": "ダート",
+        "trackCondition": "良",
+        "venue": "京都",
+        "r": 10,
+        "distance": 1900,
+        "raceNumber": 10,
+        "dayId": "day-2024-12-07",
+        "raceName": "花見小路特別",
+        "name": "花見小路特別"
+      },
+      "raceId": "race_day-2024-12-07_%E4%BA%AC%E9%83%BD_10",
+      "linkVerification": {
+        "verifiedAt": "2026-11-27T00:17:28.190Z",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021100169/E6",
+        "officialDate": "2024/12/7",
+        "officialFinish": 1,
+        "officialFieldSize": 14,
+        "source": "jra-official-history"
+      }
+    },
+    "decision": "no-change-proposed",
+    "reason": "タフなペースと逃げ馬との競り合いを克服して完勝。"
+  },
+  {
+    "horseName": "ミッキーファイト",
+    "sourceIndex": 2,
+    "original": {
+      "name": "レパードS",
+      "eval": "S",
+      "comment": "スタート悪くなく先行して直線伸びて1着。スムーズな競馬だったが最後も失速しておらず完勝。内枠も問題なく時計も優秀。地力はやはり高い。",
+      "track": "新潟ダ1800"
+    },
+    "decision": "no-change-proposed",
+    "reason": "失速せず完勝・優秀な時計・内枠対応の追加根拠。"
+  }
+]
