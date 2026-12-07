@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "mode": "proposal-only-no-apply",
+  "mode": "saved-user-approved",
   "candidates": [
     {
       "id": "RG-6ffb5b5eea07",
@@ -45,12 +45,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "楽なマイペースの逃げと展開利だけが記載され、Sを支える独立した根拠がない。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/7/6",
       "sourceHorseUpdatedAt": {
         "seconds": 1795742163,
         "nanoseconds": 335000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562859+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-90eea6285181",
@@ -95,12 +103,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "展開利に加え時計も早くないと明記。未勝利勝ち自体ではなく本文との不整合。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/4/5",
       "sourceHorseUpdatedAt": {
         "seconds": 1795742163,
         "nanoseconds": 335000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562873+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-7feeae578f26",
@@ -146,12 +162,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "前残り・早くないペース・スムーズと条件利が重なる。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/2/8",
       "sourceHorseUpdatedAt": {
         "seconds": 1795742007,
         "nanoseconds": 139000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562876+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-2796bce27026",
@@ -166,12 +190,20 @@
       "proposedGrade": "B",
       "confidence": "中",
       "reason": "前有利・スムーズ・馬場適合の記載が中心。着差やラップの追加根拠があれば再判断。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
       "sourceHorseUpdatedAt": {
         "seconds": 1795529652,
         "nanoseconds": 303000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562880+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-8c0ca3ecfe0c",
@@ -217,12 +249,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "内前の馬が上位独占、完璧な競馬と本文が明示。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/9/20",
       "sourceHorseUpdatedAt": {
         "seconds": 1795757345,
         "nanoseconds": 806000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562881+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-091702262e9e",
@@ -268,12 +308,20 @@
       "proposedGrade": "B",
       "confidence": "中",
       "reason": "時計早くなく外ラチを走れた一方、若干の進路狭さもある。軽い不利をどれほど評価するか要確認。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2026/5/9",
       "sourceHorseUpdatedAt": {
         "seconds": 1795745213,
         "nanoseconds": 131000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562883+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-8a1305fba03a",
@@ -319,12 +367,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "マイペース・前有利・馬場合致のみで能力上振れの根拠がない。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/6/21",
       "sourceHorseUpdatedAt": {
         "seconds": 1795745213,
         "nanoseconds": 131000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562885+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-4cf3c9ec2141",
@@ -369,12 +425,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "外枠と展開が向いた完璧な競馬との記載のみ。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2026/5/3",
       "sourceHorseUpdatedAt": {
         "seconds": 1795741952,
         "nanoseconds": 693000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562886+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-84ba4d7b3323",
@@ -389,12 +453,20 @@
       "proposedGrade": "B",
       "confidence": "中",
       "reason": "4着で完璧な競馬と明記。ペースは遅くない・控えて走れた点は残るためB案を要確認。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
       "sourceHorseUpdatedAt": {
         "seconds": 1795941557,
         "nanoseconds": 162000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562888+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-966907d4c53e",
@@ -441,12 +513,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "マイペース・内前有利・完璧にハマったという本文。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/5/10",
       "sourceHorseUpdatedAt": {
         "seconds": 1795745620,
         "nanoseconds": 891000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562889+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-9fa2fd9a6d80",
@@ -491,12 +571,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "スロー前有利で下位と差がないと明記。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/4/13",
       "sourceHorseUpdatedAt": {
         "seconds": 1795742294,
         "nanoseconds": 439000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562891+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-80a4c53702de",
@@ -511,9 +599,17 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "内前有利が完璧に向き、素直に高評価できないと本文が明示。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
-      "sourceHorseUpdatedAt": null
+      "sourceHorseUpdatedAt": null,
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562892+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-0ac3341adac9",
@@ -558,12 +654,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "内前有利が完璧に向いて高評価できないと明記。スタートの良さだけでSを維持しない案。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2024/4/6",
       "sourceHorseUpdatedAt": {
         "seconds": 1795742049,
         "nanoseconds": 751000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562908+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-a6b4c3b28f46",
@@ -610,12 +714,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "ハイペースが向き完璧な競馬、外へスムーズに出せたという条件利中心。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/3/30",
       "sourceHorseUpdatedAt": {
         "seconds": 1795745739,
         "nanoseconds": 467000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562910+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-ad3ce30c17b2",
@@ -662,12 +774,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "内前有利・ロスなく力出し切り、後続と差がないと明記。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2026/5/2",
       "sourceHorseUpdatedAt": {
         "seconds": 1795752080,
         "nanoseconds": 671000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562911+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-c48663ba3d3c",
@@ -713,12 +833,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "内前有利でかなり楽なマイペースと明記。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2026/2/21",
       "sourceHorseUpdatedAt": {
         "seconds": 1795752080,
         "nanoseconds": 671000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562913+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-c84740bb0bef",
@@ -733,12 +861,20 @@
       "proposedGrade": "B",
       "confidence": "中",
       "reason": "4着でスムーズ・完璧・素直に好評価不可。一方で遅くないペースと時計の記載もあるので確認要。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
       "sourceHorseUpdatedAt": {
         "seconds": 1795742316,
         "nanoseconds": 375000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562914+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-b48580b02894",
@@ -753,12 +889,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "新馬戦という理由ではなく、超スロー単騎・高評価不可・高速馬場の割に時計遅いとの明確な本文。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
       "sourceHorseUpdatedAt": {
         "seconds": 1796047860,
         "nanoseconds": 636000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562917+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-144bb830fa26",
@@ -804,12 +948,20 @@
       "proposedGrade": "B",
       "confidence": "中",
       "reason": "5着だが内前有利に反して後方から伸びた記載。着差未記載のためDが厳しすぎるかを確認。Fにするほど明白な不利の断定はしない。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/9/20",
       "sourceHorseUpdatedAt": {
         "seconds": 1795742184,
         "nanoseconds": 444000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562918+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-8f0dcff9ee70",
@@ -854,12 +1006,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "スムーズな5着だが最後まで止まらず東京でも地力を見せたと明記。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2026/5/31",
       "sourceHorseUpdatedAt": {
         "seconds": 1795742040,
         "nanoseconds": 702000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562920+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-e74e86a5ac24",
@@ -904,12 +1064,20 @@
       "proposedGrade": "B",
       "confidence": "中",
       "reason": "5着でも止まらず外回しと折合いロスがある。展開利もあるため能力評価は要確認。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/12/20",
       "sourceHorseUpdatedAt": {
         "seconds": 1795742002,
         "nanoseconds": 488000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562921+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-b9023ac82120",
@@ -955,12 +1123,20 @@
       "proposedGrade": "B",
       "confidence": "中",
       "reason": "スムーズな5着、差を詰めきれないが大きく伸び負けていないとの記載。着差確認後に確定したい。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/10/26",
       "sourceHorseUpdatedAt": {
         "seconds": 1795742270,
         "nanoseconds": 205000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562924+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-d7d4bb3bd4f4",
@@ -1005,12 +1181,20 @@
       "proposedGrade": "B",
       "confidence": "中",
       "reason": "4着で切れ負けだが最後まで止まっていない。小頭数や着差も確認が必要。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/3/8",
       "sourceHorseUpdatedAt": {
         "seconds": 1795742007,
         "nanoseconds": 139000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562925+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     },
     {
       "id": "RG-3a4dd0f1565e",
@@ -1022,17 +1206,26 @@
         "track": "中山芝2000",
         "name": "3歳未勝利"
       },
-      "proposedGrade": "B",
+      "proposedGrade": "C",
       "confidence": "中",
       "reason": "展開向いてジリ脚の4着。B案だが着差未記載でCも候補。着順だけを理由に上げない。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
       "sourceHorseUpdatedAt": {
         "seconds": 1795529652,
         "nanoseconds": 303000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-3a4dd0f1565eこれだけCでそれ以外はそのまま反映で",
+        "approvedAt": "2026-12-07T13:44:17.562927+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261207/run-HDb9xM",
+      "savedAt": "2026-12-07T13:44:49.315Z"
     }
   ],
   "dbReads": 0,
-  "dbWrites": 0
+  "dbWrites": 0,
+  "approvalRecord": "maintenance/review-grade-audit/20261207/plan.json"
 }
