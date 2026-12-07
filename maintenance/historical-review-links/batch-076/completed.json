@@ -1,6 +1,187 @@
 {
   "schemaVersion": 1,
   "planSha256": "e2e2012b0d9149c6ad41de12bfd2a1b779ebb68784ddf02b3af6fad516ca84eb",
-  "updatedAt": null,
-  "completed": []
+  "updatedAt": "2026-12-07T07:30:26.329Z",
+  "completed": [
+    {
+      "horseName": "ハグ",
+      "raceId": "race_day-2026-10-18_%E6%9D%B1%E4%BA%AC_11",
+      "original": {
+        "comment": "先行して粘りきれず4着。揉まれず走れて力は出しきれたがややタフなペースで差し馬が上位。揉まれず先行できれば粘りはある。小回りの方がベスト",
+        "eval": "A",
+        "track": "東京ダ2100",
+        "name": "ブラジルC"
+      }
+    },
+    {
+      "horseName": "ハグ",
+      "raceId": "race_day-2026-07-18_%E5%87%BD%E9%A4%A8_11",
+      "original": {
+        "name": "マリーンS",
+        "eval": "F",
+        "track": "函館ダ1700",
+        "comment": "行き足つかず中団後方から伸びきれず7着。後ろすぎた。先行したい。"
+      }
+    },
+    {
+      "horseName": "ハグ",
+      "raceId": "race_day-2026-05-23_%E4%BA%AC%E9%83%BD_11",
+      "original": {
+        "comment": "先行してズルズル後退。ペース早く差し馬上位の展開も負けすぎ。揉まれずはしりたい",
+        "name": "平安S",
+        "track": "京都ダ1900稍重",
+        "eval": "D"
+      }
+    },
+    {
+      "horseName": "ハグ",
+      "raceId": "race_day-2026-04-18_%E9%98%AA%E7%A5%9E_11",
+      "original": {
+        "track": "阪神ダ1800",
+        "name": "アンタレスS",
+        "eval": "B",
+        "comment": "スタートよく番手から粘って3着。勝ち馬に競りかけてペース早かったが粘れた。時計は早いが前が止まらない高速馬場で最後は離された。時計早い馬場はあっている"
+      }
+    },
+    {
+      "horseName": "ハグ",
+      "raceId": "race_day-2026-03-08_%E4%B8%AD%E5%B1%B1_10",
+      "original": {
+        "comment": "二の足で先行して伸びきれず10着。馬群に入れたが終始手応え悪そうだった。差しの届く展開も向かず。渋った方が良いかも",
+        "eval": "D",
+        "name": "総武S",
+        "track": "中山ダ1800稍重"
+      }
+    },
+    {
+      "horseName": "ハグ",
+      "raceId": "race_day-2025-11-22_%E4%BA%AC%E9%83%BD_11",
+      "original": {
+        "comment": "中団前目から早めに仕掛けて伸び切れず11着。逃げ馬勝利しているがタフな展開で外から早めに動くロス。足ためれなかったか。大外枠。初古馬。ロスなく走ってどうか。",
+        "eval": "B",
+        "name": "シトリンS",
+        "track": "京都ダ1900"
+      }
+    },
+    {
+      "horseName": "ハグ",
+      "raceId": "race_day-2025-08-10_%E6%96%B0%E6%BD%9F_7",
+      "original": {
+        "name": "レパードS",
+        "eval": "D",
+        "comment": "先行して伸びきれず4着。外枠だったがスムーズな競馬で馬場と展開はむいtあ。内枠でロスなく走れていれば？",
+        "track": "新潟ダ1800不"
+      }
+    },
+    {
+      "horseName": "ハグ",
+      "raceId": "race_day-2025-05-31_%E4%BA%AC%E9%83%BD_9",
+      "original": {
+        "name": "鳳雛S",
+        "track": "京都ダ1800",
+        "eval": "A",
+        "comment": "4番手から伸びて1着。スムーズな競馬でスローペースの展開が向いた。かなりペース遅かったためメンバーレベル上がってどうか。"
+      }
+    },
+    {
+      "horseName": "ハグ",
+      "raceId": "race_day-2025-03-16_%E4%B8%AD%E4%BA%AC_10",
+      "original": {
+        "eval": "B",
+        "name": "昇竜S",
+        "comment": "二の足で先行して粘って2着。スムーズな競馬で馬場は向いた？距離短縮良かったか。",
+        "track": "中京ダ1400重"
+      }
+    },
+    {
+      "horseName": "ハグ",
+      "raceId": "race_day-2025-01-18_%E4%B8%AD%E4%BA%AC_4",
+      "original": {
+        "name": "1勝クラス",
+        "comment": "先行して伸びきれず11着。ジリ足。",
+        "eval": "C",
+        "track": "中京ダ1800"
+      }
+    },
+    {
+      "horseName": "フードマン",
+      "raceId": "race_day-2026-07-18_%E5%87%BD%E9%A4%A8_10",
+      "original": {
+        "eval": "B",
+        "track": "函館芝1200",
+        "name": "潮騒特別",
+        "comment": "スタート早くなく中団やや後ろから伸びて3着。うまく外出せたが前の馬が上位。足使えてはいるが小頭数でスタート不安あり。"
+      }
+    },
+    {
+      "horseName": "フードマン",
+      "raceId": "race_day-2026-06-20_%E5%87%BD%E9%A4%A8_11",
+      "original": {
+        "eval": "B",
+        "comment": "スタート五分で中団から伸びきれず10着。コーナーで大外回すロスあり内前有利の馬場と展開が向かず。評価下げずも差しに向く必要あり。",
+        "name": "STV杯",
+        "track": "函館芝1200"
+      }
+    },
+    {
+      "horseName": "フードマン",
+      "raceId": "race_day-2025-11-08_%E7%A6%8F%E5%B3%B6_10",
+      "original": {
+        "comment": "中団から伸びて3着。ハイペースの展開が向いた。上位とは位置取りの差。スムーズなら",
+        "eval": "B",
+        "track": "福島芝1200",
+        "name": "飯坂温泉特別"
+      }
+    },
+    {
+      "horseName": "フードマン",
+      "raceId": "race_day-2025-10-26_%E4%BA%AC%E9%83%BD_8",
+      "original": {
+        "track": "京都芝1200稍重",
+        "name": "壬生特別",
+        "comment": "スタート五分で中団から伸びて3着。ロスなく走れてスムーズな競馬。1200はあう",
+        "eval": "C"
+      }
+    },
+    {
+      "horseName": "フードマン",
+      "raceId": "race_day-2025-10-05_%E6%9D%B1%E4%BA%AC_9",
+      "original": {
+        "name": "tvk賞",
+        "eval": "C",
+        "track": "東京芝1400",
+        "comment": "先行して伸びきれず14着。休み明けでペース早すぎた。プラス20キロ。"
+      }
+    },
+    {
+      "horseName": "フードマン",
+      "raceId": "race_day-2025-05-11_%E4%BA%AC%E9%83%BD_10",
+      "original": {
+        "name": "橘S",
+        "comment": "5,6番手から伸びきれず8着。スローペースでジリ足。きれ負け？",
+        "eval": "D",
+        "track": "京都芝1400"
+      }
+    },
+    {
+      "horseName": "フードマン",
+      "raceId": "race_day-2025-01-11_%E4%B8%AD%E4%BA%AC_6",
+      "original": {
+        "comment": "3番手から伸びて1着。スムーズな競馬も折り合いついた。小頭数かつ時計も早くないためペース上がってどうか。",
+        "name": "1勝クラス",
+        "track": "中京芝1200",
+        "eval": "A"
+      }
+    },
+    {
+      "horseName": "フードマン",
+      "raceId": "race_day-2024-12-21_%E4%BA%AC%E9%83%BD_9",
+      "original": {
+        "name": "万両賞",
+        "comment": "スタート悪くなく先行して伸びて3着。やや折り合いイマイチもスローペースで前有利の展開が向いていた。折り合い改善すれば。",
+        "eval": "B",
+        "track": "京都芝1400"
+      }
+    }
+  ]
 }

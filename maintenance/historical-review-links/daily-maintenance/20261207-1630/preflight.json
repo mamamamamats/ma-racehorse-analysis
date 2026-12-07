@@ -1,0 +1,638 @@
+{
+  "startedAt": "2026-12-07T07:27:53.681579+00:00",
+  "main": "ed52ed84495f9d551e66272c2c36fbd43aac2e94",
+  "files": {
+    "verified-review-links.json": "cc710e1e59fc754aacc055ec8a72441aad50f9af23ba3d1f4a4b8a4187433751",
+    "keiba-data.json.zip": "e8d1a4466ca3e8953e089cca8dac3b75b2895610b5e6c5ba0f3dacb4d7a44a4e",
+    "maintenance/historical-review-links/db-write-pause.json": "2f792eae2795e9834fac82eaf235d68075da5710003b85dc8027998451e3e1c3",
+    "maintenance/historical-review-links/daily-maintenance/20261207-1500/grade-candidates.json": "409f212a70b4bd56a30e71222b7f914b2892b7609dd01af2f13abb0c1d5cf793"
+  },
+  "beforeBacklog": {
+    "mode": "offline-preview-all-batches",
+    "dbReads": 0,
+    "dbWrites": 0,
+    "batches": [
+      {
+        "id": "batch-001",
+        "confirmedReviews": 1242,
+        "completedReviews": 1242,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/plan.json"
+      },
+      {
+        "id": "batch-002",
+        "confirmedReviews": 892,
+        "completedReviews": 892,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-002/plan.json"
+      },
+      {
+        "id": "batch-003",
+        "confirmedReviews": 1254,
+        "completedReviews": 1254,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-003/plan.json"
+      },
+      {
+        "id": "batch-004",
+        "confirmedReviews": 2152,
+        "completedReviews": 2152,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-004/plan.json"
+      },
+      {
+        "id": "batch-005",
+        "confirmedReviews": 1866,
+        "completedReviews": 1866,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-005/plan.json"
+      },
+      {
+        "id": "batch-006",
+        "confirmedReviews": 124,
+        "completedReviews": 124,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-006/plan.json"
+      },
+      {
+        "id": "batch-007",
+        "confirmedReviews": 51,
+        "completedReviews": 51,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-007/plan.json"
+      },
+      {
+        "id": "batch-008",
+        "confirmedReviews": 195,
+        "completedReviews": 195,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-008/plan.json"
+      },
+      {
+        "id": "batch-009",
+        "confirmedReviews": 211,
+        "completedReviews": 211,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-009/plan.json"
+      },
+      {
+        "id": "batch-010",
+        "confirmedReviews": 127,
+        "completedReviews": 127,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-010/plan.json"
+      },
+      {
+        "id": "batch-011",
+        "confirmedReviews": 305,
+        "completedReviews": 305,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-011/plan.json"
+      },
+      {
+        "id": "batch-012",
+        "confirmedReviews": 284,
+        "completedReviews": 284,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-012/plan.json"
+      },
+      {
+        "id": "batch-013",
+        "confirmedReviews": 157,
+        "completedReviews": 157,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-013/plan.json"
+      },
+      {
+        "id": "batch-014",
+        "confirmedReviews": 184,
+        "completedReviews": 184,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-014/plan.json"
+      },
+      {
+        "id": "batch-015",
+        "confirmedReviews": 293,
+        "completedReviews": 293,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-015/plan.json"
+      },
+      {
+        "id": "batch-016",
+        "confirmedReviews": 185,
+        "completedReviews": 185,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-016/plan.json"
+      },
+      {
+        "id": "batch-017",
+        "confirmedReviews": 181,
+        "completedReviews": 181,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-017/plan.json"
+      },
+      {
+        "id": "batch-018",
+        "confirmedReviews": 233,
+        "completedReviews": 233,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-018/plan.json"
+      },
+      {
+        "id": "batch-019",
+        "confirmedReviews": 199,
+        "completedReviews": 199,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-019/plan.json"
+      },
+      {
+        "id": "batch-020",
+        "confirmedReviews": 177,
+        "completedReviews": 177,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-020/plan.json"
+      },
+      {
+        "id": "batch-021",
+        "confirmedReviews": 274,
+        "completedReviews": 274,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-021/plan.json"
+      },
+      {
+        "id": "batch-022",
+        "confirmedReviews": 221,
+        "completedReviews": 221,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-022/plan.json"
+      },
+      {
+        "id": "batch-023",
+        "confirmedReviews": 202,
+        "completedReviews": 202,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-023/plan.json"
+      },
+      {
+        "id": "batch-024",
+        "confirmedReviews": 276,
+        "completedReviews": 276,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-024/plan.json"
+      },
+      {
+        "id": "batch-025",
+        "confirmedReviews": 264,
+        "completedReviews": 264,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-025/plan.json"
+      },
+      {
+        "id": "batch-026",
+        "confirmedReviews": 286,
+        "completedReviews": 286,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-026/plan.json"
+      },
+      {
+        "id": "batch-027",
+        "confirmedReviews": 306,
+        "completedReviews": 306,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-027/plan.json"
+      },
+      {
+        "id": "batch-028",
+        "confirmedReviews": 371,
+        "completedReviews": 371,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-028/plan.json"
+      },
+      {
+        "id": "batch-029",
+        "confirmedReviews": 318,
+        "completedReviews": 318,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-029/plan.json"
+      },
+      {
+        "id": "batch-030",
+        "confirmedReviews": 294,
+        "completedReviews": 292,
+        "pendingReviews": 2,
+        "pendingHorses": 1,
+        "plan": "maintenance/historical-review-links/batch-030/plan.json"
+      },
+      {
+        "id": "batch-031",
+        "confirmedReviews": 279,
+        "completedReviews": 279,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-031/plan.json"
+      },
+      {
+        "id": "batch-032",
+        "confirmedReviews": 269,
+        "completedReviews": 269,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-032/plan.json"
+      },
+      {
+        "id": "batch-033",
+        "confirmedReviews": 294,
+        "completedReviews": 294,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-033/plan.json"
+      },
+      {
+        "id": "batch-034",
+        "confirmedReviews": 294,
+        "completedReviews": 294,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-034/plan.json"
+      },
+      {
+        "id": "batch-035",
+        "confirmedReviews": 265,
+        "completedReviews": 265,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-035/plan.json"
+      },
+      {
+        "id": "batch-036",
+        "confirmedReviews": 236,
+        "completedReviews": 236,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-036/plan.json"
+      },
+      {
+        "id": "batch-037",
+        "confirmedReviews": 267,
+        "completedReviews": 267,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-037/plan.json"
+      },
+      {
+        "id": "batch-038",
+        "confirmedReviews": 263,
+        "completedReviews": 263,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-038/plan.json"
+      },
+      {
+        "id": "batch-039",
+        "confirmedReviews": 253,
+        "completedReviews": 253,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-039/plan.json"
+      },
+      {
+        "id": "batch-040",
+        "confirmedReviews": 278,
+        "completedReviews": 278,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-040/plan.json"
+      },
+      {
+        "id": "batch-041",
+        "confirmedReviews": 267,
+        "completedReviews": 267,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-041/plan.json"
+      },
+      {
+        "id": "batch-042",
+        "confirmedReviews": 256,
+        "completedReviews": 256,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-042/plan.json"
+      },
+      {
+        "id": "batch-043",
+        "confirmedReviews": 215,
+        "completedReviews": 215,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-043/plan.json"
+      },
+      {
+        "id": "batch-044",
+        "confirmedReviews": 357,
+        "completedReviews": 357,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-044/plan.json"
+      },
+      {
+        "id": "batch-045",
+        "confirmedReviews": 367,
+        "completedReviews": 367,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-045/plan.json"
+      },
+      {
+        "id": "batch-046",
+        "confirmedReviews": 325,
+        "completedReviews": 325,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-046/plan.json"
+      },
+      {
+        "id": "batch-047",
+        "confirmedReviews": 354,
+        "completedReviews": 354,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-047/plan.json"
+      },
+      {
+        "id": "batch-048",
+        "confirmedReviews": 324,
+        "completedReviews": 324,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-048/plan.json"
+      },
+      {
+        "id": "batch-049",
+        "confirmedReviews": 266,
+        "completedReviews": 266,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-049/plan.json"
+      },
+      {
+        "id": "batch-050",
+        "confirmedReviews": 281,
+        "completedReviews": 281,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-050/plan.json"
+      },
+      {
+        "id": "batch-051",
+        "confirmedReviews": 319,
+        "completedReviews": 319,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-051/plan.json"
+      },
+      {
+        "id": "batch-052",
+        "confirmedReviews": 283,
+        "completedReviews": 283,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-052/plan.json"
+      },
+      {
+        "id": "batch-053",
+        "confirmedReviews": 297,
+        "completedReviews": 297,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-053/plan.json"
+      },
+      {
+        "id": "batch-054",
+        "confirmedReviews": 266,
+        "completedReviews": 266,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-054/plan.json"
+      },
+      {
+        "id": "batch-055",
+        "confirmedReviews": 238,
+        "completedReviews": 238,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-055/plan.json"
+      },
+      {
+        "id": "batch-056",
+        "confirmedReviews": 312,
+        "completedReviews": 312,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-056/plan.json"
+      },
+      {
+        "id": "batch-057",
+        "confirmedReviews": 331,
+        "completedReviews": 331,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-057/plan.json"
+      },
+      {
+        "id": "batch-058",
+        "confirmedReviews": 328,
+        "completedReviews": 328,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-058/plan.json"
+      },
+      {
+        "id": "batch-059",
+        "confirmedReviews": 352,
+        "completedReviews": 352,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-059/plan.json"
+      },
+      {
+        "id": "batch-060",
+        "confirmedReviews": 322,
+        "completedReviews": 322,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-060/plan.json"
+      },
+      {
+        "id": "batch-061",
+        "confirmedReviews": 268,
+        "completedReviews": 268,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-061/plan.json"
+      },
+      {
+        "id": "batch-062",
+        "confirmedReviews": 266,
+        "completedReviews": 266,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-062/plan.json"
+      },
+      {
+        "id": "batch-063",
+        "confirmedReviews": 262,
+        "completedReviews": 262,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-063/plan.json"
+      },
+      {
+        "id": "batch-064",
+        "confirmedReviews": 288,
+        "completedReviews": 288,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-064/plan.json"
+      },
+      {
+        "id": "batch-065",
+        "confirmedReviews": 288,
+        "completedReviews": 288,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-065/plan.json"
+      },
+      {
+        "id": "batch-066",
+        "confirmedReviews": 304,
+        "completedReviews": 304,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-066/plan.json"
+      },
+      {
+        "id": "batch-067",
+        "confirmedReviews": 275,
+        "completedReviews": 275,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-067/plan.json"
+      },
+      {
+        "id": "batch-068",
+        "confirmedReviews": 201,
+        "completedReviews": 201,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-068/plan.json"
+      },
+      {
+        "id": "batch-069",
+        "confirmedReviews": 16,
+        "completedReviews": 16,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-069/plan.json"
+      },
+      {
+        "id": "batch-070",
+        "confirmedReviews": 1,
+        "completedReviews": 1,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-070/plan.json"
+      },
+      {
+        "id": "batch-071",
+        "confirmedReviews": 62,
+        "completedReviews": 62,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-071/plan.json"
+      },
+      {
+        "id": "batch-072",
+        "confirmedReviews": 104,
+        "completedReviews": 104,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-072/plan.json"
+      },
+      {
+        "id": "batch-073",
+        "confirmedReviews": 81,
+        "completedReviews": 81,
+        "pendingReviews": 0,
+        "pendingHorses": 0,
+        "plan": "maintenance/historical-review-links/batch-073/plan.json"
+      },
+      {
+        "id": "batch-074",
+        "confirmedReviews": 275,
+        "completedReviews": 0,
+        "pendingReviews": 275,
+        "pendingHorses": 25,
+        "plan": "maintenance/historical-review-links/batch-074/plan.json"
+      },
+      {
+        "id": "batch-075",
+        "confirmedReviews": 142,
+        "completedReviews": 0,
+        "pendingReviews": 142,
+        "pendingHorses": 16,
+        "plan": "maintenance/historical-review-links/batch-075/plan.json"
+      },
+      {
+        "id": "batch-076",
+        "confirmedReviews": 18,
+        "completedReviews": 0,
+        "pendingReviews": 18,
+        "pendingHorses": 2,
+        "plan": "maintenance/historical-review-links/batch-076/plan.json"
+      },
+      {
+        "id": "batch-077",
+        "confirmedReviews": 11,
+        "completedReviews": 0,
+        "pendingReviews": 11,
+        "pendingHorses": 1,
+        "plan": "maintenance/historical-review-links/batch-077/plan.json"
+      }
+    ],
+    "confirmedReviews": 24744,
+    "completedReviews": 24296,
+    "pendingReviews": 448,
+    "pendingHorses": 45
+  },
+  "preflightTestsPassed": 12
+}

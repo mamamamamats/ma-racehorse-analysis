@@ -1,0 +1,24 @@
+{
+  "run": "20261207-1630",
+  "dbReads": 45,
+  "dbWrites": 1,
+  "dbErrors": 0,
+  "newSavedReviews": 11,
+  "existingLinksVerified": 432,
+  "completedRecordIncrease": 443,
+  "cumulativeVerifiedSavedReviews": 24739,
+  "heldPreparedReviews": 5,
+  "heldPreparedHorses": 2,
+  "pendingGradeCandidates": 24,
+  "gradeChanges": 0,
+  "publicIndexLinks": 24739,
+  "publicIndexSha256": "ade76dbb1e6c910ed30a485862c0fb846b206e786640400f764911dc7fc3e3b4",
+  "finishedDbAt": "2026-12-07T07:30:27.034Z",
+  "publicationStatus": "pending",
+  "unprocessed": 7259,
+  "heldHorseRechecks": 3342,
+  "tests": {
+    "passed": 23,
+    "failed": 0
+  }
+}
