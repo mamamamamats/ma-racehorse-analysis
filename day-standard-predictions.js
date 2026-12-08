@@ -4,7 +4,7 @@
  if(!isEditMode)return;
  const jobs=new Map(),states=new Map();
  const keys=['overall','venue','distance','condition','form','lap'];
- function standard(p,going){return p.engineVersion===window.SharedPredictionEngine.VERSION&&keys.every(k=>Number(p.weights?.[k])===3)&&p.targetGoing===going&&(p.lapClass||'auto')==='auto'&&!p.surfaceFilterEnabled;}
+ function standard(p,going,engineVersion){return p.engineVersion===engineVersion&&keys.every(k=>Number(p.weights?.[k])===3)&&p.targetGoing===going&&(p.lapClass||'auto')==='auto'&&!p.surfaceFilterEnabled;}
  function eligible(r){const raw=String(r.grade||r.raceClass||r.class||'').toLowerCase().replace(/[\s　_-]/g,'');const normal=window.RaceLapMetrics?.grade(raw)||raw;return /^(1s|2s|3s|op|l|g[123]|jg[123]|[123]勝(?:クラス)?|オープン|リステッド)$/.test(normal);}
  window.dayStandardEligible=eligible;
  function controls(day){
@@ -30,6 +30,8 @@
    if(day.id!==dayId)throw Error('保存された開催日のIDが一致しません。データを確認してください');
    const snapshot=await getDocs(query(collection(window._fbDb,'predictions'),where('raceRef.dayId','==',dayId)));
    const old=snapshot.docs.map(d=>({...d.data(),_docId:d.id}));
+   const engine=window.SharedPredictionEngine;
+   const engineVersion=engine.versionForDate?.(day.date||day.id)||engine.VERSION;
    const tasks=[];const seen=new Set();
    for(const venue of day.venues||[])for(const race of venue.races||[]){const key=venue.name+'|'+race.r;if(seen.has(key))continue;seen.add(key);if(!eligible(race)){excluded++;continue;}tasks.push({venue,race});}
    for(let i=0;i<tasks.length;i++){
@@ -37,10 +39,10 @@
     update(dayId,`${i+1}/${tasks.length}レース処理中：${label}／成功${saved}・登録済み${existing}・失敗${failed}`);
     try{
      const raceId=ensureRaceId(day,venue,race);
-     if(old.some(p=>standard(p,window.SharedPredictionRuntime.goingFor(race))&&(p.raceId===raceId||(p.raceRef?.dayId===dayId&&p.raceRef?.venue===venue.name&&Number(p.raceRef?.raceNumber)===Number(race.r))))){existing++;continue;}
+     if(old.some(p=>standard(p,window.SharedPredictionRuntime.goingFor(race),engineVersion)&&(p.raceId===raceId||(p.raceRef?.dayId===dayId&&p.raceRef?.venue===venue.name&&Number(p.raceRef?.raceNumber)===Number(race.r))))){existing++;continue;}
      if(!(race.horses||[]).length){unready++;continue;}
      const record=build(day,venue,race);if(!record.horses.some(h=>h.score!=null&&Number.isFinite(h.score))){unready++;continue;}
-     const targetId='daystd_v2_'+encodeURIComponent(raceId)+'_'+encodeURIComponent(record.targetGoing);record.predictionId=targetId;record.method={type:'custom',source:'day-bulk-standard',version:1};record.createdAtServer=serverTimestamp();
+     const targetId=(record.engineVersion==='shared-six-race-level-v3'?'daystd_race_level_v3_':'daystd_v2_')+encodeURIComponent(raceId)+'_'+encodeURIComponent(record.targetGoing);record.predictionId=targetId;record.method={type:'custom',source:'day-bulk-standard',version:1};record.createdAtServer=serverTimestamp();
      const created=await runTransaction(window._fbDb,async tx=>{const target=doc(window._fbDb,'predictions',targetId),snap=await tx.get(target);if(snap.exists())return false;tx.set(target,record);return true;});
      if(created)saved++;else existing++;
     }catch(e){failed++;errors.push(label+'：'+(e.code||e.message));}

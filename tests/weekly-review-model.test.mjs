@@ -22,3 +22,14 @@ test('new scenario selections retain a sixth ☆ and count repeated △ by actua
  const o=M.outcome(prediction,result,entries);assert.equal(o.top5.length,6);assert.equal(o.top5[5].mark,'☆');
  const stats=M.markStats([{prediction,outcome:o}]);assert.equal(stats.find(s=>s.mark==='△').count,2);assert.equal(stats.find(s=>s.mark==='☆').count,1);assert.equal(stats.find(s=>s.mark==='☆').average,6);
 });
+
+
+test('new scoring snapshots do not replace earlier saved marks in default results',()=>{
+ const previous=pred('previous');
+ const later=pred('new',{engineVersion:'shared-six-race-level-v3',createdAt:'2026-12-08T02:00:00Z',horses:[{num:2,rank:1,mark:'◎',score:5}]});
+ const actual={horses:results};
+ const choose=snapshots=>M.selectPrediction(snapshots,target);
+ assert.equal(choose([later,previous]),previous);
+ assert.deepEqual(M.outcome(choose([later,previous]),actual,race.horses),M.outcome(previous,actual,race.horses));
+ assert.equal(choose([later]),later);
+});

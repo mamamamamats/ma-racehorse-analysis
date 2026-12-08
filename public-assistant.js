@@ -236,7 +236,7 @@
   publicRaceRanking=selected=>{
     const day={date:selected.date},venue={name:selected.venue},race={...selected.sourceRace,track:selected.track||selected.sourceRace?.track||String(selected.surface||'')+String(selected.distance||'')};
     const result=window.SharedPredictionRuntime.calculate(day,venue,race,{weights:publicAppliedWeights,going:selected.trackCondition||'良',surfaceFilter:false,lapClass:state.lapClass||'auto'});
-    state.inputFingerprint=result.fingerprint;state.lapSelection=result.selection;return result.ranked;
+    state.inputFingerprint=result.fingerprint;state.predictionEngine=result.engineVersion;state.lapSelection=result.selection;return result.ranked;
   };
   function averageLapChart(profile){
     if(!profile)return '';
@@ -281,19 +281,19 @@
     body+=predictionHorseList(ranked,state.lapSelection,openHorses)+'</div>';
     const filters={venue:selected.venue,surface:selected.surface,distance:String(selected.distance),trackCondition:going};
     const records=matchingReviews(filters,selected.date);
-    body+=`<details class="pa-panel" id="paPredictionAnalysis" ${analysisOpen?'open':''}><summary>展開・ラップ分析と印の判定ルール</summary>${window.renderPacePrediction(state.lapSelection,null,{summaryOnly:true})}${lapBriefing(records,selected,going)}<p class="pa-muted">共通採点 ${window.SharedPredictionEngine.VERSION}／入力識別 ${E(state.inputFingerprint)}</p></details>`;
+    body+=`<details class="pa-panel" id="paPredictionAnalysis" ${analysisOpen?'open':''}><summary>展開・ラップ分析と印の判定ルール</summary>${window.renderPacePrediction(state.lapSelection,null,{summaryOnly:true})}${lapBriefing(records,selected,going)}<p class="pa-muted">共通採点 ${E(state.predictionEngine||window.SharedPredictionEngine.versionForDate(selected.date))}／入力識別 ${E(state.inputFingerprint)}</p></details>`;
     body+=`<details class="pa-panel pa-weight" id="paPredictionWeights" ${weightsOpen?'open':''}><summary>重視する項目を調整する</summary><p class="pa-muted">初期値は各3。重みを変更後に再計算してください。</p>${Object.entries(publicLabels).map(([k,l])=>`<label>${E(l)} <b id="pa-w-${k}">${publicDraftWeights[k]}</b><input aria-label="${E(l)}の重み" type="range" min="0" max="6" step="1" value="${publicDraftWeights[k]}" oninput="publicSetWeight('${k}',this.value);document.getElementById('pa-w-${k}').textContent=this.value"></label>`).join('')}${btn('この重みで再計算','publicRecalculate()')}</details>`;
     el.innerHTML=`<div class="pa">${body}</div>`;
   };
 
   function standardConfig(p){return ([window.SharedPredictionEngine.VERSION,window.SharedPredictionEngine.LEGACY_VERSION].includes(p.engineVersion)?window.SharedPredictionEngine.KEYS:snapshotKeys).every(k=>Number(p.weights?.[k])===3)&&!p.surfaceFilterEnabled&&(p.lapClass||'auto')==='auto';}
-  state.verifyFrom='';state.verifyTo='';state.verifyAdvanced=false;state.verifyFilters={venue:'',surface:'',distance:'',grade:''};state.verifyPane='performance';state.verifyConfig='';state.verifyModel=window.SharedPredictionEngine.VERSION;state.verifyGoing='';
+  state.verifyFrom='';state.verifyTo='';state.verifyAdvanced=false;state.verifyFilters={venue:'',surface:'',distance:'',grade:''};state.verifyPane='performance';state.verifyConfig='';state.verifyModel=window.SharedPredictionEngine.LEGACY_VERSION;state.verifyGoing='';
   PA.advanced=value=>{state.verifyAdvanced=value;};
   PA.verifySetting=(key,value)=>{if(key==='from')state.verifyFrom=value;if(key==='to')state.verifyTo=value;if(Object.hasOwn(state.verifyFilters,key))state.verifyFilters[key]=value;if(key==='config')state.verifyConfig=value;if(key==='model'){state.verifyModel=value;state.verifyConfig='';}if(key==='going')state.verifyGoing=value;if(key==='mode')state.verifyMode=value;renderPublicResults();};
   function verifyData(){
     const ps=state.predictions||[],rs=state.results||[],byid=new Map(rs.map(r=>[r.raceId,r])),byref=new Map(rs.map(r=>[resultIdentity(r),r]));
     let after=0,unknown=0,unmatched=0,incomplete=0,duplicates=0;const seen=new Set(),records=[];
-    const AS=window.AnalysisSelection,models=[...new Set(ps.map(AS.engine))];if(!models.includes(state.verifyModel))state.verifyModel=models.includes(window.SharedPredictionEngine.VERSION)?window.SharedPredictionEngine.VERSION:models.includes('shared-six-v2')?'shared-six-v2':models[0]||'';const configs=[...new Map(ps.filter(p=>AS.engine(p)===state.verifyModel).map(p=>[AS.setting(p),p])).entries()];if(state.verifyConfig&&!configs.some(([k])=>k===state.verifyConfig))state.verifyConfig='';for(const key of Object.keys(state.verifyFilters))if(state.verifyFilters[key]&&!ps.filter(p=>AS.engine(p)===state.verifyModel).some(p=>String(AS.context(p)[key])===String(state.verifyFilters[key])))state.verifyFilters[key]='';const eligible=[];
+    const AS=window.AnalysisSelection,models=[...new Set(ps.map(AS.engine))];if(!models.includes(state.verifyModel))state.verifyModel=models.includes('shared-six-v2')?'shared-six-v2':models.includes(window.SharedPredictionEngine.VERSION)?window.SharedPredictionEngine.VERSION:models[0]||'';const configs=[...new Map(ps.filter(p=>AS.engine(p)===state.verifyModel).map(p=>[AS.setting(p),p])).entries()];if(state.verifyConfig&&!configs.some(([k])=>k===state.verifyConfig))state.verifyConfig='';for(const key of Object.keys(state.verifyFilters))if(state.verifyFilters[key]&&!ps.filter(p=>AS.engine(p)===state.verifyModel).some(p=>String(AS.context(p)[key])===String(state.verifyFilters[key])))state.verifyFilters[key]='';const eligible=[];
     for(const p of [...ps].sort((a,b)=>String(a.createdAt||'').localeCompare(String(b.createdAt||'')))){
       const raceDate=dateKey(p.raceSnapshot?.date||p.raceRef?.date||(state.verifyDays||[]).find(d=>d.id===p.raceRef?.dayId)?.date),created=new Date(p.createdAt),stamp=Number.isFinite(created.getTime())?created.toLocaleDateString('sv-SE',{timeZone:'Asia/Tokyo'}).replace(/-/g,''):'';
       const isAfter=!!(raceDate&&stamp&&stamp>raceDate);if(isAfter)after++;if(!raceDate||!stamp)unknown++;
