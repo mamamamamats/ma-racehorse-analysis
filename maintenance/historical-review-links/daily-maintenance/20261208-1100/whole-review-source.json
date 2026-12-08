@@ -1,0 +1,513 @@
+[
+  {
+    "_docId": "race_day-2024-05-04_%E6%96%B0%E6%BD%9F_8",
+    "analysis": "前半3Fと終い3Fの差は0.2秒で、両区間のラップ合計は近かった。最後の200mは直前の200mより0.4秒遅かった。",
+    "archiveUpdatedAt": "2026-11-25T15:23:44.304Z",
+    "events": {
+      "lapPattern": [
+        "back_loaded"
+      ],
+      "pace": "slow"
+    },
+    "lapPatternMeta": {
+      "backDistance": 900,
+      "backTime": 56.6,
+      "deltaPer200": -0.28888888888888825,
+      "frontDistance": 900,
+      "frontTime": 57.9,
+      "interpolated": true,
+      "method": "missing-lap-classification-v1",
+      "source": "auto-half",
+      "splitMethod": "distance-proportional",
+      "updatedAt": "2026-11-25T15:23:25.560Z"
+    },
+    "paceAnalysis": {
+      "changeCount": 1,
+      "history": [
+        {
+          "at": "2026-11-24T10:41:17.913Z",
+          "baselineVersion": "review-pace-v1-56d028c1",
+          "from": null,
+          "reason": null,
+          "to": "slow"
+        }
+      ],
+      "initial": {
+        "capturedAt": "2026-11-24T10:41:17.913Z",
+        "pace": null,
+        "recordedAt": "2026-11-22T14:40:15.645Z",
+        "source": "existing"
+      },
+      "latest": {
+        "baselineMean": 49.08571428571428,
+        "baselineStd": 0.9154754164341236,
+        "baselineVersion": "review-pace-v1-56d028c1",
+        "computedMethod": "review-pace-v1",
+        "condition": {
+          "courseEra": "未記録",
+          "courseLayout": "未記録",
+          "distance": 1800,
+          "frontDistance": 800,
+          "going": "良",
+          "grade": "重賞",
+          "surface": "ダート",
+          "venue": "新潟"
+        },
+        "frontDistance": 800,
+        "frontTime": 51.6,
+        "lapSource": "review-text",
+        "minSamples": 5,
+        "ownRaceExcluded": true,
+        "pace": "slow",
+        "reason": null,
+        "sampleSize": 7,
+        "source": "app-review-auto",
+        "threshold": 0.7,
+        "updatedAt": "2026-11-24T10:41:17.913Z",
+        "zScore": 2.7464262493023965
+      },
+      "schemaVersion": 1
+    },
+    "paceMeta": {
+      "baselineMean": 49.08571428571428,
+      "baselineStd": 0.9154754164341236,
+      "baselineVersion": "review-pace-v1-56d028c1",
+      "computedMethod": "review-pace-v1",
+      "condition": {
+        "courseEra": "未記録",
+        "courseLayout": "未記録",
+        "distance": 1800,
+        "frontDistance": 800,
+        "going": "良",
+        "grade": "重賞",
+        "surface": "ダート",
+        "venue": "新潟"
+      },
+      "frontDistance": 800,
+      "frontTime": 51.6,
+      "lapSource": "review-text",
+      "minSamples": 5,
+      "ownRaceExcluded": true,
+      "pace": "slow",
+      "reason": null,
+      "sampleSize": 7,
+      "source": "auto",
+      "threshold": 0.7,
+      "updatedAt": "2026-11-24T10:41:17.913Z",
+      "zScore": 2.7464262493023965
+    },
+    "raceId": "race_day-2024-05-04_%E6%96%B0%E6%BD%9F_8",
+    "raceRef": {
+      "date": "2024/5/4",
+      "dayId": "day-2024-05-04",
+      "distance": 1800,
+      "grade": "g3",
+      "name": "ゆきつばき賞",
+      "otherConditions": {
+        "grade": "g3",
+        "surface": "ダート",
+        "track": "ダート1800",
+        "trackCondition": "良"
+      },
+      "r": 8,
+      "raceName": "ゆきつばき賞",
+      "raceNumber": 8,
+      "surface": "ダート",
+      "track": "ダート1800",
+      "trackCondition": "良",
+      "venue": "新潟"
+    },
+    "review": "JRA公式。ダート1800m、良。ラップは12.7－11.4－13.7－13.8－12.6－12.3－12.8－12.4－12.8秒。前半3F37.8秒、終い3F38.0秒。",
+    "schemaVersion": 1,
+    "source": "day-bulk-reviewed",
+    "sourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1004202401030820240504/D8",
+    "updatedAt": "2026-11-22T14:40:15.645Z"
+  },
+  {
+    "_docId": "race_day-2024-05-19_%E4%BA%AC%E9%83%BD_11",
+    "analysis": "前半3Fは終い3Fより2.8秒速く、序盤の方が速いラップ構成だった。最後の200mは直前の200mより0.4秒遅かった。",
+    "archiveUpdatedAt": "2026-11-25T15:23:46.407Z",
+    "events": {
+      "lapPattern": [
+        "front_loaded"
+      ],
+      "pace": "high"
+    },
+    "lapPatternMeta": {
+      "backDistance": 700,
+      "backTime": 43.3,
+      "deltaPer200": 0.7999999999999992,
+      "frontDistance": 700,
+      "frontTime": 40.5,
+      "interpolated": true,
+      "method": "missing-lap-classification-v1",
+      "source": "auto-half",
+      "splitMethod": "distance-proportional",
+      "updatedAt": "2026-11-25T15:23:25.560Z"
+    },
+    "paceAnalysis": {
+      "changeCount": 1,
+      "history": [
+        {
+          "at": "2026-11-24T10:41:17.913Z",
+          "baselineVersion": "review-pace-v1-56d028c1",
+          "from": null,
+          "reason": null,
+          "to": "high"
+        }
+      ],
+      "initial": {
+        "capturedAt": "2026-11-24T10:41:17.913Z",
+        "pace": null,
+        "recordedAt": "2026-11-22T14:40:19.820Z",
+        "source": "existing"
+      },
+      "latest": {
+        "baselineMean": 35.016666666666666,
+        "baselineStd": 0.3488074922742705,
+        "baselineVersion": "review-pace-v1-56d028c1",
+        "computedMethod": "review-pace-v1",
+        "condition": {
+          "courseEra": "未記録",
+          "courseLayout": "未記録",
+          "distance": 1400,
+          "frontDistance": 600,
+          "going": "良",
+          "grade": "重賞",
+          "surface": "ダート",
+          "venue": "京都"
+        },
+        "frontDistance": 600,
+        "frontTime": 34.4,
+        "lapSource": "review-text",
+        "minSamples": 5,
+        "ownRaceExcluded": true,
+        "pace": "high",
+        "reason": null,
+        "sampleSize": 6,
+        "source": "app-review-auto",
+        "threshold": 0.7,
+        "updatedAt": "2026-11-24T10:41:17.913Z",
+        "zScore": -1.7679283854997487
+      },
+      "schemaVersion": 1
+    },
+    "paceMeta": {
+      "baselineMean": 35.016666666666666,
+      "baselineStd": 0.3488074922742705,
+      "baselineVersion": "review-pace-v1-56d028c1",
+      "computedMethod": "review-pace-v1",
+      "condition": {
+        "courseEra": "未記録",
+        "courseLayout": "未記録",
+        "distance": 1400,
+        "frontDistance": 600,
+        "going": "良",
+        "grade": "重賞",
+        "surface": "ダート",
+        "venue": "京都"
+      },
+      "frontDistance": 600,
+      "frontTime": 34.4,
+      "lapSource": "review-text",
+      "minSamples": 5,
+      "ownRaceExcluded": true,
+      "pace": "high",
+      "reason": null,
+      "sampleSize": 6,
+      "source": "auto",
+      "threshold": 0.7,
+      "updatedAt": "2026-11-24T10:41:17.913Z",
+      "zScore": -1.7679283854997487
+    },
+    "raceId": "race_day-2024-05-19_%E4%BA%AC%E9%83%BD_11",
+    "raceRef": {
+      "date": "2024/5/19",
+      "dayId": "day-2024-05-19",
+      "distance": 1400,
+      "grade": "g3",
+      "name": "パールS",
+      "otherConditions": {
+        "grade": "g3",
+        "surface": "ダート",
+        "track": "ダート1400",
+        "trackCondition": "良"
+      },
+      "r": 11,
+      "raceName": "パールS",
+      "raceNumber": 11,
+      "surface": "ダート",
+      "track": "ダート1400",
+      "trackCondition": "良",
+      "venue": "京都"
+    },
+    "review": "JRA公式。ダート1400m、良。ラップは12.0－10.7－11.7－12.2－12.2－12.3－12.7秒。前半3F34.4秒、終い3F37.2秒。",
+    "schemaVersion": 1,
+    "source": "day-bulk-reviewed",
+    "sourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202403101120240519/83",
+    "updatedAt": "2026-11-22T14:40:19.820Z"
+  },
+  {
+    "_docId": "race_day-2025-01-25_%E5%B0%8F%E5%80%89_10",
+    "analysis": "100m地点からの600mは終い3Fより1.7秒速く、序盤の方が速いラップ構成だった。",
+    "archiveUpdatedAt": "2026-11-25T15:24:15.926Z",
+    "events": {
+      "lapPattern": [
+        "front_loaded"
+      ],
+      "pace": "middle"
+    },
+    "lapPatternMeta": {
+      "backDistance": 850,
+      "backTime": 53.25,
+      "deltaPer200": 0.16470588235294184,
+      "frontDistance": 850,
+      "frontTime": 52.55,
+      "interpolated": true,
+      "method": "missing-lap-classification-v1",
+      "source": "auto-half",
+      "splitMethod": "distance-proportional",
+      "updatedAt": "2026-11-25T15:23:25.560Z"
+    },
+    "paceAnalysis": {
+      "changeCount": 2,
+      "history": [
+        {
+          "at": "2026-11-24T10:41:17.913Z",
+          "baselineVersion": "review-pace-v1-56d028c1",
+          "from": null,
+          "reason": "条件不明・ラップ不足・区間境界不一致",
+          "to": null
+        },
+        {
+          "at": "2026-11-25T15:23:25.560Z",
+          "baselineVersion": "review-pace-v2-half-46d067cb",
+          "from": null,
+          "reason": null,
+          "to": "middle"
+        }
+      ],
+      "initial": {
+        "capturedAt": "2026-11-24T10:41:17.913Z",
+        "pace": null,
+        "recordedAt": "2026-11-22T14:59:10.467Z",
+        "source": "existing"
+      },
+      "latest": {
+        "backDistance": 850,
+        "backTime": 53.25,
+        "baselineMean": 51.849999999999994,
+        "baselineStd": 1.5120350525037443,
+        "baselineVersion": "review-pace-v2-half-46d067cb",
+        "computedMethod": "review-pace-v2-half",
+        "condition": {
+          "courseEra": "未記録",
+          "courseLayout": "未記録",
+          "distance": 1700,
+          "frontDistance": 850,
+          "going": "良",
+          "grade": "重賞",
+          "surface": "ダート",
+          "venue": "小倉"
+        },
+        "frontDistance": 850,
+        "frontTime": 52.55,
+        "interpolated": true,
+        "lapSource": "review-text",
+        "minSamples": 5,
+        "ownRaceExcluded": true,
+        "pace": "middle",
+        "reason": null,
+        "sampleSize": 6,
+        "source": "app-review-auto",
+        "splitMethod": "distance-proportional",
+        "threshold": 0.7,
+        "updatedAt": "2026-11-25T15:23:25.560Z",
+        "zScore": 0.46295223040027333
+      },
+      "schemaVersion": 1
+    },
+    "paceMeta": {
+      "backDistance": 850,
+      "backTime": 53.25,
+      "baselineMean": 51.849999999999994,
+      "baselineStd": 1.5120350525037443,
+      "baselineVersion": "review-pace-v2-half-46d067cb",
+      "computedMethod": "review-pace-v2-half",
+      "condition": {
+        "courseEra": "未記録",
+        "courseLayout": "未記録",
+        "distance": 1700,
+        "frontDistance": 850,
+        "going": "良",
+        "grade": "重賞",
+        "surface": "ダート",
+        "venue": "小倉"
+      },
+      "frontDistance": 850,
+      "frontTime": 52.55,
+      "interpolated": true,
+      "lapSource": "review-text",
+      "minSamples": 5,
+      "ownRaceExcluded": true,
+      "pace": "middle",
+      "reason": null,
+      "sampleSize": 6,
+      "source": "auto",
+      "splitMethod": "distance-proportional",
+      "threshold": 0.7,
+      "updatedAt": "2026-11-25T15:23:25.560Z",
+      "zScore": 0.46295223040027333
+    },
+    "raceId": "race_day-2025-01-25_%E5%B0%8F%E5%80%89_10",
+    "raceRef": {
+      "date": "2025/1/25",
+      "dayId": "day-2025-01-25",
+      "distance": 1700,
+      "grade": "g3",
+      "name": "萌黄賞",
+      "otherConditions": {
+        "grade": "g3",
+        "surface": "ダート",
+        "track": "ダート1700",
+        "trackCondition": "良"
+      },
+      "r": 10,
+      "raceName": "萌黄賞",
+      "raceNumber": 10,
+      "surface": "ダート",
+      "track": "ダート1700",
+      "trackCondition": "良",
+      "venue": "小倉"
+    },
+    "review": "JRA公式。ダート1700m、良。ラップは6.9－11.3－12.1－13.1－12.2－12.0－12.7－12.8－12.7秒（最初の区間は100m）。100m地点からの600m36.5秒、終い3F38.2秒。",
+    "schemaVersion": 1,
+    "source": "day-bulk-reviewed",
+    "sourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1010202501011020250125/29",
+    "updatedAt": "2026-11-22T14:59:10.467Z"
+  },
+  {
+    "_docId": "race_day-2025-04-19_%E9%98%AA%E7%A5%9E_3",
+    "analysis": "前半3Fは終い3Fより2.8秒速く、序盤の方が速いラップ構成だった。",
+    "archiveUpdatedAt": "2026-11-25T15:24:25.851Z",
+    "events": {
+      "lapPattern": [
+        "front_loaded"
+      ],
+      "pace": "middle"
+    },
+    "lapPatternMeta": {
+      "backDistance": 1000,
+      "backTime": 65.3,
+      "deltaPer200": 0.4199999999999989,
+      "frontDistance": 1000,
+      "frontTime": 63.2,
+      "interpolated": false,
+      "method": "missing-lap-classification-v1",
+      "source": "auto-half",
+      "splitMethod": "exact-boundary",
+      "updatedAt": "2026-11-25T15:23:25.560Z"
+    },
+    "paceAnalysis": {
+      "changeCount": 1,
+      "history": [
+        {
+          "at": "2026-11-24T10:41:17.913Z",
+          "baselineVersion": "review-pace-v1-56d028c1",
+          "from": null,
+          "reason": null,
+          "to": "middle"
+        }
+      ],
+      "initial": {
+        "capturedAt": "2026-11-24T10:41:17.913Z",
+        "pace": null,
+        "recordedAt": "2026-11-22T15:01:06.917Z",
+        "source": "existing"
+      },
+      "latest": {
+        "baselineMean": 64.14,
+        "baselineStd": 1.721336689901193,
+        "baselineVersion": "review-pace-v1-56d028c1",
+        "computedMethod": "review-pace-v1",
+        "condition": {
+          "courseEra": "未記録",
+          "courseLayout": "未記録",
+          "distance": 2000,
+          "frontDistance": 1000,
+          "going": "良",
+          "grade": "未勝利",
+          "surface": "ダート",
+          "venue": "阪神"
+        },
+        "frontDistance": 1000,
+        "frontTime": 63.2,
+        "lapSource": "review-text",
+        "minSamples": 5,
+        "ownRaceExcluded": true,
+        "pace": "middle",
+        "reason": null,
+        "sampleSize": 5,
+        "source": "app-review-auto",
+        "threshold": 0.7,
+        "updatedAt": "2026-11-24T10:41:17.913Z",
+        "zScore": -0.5460872387806681
+      },
+      "schemaVersion": 1
+    },
+    "paceMeta": {
+      "baselineMean": 64.14,
+      "baselineStd": 1.721336689901193,
+      "baselineVersion": "review-pace-v1-56d028c1",
+      "computedMethod": "review-pace-v1",
+      "condition": {
+        "courseEra": "未記録",
+        "courseLayout": "未記録",
+        "distance": 2000,
+        "frontDistance": 1000,
+        "going": "良",
+        "grade": "未勝利",
+        "surface": "ダート",
+        "venue": "阪神"
+      },
+      "frontDistance": 1000,
+      "frontTime": 63.2,
+      "lapSource": "review-text",
+      "minSamples": 5,
+      "ownRaceExcluded": true,
+      "pace": "middle",
+      "reason": null,
+      "sampleSize": 5,
+      "source": "auto",
+      "threshold": 0.7,
+      "updatedAt": "2026-11-24T10:41:17.913Z",
+      "zScore": -0.5460872387806681
+    },
+    "raceId": "race_day-2025-04-19_%E9%98%AA%E7%A5%9E_3",
+    "raceRef": {
+      "date": "2025/4/19",
+      "dayId": "day-2025-04-19",
+      "distance": 2000,
+      "grade": "un",
+      "name": "3歳未勝利",
+      "otherConditions": {
+        "grade": "un",
+        "surface": "ダート",
+        "track": "ダート2000",
+        "trackCondition": "良"
+      },
+      "r": 3,
+      "raceName": "3歳未勝利",
+      "raceNumber": 3,
+      "surface": "ダート",
+      "track": "ダート2000",
+      "trackCondition": "良",
+      "venue": "阪神"
+    },
+    "review": "JRA公式。ダート2000m、良。ラップは12.6－11.6－12.0－13.8－13.2－13.2－13.1－13.2－12.8－13.0秒。前半3F36.2秒、終い3F39.0秒。",
+    "schemaVersion": 1,
+    "source": "day-bulk-reviewed",
+    "sourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1009202502070320250419/55",
+    "updatedAt": "2026-11-22T15:01:06.917Z"
+  }
+]
