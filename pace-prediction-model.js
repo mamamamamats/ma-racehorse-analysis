@@ -6,6 +6,7 @@
  function explain(h,result){
   const parts=[],context=result.context||{},base=h.baseScore;
   if(Number.isFinite(base))parts.push(`基礎点${base.toFixed(2)}（${base>=4?'高評価':base>=3?'標準以上':'標準3.0未満'}）`);
+  if(Number.isFinite(h.raceLevelPoint))parts.push(`レース加点${(h.raceLevelBonus||0).toFixed(2)}（レース点${h.raceLevelPoint.toFixed(2)}・${h.raceLevelCount}走）`);
   if(Number.isFinite(h.bonusScore))parts.push(`適性加点${h.bonusScore.toFixed(2)}`);
   const axes=[['venue',`${context.venue||'今回の競馬場'}${context.surface?'・'+context.surface:''}の競馬場適性`,h.venueStats],['distance',`${context.distance?context.distance+'m':'今回の距離'}の距離適性`,h.distanceStats],['condition',`${['重','不良'].includes(context.going)?'重・不良':context.going||'今回の馬場'}の馬場適性`,h.conditionStats],['lap',(labels[result.basis?.profile?.pattern]||'想定')+'ラップ適性',h.lapStats]];
   for(const [key,label,stats]of axes){const value=h.factors?.[key];if(result.weights[key]>0&&Number.isFinite(value)&&value>=3)parts.push(`${label}${value.toFixed(2)}${stats?.count?'（'+stats.count+'走）':''}`);}
@@ -22,13 +23,13 @@
   const scenarios=patterns.map(p=>{const rows=known.map(h=>{
    const runs=[...(byHorse.get(String(h.num)+'|'+p)?.values()||[])],w=Number(result.weights.lap)||0,eligible=runs.length>=minRuns&&w>0;
    let score=h.score;const average=runs.length?runs.reduce((s,r)=>s+r.value,0)/runs.length:null;
-   if(eligible){let sum=0,den=0;for(const k of Object.keys(result.weights)){const v=k==='lap'?average:h.factors[k],weight=result.weights[k];if(v!=null&&Number.isFinite(v)&&weight>0){sum+=v*weight;den+=weight;}}score=den?sum/den+(h.bonusScore||0):h.score;}
+   if(eligible){let sum=0,den=0;for(const k of Object.keys(result.weights)){const v=k==='lap'?average:h.factors[k],weight=result.weights[k];if(v!=null&&Number.isFinite(v)&&weight>0){sum+=v*weight;den+=weight;}}score=den?sum/den+(h.bonusScore||0)+(h.raceLevelBonus||0):h.score;}
    return {num:h.num,name:h.name,scoreRank:h.rank,originalScore:h.score,selectionScore:score,eligible,average,count:runs.length,sourceRuns:runs.map(r=>({date:r.date||'',name:r.raceName||'',eval:r.eval||''})),raceIds:runs.map(r=>r.raceId)};
   }).sort(sort);return {pattern:p,label:labels[p],rows};});
   // Keep score order unless both sides of an inversion have comparable pace evidence.
   const main=known.map(h=>({num:h.num,name:h.name,scoreRank:h.rank,originalScore:h.score,selectionScore:h.score}));
   if(mainPattern){const scenario=scenarios.find(s=>s.pattern===mainPattern);const slots=main.map((h,i)=>scenario.rows.find(r=>String(r.num)===String(h.num))?.eligible?i:-1).filter(i=>i>=0);const candidates=scenario.rows.filter(h=>h.eligible);slots.forEach((slot,i)=>main[slot]=candidates[i]);}
-  const picks=main.slice(0,5).map((h,i)=>({...h,rank:i+1,mark:['◎','○','▲','△','△'][i],role:'main',reason:mainPattern&&h.eligible?`${labels[mainPattern]}の過去評価 ${h.average.toFixed(2)}（${h.count}走）。比較可能な馬の間で印を調整。`:'ラップ構成の比較材料が不足しているため、基礎評価と適性加点で選定。'}));
+  const picks=main.slice(0,5).map((h,i)=>({...h,rank:i+1,mark:['◎','○','▲','△','△'][i],role:'main',reason:mainPattern&&h.eligible?`${labels[mainPattern]}の過去評価 ${h.average.toFixed(2)}（${h.count}走）。比較可能な馬の間で印を調整。`:'ラップ構成の比較材料が不足しているため、総合スコアで選定。'}));
   const selected=new Set(picks.map(h=>String(h.num))),stars=new Map();
   for(const s of scenarios){if(s.pattern===mainPattern||s.rows.length<2)continue;const winner=s.rows[0];
    // Do not claim sole ◎ on a tie, or when any rival lacks comparable evidence.

@@ -14,7 +14,7 @@
    loadByRace=new Map();
    for(const group of ranking.build(source,{refOf:simpleReviewRef})){
     for(const row of group.rows){
-     if(row.ranks.load.percent!==null)loadByRace.set(row.id,{...row.ranks.load,count:group.rows.length});
+     if(group.rows.length>=5&&row.ranks.load.percent!==null)loadByRace.set(row.id,{...row.ranks.load,count:group.rows.length});
     }
    }
    rankingSource=source;
@@ -23,8 +23,7 @@
   if(!result)return '';
   const {percent,place,count}=result,grade=ranking.loadGrade(percent);
   const position=(grade==='C'||grade==='D')?'下位'+(100-percent).toFixed(1)+'%':'上位'+percent.toFixed(1)+'%';
-  const note=count<5?'（少数サンプル）':'';
-  return `<p class="rr-meta" data-race-load-grade="${grade}">レース負荷 ${position} · ${place}位／${count}件${note}</p>`;
+  return `<p class="rr-meta" data-race-load-grade="${grade}">レースレベル ${grade}（${position}） · ${place}位／${count}件</p>`;
  }
  const oldBadges=horseRaceEventBadges;
  horseRaceEventBadges=r=>{

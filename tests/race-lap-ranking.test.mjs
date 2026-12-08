@@ -64,10 +64,25 @@ test('uses the latest duplicate, supports structured laps, and omits incomplete 
   );
 });
 
-test('horse detail colors use inclusive upper bands, a neutral middle, and separate bottom twenty and five percent bands',()=>{
+test('horse detail colors use the same cutoffs as race-level scoring',()=>{
   const {loadGrade}=createRequire(import.meta.url)('../race-lap-ranking.js');
   assert.deepEqual(
-    [null,0,10,10.1,20,20.1,30,50,79.9,80,94.9,95,100].map(loadGrade),
-    ['', 'S', 'S', 'A', 'A', '', '', '', '', 'C', 'C', 'D', 'D']
+    [null,0,7.5,7.51,15,15.01,69.99,70,94.99,95,100].map(loadGrade),
+    ['', 'S', 'S', 'A', 'A', 'B', 'B', 'C', 'C', 'D', 'D']
   );
+});
+
+
+test('race-level points use all matched runs, include zeros, exclude F, and count repeats once',()=>{
+  const R=createRequire(import.meta.url)('../race-lap-ranking.js');
+  const grades=[5,5,10,40,75,98,5];
+  const rows=grades.map((_,i)=>({raceId:'r'+i}));
+  const horse={races:['S','A','S','A','S','S','F'].map((evaluation,i)=>({num:i,eval:evaluation}))};
+  horse.races.push({...horse.races[0]});
+  const loads=new Map(rows.map((r,i)=>[r.raceId,grades[i]]));
+  const result=R.horseLevel(horse,run=>rows[run.num],loads);
+  assert.equal(result.count,6);
+  assert.ok(Math.abs(result.points-(6+4.8+4+2.4)/6)<1e-9);
+  assert.equal(result.bonus,result.points*0.75);
+  assert.deepEqual(R.horseLevel({races:[{num:6,eval:'F'}]},run=>rows[run.num],loads),{points:null,count:0,bonus:0});
 });

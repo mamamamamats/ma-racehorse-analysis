@@ -6,6 +6,9 @@
   'use strict';
   const metrics=['total','front','back','load'];
   const goingOrder=['良','稍重','重','不良'];
+  const LEVEL_POINTS=Object.freeze({S:6,A:4,B:3,C:0,D:0});
+  const REVIEW_COEFFICIENT=Object.freeze({S:1,A:0.8,B:0.6,C:0.4,D:0,good:0.8,mid:0.6,bad:0.4});
+  const BONUS_WEIGHT=0.75;
 
   function condition(ref){
     const track=String(ref.track||'');
@@ -40,11 +43,11 @@
 
   function loadGrade(percent){
     if(!Number.isFinite(percent)||percent<0||percent>100)return '';
-    if(percent<=10)return 'S';
-    if(percent<=20)return 'A';
-    if(percent>=95)return 'D';
-    if(percent>=80)return 'C';
-    return '';
+    if(percent<=7.5)return 'S';
+    if(percent<=15)return 'A';
+    if(percent<70)return 'B';
+    if(percent<95)return 'C';
+    return 'D';
   }
 
   function build(records,{refOf=record=>record.raceRef||{}}={}){
@@ -87,5 +90,34 @@
     return [...groups.values()].sort((a,b)=>b.rows.length-a.rows.length||a.key.localeCompare(b.key,'ja'));
   }
 
-  return {build,identity,loadGrade,metrics};
+  function loadIndex(records){
+    const index=new Map();
+    for(const {rows} of build(records)){
+      if(rows.length<5)continue;
+      for(const row of rows)index.set(row.id,row.ranks.load.percent);
+    }
+    return index;
+  }
+
+  function horseLevel(horse,resolve,loads){
+    const scores=new Map(),conflicts=new Set();
+    for(const run of horse?.races||[]){
+      const coefficient=Object.hasOwn(REVIEW_COEFFICIENT,run.eval)?REVIEW_COEFFICIENT[run.eval]:null;
+      if(coefficient===null&&run.eval!=='F')continue;
+      const record=resolve(run);
+      if(!record)continue;
+      const id=identity(record);
+      const grade=loadGrade(loads.get(id));
+      if(!grade)continue;
+      const points=coefficient===null?null:LEVEL_POINTS[grade]*coefficient;
+      if(scores.has(id)&&scores.get(id).coefficient!==coefficient)conflicts.add(id);
+      else scores.set(id,{points,coefficient});
+    }
+    const valid=[...scores].filter(([id,score])=>score.points!==null&&!conflicts.has(id));
+    const count=valid.length;
+    const points=count?valid.reduce((sum,[,value])=>sum+value.points,0)/count:null;
+    return {points,count,bonus:points===null?0:points*BONUS_WEIGHT};
+  }
+
+  return {build,identity,loadGrade,loadIndex,horseLevel,metrics,LEVEL_POINTS,BONUS_WEIGHT};
 });
