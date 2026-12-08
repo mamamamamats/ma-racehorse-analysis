@@ -1,0 +1,99 @@
+[
+  {
+    "horseName": "フェアリーライク",
+    "sourceIndex": 2,
+    "original": {
+      "raceRef": {
+        "distance": 1600,
+        "venue": "京都",
+        "raceName": "4歳以上2勝クラス",
+        "raceNumber": 12,
+        "track": "芝1600",
+        "surface": "芝",
+        "date": "2026/4/25",
+        "trackCondition": "良",
+        "name": "4歳以上2勝クラス",
+        "dayId": "day-2026-04-25",
+        "grade": "2s",
+        "r": 12
+      },
+      "linkVerification": {
+        "source": "jra-official-history",
+        "officialFinish": 1,
+        "officialGoing": "良",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022106322/F0",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "verifiedAt": "2026-11-27T05:10:31.723Z",
+        "officialDate": "2026/4/25",
+        "officialFieldSize": 11
+      },
+      "comment": "大きく出遅れて後方から伸びて1着。ハイペースで差しの届く展開が向いたが致命的な位置から勝ち切れた。ラップ失速しておらず時計優秀。スタートはかなり課題。",
+      "raceId": "race_day-2026-04-25_%E4%BA%AC%E9%83%BD_12",
+      "name": "2勝クラス",
+      "eval": "S",
+      "track": "京都芝1600"
+    },
+    "status": "analyst-no-change-proposed-not-user-decision",
+    "reason": "大きな出遅れを克服して勝ち切り、失速しないラップ・優秀な時計がある。展開が向いた一語だけで下げない。"
+  },
+  {
+    "horseName": "ムルソー",
+    "sourceIndex": 9,
+    "original": {
+      "name": "未勝利",
+      "eval": "S",
+      "comment": "逃げて楽勝。ダート適性高い。展開は向いていたが超圧勝。最後も加速ラップでかなり強い勝ち方",
+      "track": "京都ダ1900"
+    },
+    "status": "analyst-no-change-proposed-not-user-decision",
+    "reason": "展開利があっても超圧勝と最後の加速ラップの強い根拠がある。未勝利勝ちという理由だけで下げない。"
+  },
+  {
+    "horseName": "モンシュマン",
+    "sourceIndex": 17,
+    "original": {
+      "track": "阪神芝1200",
+      "eval": "S",
+      "linkVerification": {
+        "source": "jra-official-history",
+        "officialFieldSize": 10,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFinish": 3,
+        "officialDate": "2023/12/2",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021105054/11",
+        "verifiedAt": "2026-11-26T10:27:08.689Z"
+      },
+      "raceId": "race_day-2023-12-02_%E9%98%AA%E7%A5%9E_9",
+      "comment": "ハイペースを中団外を追走し追い込んで3着。このレースで1番強い競馬。展開は向いたが道中外を回すロスがあったため次走見直し可能。",
+      "name": "さざんか賞",
+      "raceRef": {
+        "grade": "g3",
+        "raceNumber": 9,
+        "dayId": "day-2023-12-02",
+        "trackCondition": "良",
+        "r": 9,
+        "surface": "芝",
+        "track": "芝1200 2歳1勝クラス",
+        "venue": "阪神",
+        "name": "さざんか賞",
+        "distance": 1200,
+        "date": "2023/12/2",
+        "raceName": "さざんか賞"
+      }
+    },
+    "status": "analyst-no-change-proposed-not-user-decision",
+    "reason": "展開利はあるが外を回すロスと、そのレースで一番強い競馬との具体的な記載。3着だけを理由に下げない。"
+  }
+]

@@ -1,13 +1,13 @@
 {
-  "run": "20261208-1300",
-  "report": "maintenance/historical-review-links/daily-maintenance/20261208-1300/README.md",
-  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261208-1300/grade-candidates.json",
-  "pendingGradeCandidates": 35,
+  "run": "20261208-1500",
+  "report": "maintenance/historical-review-links/daily-maintenance/20261208-1500/README.md",
+  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261208-1500/grade-candidates.json",
+  "pendingGradeCandidates": 41,
   "newPreparedReviews": 0,
   "nextBatch": "batch-078",
   "dbReads": 0,
   "dbWrites": 0,
-  "updatedAt": "2026-12-08T04:06:26.095420+00:00",
+  "updatedAt": "2026-12-08T06:03:00.879171+00:00",
   "lastGradeApprovalReport": "maintenance/review-grade-audit/20261207/README.md",
   "lastApplyRun": "20261207-1630",
   "applyReport": "maintenance/historical-review-links/daily-maintenance/20261207-1630/README.md",
@@ -15,7 +15,9 @@
   "gradeCandidateFiles": [
     "maintenance/historical-review-links/daily-maintenance/20261208-0900/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261208-1100/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261208-1300/grade-candidates.json"
+    "maintenance/historical-review-links/daily-maintenance/20261208-1300/grade-candidates.json",
+    "maintenance/historical-review-links/daily-maintenance/20261208-1500/grade-candidates.json"
   ],
-  "newGradeCandidates": 9
+  "newGradeCandidates": 6,
+  "applyHandoff": "No new confirmed links. Keep five known holds without DB retries; grades require separate approval."
 }
