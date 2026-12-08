@@ -81,10 +81,10 @@
       return panel(E(f.label),groups.length?bars(groups)+`<p class="pa-muted">判定済み ${known.length}件／不明・未記録 ${rows.length-known.length}件${f.multiple?' · 複数分類のため合計は100%を超える場合があります':''}</p>`:empty('この条件では分類データがありません。'));
     }).join('')}</div>${note('保存済み分類と、実数ラップから補完したペース・ラップ構成の傾向です。枠・不利は記録のある情報だけを使用します。上位馬の枠の分類は、枠別の出走頭数を分母にした好走率とは異なります。')}${positions?positionCharts(rows):''}`;
   }
-  function positionCharts(rows){
+  function positionCharts(rows,{localOnly=false}={}){
     if(!window.RaceConditionSummary)return '';
     const waiting=!state.conditionData&&!state.conditionError;
-    if(waiting&&!state.conditionPromise)Promise.resolve().then(()=>PA.loadConditionStats());
+    if(!localOnly&&waiting&&!state.conditionPromise)Promise.resolve().then(()=>PA.loadConditionStats());
     if(waiting)return panel('好走馬の位置取り',empty('位置取りを読み込み中…'));
     if(state.conditionError)return panel('好走馬の位置取り',empty('取得できません：'+state.conditionError)+btn('位置取りデータを再取得','PA.loadConditionStats(true)',true));
     const stats=RaceConditionSummary.summarize(rows,state.conditionData||{});
@@ -158,6 +158,18 @@
   }
   PA.openHorse=name=>jumpToHorse(name);
   PA.setScope=scope=>{state.scope=scope;state.date='';state.scenario='';state.lapClass='auto';publicSelectedRaceKey='';renderPublicPredict();};
+  const archiveModels=[
+    ['', '開催日で自動選択'],
+    [window.SharedPredictionEngine.LEGACY_VERSION,'旧モデル（レース加点なし）'],
+    [window.SharedPredictionEngine.VERSION,'新モデル（レース加点あり）']
+  ];
+  let archiveModel='';
+  PA.setArchiveModel=value=>{
+    if(state.scope!=='archive'||!state.reviews||!archiveModels.some(([version])=>version===value))return;
+    archiveModel=value;
+    renderPublicPredict({localOnly:true});
+    document.getElementById('paArchiveModel')?.focus({preventScroll:true});
+  };
   PA.setDate=date=>{state.date=date;publicSelectedRaceKey='';renderPublicPredict();};
   PA.setGoing=value=>{state.going=value;renderPublicPredict();};
   const originalChoose=publicChooseRace;
@@ -235,7 +247,7 @@
   }
   publicRaceRanking=selected=>{
     const day={date:selected.date},venue={name:selected.venue},race={...selected.sourceRace,track:selected.track||selected.sourceRace?.track||String(selected.surface||'')+String(selected.distance||'')};
-    const result=window.SharedPredictionRuntime.calculate(day,venue,race,{weights:publicAppliedWeights,going:selected.trackCondition||'良',surfaceFilter:false,lapClass:state.lapClass||'auto'});
+    const result=window.SharedPredictionRuntime.calculate(day,venue,race,{weights:publicAppliedWeights,going:selected.trackCondition||'良',surfaceFilter:false,lapClass:state.lapClass||'auto',reviewRecords:state.reviews,engineVersion:state.scope==='archive'?archiveModel:undefined});
     state.inputFingerprint=result.fingerprint;state.predictionEngine=result.engineVersion;state.lapSelection=result.selection;return result.ranked;
   };
   function averageLapChart(profile){
@@ -247,14 +259,14 @@
   PA.loadConditionStats=async(force=false)=>{if(state.conditionPromise)return state.conditionPromise;if(force){state.conditionData=null;state.conditionError='';for(const name of ['raceResults','raceDays','horses'])window.DataArchive?.invalidate(name);}if(state.conditionData)return state.conditionData;state.conditionError='';state.conditionPromise=(async()=>{try{const [results,days]=await Promise.all([readCollection('raceResults'),readCollection('raceDays')]);const positions=await window.loadRunningStyleIndex({predictions:[],results,days});state.conditionData={results,days,index:positions.index,failed:positions.failed};}catch(e){state.conditionError=e.message;}finally{state.conditionPromise=null;refreshCurrent();}})();return state.conditionPromise;};
   let conditionSummaryCache=null;
   function conditionSummary(context){if(conditionSummaryCache?.context===context&&conditionSummaryCache.data===state.conditionData)return conditionSummaryCache.value;const value=window.RaceConditionSummary.summarize(context.rows,state.conditionData||{});conditionSummaryCache={context,data:state.conditionData,value};return value;}
-  function lapBriefing(records,selected,going){
+  function lapBriefing(records,selected,going,{localOnly=false}={}){
     const context=lapContext({...selected,trackCondition:going}),profile=context.profile;
     const labels=LM.classOptions.find(([k])=>k===context.choice)?.[1]||context.choice;
     let html=`<div class="pa-filters"><label>平均ラップの比較クラス<select aria-label="平均ラップの比較クラス" onchange="PA.setLapClass(this.value)">${LM.classOptions.map(([k,l])=>`<option value="${k}" ${state.lapClass===k?'selected':''}>${E(l)}</option>`).join('')}</select></label></div><p class="pa-muted">${E(selected.venue)} ${E(selected.surface)}${selected.distance}m・${E(going)}／${E(labels)}／対象日より前の回顧 ${context.rows.length}件。</p>`;
     html+=`<div class="pa-stats">${stat('平均ラップから見た傾向',profile?LM.LABELS[profile.pattern]:'材料不足')}${stat('平均に使えた実数ラップ',profile?.count||0,'レース')}${stat('前後半の差',profile?num(profile.delta,2):'—','秒 / 200m換算')}</div>`;
     if(window.RaceConditionSummary){const observed=conditionSummary(context),waiting=!state.conditionData&&!state.conditionError;
     html+=`<div class="pa-stats" id="paConditionSummary">${stat('平均走破タイム',RaceConditionSummary.formatTime(observed.time.average),'実数ラップ '+observed.time.count+'R')}${stat('勝ち馬の平均位置取り',num(observed.winners.average,1),waiting?'読み込み中…':'最終角・番手 / '+observed.winners.count+'頭・'+observed.winners.races+'R')}${stat('3着以内馬の平均位置取り',num(observed.podium.average,1),waiting?'読み込み中…':'最終角・番手 / '+observed.podium.count+'頭・'+observed.podium.races+'R')}</div><p class="pa-muted">走破タイムは全区間が揃うレースラップ合計の平均（分:秒）。位置取りは実際の着順と最終コーナー順位を確認できた馬の平均です。勝ち馬は1着、3着以内は1〜3着。同着を含み、回顧評価による除外はしません。不明は0にせず、重複レースは1回だけ数えます。</p>${state.conditionError?`<p role="alert" class="pa-muted">位置取りの集計を取得できません：${E(state.conditionError)}</p>${btn('位置取りデータを再取得','PA.loadConditionStats(true)',true)}`:''}${state.conditionData?.failed?'<p class="pa-muted">一部の位置取りは最新差分を取得できていません。確認できた記録だけで集計しています。</p>':''}`;
-    html+=positionCharts(context.rows);if(waiting&&!state.conditionPromise)Promise.resolve().then(()=>PA.loadConditionStats());}
+    html+=positionCharts(context.rows,{localOnly});if(!localOnly&&waiting&&!state.conditionPromise)Promise.resolve().then(()=>PA.loadConditionStats());}
     html+=note('対象日より前の同競馬場・芝ダート・距離・馬場・指定クラスの区間秒を算術平均。前半と後半を距離の中点で分け、200m換算で後半が0.10秒超遅ければ前傾、逆なら後傾、それ以外は平均型とする暫定基準です。中点をまたぐ区間は一定速度を仮定して按分します。今回の確定的な展開予測ではありません。');
     if(profile)html+=`<details style="margin-top:12px"><summary>平均ラップと計算根拠を見る</summary>${averageLapChart(profile)}<p class="pa-muted">前半 ${num(profile.front200,2)}秒 / 後半 ${num(profile.back200,2)}秒（200m換算）。元回顧からの抽出候補です。ラップ適性は、この平均から求めた型に該当する各馬の過去評価の平均です。</p></details>`;
     else html+=note('実数ラップが不足しているため、ラップ適性は未評価です。0点として計算せず、重みの分母からも除きます。クラス条件を広げると比較材料が増える場合があります。');
@@ -262,7 +274,7 @@
     html+=`<div class="pa-toolbar">${btn('条件を詳しく研究','PA.researchFromRace()',true)}</div><details style="margin-top:12px"><summary>回顧に記録された展開・枠の内訳</summary>${eventCards(context.rows,false)}</details>`;
     return html;
   }
-  renderPublicPredict=()=>{
+  renderPublicPredict=({localOnly=false}={})=>{
     const el=document.getElementById('publicPredictMain');if(!el)return;
     const rows=allRaceRows(),dates=[...new Set(rows.map(r=>r.date))].sort((a,b)=>state.scope==='week'?a.localeCompare(b):b.localeCompare(a));if(!dates.includes(state.date)){const today=new Date(),todayKey=String(today.getFullYear())+String(today.getMonth()+1).padStart(2,'0')+String(today.getDate()).padStart(2,'0');state.date=(state.scope==='week'?dates.find(d=>d>=todayKey):null)||dates[0]||'';}
     const visible=rows.filter(r=>r.date===state.date),selected=visible.find(r=>publicRaceKey(r)===publicSelectedRaceKey)||null;
@@ -270,18 +282,19 @@
     const venueNames=[...new Set(visible.map(r=>r.venue))];
     body+=panel('レースを選ぶ',`<div class="pa-toolbar">${btn('今週のレース',"PA.setScope('week')",state.scope!=='week')}${btn('過去開催で振り返る',"PA.setScope('archive')",state.scope!=='archive')}</div>${visible.length?`<div class="pa-filters"><label>① 開催日<select class="pa-select" aria-label="開催日" onchange="PA.setDate(this.value)">${dates.map(d=>`<option value="${E(d)}" ${state.date===d?'selected':''}>${d.slice(0,4)}年 ${E(displayDate(d))}</option>`).join('')}</select></label><label style="grid-column:span 2">② 競馬場・レース<select class="pa-select" aria-label="予想するレース" onchange="publicChooseRace(this.value)"><option value="">競馬場・レースを選択してください</option>${venueNames.map(venue=>`<optgroup label="${E(venue)}">${visible.filter(r=>r.venue===venue).map(r=>`<option value="${E(publicRaceKey(r))}" ${selected===r?'selected':''}>${Number(r.raceNumber)===11?'★ ':''}${E(r.venue)} ${E(r.raceNumber)}R ${E(r.raceName)} · ${E(r.surface)}${E(r.distance)}m</option>`).join('')}</optgroup>`).join('')}</select></label></div>`:empty('今週の開催データがまだありません。「過去開催で振り返る」から保存済みのレースを確認できます。')}${selected?`<details class="pa-main-alternatives"><summary>今週のメインレースから選ぶ</summary>${mainRaceCards(selected)}</details>`:mainRaceCards(selected)}`);
     if(!selected){el.innerHTML=`<div class="pa">${body}${panel('あなたの予想に、比較できる根拠を。',`<div class="pa-stats">${stat('評価の視点','6','項目')}${stat('比較するもの','展開','と適性')}${stat('判断の材料','実績','と件数')}</div><p class="pa-muted">レースを選ぶと印と全頭の評価が表示されます。過去の傾向を調べるなら「レース研究」へ。</p>${btn('レース研究を開く',"switchView('publicResearch')",true)}`)}</div>`;return;}
-    if(!state.reviews){el.innerHTML=`<div class="pa">${body}${panel('共通採点データを読み込み中',loadReviewsUI())}</div>`;if(!state.reviewPromise&&!state.reviewError)Promise.resolve().then(()=>PA.loadReviews());return;}
+    if(!state.reviews){el.innerHTML=`<div class="pa">${body}${panel('共通採点データを読み込み中',loadReviewsUI())}</div>`;if(!localOnly&&!state.reviewPromise&&!state.reviewError)Promise.resolve().then(()=>PA.loadReviews());return;}
     const going=state.going||selected.trackCondition||'良',working={...selected,trackCondition:going},ranked=publicRaceRanking(working),scored=ranked.filter(h=>h.customScore!=null),gap=scored.length>1?scored[0].customScore-scored[1].customScore:null;
     const sameRace=el.querySelector('#paSelectedRace')?.dataset.raceKey===publicRaceKey(selected);
     const openHorses=new Set(sameRace?[...el.querySelectorAll('#paHorseList > details[open]')].map(row=>row.dataset.horseNumber):[]);
     const analysisOpen=sameRace&&el.querySelector('#paPredictionAnalysis')?.open;
     const weightsOpen=sameRace&&el.querySelector('#paPredictionWeights')?.open;
+    const modelControl=state.scope==='archive'?`<label class="pa-muted">予想モデル <select id="paArchiveModel" class="pa-select" style="width:auto" onchange="PA.setArchiveModel(this.value)">${archiveModels.map(([version,label])=>`<option value="${E(version)}" ${archiveModel===version?'selected':''}>${E(label)}</option>`).join('')}</select></label>`:'';
     body+=`<div id="paSelectedRace" data-race-key="${E(publicRaceKey(selected))}">`;
-    body+=panel(`${E(selected.venue)} ${E(selected.raceNumber)}R · ${E(selected.raceName)}`,`<div><span class="pa-tag mint">${E(selected.surface)} ${E(selected.distance)}m</span><span class="pa-tag">${E(publicReviewClass({raceRef:{venue:selected.venue,grade:selected.sourceRace.grade}}))}</span><span class="pa-tag">${ranked.length}頭</span></div><div class="pa-toolbar"><label class="pa-muted">想定する馬場 <select class="pa-select" style="width:auto" aria-label="想定する馬場" onchange="PA.setGoing(this.value)">${['良','稍重','重','不良'].map(g=>`<option ${g===going?'selected':''}>${g}</option>`).join('')}</select></label><span class="pa-muted">${!selected.trackCondition&&!state.going?'馬場未登録のため「良」を仮設定。変更できます。':'馬場適性の評価に反映します。'}</span></div>${state.scope==='archive'?note('過去開催の参考計算です。現在の馬の履歴を使うため、当時の発走前予想の再現・精度検証には使えません。保存済みスコアの検証は「予想の検証」で確認できます。'):''}<p class="pa-muted">評価済み ${scored.length}／${ranked.length}頭${gap==null?'':` · 1位と2位の差 ${num(gap,2)}点`}</p>${ranked.length&&scored.length*5<=ranked.length*4?'<p role="note" class="pa-coverage-warning">⚠️ 評価できている頭数が少ないため注意。未評価馬を含むため、印・順位は参考として確認してください。</p>':''}`);
+    body+=panel(`${E(selected.venue)} ${E(selected.raceNumber)}R · ${E(selected.raceName)}`,`<div><span class="pa-tag mint">${E(selected.surface)} ${E(selected.distance)}m</span><span class="pa-tag">${E(publicReviewClass({raceRef:{venue:selected.venue,grade:selected.sourceRace.grade}}))}</span><span class="pa-tag">${ranked.length}頭</span></div><div class="pa-toolbar"><label class="pa-muted">想定する馬場 <select class="pa-select" style="width:auto" aria-label="想定する馬場" onchange="PA.setGoing(this.value)">${['良','稍重','重','不良'].map(g=>`<option ${g===going?'selected':''}>${g}</option>`).join('')}</select></label><span class="pa-muted">${!selected.trackCondition&&!state.going?'馬場未登録のため「良」を仮設定。変更できます。':'馬場適性の評価に反映します。'}</span>${modelControl}</div>${state.scope==='archive'?note('過去開催の参考計算です。現在の馬の履歴を使うため、当時の発走前予想の再現・精度検証には使えません。保存済みスコアの検証は「予想の検証」で確認できます。'):''}<p class="pa-muted">評価済み ${scored.length}／${ranked.length}頭${gap==null?'':` · 1位と2位の差 ${num(gap,2)}点`}</p>${ranked.length&&scored.length*5<=ranked.length*4?'<p role="note" class="pa-coverage-warning">⚠️ 評価できている頭数が少ないため注意。未評価馬を含むため、印・順位は参考として確認してください。</p>':''}`);
     body+=predictionHorseList(ranked,state.lapSelection,openHorses)+'</div>';
     const filters={venue:selected.venue,surface:selected.surface,distance:String(selected.distance),trackCondition:going};
     const records=matchingReviews(filters,selected.date);
-    body+=`<details class="pa-panel" id="paPredictionAnalysis" ${analysisOpen?'open':''}><summary>展開・ラップ分析と印の判定ルール</summary>${window.renderPacePrediction(state.lapSelection,null,{summaryOnly:true})}${lapBriefing(records,selected,going)}<p class="pa-muted">共通採点 ${E(state.predictionEngine||window.SharedPredictionEngine.versionForDate(selected.date))}／入力識別 ${E(state.inputFingerprint)}</p></details>`;
+    body+=`<details class="pa-panel" id="paPredictionAnalysis" ${analysisOpen?'open':''}><summary>展開・ラップ分析と印の判定ルール</summary>${window.renderPacePrediction(state.lapSelection,null,{summaryOnly:true})}${lapBriefing(records,selected,going,{localOnly})}<p class="pa-muted">共通採点 ${E(state.predictionEngine||window.SharedPredictionEngine.versionForDate(selected.date))}／入力識別 ${E(state.inputFingerprint)}</p></details>`;
     body+=`<details class="pa-panel pa-weight" id="paPredictionWeights" ${weightsOpen?'open':''}><summary>重視する項目を調整する</summary><p class="pa-muted">初期値は各3。重みを変更後に再計算してください。</p>${Object.entries(publicLabels).map(([k,l])=>`<label>${E(l)} <b id="pa-w-${k}">${publicDraftWeights[k]}</b><input aria-label="${E(l)}の重み" type="range" min="0" max="6" step="1" value="${publicDraftWeights[k]}" oninput="publicSetWeight('${k}',this.value);document.getElementById('pa-w-${k}').textContent=this.value"></label>`).join('')}${btn('この重みで再計算','publicRecalculate()')}</details>`;
     el.innerHTML=`<div class="pa">${body}</div>`;
   };

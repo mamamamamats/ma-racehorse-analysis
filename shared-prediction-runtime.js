@@ -6,16 +6,18 @@
  let reviews=null,loading=null,lastResult=null;window.addEventListener('prediction-data-changed',event=>{if(event.detail?.collection==='raceReviews'){reviews=null;loadSource=null;loadByDate.clear();}});
  async function ensure({publicOnly=false}={}){if(reviews)return reviews;if(publicOnly){if(!window.DataArchive?.publicBaseline)throw Error('公開JSONを利用できません');reviews=await window.DataArchive.publicBaseline('raceReviews');return reviews;}if(loading)return loading;loading=(async()=>{if(window.DataArchive){reviews=await window.DataArchive.read('raceReviews');return reviews;}if(!(await waitForFirebase(5000)))throw Error('共通採点用のラップデータを読み込めませんでした');const {collection,query,orderBy,limit,startAfter,getDocs}=window._fbFns;const all=[];let cursor=null;while(true){const cs=[orderBy('__name__'),limit(100)];if(cursor)cs.push(startAfter(cursor));const snap=await getDocs(query(collection(window._fbDb,'raceReviews'),...cs));all.push(...snap.docs.map(d=>({...d.data(),_docId:d.id})));if(snap.docs.length<100)break;cursor=snap.docs.at(-1);}reviews=all;return all;})();try{return await loading;}finally{loading=null;}}
  function context(day,venue,race,going,lapClass='auto'){return {date:E.dateKey(day.date||day.id),venue:venue.name,surface:aiExtractSurface(race.track),distance:Number(aiExtractDistance(race.track))||0,grade:race.grade||race.raceClass||race.class||'',going,lapClass};}
- function calculate(day,venue,race,{weights,going,surfaceFilter=false,lapClass='auto'}={}){
-  if(!reviews)throw Error('共通採点データを読み込み中です。完了後に再試行してください');
+ function calculate(day,venue,race,{weights,going,surfaceFilter=false,lapClass='auto',engineVersion,reviewRecords}={}){
+  const sourceReviews=reviewRecords??reviews;
+  if(!sourceReviews)throw Error('共通採点データを読み込み中です。完了後に再試行してください');
   const scoringContext=context(day,venue,race,going,lapClass);
-  const pastReviews=scoringContext.date?reviews.filter(r=>{
+  const pastReviews=scoringContext.date?sourceReviews.filter(r=>{
     const date=E.dateKey(r.raceRef?.date);return date&&date<scoringContext.date;
   }):[];
   const linkIndex=L.index(pastReviews,{days:raceDays});
   let raceLevel;
-  if(E.versionForDate(scoringContext.date)===E.VERSION){
-    if(loadSource!==reviews){loadSource=reviews;loadByDate.clear();}
+  const activeVersion=[E.VERSION,E.LEGACY_VERSION].includes(engineVersion)?engineVersion:E.versionForDate(scoringContext.date);
+  if(activeVersion===E.VERSION){
+    if(loadSource!==sourceReviews){loadSource=sourceReviews;loadByDate.clear();}
     if(!loadByDate.has(scoringContext.date)){
       if(loadByDate.size>=12)loadByDate.delete(loadByDate.keys().next().value);
       loadByDate.set(scoringContext.date,R.loadIndex(pastReviews));
@@ -23,7 +25,7 @@
     const loads=loadByDate.get(scoringContext.date);
     raceLevel=horse=>R.horseLevel(horse,run=>L.resolve(run,linkIndex,{horseName:horse.name}).record,loads);
   }
-  lastResult=E.calculate({horses,raceLevel,days:raceDays,entries:race.horses||[],reviews,context:scoringContext,weights,surfaceFilter},{LM,evalScore:aiEvalScore,trackStats:aiTrackStats,conditionStats:aiConditionStats,formAvg:aptAvg,extractSurface:aiExtractSurface});const meta=window.RunningStyleModel.metadata(raceDays,reviews),byName=new Map(horses.map(h=>[h.name,h])),targetRaceId=ensureRaceId(day,venue,race);for(const row of lastResult.rows)row.runningStyle=window.RunningStyleModel.profile(byName.get(row.name),{meta,before:lastResult.context.date,targetRaceId});
+  lastResult=E.calculate({horses,raceLevel,days:raceDays,entries:race.horses||[],reviews:sourceReviews,context:scoringContext,weights,surfaceFilter},{LM,evalScore:aiEvalScore,trackStats:aiTrackStats,conditionStats:aiConditionStats,formAvg:aptAvg,extractSurface:aiExtractSurface});const meta=window.RunningStyleModel.metadata(raceDays,sourceReviews),byName=new Map(horses.map(h=>[h.name,h])),targetRaceId=ensureRaceId(day,venue,race);for(const row of lastResult.rows)row.runningStyle=window.RunningStyleModel.profile(byName.get(row.name),{meta,before:lastResult.context.date,targetRaceId});
   const pattern=r=>LM.recordPattern(r,E.parseLap),evidence=[];
   for(const row of lastResult.rows)for(const run of byName.get(row.name)?.races||[]){const record=window.HorseReviewLink.resolve(run,linkIndex,{horseName:row.name}).record;if(!record||record.raceRef?.surface!==lastResult.context.surface)continue;const value=aiEvalScore(run.eval);if(value==null||!Number.isFinite(value))continue;evidence.push({num:row.num,raceId:record.raceId||record._docId,pattern:pattern(record),value,date:record.raceRef.date,raceName:record.raceRef.raceName||record.raceRef.name||run.name,eval:run.eval});}
   lastResult.selection=window.PacePredictionModel.select({result:lastResult,evidence,cohort:lastResult.basis.rows.map(r=>({raceId:r.raceId||r._docId,pattern:pattern(r)}))});
