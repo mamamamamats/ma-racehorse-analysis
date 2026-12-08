@@ -1,0 +1,80 @@
+[
+  {
+    "raceId": "race_day-2024-05-04_%E6%96%B0%E6%BD%9F_8",
+    "raceName": "ゆきつばき賞",
+    "date": "2024/5/4",
+    "applicationCardTrack": "芝1200",
+    "storedWholeReviewTrack": "ダート1800",
+    "originalWholeReviewText": "JRA公式。ダート1800m、良。ラップは12.7－11.4－13.7－13.8－12.6－12.3－12.8－12.4－12.8秒。前半3F37.8秒、終い3F38.0秒。",
+    "originalSourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1004202401030820240504/D8",
+    "storedLapSegments": 9,
+    "storedLapSplitDistance": 1800,
+    "affectedHorses": [
+      "ビアフォーナウ",
+      "クリノハレルヤ",
+      "シュークリーム",
+      "ヴェサリウス"
+    ],
+    "conclusion": "Stored narrative/laps and classification use the conflicting condition. A metadata-only change is insufficient; confirm actual race number/identity and original result, then reassess text/laps/classifications.",
+    "status": "hold-no-db-repair"
+  },
+  {
+    "raceId": "race_day-2024-05-19_%E4%BA%AC%E9%83%BD_11",
+    "raceName": "パールS",
+    "date": "2024/5/19",
+    "applicationCardTrack": "芝2000",
+    "storedWholeReviewTrack": "ダート1400",
+    "originalWholeReviewText": "JRA公式。ダート1400m、良。ラップは12.0－10.7－11.7－12.2－12.2－12.3－12.7秒。前半3F34.4秒、終い3F37.2秒。",
+    "originalSourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202403101120240519/83",
+    "storedLapSegments": 7,
+    "storedLapSplitDistance": 1400,
+    "affectedHorses": [
+      "ペイシャフラワー",
+      "ラスマドレス",
+      "インザオベーション",
+      "カーペンタリア",
+      "ジュリアバローズ"
+    ],
+    "conclusion": "Stored narrative/laps and classification use the conflicting condition. A metadata-only change is insufficient; confirm actual race number/identity and original result, then reassess text/laps/classifications.",
+    "status": "hold-no-db-repair"
+  },
+  {
+    "raceId": "race_day-2025-01-25_%E5%B0%8F%E5%80%89_10",
+    "raceName": "萌黄賞",
+    "date": "2025/1/25",
+    "applicationCardTrack": "芝1200",
+    "storedWholeReviewTrack": "ダート1700",
+    "originalWholeReviewText": "JRA公式。ダート1700m、良。ラップは6.9－11.3－12.1－13.1－12.2－12.0－12.7－12.8－12.7秒（最初の区間は100m）。100m地点からの600m36.5秒、終い3F38.2秒。",
+    "originalSourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1010202501011020250125/29",
+    "storedLapSegments": 9,
+    "storedLapSplitDistance": 1700,
+    "affectedHorses": [
+      "エコロハート",
+      "スピリットライズ",
+      "アブキールベイ",
+      "ダイヤモンド",
+      "セイウンビッグバン",
+      "ラインパシオン"
+    ],
+    "conclusion": "Stored narrative/laps and classification use the conflicting condition. A metadata-only change is insufficient; confirm actual race number/identity and original result, then reassess text/laps/classifications.",
+    "status": "hold-no-db-repair"
+  },
+  {
+    "raceId": "race_day-2025-04-19_%E9%98%AA%E7%A5%9E_3",
+    "raceName": "3歳未勝利",
+    "date": "2025/4/19",
+    "applicationCardTrack": "ダート1200",
+    "storedWholeReviewTrack": "ダート2000",
+    "originalWholeReviewText": "JRA公式。ダート2000m、良。ラップは12.6－11.6－12.0－13.8－13.2－13.2－13.1－13.2－12.8－13.0秒。前半3F36.2秒、終い3F39.0秒。",
+    "originalSourceUrl": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1009202502070320250419/55",
+    "storedLapSegments": 10,
+    "storedLapSplitDistance": 2000,
+    "affectedHorses": [
+      "ララアヴリル",
+      "ゼットエール",
+      "アースノイド"
+    ],
+    "conclusion": "Stored narrative/laps and classification use the conflicting condition. A metadata-only change is insufficient; confirm actual race number/identity and original result, then reassess text/laps/classifications.",
+    "status": "hold-no-db-repair"
+  }
+]
