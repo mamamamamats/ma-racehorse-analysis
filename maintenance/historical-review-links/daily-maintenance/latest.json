@@ -9,8 +9,8 @@
   "dbWrites": 0,
   "updatedAt": "2026-12-08T06:03:00.879171+00:00",
   "lastGradeApprovalReport": "maintenance/review-grade-audit/20261207/README.md",
-  "lastApplyRun": "20261207-1630",
-  "applyReport": "maintenance/historical-review-links/daily-maintenance/20261207-1630/README.md",
+  "lastApplyRun": "20261208-1630",
+  "applyReport": "maintenance/historical-review-links/daily-maintenance/20261208-1630/README.md",
   "nightlyReport": "maintenance/historical-review-links/daily-maintenance/20261208/README.md",
   "gradeCandidateFiles": [
     "maintenance/historical-review-links/daily-maintenance/20261208-0900/grade-candidates.json",
@@ -19,5 +19,9 @@
     "maintenance/historical-review-links/daily-maintenance/20261208-1500/grade-candidates.json"
   ],
   "newGradeCandidates": 6,
-  "applyHandoff": "No new confirmed links. Keep five known holds without DB retries; grades require separate approval."
+  "applyHandoff": "No new confirmed links. Keep five known holds without DB retries; grades require separate approval.",
+  "lastApplyResult": "no-new-candidates-no-db-access",
+  "lastApplyDbReads": 0,
+  "lastApplyDbWrites": 0,
+  "lastApplyCheckedAt": "2026-12-08T07:35:03.465754+00:00"
 }

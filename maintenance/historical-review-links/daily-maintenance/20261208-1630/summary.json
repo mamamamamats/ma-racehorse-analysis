@@ -1,0 +1,21 @@
+{
+  "run": "20261208-1630",
+  "mode": "offline-inventory-no-apply",
+  "reason": "No new verified links; only five previously held changed-review entries remain",
+  "newSavedReviews": 0,
+  "cumulativeSavedReviews": 24739,
+  "pendingPreparedReviews": 5,
+  "pendingPreparedHorses": 2,
+  "pendingGradeCandidates": 41,
+  "gradeChanges": 0,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "dbErrors": 0,
+  "publicIndexChanged": false,
+  "publicDataChanged": false,
+  "pauseFlagChanged": false,
+  "checkedAt": "2026-12-08T07:35:03.465754+00:00",
+  "mainCommit": "68da5e6a91b1819e8affbc3f3ee3f411b3ae0b9c",
+  "unprocessed": 7259,
+  "heldHorseRechecks": 3342
+}
