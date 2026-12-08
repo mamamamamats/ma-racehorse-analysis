@@ -7,7 +7,7 @@
  window.addEventListener('prediction-data-changed',event=>{
   if(event.detail?.collection==='raceReviews')rankingSource=null;
  });
- function loadBadge(record){
+ function loadSummary(record){
   const source=raceConditionReviewRecords;
   if(!record||!source||!ranking)return '';
   if(rankingSource!==source){
@@ -23,9 +23,8 @@
   if(!result)return '';
   const {percent,place,count}=result,grade=ranking.loadGrade(percent);
   const position=(grade==='C'||grade==='D')?'下位'+(100-percent).toFixed(1)+'%':'上位'+percent.toFixed(1)+'%';
-  const color=grade?' eval-'+grade:'';
   const note=count<5?'（少数サンプル）':'';
-  return `<div class="horse-race-load"><span class="eval-badge${color}">レース負荷 ${position}</span><span>${place}位／${count}件${note}</span></div>`;
+  return `<p class="rr-meta" data-race-load-grade="${grade}">レース負荷 ${position} · ${place}位／${count}件${note}</p>`;
  }
  const oldBadges=horseRaceEventBadges;
  horseRaceEventBadges=r=>{
@@ -33,7 +32,7 @@
   const text=match.status==='verified'?'JRA公式履歴・回顧本文・出馬表で照合済み（ラップ採点に利用／ID未保存）':match.status==='inferred'?'日付・競馬場・コースで照合済み（ラップ採点で照合可能／ID未保存）':match.status==='ambiguous'?'候補が複数あるため未連携。編集モードで開催日・R番号を確認してください。':match.status==='insufficient'?'開催日などが不足しているため未連携。編集モードで対象レースを選択してください。':match.status==='conflict'?'日付・コース・R番号または出馬表との不一致があるため連携保留（ラップ採点対象外）。':match.status==='missing'?'保存済みIDの全体回顧が見つかりません。':match.status==='unmatched'?'一致する全体回顧がありません。':'';
   const completion=match.record&&window.ReviewClassificationRuntime?.get(match.record),auto=completion?.fields?.length?'実数ラップから不足分類を自動補完（枠・不利は補完しません）':match.record?.lapPatternMeta?.source==='auto-half'?'ラップ構成：実数ラップの前後半比較による自動分類':'';
   const official=/^https:\/\/www\.jra\.go\.jp\/JRADB\/accessU\.html\?/.test(match.verification?.url||'')?'<p class="rr-meta"><a href="'+E(match.verification.url)+'" target="_blank" rel="noopener noreferrer">照合したJRA公式履歴を見る</a></p>':'';
-  return loadBadge(match.record)+oldBadges(r)+official+(auto?'<p class="rr-meta">'+E(auto)+'</p>':'')+(text?'<p class="rr-meta horse-link-status">'+E(text)+'</p>':'');
+  return loadSummary(match.record)+oldBadges(r)+official+(auto?'<p class="rr-meta">'+E(auto)+'</p>':'')+(text?'<p class="rr-meta horse-link-status">'+E(text)+'</p>':'');
  };
  const oldRefresh=horseRaceRefreshEventBadges;
  horseRaceRefreshEventBadges=()=>{
