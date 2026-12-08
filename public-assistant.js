@@ -134,12 +134,15 @@
     if(!state.reviews){el.innerHTML=`<div class="pa">${body}${panel('回顧から分析を始める',loadReviewsUI())}</div>`;return;}
     const rows=matchingReviews(),laps=rows.map(lapOf).filter(Boolean).sort((a,b)=>dateKey(ref(b.record).date).localeCompare(dateKey(ref(a.record).date))),chosen=laps.find(l=>reviewIdentity(l.record)===state.lapId)||laps[0];
     const cohort=chosen?cohortOf(chosen,rows):[];
-    body+=panel('比較する条件',researchFilters())+`<div class="pa-stats">${stat('条件に一致する回顧',rows.length,'レース')}${stat('実数ラップ抽出候補',laps.length,'レース')}${stat('展開が判定済み',rows.filter(r=>['high','middle','slow','mid'].includes(simpleReviewEvents(r)?.pace)).length,'レース')}</div>`+eventCards(rows);
+    const {venue,surface,distance,trackCondition}=state.research;
+    const lapRanking=reviewLapRankingHTML(state.reviews,{venue,surface,distance,trackCondition});
+    body+=panel('比較する条件',researchFilters())+lapRanking+`<div class="pa-stats">${stat('条件に一致する回顧',rows.length,'レース')}${stat('実数ラップ抽出候補',laps.length,'レース')}${stat('展開が判定済み',rows.filter(r=>['high','middle','slow','mid'].includes(simpleReviewEvents(r)?.pace)).length,'レース')}</div>`+eventCards(rows);
     if(chosen){const options=laps.map(l=>`<option value="${E(reviewIdentity(l.record))}" ${l===chosen?'selected':''}>${E(reviewTitle(l.record))}</option>`).join('');
       body+=panel('区間ラップを比較',`<label class="pa-muted">対象レース<select class="pa-select" aria-label="ラップ比較の対象レース" onchange="PA.pickLap(this.value)">${options}</select></label>${lapChart(chosen,cohort)}<div class="pa-stats">${stat('走破ラップ合計',num(chosen.total),'秒')}${stat('前半600m',num(chosen.front),'秒')}${stat('後半600m',num(chosen.back),'秒')}</div>${note(`本文からの自動抽出候補です。元資料との照合は未実施。比較対象は同競馬場・芝ダート・距離・馬場状態かつ対象日より前の${cohort.length}件（クラス混在）。件数が少ない場合は標準値と断定しません。100m区間は200m換算して描画します。レースラップは各馬自身のラップではありません。`)}<details><summary>元の回顧と区間値を見る</summary><p class="pa-muted">${E(chosen.record.review)}</p><div class="pa-scroll"><table class="pa-table"><thead><tr><th>区間</th><th>距離</th><th>秒</th></tr></thead><tbody>${chosen.laps.map((v,i)=>`<tr><td>${i+1}</td><td>${chosen.segments[i]}m</td><td>${num(v)}</td></tr>`).join('')}</tbody></table></div></details>`);
     }else body+=panel('区間ラップを比較',empty('この条件では、距離・区間数を確認できるラップ列が見つかりません。条件を広げてください。'));
     body+=panel('前半の負荷 × 後半の速さ',scatter(laps))+panel('条件に一致する回顧',rows.length?rows.slice(0,state.researchLimit).map(r=>`<details style="padding:10px 0;border-top:1px solid var(--pa-line)"><summary>${E(reviewTitle(r))} <span class="pa-tag">${E(publicReviewClass(r))}</span></summary><p class="pa-muted">${E(r.review)}</p><p class="pa-muted">${E(r.analysis)}</p></details>`).join('')+(rows.length>state.researchLimit?btn('さらに20件表示','PA.moreResearch()',true):''):empty('条件に一致する回顧がありません。'));
     el.innerHTML=`<div class="pa">${body}</div>`;
+    renderReviewLapRankingTable();
   }
   let radarSequence=0;
   publicRadar = h => {

@@ -683,6 +683,16 @@ body {
   letter-spacing: 1px;
 }
 
+.horse-race-load {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 7px 0;
+  font-size: 10px;
+  color: var(--muted);
+}
+
 /* S/A/B/C/D/F 6段階評価バッジ */
 .eval-S { background: rgba(255,215,0,0.18);   color: #ffd700; }  /* 金 */
 .eval-A { background: rgba(82,196,138,0.18);  color: #52c48a; }  /* 緑 */
@@ -175340,12 +175350,14 @@ async function saveWholeReview(btn) {
     if(panel._wholeImportedEvents&&Object.hasOwn(panel._wholeImportedEvents,'pace')&&['high','middle','mid','slow'].includes(data.events?.pace))data.paceMeta={source:'manual',pace:data.events.pace};
     await setDoc(doc(window._fbDb,'raceReviews',raceId),data,{merge:true});
     raceWholeReviewCache.set(raceId,data);
-    horseRaceRefreshEventBadges();
-    if(raceConditionReviewRecords!==null){
-      const ix=raceConditionReviewRecords.findIndex(x=>x.raceId===raceId);
-      if(ix>=0)raceConditionReviewRecords[ix]={...data};else raceConditionReviewRecords.push({...data});
-      raceConditionRefreshPanels();
+    const reviewLists=new Set([raceConditionReviewRecords,wholeReviewRankingLoaded?wholeReviewRankingRecords:null]);
+    for(const records of reviewLists){
+      if(!records)continue;
+      const ix=records.findIndex(x=>(x.raceId||x._docId)===raceId);
+      if(ix>=0)records[ix]={...data};else records.push({...data});
     }
+    if(raceConditionReviewRecords!==null)raceConditionRefreshPanels();
+    horseRaceRefreshEventBadges();
     msg.textContent='✓ DBへ保存しました';
     showToast('レース全体回顧を保存しました');
   } catch(e) {msg.textContent='保存失敗: '+(e.message||e);showToast('レース全体回顧の保存に失敗',true);}
@@ -176384,6 +176396,7 @@ function renderHorseDetail() {
       ${analysisHTML}
 
       <div class="section-lbl">近走評価</div>
+      ${h.races.length?'<div class="rr-meta">レース負荷は同じ競馬場・芝／ダート・距離・馬場状態でのラップ順位です。開催日ごとの時計の出やすさは未補正です。</div>':''}
       <div class="results-list">${racesHTML}</div>
 
       <div class="public-memo-section" id="publicMemoSection">
@@ -181175,6 +181188,7 @@ async function applyAnalysisFilter(tab){
   else if(tab==='factors') renderFactorAnalysis();
   else if(tab==='conditions') renderConditionAnalysis();
   else if(tab==='weights') renderWeightOptimization();
+  else if(tab==='reviewEvents') renderReviewEventRanking();
 }
 function analysisMatchesFilter(p,filter){
   const r=analysisSnapshot(p);
@@ -181261,7 +181275,7 @@ function renderWeightOptimization(){
 }
 function renderAnalysisView(){
   const el=document.getElementById('analysisMain'); if(!el) return;
-  el.innerHTML=`<div class="analysis-card"><div class="analysis-card-title">📊 分析メニュー</div><div class="analysis-section-tabs"><button class="analysis-section-tab active" onclick="analysisSelectTab(0)">予想履歴</button><button class="analysis-section-tab" onclick="analysisSelectTab(1)">要素分析</button><button class="analysis-section-tab" onclick="analysisSelectTab(2)">条件別分析</button><button class="analysis-section-tab" onclick="analysisSelectTab(3)">重み学習</button><button class="analysis-section-tab" onclick="analysisSelectTab(4)">レース事象分析</button></div><div class="analysis-toolbar"><span style="font-size:11px;color:var(--muted);flex:1">予想履歴は最新20件から表示し、必要な分だけ追加読み込みします。</span><button type="button" class="analysis-back" onclick="loadAndRenderPredictionHistory(true)">🔄 履歴を再読み込み</button></div></div><div id="analysisHistory"></div>`;
+  el.innerHTML=`<div class="analysis-card"><div class="analysis-card-title">📊 分析メニュー</div><div class="analysis-section-tabs"><button class="analysis-section-tab active" onclick="analysisSelectTab(0)">予想履歴</button><button class="analysis-section-tab" onclick="analysisSelectTab(1)">要素分析</button><button class="analysis-section-tab" onclick="analysisSelectTab(2)">条件別分析</button><button class="analysis-section-tab" onclick="analysisSelectTab(3)">重み学習</button><button class="analysis-section-tab" onclick="analysisSelectTab(4)">レース事象・ラップ分析</button></div><div class="analysis-toolbar"><span style="font-size:11px;color:var(--muted);flex:1">予想履歴は最新20件から表示し、必要な分だけ追加読み込みします。</span><button type="button" class="analysis-back" onclick="loadAndRenderPredictionHistory(true)">🔄 履歴を再読み込み</button></div></div><div id="analysisHistory"></div>`;
   analysisSelectTab(0);
 }
 function analysisSelectTab(index){
@@ -181765,14 +181779,17 @@ let wholeReviewRankingError='';
 async function loadWholeReviewRanking(){
   wholeReviewRankingError='';
   try {
-    if(!(await waitForFirebase(5000)))throw new Error('Firebase接続待ちがタイムアウトしました');
-    const {collection,getDocs}=window._fbFns;
-    if(window.DataArchive)wholeReviewRankingRecords=await DataArchive.read('raceReviews');
-    else{const snapshot=await getDocs(collection(window._fbDb,'raceReviews'));wholeReviewRankingRecords=snapshot.docs.map(d=>({raceId:d.id,...d.data()}));}
+    if(window.DataArchive)wholeReviewRankingRecords=await DataArchive.read('raceReviews',{refresh:wholeReviewRankingLoaded});
+    else{
+      if(!(await waitForFirebase(5000)))throw new Error('Firebase接続待ちがタイムアウトしました');
+      const {collection,getDocs}=window._fbFns;
+      const snapshot=await getDocs(collection(window._fbDb,'raceReviews'));
+      wholeReviewRankingRecords=snapshot.docs.map(d=>({raceId:d.id,...d.data()}));
+    }
     raceConditionReviewRecords=wholeReviewRankingRecords;raceConditionRefreshPanels();
     wholeReviewRankingLoaded=true;
   }catch(e){wholeReviewRankingError=e.message||String(e);}
-  renderReviewEventRanking();
+  if(analysisActiveTabIndex===4)renderReviewEventRanking();
 }
 function wholeReviewRankingHTML(){
   if(!wholeReviewRankingLoaded)return `<div class="analysis-card"><div class="analysis-card-title">📋 レース全体回顧の集計</div><div class="analysis-sub">新設したraceReviewsコレクションを読み込み、登録数と回顧内容を確認します。回顧文章だけから事象発生率を断定せず、構造化された事象は従来のランキングで集計します。</div><button class="review-ai-btn secondary" onclick="loadWholeReviewRanking()">DBからレース全体回顧を読み込む</button>${wholeReviewRankingError?`<div class="analysis-note">読み込み失敗：${aiEsc(wholeReviewRankingError)}（Firestoreルールを確認してください）</div>`:''}</div>`;
@@ -181823,11 +181840,49 @@ function simpleReviewDownload(){
   const blob=new Blob([JSON.stringify({schemaVersion:2,type:'simple_race_review',races:rows},null,2)],{type:'application/json'});
   const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='race_review_4categories.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
+let reviewLapRankingGroups=[];
+let reviewLapRankingKey='';
+let reviewLapRankingMetric='total';
+const reviewLapRankingLabels={total:'全体時計',front:'前半負荷',back:'後半負荷',load:'総合負荷'};
+function reviewLapRankingHTML(records,filter){
+  reviewLapRankingGroups=RaceLapRanking.build(records,{refOf:simpleReviewRef}).filter(group=>
+    Object.entries(filter).every(([field,value])=>!value||String(group.condition[field])===value)
+  );
+  const intro='<div class="analysis-card"><div class="analysis-card-title">条件別ラップランキング</div>';
+  if(!reviewLapRankingGroups.length)return intro+'<div class="analysis-sub">この条件には、有効な全区間ラップのあるレースがありません。</div></div>';
+  if(!reviewLapRankingGroups.some(group=>group.key===reviewLapRankingKey))reviewLapRankingKey=reviewLapRankingGroups[0].key;
+  const options=reviewLapRankingGroups.map(({key,condition:c,rows})=>{
+    const label=`${c.venue}・${c.surface}${c.distance}m・${c.trackCondition}（${rows.length}件）`;
+    return `<option value="${escHtml(key)}" ${key===reviewLapRankingKey?'selected':''}>${escHtml(label)}</option>`;
+  }).join('');
+  return intro+`<div class="analysis-sub">同じ競馬場・芝／ダート・距離・馬場状態で比較します。全体時計はラップの合計です。前半・後半は距離を半分ずつに分け、時計の速い順で順位を付けます。総合負荷は前後半の順位率を平均し、その平均を同条件内でもう一度順位付けした値です。クラス・開催時期は通算で、日ごとの時計の出やすさは未補正です。</div>
+    <div class="analysis-filter-grid">
+      <label class="analysis-filter-field"><span>比較条件</span><select class="analysis-filter" onchange="reviewLapRankingKey=this.value;renderReviewLapRankingTable()">${options}</select></label>
+      <label class="analysis-filter-field"><span>並べ替え</span><select class="analysis-filter" onchange="reviewLapRankingMetric=this.value;renderReviewLapRankingTable()">${RaceLapRanking.metrics.map(metric=>`<option value="${metric}" ${metric===reviewLapRankingMetric?'selected':''}>${reviewLapRankingLabels[metric]}</option>`).join('')}</select></label>
+    </div>
+    <div id="reviewLapRankingTable" style="overflow-x:auto"></div>
+    <div class="analysis-sub">上位％は順位の区間の中央で計算し、同着は同じ順位・順位率です。＊は中間点をまたぐラップを距離に比例して配分した時計です。</div>
+  </div>`;
+}
+function renderReviewLapRankingTable(){
+  const target=document.getElementById('reviewLapRankingTable');
+  const group=reviewLapRankingGroups.find(item=>item.key===reviewLapRankingKey);
+  if(!target||!group)return;
+  const count=group.rows.length;
+  const rows=group.rows.slice().sort((a,b)=>a.ranks[reviewLapRankingMetric].place-b.ranks[reviewLapRankingMetric].place||
+    b.date.localeCompare(a.date)||a.number-b.number||a.id.localeCompare(b.id));
+  const ranking=({place,percent})=>percent===null?'':`${place}位／${count}件<small style="display:block">上位${percent.toFixed(1)}%</small>`;
+  const seconds=new Intl.NumberFormat('ja-JP',{minimumFractionDigits:1,maximumFractionDigits:4});
+  const timeCell=(row,metric)=>`<td>${seconds.format(row[metric])}秒${metric!=='total'&&row.interpolated?'＊':''}<br>${ranking(row.ranks[metric])}</td>`;
+  target.innerHTML=`<table class="analysis-table" style="white-space:nowrap;margin-top:8px"><thead><tr><th scope="col">レース</th>${RaceLapRanking.metrics.map(metric=>`<th scope="col"${metric===reviewLapRankingMetric?' aria-sort="ascending"':''}>${reviewLapRankingLabels[metric]}</th>`).join('')}</tr></thead>
+    <tbody>${rows.map(row=>`<tr><td>${escHtml([row.date,row.number>0?row.number+'R':'',row.name].filter(Boolean).join(' ')||row.id)}</td>${['total','front','back'].map(metric=>timeCell(row,metric)).join('')}<td>${row.load===null?'—':`${ranking(row.ranks.load)}<small style="display:block">前後半平均 ${row.load.toFixed(1)}%</small>`}</td></tr>`).join('')}</tbody></table>
+    ${count===1?'<div class="analysis-sub">同条件のラップが1件のため、時計のみ表示しています。</div>':count<5?`<div class="analysis-sub">同条件のラップが${count}件のため、順位率は参考値です。</div>`:''}`;
+}
 function renderReviewEventRanking(){
   setAnalysisSectionTab(4);
   const el=document.getElementById('analysisHistory');if(!el)return;
   if(!wholeReviewRankingLoaded){
-    el.innerHTML=`<div class="analysis-card"><div class="analysis-card-title">📋 レース全体回顧・4分類事象分析</div><div class="analysis-sub">DBのraceReviewsを読み込み、展開面・ラップ構成・上位馬の枠・不利の有無を集計します。</div><button class="review-ai-btn secondary" onclick="loadWholeReviewRanking()">DBからレース全体回顧を読み込む</button>${wholeReviewRankingError?`<div class="analysis-note">読み込み失敗：${aiEsc(wholeReviewRankingError)}</div>`:''}</div>`;
+    el.innerHTML=`<div class="analysis-card"><div class="analysis-card-title">📋 レース全体回顧・4分類事象分析</div><div class="analysis-sub">全体回顧を読み込むと、条件別ラップランキングと4分類事象の集計が表示されます。</div><button class="review-ai-btn secondary" onclick="loadWholeReviewRanking()">DBからレース全体回顧を読み込む</button>${wholeReviewRankingError?`<div class="analysis-note">読み込み失敗：${aiEsc(wholeReviewRankingError)}</div>`:''}</div>`;
     return;
   }
   const records=wholeReviewRankingRecords.filter(r=>r.review||r.analysis||r.events);
@@ -181844,7 +181899,7 @@ function renderReviewEventRanking(){
   };
   const filteredRecords=records.filter(matchReview);
   const structured=filteredRecords.filter(r=>simpleReviewEvents(r));
-  const overview=`<div class="analysis-card"><div class="analysis-card-title">📋 レース全体回顧の集計</div><div class="analysis-sub">検索対象の回顧 ${filteredRecords.length}件（全${records.length}件）／4分類データ ${structured.length}件。旧形式のevents配列は集計に混ぜません。</div><button class="review-ai-btn secondary" onclick="loadWholeReviewRanking()">再読み込み</button> <button class="review-ai-btn secondary" onclick="simpleReviewDownload()">分析用JSON出力</button><details style="margin-top:12px"><summary style="cursor:pointer">登録済みの回顧を見る</summary><div style="margin:8px 0"><input type="search" placeholder="レースID・回顧本文を検索" oninput="simpleReviewFilter(this,'.simple-review-record')" style="width:100%;max-width:360px;padding:9px;border:1px solid var(--border);border-radius:6px;background:var(--card);color:inherit"><span class="simple-review-search-count" style="margin-left:8px;font-size:12px"></span></div><div style="max-height:300px;overflow:auto">${filteredRecords.map(r=>`<details class="simple-review-record" style="padding:7px 0;border-top:1px solid var(--border)"><summary>${aiEsc(r.raceId)} ${simpleReviewEvents(r)?'（分類あり・ラップ自動補完を含む）':''}</summary><div style="white-space:pre-wrap;font-size:12px">${aiEsc(r.review||'本文なし')}</div></details>`).join('')}</div></details></div>`;
+  const overview=`<div class="analysis-card"><div class="analysis-card-title">📋 レース全体回顧の集計</div><div class="analysis-sub">検索対象の回顧 ${filteredRecords.length}件（全${records.length}件）／4分類データ ${structured.length}件。旧形式のevents配列は集計に混ぜません。</div><button class="review-ai-btn secondary" onclick="loadWholeReviewRanking()">再読み込み</button> <button class="review-ai-btn secondary" onclick="simpleReviewDownload()">分析用JSON出力</button>${wholeReviewRankingError?`<div class="analysis-note">再読み込み失敗：${aiEsc(wholeReviewRankingError)}</div>`:''}<details style="margin-top:12px"><summary style="cursor:pointer">登録済みの回顧を見る</summary><div style="margin:8px 0"><input type="search" placeholder="レースID・回顧本文を検索" oninput="simpleReviewFilter(this,'.simple-review-record')" style="width:100%;max-width:360px;padding:9px;border:1px solid var(--border);border-radius:6px;background:var(--card);color:inherit"><span class="simple-review-search-count" style="margin-left:8px;font-size:12px"></span></div><div style="max-height:300px;overflow:auto">${filteredRecords.map(r=>`<details class="simple-review-record" style="padding:7px 0;border-top:1px solid var(--border)"><summary>${aiEsc(r.raceId)} ${simpleReviewEvents(r)?'（分類あり・ラップ自動補完を含む）':''}</summary><div style="white-space:pre-wrap;font-size:12px">${aiEsc(r.review||'本文なし')}</div></details>`).join('')}</div></details></div>`;
   const cards=SIMPLE_REVIEW_FIELDS.map(f=>{
     const counts=new Map(Object.keys(f.options).map(k=>[k,0]));let known=0,unknown=0,missing=0;
     for(const r of structured){
@@ -181877,7 +181932,8 @@ function renderReviewEventRanking(){
     return `<tr class="simple-review-condition"><td>${aiEsc(condition)}</td><td>${races.length}</td>${detail}</tr>`;
   }).join('');
   const conditions=`<div class="analysis-card"><div class="analysis-card-title">🗺 条件別・最多事象</div><div class="analysis-sub">競馬場・芝ダート・距離ごとの最多分類。分母はその項目を判定できたレース数です。</div>${condRows?`<div style="overflow-x:auto"><table class="analysis-table"><thead><tr><th>条件</th><th>レース数</th><th>展開面</th><th>ラップ構成</th><th>上位馬の枠</th><th>不利</th></tr></thead><tbody>${condRows}</tbody></table></div>`:'<div class="analysis-empty">4分類データを登録すると表示されます。</div>'}<div class="analysis-note">これは回顧に記録された事象の分布です。発生しなかったレースや未入力を区別し、予想の重みにはまだ自動反映しません。</div></div>`;
-  el.innerHTML=analysisFilterHTML('reviewEvents')+overview+cards+conditions;
+  el.innerHTML=analysisFilterHTML('reviewEvents')+overview+reviewLapRankingHTML(wholeReviewRankingRecords,filter)+cards+conditions;
+  renderReviewLapRankingTable();
 }
 
 // ============================================================
@@ -182287,6 +182343,7 @@ async function publicHistoryMore(){
 <script src="data-archive.js?v=20261128-daily1"></script>
 <script src="running-style-model.js?v=20261206-1"></script>
 <script src="pace-model.js?v=20261126-1"></script>
+<script src="race-lap-ranking.js?v=20261208-3"></script>
 <script src="horse-review-link.js?v=20261126-official1"></script>
 <script src="lap-metrics.js?v=20261124-2"></script>
 <script src="review-classification-model.js?v=20261126-1"></script>
@@ -182303,7 +182360,7 @@ async function publicHistoryMore(){
 <script src="score-interpretation.js?v=20261126-reason-axis1"></script>
 <script src="running-style-presentation.js?v=20261206-1"></script>
 <script src="race-condition-summary.js?v=20261125-position1"></script>
-<script src="public-assistant.js?v=20261128-coverage1"></script>
+<script src="public-assistant.js?v=20261208-race-lap1"></script>
 <script src="daily-prediction-share.js?v=20261128-1"></script>
 <script src="day-standard-predictions.js?v=20261128-daily1"></script>
 <script src="betting-results-model.js?v=20261126-formations1"></script>
@@ -182318,7 +182375,7 @@ async function publicHistoryMore(){
 <script src="prediction-diagnosis-model.js?v=20261124-1"></script>
 <script src="prediction-diagnosis-ui.js?v=20261124-1"></script>
 <script src="verified-review-links.js?v=20261126-1"></script>
-<script src="horse-review-link-ui.js?v=20261126-official1"></script>
+<script src="horse-review-link-ui.js?v=20261208-2"></script>
 <script src="race-review-tools.js?v=20261128-meeting1"></script>
 <script src="day-going-settings.js?v=20261115-4"></script>
 <script src="running-style-data.js?v=20261115-8"></script>
@@ -182330,6 +182387,6 @@ async function publicHistoryMore(){
 <script src="pace-workspace.js?v=20261126-1"></script>
 <script src="review-chronology.js?v=20261116-1"></script>
 <script src="review-chronology-ui.js?v=20261116-1"></script>
-<script src="public-refresh.js?v=20261206-passing1"></script>
+<script src="public-refresh.js?v=20261208-race-lap1"></script>
 </body>
 </html>
