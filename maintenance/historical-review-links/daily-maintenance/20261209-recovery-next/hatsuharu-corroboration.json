@@ -1,0 +1,100 @@
+{
+  "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202601051020260112/FE",
+  "discoveredFrom": "maintenance/historical-review-links/daily-maintenance/20261209-recovery/dragon.html.gz: official race-name anchor",
+  "httpStatus": 200,
+  "capturedAt": "2026-12-09T15:35:00+00:00",
+  "htmlSha256": "7c61caf219627ebd2e49ec501a63e67bc6a0778e91995085fa8d79a4fbdcf4d9",
+  "heading": "レース結果 2026年1月12日（月曜）1回中山5日 10レース",
+  "raceName": "初春ステークス",
+  "runners": [
+    {
+      "name": "ドラゴンウェルズ",
+      "finish": "1",
+      "number": "15"
+    },
+    {
+      "name": "ドンレパルス",
+      "finish": "2",
+      "number": "11"
+    },
+    {
+      "name": "サザンエルフ",
+      "finish": "3",
+      "number": "13"
+    },
+    {
+      "name": "カフジエニアゴン",
+      "finish": "4",
+      "number": "1"
+    },
+    {
+      "name": "タマモダイジョッキ",
+      "finish": "5",
+      "number": "5"
+    },
+    {
+      "name": "コブラ",
+      "finish": "6",
+      "number": "10"
+    },
+    {
+      "name": "キタノソワレ",
+      "finish": "7",
+      "number": "6"
+    },
+    {
+      "name": "ゲキザル",
+      "finish": "8",
+      "number": "7"
+    },
+    {
+      "name": "スティールブルー",
+      "finish": "9",
+      "number": "4"
+    },
+    {
+      "name": "ミユキアイラブユー",
+      "finish": "10",
+      "number": "14"
+    },
+    {
+      "name": "キュムロンニンバス",
+      "finish": "11",
+      "number": "12"
+    },
+    {
+      "name": "アイファースキャン",
+      "finish": "12",
+      "number": "3"
+    },
+    {
+      "name": "クーデール",
+      "finish": "13",
+      "number": "2"
+    },
+    {
+      "name": "ロサンゼルス",
+      "finish": "14",
+      "number": "8"
+    },
+    {
+      "name": "パルデンス",
+      "finish": "15",
+      "number": "16"
+    },
+    {
+      "name": "ビバップ",
+      "finish": "16",
+      "number": "9"
+    }
+  ],
+  "matchedHorse": {
+    "name": "ドラゴンウェルズ",
+    "finish": "1",
+    "number": "15"
+  },
+  "appStartingListStatus": "missing-entire-date",
+  "raceIdAssigned": false,
+  "dbReady": false,
+  "note": "Official race identity and own finish corroborated. No application raceDay/starting-list exists on 2026/1/12 in the master; do not synthesize an application raceId or insert into raceDays."
+}

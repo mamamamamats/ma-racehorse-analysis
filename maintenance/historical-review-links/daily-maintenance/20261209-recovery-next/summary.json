@@ -1,0 +1,29 @@
+{
+  "run": "20261209-recovery-next",
+  "checkedAt": "2026-12-09T15:37:17.018345+00:00",
+  "completeOfficialHistories": 6,
+  "officialHistoryRows": 99,
+  "checkedUnlinkedReviews": 25,
+  "newPreparedReviews": 0,
+  "heldReasons": {
+    "no-official-match": 3,
+    "missing-app-race": 3,
+    "generic-without-own-finish": 11,
+    "ambiguous-official-races": 8
+  },
+  "officialProfileRequests": 6,
+  "officialResultRequests": 1,
+  "http200": 7,
+  "http403": 0,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "savedTotalUnchanged": 24739,
+  "existingPreparedHoldsUnchanged": 5,
+  "recoveryCompleteHorsesCumulative": 14,
+  "recoveryCheckedReviewsCumulative": 46,
+  "nextBatch": "batch-078",
+  "createdBatch": false,
+  "automationUpdated": true,
+  "automationId": "Automation_675506af692c819189b366dc7536fd41",
+  "nextScheduledRun": "2026-12-10T09:00:00+09:00"
+}
