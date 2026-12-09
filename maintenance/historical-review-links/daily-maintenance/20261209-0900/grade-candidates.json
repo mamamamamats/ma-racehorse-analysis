@@ -15,9 +15,17 @@
       "proposedGrade": "B",
       "confidence": "中",
       "reason": "5着だが位置取りと内前有利が向かず、評価を下げる必要はないと明記。一方で新馬戦ほどのキレはないのでA等へ上げる根拠とはせずB案、着差次第ではC・D据置。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-34c2d15c7b47",
@@ -62,9 +70,17 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "差し決着で先行馬に厳しく、評価を下げる必要はない・楽な展開で見直しと本文に明記。Dとの不整合を確認するB案。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2024/6/30",
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-c90a7b1a1654",
@@ -109,9 +125,17 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "4着だが内前有利が向かず外をまくるロスがあり、評価を下げる必要はないと明記。B案だがスタート改善の留保は保持する。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2024/9/14",
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-b978f2bc24a4",
@@ -157,9 +181,17 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "5着だが内前有利と外回しのロスで評価を下げる必要はないと明記。着順だけでなく不利と本文の判断に基づくB案。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2024/7/14",
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-d7818788759d",
@@ -174,11 +206,20 @@
       "proposedGrade": "F",
       "confidence": "中",
       "reason": "回顧は直線時点の位置が後ろすぎてノーチャンスとのみ記載。能力が低いDとするより参考外Fが適切かを確認したい。後方にいた理由や着差が不明なのでFを断定せず、D据置も含め必ずユーザー承認待ち。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "F",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     }
   ],
   "dbReads": 0,
-  "dbWrites": 0
+  "dbWrites": 0,
+  "latestApprovalRecord": "maintenance/review-grade-audit/20261209/plan-followup.json"
 }

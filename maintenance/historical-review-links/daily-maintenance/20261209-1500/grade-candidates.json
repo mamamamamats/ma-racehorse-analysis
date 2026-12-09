@@ -15,9 +15,17 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "未勝利6着でロスなくスムーズ・完璧に走れたと記載。Sを裏付ける強い内容や不利克服の根拠なし。着差不明なのでB案とし、C等も含め承認待ち。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-c49760cc7d79",
@@ -32,9 +40,17 @@
       "proposedGrade": "A",
       "confidence": "中",
       "reason": "G1で2着という実績は尊重する一方、完璧な競馬で素直に高評価不可・勝ち馬と能力差と本文に記載。Bに一律変更せずA案、G1での相対評価からS据置も含め確認。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "A",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-aba0eda04827",
@@ -80,9 +96,17 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "3着で直線はしっかり伸びたという本文に対しDが厳しすぎる可能性。スムーズで着順以上不可・時計早くないという留保は保ち、B案とC・据置を確認。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2024/6/15",
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-f95ce97c2336",
@@ -122,12 +146,20 @@
       "proposedGrade": "C",
       "confidence": "中",
       "reason": "ロスなく力を出し切った5着で差を詰められない一方、大崩れの記載もない。着差不明なのでC案、強い内容と評価せずD据置も候補。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "C",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     }
   ],
   "dbReads": 0,
   "dbWrites": 0,
-  "latestApprovalRecord": "maintenance/review-grade-audit/20261209/plan.json"
+  "latestApprovalRecord": "maintenance/review-grade-audit/20261209/plan-followup.json"
 }

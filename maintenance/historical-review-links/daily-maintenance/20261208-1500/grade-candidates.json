@@ -15,8 +15,16 @@
       "proposedGrade": "C",
       "confidence": "中",
       "reason": "スムーズな逃げでジリ脚の5着。高評価はしないが、勝ち馬が強いとの本文もあるためDが厳しすぎるかを確認するC案。着差が不明なのでD据置も候補。",
-      "status": "awaiting-user-approval",
-      "date": null
+      "status": "saved-user-approved",
+      "date": null,
+      "originalProposedGrade": "C",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-c001643ba9a3",
@@ -62,8 +70,16 @@
       "proposedGrade": "B",
       "confidence": "中",
       "reason": "5着だが進路を切り替えるロスと内前残りの展開不利があり、差を詰めたとの本文。Fと断定せず、B/Cの確認案。",
-      "status": "awaiting-user-approval",
-      "date": "2025/12/14"
+      "status": "saved-user-approved",
+      "date": "2025/12/14",
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-32b7645aa5ba",
@@ -108,8 +124,16 @@
       "proposedGrade": "C",
       "confidence": "中",
       "reason": "スムーズに走ってジリ脚の4着で距離の可能性も指摘。能力を高く評価するBではなくC案、着差次第ではD据置。",
-      "status": "awaiting-user-approval",
-      "date": "2024/12/28"
+      "status": "saved-user-approved",
+      "date": "2024/12/28",
+      "originalProposedGrade": "C",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-09ea5564a0a5",
@@ -124,8 +148,16 @@
       "proposedGrade": "C",
       "confidence": "中",
       "reason": "スローの逃げで評価不可の4着、距離の疑問もある。強い内容とはしないがDほど低いかを確認するC案。着差・相手次第で据置。",
-      "status": "awaiting-user-approval",
-      "date": null
+      "status": "saved-user-approved",
+      "date": null,
+      "originalProposedGrade": "C",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-b4d65adda057",
@@ -140,8 +172,16 @@
       "proposedGrade": "A",
       "confidence": "中",
       "reason": "スロー前有利の展開利はあるが、差を詰めさせず休み明け馬体増で勝った追加材料もある。Bに一律変更せずA案、時計等を確認できればS据置。",
-      "status": "awaiting-user-approval",
-      "date": null
+      "status": "saved-user-approved",
+      "date": null,
+      "originalProposedGrade": "A",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-a19c1fa84258",
@@ -187,10 +227,19 @@
       "proposedGrade": "A",
       "confidence": "中",
       "reason": "前有利でスムーズという利はあるが、加速ラップと持続力の根拠もある。A案とし、ラップの相対評価ができればS据置も含め確認。",
-      "status": "awaiting-user-approval",
-      "date": "2025/8/2"
+      "status": "saved-user-approved",
+      "date": "2025/8/2",
+      "originalProposedGrade": "A",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     }
   ],
   "dbReads": 0,
-  "dbWrites": 0
+  "dbWrites": 0,
+  "latestApprovalRecord": "maintenance/review-grade-audit/20261209/plan-followup.json"
 }

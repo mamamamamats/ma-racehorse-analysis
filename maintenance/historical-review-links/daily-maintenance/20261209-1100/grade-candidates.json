@@ -126,9 +126,17 @@
       "proposedGrade": "C",
       "confidence": "中",
       "reason": "8着だが内前有利と後方の位置取りで評価を下げる必要はないとの本文。能力を高くみなす根拠は不足するためC案、F・D据置も含め要確認。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "C",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-2f639bf961a1",
@@ -174,12 +182,20 @@
       "proposedGrade": "B",
       "confidence": "中",
       "reason": "6着だが差し馬上位、大外枠で脚を使い、海外帰り初古馬戦の厳しい条件で評価を下げる必要はないと明記。B案だが着差不足なのでC・D据置も確認対象。休み明けの自動加減点を導入する提案ではない。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/6/22",
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     }
   ],
   "dbReads": 0,
   "dbWrites": 0,
-  "latestApprovalRecord": "maintenance/review-grade-audit/20261209/plan.json"
+  "latestApprovalRecord": "maintenance/review-grade-audit/20261209/plan-followup.json"
 }

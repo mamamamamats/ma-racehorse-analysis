@@ -1,0 +1,28 @@
+{
+  "reviews": 52,
+  "horses": 43,
+  "requestedGradeCounts": {
+    "B": 33,
+    "A": 11,
+    "C": 7,
+    "F": 1
+  },
+  "transitionCounts": {
+    "S→B": 23,
+    "D→B": 10,
+    "S→A": 11,
+    "D→C": 7,
+    "D→F": 1
+  },
+  "dbReads": 43,
+  "dbWrites": 43,
+  "dbErrors": 0,
+  "skipped": 0,
+  "totalSavedReviewsIncludingInitialSix": 58,
+  "initialSixOverridesPreserved": true,
+  "initialSixNotReapplied": true,
+  "pendingGradeCandidates": 0,
+  "onlyEvalChanged": true,
+  "zipSha256": "46fb7502b07e49f9f7ade9d5938c223043b855345b2ed12751f351c48cb18cac",
+  "publicCheck": "pending"
+}

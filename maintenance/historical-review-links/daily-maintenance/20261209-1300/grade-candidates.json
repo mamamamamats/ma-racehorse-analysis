@@ -15,9 +15,17 @@
       "proposedGrade": "C",
       "confidence": "中",
       "reason": "タフな流れで差し馬が上位の5着、評価を下げる必要はないと明記。一方で4着馬には粘り負けしているためBと断定せずC案、着差次第でD据置。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "C",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-4e68e1a2cbe6",
@@ -63,9 +71,17 @@
       "proposedGrade": "A",
       "confidence": "中",
       "reason": "内前有利にロスなく乗れた勝利で、悪くない時計も高速馬場という留保がある。未勝利勝ちだからではなく展開利と根拠の相対性からA案。時計の比較次第ではS据置。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/8/30",
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "A",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-8e8d4394bdae",
@@ -80,11 +96,20 @@
       "proposedGrade": "A",
       "confidence": "中",
       "reason": "早めにまくられても勝ち切り逃げ以外へ対応した材料はある一方、内をロスなく走れた完璧な競馬と本文に明記。Bへ一律に下げずA案、相手やラップ次第ではS据置。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "A",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     }
   ],
   "dbReads": 0,
-  "dbWrites": 0
+  "dbWrites": 0,
+  "latestApprovalRecord": "maintenance/review-grade-audit/20261209/plan-followup.json"
 }

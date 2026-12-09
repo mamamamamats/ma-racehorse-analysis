@@ -46,12 +46,20 @@
       "proposedGrade": "B",
       "confidence": "中",
       "reason": "超スローで脚をためて2着、時計も早くないとの本文。勝ち馬に展開が向いた点はあるがSの独立した根拠は薄い。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/5/31",
       "sourceHorseUpdatedAt": {
         "seconds": 1796651084,
         "nanoseconds": 295000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-fde343c9489e",
@@ -96,12 +104,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "ハイペースの展開が向いて勝ち、2着と差がないと明記。勝利だけでSを維持せずB案。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/4/26",
       "sourceHorseUpdatedAt": {
         "seconds": 1795742171,
         "nanoseconds": 907000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-6f38093a8e0e",
@@ -146,12 +162,20 @@
       "proposedGrade": "B",
       "confidence": "中",
       "reason": "スムーズで完璧な競馬の2着。後続とは差があるためAも候補だが、Sの根拠は要再確認。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2024/8/24",
       "sourceHorseUpdatedAt": {
         "seconds": 1796651070,
         "nanoseconds": 716000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-cb2f71ac5f43",
@@ -197,12 +221,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "先に仕掛けた馬に続きスムーズにまくれ、展開が向き力を出し切って勝ち馬との差を詰められないとの本文。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2026/4/26",
       "sourceHorseUpdatedAt": {
         "seconds": 1795745958,
         "nanoseconds": 996000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-2013a09ad355",
@@ -217,9 +249,17 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "内をロスなく走った完璧な競馬で4着・伸び負けと明記。新馬戦という理由ではなく本文との不整合。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
-      "sourceHorseUpdatedAt": null
+      "sourceHorseUpdatedAt": null,
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-7b89b1338c72",
@@ -234,9 +274,17 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "マイペースで前残りが向いた勝利。揉まれてどうかという留保があり強い内容の追加根拠なし。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
-      "sourceHorseUpdatedAt": null
+      "sourceHorseUpdatedAt": null,
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-8043ad0308ef",
@@ -282,12 +330,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "内をロスなく走った完璧な競馬、展開が向いて3着という本文。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/10/26",
       "sourceHorseUpdatedAt": {
         "seconds": 1795742230,
         "nanoseconds": 816000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-89731fd912d3",
@@ -333,12 +389,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "スローのマイペース、小頭数、メンバーレベル疑問と明記。未勝利勝ち自体を理由にはしない。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/10/11",
       "sourceHorseUpdatedAt": {
         "seconds": 1795756822,
         "nanoseconds": 644000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-3eb4705cd09c",
@@ -384,12 +448,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "本文でラップ失速・高評価不可・レースレベル疑問と明記。完勝の着順だけでSを維持しない案。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2024/7/6",
       "sourceHorseUpdatedAt": {
         "seconds": 1795745333,
         "nanoseconds": 375000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-9bef4b342ca9",
@@ -434,12 +506,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "スムーズ・早くないペース・完璧な競馬で素直に高評価できないと明示。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2024/6/29",
       "sourceHorseUpdatedAt": {
         "seconds": 1795742130,
         "nanoseconds": 398000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-b7ccb8daa040",
@@ -485,12 +565,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "マイペースで楽な展開が向き、ペースも早くないと明記。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/5/18",
       "sourceHorseUpdatedAt": {
         "seconds": 1795742027,
         "nanoseconds": 897000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-cc43ed3195c2",
@@ -536,12 +624,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "前有利が向いたスムーズな競馬、時計も早くないと本文が明示。ダート適性の発見とS評価は分けて考える。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2024/6/2",
       "sourceHorseUpdatedAt": {
         "seconds": 1795742027,
         "nanoseconds": 897000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-b9d20574fe31",
@@ -586,12 +682,20 @@
       "proposedGrade": "B",
       "confidence": "高",
       "reason": "前残りが完璧に向いた2着で素直に好評価できないと明記。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2024/4/28",
       "sourceHorseUpdatedAt": {
         "seconds": 1795742027,
         "nanoseconds": 897000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-6caccd13dc96",
@@ -696,12 +800,20 @@
       "proposedGrade": "B",
       "confidence": "中",
       "reason": "出遅れた5着でもいい脚を使ったとの本文。差し有利は向いていたため着差や末脚の再確認が必要。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2024/12/8",
       "sourceHorseUpdatedAt": {
         "seconds": 1796179776,
         "nanoseconds": 4000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "他はそのままほぞんしておけ（残り52件を提案どおり保存、先に指定済み6件は再適用しない）",
+        "approvedAt": "2026-12-09T12:49:02.858001+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-GJEKTP",
+      "savedAt": "2026-12-09T12:49:45.201Z"
     },
     {
       "id": "RG-f76610bb3a0c",
@@ -734,5 +846,5 @@
   ],
   "dbReads": 0,
   "dbWrites": 0,
-  "latestApprovalRecord": "maintenance/review-grade-audit/20261209/plan.json"
+  "latestApprovalRecord": "maintenance/review-grade-audit/20261209/plan-followup.json"
 }
