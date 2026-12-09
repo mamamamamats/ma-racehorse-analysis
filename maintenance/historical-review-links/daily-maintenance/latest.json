@@ -23,7 +23,7 @@
     "maintenance/historical-review-links/daily-maintenance/20261209-1500/grade-candidates.json"
   ],
   "newGradeCandidates": 5,
-  "applyHandoff": "No new verified links. Keep five known holds without DB retries. All 58 grade proposals remain unapproved.",
+  "applyHandoff": "No new verified links. Keep five known holds without DB retries. All 58 grade proposals have been approved and saved; never reapply saved grade plans.",
   "lastApplyResult": "no-new-candidates-no-db-access",
   "lastApplyDbReads": 0,
   "lastApplyDbWrites": 0,
@@ -32,5 +32,8 @@
   "pendingGradeCandidatesCarried": 0,
   "lastGradeApprovalAt": "2026-12-09T12:49:45.201Z",
   "lastGradeApprovalSavedReviews": 52,
-  "lastGradeApprovalTotalSavedReviews": 58
+  "lastGradeApprovalTotalSavedReviews": 58,
+  "lastManualPreparationRun": "20261209-manual",
+  "lastManualPreparationReport": "maintenance/historical-review-links/daily-maintenance/20261209-manual/README.md",
+  "lastManualPreparationAt": "2026-12-09T13:02:32.207469+00:00"
 }
