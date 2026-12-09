@@ -1899,6 +1899,10 @@ html[data-keiba-mode="admin"] #navAnalysisTab { display: flex !important; }
 
   <!-- CONTENT -->
   <div class="content">
+    <section id="publicStartupProgress" hidden style="max-width:860px;margin:0 auto 14px;padding:12px 16px">
+      <div id="publicStartupStatus" role="status"></div>
+      <progress id="publicStartupBar" aria-label="起動時の読み込み進捗" max="5" value="0" style="width:100%;accent-color:#79edc9"></progress>
+    </section>
 
     <!-- HOME -->
     <div class="view active" id="view-home">
@@ -174201,7 +174205,17 @@ function showStorageWarning(msg) {
 let raceDays, horses;
 memos = {};
 
+function publicStartupStage(completed, label) {
+  if (isEditMode) return;
+  const section = document.getElementById('publicStartupProgress');
+  section.hidden = !label;
+  if (!label) return;
+  document.getElementById('publicStartupStatus').textContent = label;
+  document.getElementById('publicStartupBar').value = completed;
+}
+
 async function initApp() {
+  publicStartupStage(0, '端末の保存領域を確認中…');
   // IndexedDBを開く
   db = await openDB();
   await restoreLegacyPublicCache();
@@ -174210,13 +174224,17 @@ async function initApp() {
   //   一般ユーザー（通常URL）→ GitHubのJSONを起動時に取得（Firestoreアクセスなし・無料枠を消費しない）
   //   編集者（?edit）        → 公開JSONで古いキャッシュを更新し、編集時はFirestoreを使用
   if (!isEditMode) {
-    await fetchGitHubData(); // GitHubのJSONを取得してIndexedDBを更新
+    await fetchGitHubData(publicStartupStage, days => {
+      window.publicStartingDays = days;
+      window.dispatchEvent(new Event('public-schedule-ready'));
+    });
   }
 
   // 管理者も公開済みの修正を反映。公開版より新しいローカル編集・DB確認結果は保持する。
   if (isEditMode) await restoreMissingAdminRecordsSafely();
 
   // raceDaysをロード
+  publicStartupStage(4, '開催・出走馬データを準備中…');
   const savedDays   = await idbGetAll('raceDays');
   const savedHorses = await loadAllHorses();
   const savedMemos  = await idbGetAll('memos');
@@ -174293,8 +174311,10 @@ async function initApp() {
     }
 
     // _INITIAL_HORSES の馬を補完
+    const knownHorseNames = new Set(horses.map(h => h.name));
     for (const initHorse of _INITIAL_HORSES) {
-      if (!deletedHorseNames.has(initHorse.name) && initHorse.deleted !== true && !horses.find(h => h.name === initHorse.name)) {
+      if (!deletedHorseNames.has(initHorse.name) && initHorse.deleted !== true && !knownHorseNames.has(initHorse.name)) {
+        knownHorseNames.add(initHorse.name);
         horses.push(initHorse);
         await idbPut('horses', initHorse);
       }
@@ -174386,10 +174406,13 @@ async function initApp() {
 }
 
 // アプリ起動
-initApp().then(()=>{window.publicAppReady=true;window.dispatchEvent(new Event('public-app-ready'));}).catch(e => {
+initApp().then(()=>{publicStartupStage(5);delete window.publicStartingDays;window.publicAppReady=true;window.dispatchEvent(new Event('public-app-ready'));}).catch(e => {
+  publicStartupStage(0);
+  delete window.publicStartingDays;
   console.error('initApp失敗:', e);
   raceDays = raceDays || [];
   horses   = horses || [];
+  window.dispatchEvent(new Event('public-schedule-ready'));
   showStorageWarning('保存データを読み込めませんでした。データは初期化していません。再読み込みしてください。');
   updateBreadcrumb();
   updateHomeStats();
@@ -174526,11 +174549,13 @@ async function publicSnapshotFetch(url) {
   try { return await fetch(url+'?_snapshot='+Date.now(), {cache:'no-store',signal:controller.signal}); }
   finally { clearTimeout(timer); }
 }
-async function _fetchPayload() {
+async function _fetchPayload(onProgress = () => {}) {
+  onProgress(1, '公開データを取得中…');
   // 公開JSONを正とする。ZIPはJSON取得に失敗した場合のみ使用する。
   try {
     const resJson = await publicSnapshotFetch(GITHUB_DATA_URL_JSON);
     if (resJson.ok) {
+      onProgress(2, '公開データを読み込み中…');
       const payload = await resJson.json();
       if (Array.isArray(payload?.horses) && Array.isArray(payload?.raceDays)) { window.publicSnapshotSource={url:GITHUB_DATA_URL_JSON,etag:resJson.headers.get('ETag')||resJson.headers.get('Last-Modified')}; return payload; }
       throw new Error('JSONのデータ形式が不正です');
@@ -174543,7 +174568,9 @@ async function _fetchPayload() {
     const resZip = await publicSnapshotFetch(GITHUB_DATA_URL_ZIP);
     if (!resZip.ok) return null;
     if (typeof JSZip === 'undefined') throw new Error('JSZip未ロード');
-    const zip = await JSZip.loadAsync(await resZip.blob());
+    const blob = await resZip.blob();
+    onProgress(2, '公開データを展開中…');
+    const zip = await JSZip.loadAsync(blob);
     const jsonName = Object.keys(zip.files).find(n => n.endsWith('.json') && !zip.files[n].dir && !n.startsWith('__MACOSX/'));
     if (!jsonName) throw new Error('ZIP内のJSONが見つかりません');
     const payload = JSON.parse(await zip.files[jsonName].async('string'));
@@ -174590,12 +174617,14 @@ function publicCacheUpdates(incoming, existing, key, exportedAt) {
   });
 }
 
-async function fetchGitHubData() {
+async function fetchGitHubData(onProgress = () => {}, onSchedule = () => {}) {
   if (isEditMode) return {ok:false};
   window.publicSnapshotLoadOK=false;
   try {
-    const payload = await _fetchPayload();
+    const payload = await _fetchPayload(onProgress);
     if (!payload || !Array.isArray(payload.raceDays) || !Array.isArray(payload.horses)) return {ok:false};
+    onSchedule(payload.raceDays);
+    onProgress(3, '端末のデータと照合・保存中…');
     const existingDays = await idbGetAll('raceDays');
     const existingHorses = await idbGetAll('horses');
     const deletedHorseNames = getDeletedHorseNames();
@@ -182361,7 +182390,7 @@ async function publicHistoryMore(){
 <script src="score-interpretation.js?v=20261126-reason-axis1"></script>
 <script src="running-style-presentation.js?v=20261206-1"></script>
 <script src="race-condition-summary.js?v=20261125-position1"></script>
-<script src="public-assistant.js?v=20261208-model-switch1"></script>
+<script src="public-assistant.js?v=20261209-priority1"></script>
 <script src="daily-prediction-share.js?v=20261128-1"></script>
 <script src="day-standard-predictions.js?v=20261208-race-level1"></script>
 <script src="betting-results-model.js?v=20261126-formations1"></script>
@@ -182388,6 +182417,6 @@ async function publicHistoryMore(){
 <script src="pace-workspace.js?v=20261126-1"></script>
 <script src="review-chronology.js?v=20261116-1"></script>
 <script src="review-chronology-ui.js?v=20261116-1"></script>
-<script src="public-refresh.js?v=20261208-model-switch1"></script>
+<script src="public-refresh.js?v=20261209-priority1"></script>
 </body>
 </html>
