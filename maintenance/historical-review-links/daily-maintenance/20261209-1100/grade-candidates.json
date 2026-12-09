@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "mode": "proposal-only-no-apply",
+  "candidates": [
+    {
+      "id": "RG-47b70f198df2",
+      "horseName": "シルフズミスチーフ",
+      "sourceIndex": 11,
+      "original": {
+        "track": "中山ダ1200",
+        "eval": "D",
+        "raceId": "race_day-2025-04-13_%E4%B8%AD%E5%B1%B1_8",
+        "name": "1勝クラス",
+        "comment": "中団から伸びきれず7着。直線時点で前とはなされすぎていた。評価下げる必要はない。",
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022110001/FE",
+          "officialFinish": 7,
+          "officialFieldSize": 16,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-26T15:29:41.133Z",
+          "source": "jra-official-history",
+          "officialDate": "2025/4/13"
+        },
+        "raceRef": {
+          "distance": 1200,
+          "raceNumber": 8,
+          "raceName": "3歳1勝クラス",
+          "grade": "1s",
+          "dayId": "day-2025-04-13",
+          "date": "2025/4/13",
+          "track": "ダート1200",
+          "name": "3歳1勝クラス",
+          "r": 8,
+          "surface": "ダート",
+          "venue": "中山",
+          "trackCondition": "良"
+        }
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "7着だが本文には評価を下げる必要はないと明記。具体的な着差やロスが不足するためBにはせずC案、FまたはD据置も含め承認待ち。",
+      "status": "awaiting-user-approval",
+      "date": "2025/4/13",
+      "firstProposedOn": "2026-12-09"
+    },
+    {
+      "id": "RG-265c28b058b1",
+      "horseName": "タイセイアディクト",
+      "sourceIndex": 19,
+      "original": {
+        "name": "1勝クラス",
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialFieldSize": 15,
+          "verifiedAt": "2026-11-25T23:44:13.195Z",
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021106126/E7",
+          "officialDate": "2024/7/14",
+          "officialFinish": 5
+        },
+        "raceId": "race_day-2024-07-14_%E7%A6%8F%E5%B3%B6_12",
+        "raceRef": {
+          "track": "ダート1700",
+          "venue": "福島",
+          "r": 12,
+          "grade": "1s",
+          "surface": "ダート",
+          "raceName": "3歳以上1勝クラス",
+          "distance": 1700,
+          "name": "3歳以上1勝クラス",
+          "trackCondition": "稍重",
+          "raceNumber": 12,
+          "dayId": "day-2024-07-14",
+          "date": "2024/7/14"
+        },
+        "comment": "行き足つかず後方からまくっていって伸びきれず5着。ペース早くなく前有利の展開が向いておらず外を回すロスもあったため評価を下げる必要はない。着差はあるためスタート改善して展開向く必要あり。時計は早くない。",
+        "eval": "D",
+        "track": "福島ダ1700稍重"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "前有利と外回しのロスで評価を下げる必要はない一方、着差あり・時計早くないとも明記。良い内容と断定せずBではなくC案、D据置も候補。",
+      "status": "awaiting-user-approval",
+      "date": "2024/7/14",
+      "firstProposedOn": "2026-12-09"
+    },
+    {
+      "id": "RG-a4b898dc6832",
+      "horseName": "チギリ",
+      "sourceIndex": 15,
+      "original": {
+        "comment": "スタート早くなく後方から伸びきれず8着。内前有利の展開が向いておらず直線時点で後ろすぎたため評価を下げる必要はない。内枠で控えすぎてしまったか。",
+        "name": "函館2歳S",
+        "track": "函館芝1200",
+        "eval": "D"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "8着だが内前有利と後方の位置取りで評価を下げる必要はないとの本文。能力を高くみなす根拠は不足するためC案、F・D据置も含め要確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-09"
+    },
+    {
+      "id": "RG-2f639bf961a1",
+      "horseName": "ドンインザムード",
+      "sourceIndex": 5,
+      "original": {
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106942/4F",
+          "officialDate": "2025/6/22",
+          "officialGoing": "良",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "source": "jra-official-history",
+          "officialFinish": 6,
+          "verifiedAt": "2026-11-27T05:34:40.181Z",
+          "officialFieldSize": 15
+        },
+        "name": "2勝クラス",
+        "track": "阪神ダ1800",
+        "comment": "先行して伸びきれず6着。早めにまくってくる馬がおり差し馬が上位。ペースやや流れており大外枠で足使った。海外帰りで初古馬戦でもあり条件厳しすぎた印象もあるため評価下げる必要はない。展開むけばチャンスはありそう。",
+        "raceId": "race_day-2025-06-22_%E9%98%AA%E7%A5%9E_12",
+        "eval": "D",
+        "raceRef": {
+          "distance": 1800,
+          "grade": "2s",
+          "raceName": "3歳以上2勝クラス",
+          "trackCondition": "良",
+          "dayId": "day-2025-06-22",
+          "raceNumber": 12,
+          "track": "ダート1800",
+          "venue": "阪神",
+          "r": 12,
+          "name": "3歳以上2勝クラス",
+          "date": "2025/6/22",
+          "surface": "ダート"
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "6着だが差し馬上位、大外枠で脚を使い、海外帰り初古馬戦の厳しい条件で評価を下げる必要はないと明記。B案だが着差不足なのでC・D据置も確認対象。休み明けの自動加減点を導入する提案ではない。",
+      "status": "awaiting-user-approval",
+      "date": "2025/6/22",
+      "firstProposedOn": "2026-12-09"
+    }
+  ],
+  "dbReads": 0,
+  "dbWrites": 0
+}
