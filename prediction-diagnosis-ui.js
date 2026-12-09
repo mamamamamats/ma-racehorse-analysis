@@ -2,7 +2,27 @@
 (()=>{
  'use strict';if(!isEditMode)return;
  const D=window.PredictionDiagnosisModel,E=v=>escHtml(String(v??'')),rows=new Map();let seq=0;
- function overview(cases){rows.clear();seq=0;const counts=D.aggregate(cases),manual=Object.fromEntries(Object.keys(D.categories).map(k=>[k,cases.filter(r=>(r.prediction.diagnosisReview?.categories||[]).includes(k)).length]));return '<section class="pd-overview"><h4>原因を探す入口</h4><p class="rr-meta">自動抽出は観測事実と確認候補です。原因の確定や重みの自動変更は行いません。下の各レースで根拠・仮説・次の検証を残せます。</p><div class="pd-counts">'+Object.entries(counts).filter(([,v])=>v).map(([k,v])=>'<span>'+E(D.categories[k])+' <b>'+v+'R</b></span>').join('')+'</div><p class="rr-meta">保存済みの手動分類：'+(Object.entries(manual).filter(([,v])=>v).map(([k,v])=>E(D.categories[k])+' '+v+'R').join(' ／ ')||'まだありません')+'（自動候補とは別集計）</p></section>';}
+ function savedSummary(cases){
+  const records=cases.filter(row=>row.prediction.diagnosisReview).map(row=>({row,note:D.review(row.prediction.diagnosisReview)}));
+  const groups=Object.entries(D.categories).map(([key,label])=>({label,items:records.filter(({note})=>note.categories.includes(key))}));
+  const uncategorized=records.filter(({note})=>!note.categories.length);
+  if(uncategorized.length)groups.push({label:'分類未入力',items:uncategorized});
+  const fCount=records.filter(({row})=>row.favorite.postRaceEval==='F').length;
+  return `<h4>保存した敗因メモの集計</h4>
+   <p class="rr-meta">対象 ${cases.length}Rのうちメモ保存済み ${records.length}R（うち回顧F ${fCount}R） · 未記録 ${cases.length-records.length}R</p>
+   ${records.length?`<p class="rr-meta">割合は保存済みメモに占める割合です。複数分類を選べるため、合計が100%を超えることがあります。分類を開くと根拠と次の検証を確認できます。</p>
+   ${groups.filter(({items})=>items.length).sort((a,b)=>b.items.length-a.items.length).map(({label,items})=>`<details class="rr-review-case"><summary><b>${E(label)}</b><span>${items.length} / ${records.length}R · ${new Intl.NumberFormat('ja-JP',{style:'percent',maximumFractionDigits:1}).format(items.length/records.length)}</span></summary>
+    ${items.map(({row,note})=>`<details class="pd-notes"><summary>${E(row.day.date)} ${E(row.venue.name)} ${E(row.race.r)}R ${E(row.race.name)} · ◎${E(row.favorite.name)} ${E(row.favorite.finish)}着${row.favorite.postRaceEval==='F'?' · 回顧F':''} · ${E(D.statuses[note.status])}</summary>
+     <dl><dt>根拠と原因の仮説</dt><dd style="white-space:pre-wrap">${E(note.hypothesis||'未入力')}</dd><dt>次に確認・比較すること</dt><dd style="white-space:pre-wrap">${E(note.next||'未入力')}</dd></dl></details>`).join('')}
+   </details>`).join('')}`:'<p class="rr-meta">この条件では保存済みメモがありません。</p>'}`;
+ }
+ let summaryCases=[];
+ function overview(cases,reviewCases=cases){
+  rows.clear();seq=0;summaryCases=reviewCases;
+  const counts=D.aggregate(cases);
+  return `<section class="pd-overview"><div class="pd-saved-summary">${savedSummary(reviewCases)}</div>
+   ${cases.length?`<h4>自動抽出した確認候補</h4><div class="pd-counts">${Object.entries(counts).filter(([,count])=>count).map(([key,count])=>`<span>${E(D.categories[key])} <b>${count}R</b></span>`).join('')}</div>`:''}</section>`;
+ }
  function caseHTML(row){
   const id='pd-'+(++seq);rows.set(id,row);const d=D.diagnose(row),saved=D.review(row.prediction.diagnosisReview),p=row.prediction;
   return '<section class="pd-case" id="'+id+'"><h4>敗因・予想の間違いを調べる</h4><p class="rr-meta">好走＝1〜3着（F除外）。比較対象 '+d.podium+'頭／採点あり '+d.podiumKnown+'頭。ラップ適性の数値あり '+d.lapKnown+'/'+d.entries+'頭。保存日時：'+E(p.createdAt||'不明')+'。発走前の保存かは日時だけでは保証できません。</p>'+
@@ -19,7 +39,10 @@
    if(!(await waitForFirebase(5000)))throw Error('Firebaseに接続できません');
    const {doc,runTransaction}=window._fbFns,ref=doc(window._fbDb,'predictions',id);
    await runTransaction(window._fbDb,async tx=>{const snap=await tx.get(ref);if(!snap.exists())throw Error('予想が削除されています');const old=snap.data().diagnosisReview;if(JSON.stringify(old||null)!==JSON.stringify(p.diagnosisReview||null))throw Error('別の画面でメモが更新されています。内容を控えて最新データを再取得してください');tx.update(ref,{diagnosisReview:value,archiveUpdatedAt:value.updatedAt});});
-   p.diagnosisReview=value;window.DataArchive?.invalidate('predictions');status.textContent=' 保存しました';el.querySelector('.pd-notes summary').textContent='原因の仮説・次の検証を記録（保存あり）';
+   p.diagnosisReview=value;
+   const summary=el.closest('.rr-prediction-review')?.querySelector('.pd-saved-summary');
+   if(summary)summary.innerHTML=savedSummary(summaryCases);
+   window.DataArchive?.invalidate('predictions');status.textContent=' 保存しました';el.querySelector('.pd-notes summary').textContent='原因の仮説・次の検証を記録（保存あり）';
    window.dispatchEvent(new CustomEvent('prediction-data-changed',{detail:{collection:'predictions'}}));
   }catch(e){status.textContent=' 保存できません：'+e.message;}finally{button.disabled=false;}
  };
