@@ -156,14 +156,15 @@
   function historyDate(date){
     return date.replace(/^(\d{4})(\d{2})(\d{2})$/,'$1/$2/$3');
   }
-  function reviewRun(run,{showPercent=false}={}){
+  function reviewRun(run){
     const evaluation=['S','A','B','C','D','F','good','mid','bad'].includes(run.evaluation)?aiNormEval(run.evaluation):null;
     const comment=String(run.comment||'').trim();
     return `<details class="pa-run-review"><summary>
       <span class="pa-recent-race"><strong>${E(run.name)}</strong><small>${E(historyDate(run.date))}${run.conditions?' · '+E(run.conditions):''}</small></span>
       <span class="pa-recent-grades">
-        ${run.level?`<span class="pa-history-grade pa-history-level" data-grade="${E(run.level)}">レースレベル ${E(run.level)}${showPercent?` · 上位${num(run.percent)}%`:''}</span>`:''}
+        ${run.level?`<span class="pa-history-grade pa-history-level" data-grade="${E(run.level)}">レースレベル ${E(run.level)}</span>`:''}
         <span class="pa-history-grade" data-grade="${E(evaluation)}">馬の回顧 ${evaluation||'—'}</span>
+        ${run.points!=null?`<span class="pa-history-grade">平均前 ${num(run.points,2)}点</span>`:''}
       </span>
     </summary><p class="pa-run-comment">${comment?E(comment):'回顧コメントは未登録です。'}</p></details>`;
   }
@@ -172,17 +173,20 @@
     const strengths=bonuses.length?`<ul class="pa-aptitude-bonuses">${bonuses.map(([key,value])=>
       `<li><span>${E(publicLabels[key])} <small>${h[key+'Stats'].count}走</small></span><b>+${num(value,2)}</b></li>`
     ).join('')}</ul>`:'<p class="pa-muted">適性加点なし</p>';
-    const {count=0,best,rated=0}=h.highLevelExperience||{};
-    const levelSummary=best
-      ? `<p><strong>レースレベルS・Aに${count}走出走</strong><small class="pa-muted"> ／ 判定${rated}走</small></p>${reviewRun(best,{showPercent:true})}`
-      : `<p class="pa-muted">${rated?`レベル判定${rated}走のうちS・Aは0走`:'レベルを判定できる過去走がありません'}</p>`;
+    const scoredRuns=h.raceLevelRuns||[];
+    const levelSummary=scoredRuns.length
+      ? `<p>レース加点 <strong>+${num(h.raceLevelBonus,2)}点</strong></p>
+        <details class="pa-level-runs"><summary>採点に使ったレース（${scoredRuns.length}走）</summary>
+          <ul class="pa-recent-reviews">${scoredRuns.map(run=>`<li>${reviewRun(run)}</li>`).join('')}</ul>
+        </details>`
+      : '<p class="pa-muted">レース加点に使った過去走はありません。</p>';
     const recent=h.recentReviews||[];
     return `<div class="pa-horse-evidence">
       <section><h4>評価の強み</h4>${strengths}</section>
       <section><h4>過去走のレースレベル</h4>${levelSummary}</section>
-      <details class="pa-recent-section"><summary>直近の回顧${recent.length?`（${recent.length}走）`:''}</summary>
+      <section><h4>直近の回顧</h4>
         ${recent.length?`<ol class="pa-recent-reviews">${recent.map(run=>`<li>${reviewRun(run)}</li>`).join('')}</ol>`:'<p class="pa-muted">開催日を確認できる過去走がありません</p>'}
-      </details>
+      </section>
       ${h.known?btn('この馬の過去走を見る',`PA.openHorse(${JSON.stringify(h.name)})`,true):''}
     </div>`;
   }

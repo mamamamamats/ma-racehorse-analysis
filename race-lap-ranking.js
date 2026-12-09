@@ -99,7 +99,7 @@
     return index;
   }
 
-  function horseLevel(horse,resolve,loads){
+  function horseLevel(horse,resolve,loads,{includeRuns=false}={}){
     const scores=new Map(),conflicts=new Set();
     for(const run of horse?.races||[]){
       const coefficient=Object.hasOwn(REVIEW_COEFFICIENT,run.eval)?REVIEW_COEFFICIENT[run.eval]:null;
@@ -116,7 +116,7 @@
     const valid=[...scores].filter(([id,score])=>score.points!==null&&!conflicts.has(id));
     const count=valid.length;
     const points=count?valid.reduce((sum,[,value])=>sum+value.points,0)/count:null;
-    return {points,count,bonus:points===null?0:points*BONUS_WEIGHT};
+    return {points,count,bonus:points===null?0:points*BONUS_WEIGHT,...(includeRuns?{runs:valid.map(([id,value])=>({id,points:value.points}))}:{})};
   }
 
   return {build,identity,loadGrade,loadIndex,horseLevel,metrics,LEVEL_POINTS,BONUS_WEIGHT};

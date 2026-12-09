@@ -15,6 +15,7 @@
   }):[];
   const linkIndex=L.index(pastReviews,{days:raceDays});
   let raceLevel,loads;
+  const scoringRuns=new Map();
   const activeVersion=[E.VERSION,E.LEGACY_VERSION].includes(engineVersion)?engineVersion:E.versionForDate(scoringContext.date);
   if(activeVersion===E.VERSION||includeHorseHistory){
     if(loadSource!==sourceReviews){loadSource=sourceReviews;loadByDate.clear();}
@@ -23,7 +24,11 @@
       loadByDate.set(scoringContext.date,R.loadIndex(pastReviews));
     }
     loads=loadByDate.get(scoringContext.date);
-    if(activeVersion===E.VERSION)raceLevel=horse=>R.horseLevel(horse,run=>L.resolve(run,linkIndex,{horseName:horse.name}).record,loads);
+    if(activeVersion===E.VERSION)raceLevel=horse=>{
+      const result=R.horseLevel(horse,run=>L.resolve(run,linkIndex,{horseName:horse.name}).record,loads,{includeRuns:includeHorseHistory});
+      if(includeHorseHistory)scoringRuns.set(horse.name,result.runs);
+      return result;
+    };
   }
   lastResult=E.calculate({horses,raceLevel,days:raceDays,entries:race.horses||[],reviews:sourceReviews,context:scoringContext,weights,surfaceFilter},{LM,evalScore:aiEvalScore,trackStats:aiTrackStats,conditionStats:aiConditionStats,formAvg:aptAvg,extractSurface:aiExtractSurface});const meta=window.RunningStyleModel.metadata(raceDays,sourceReviews),byName=new Map(horses.map(h=>[h.name,h])),targetRaceId=ensureRaceId(day,venue,race);for(const row of lastResult.rows)row.runningStyle=window.RunningStyleModel.profile(byName.get(row.name),{meta,before:lastResult.context.date,targetRaceId});
   const pattern=r=>LM.recordPattern(r,E.parseLap),evidence=[];
@@ -32,7 +37,7 @@
     for(const run of byName.get(row.name)?.races||[]){
       const record=L.resolve(run,linkIndex,{horseName:row.name}).record;
       if(includeHorseHistory){
-        const date=L.date(record?.raceRef?.date)||L.runDate(run);
+        const date=E.dateKey(record?.raceRef?.date)||L.runDate(run);
         if(date&&date<scoringContext.date){
           const name=record?.raceRef?.raceName||record?.raceRef?.name||run.name||'レース名未登録';
           const id=record?R.identity(record):JSON.stringify([date,name,run.track]);
@@ -54,8 +59,8 @@
     if(includeHorseHistory){
       const runs=[...history.values()];
       row.recentReviews=runs.slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3);
-      const high=runs.filter(run=>run.level==='S'||run.level==='A').sort((a,b)=>a.percent-b.percent||b.date.localeCompare(a.date));
-      row.highLevelExperience={count:high.length,best:high[0],rated:runs.filter(run=>run.level).length};
+      row.raceLevelRuns=(scoringRuns.get(row.name)||[]).map(({id,points})=>({...history.get(id),points}))
+        .sort((a,b)=>b.points-a.points||a.percent-b.percent||b.date.localeCompare(a.date));
     }
   }
   lastResult.selection=window.PacePredictionModel.select({result:lastResult,evidence,cohort:lastResult.basis.rows.map(r=>({raceId:r.raceId||r._docId,pattern:pattern(r)}))});
