@@ -50,7 +50,7 @@
     return 'D';
   }
 
-  function build(records,{refOf=record=>record.raceRef||{}}={}){
+  function build(records,{refOf=record=>record.raceRef||{},includeLaps=false}={}){
     const unique=new Map(),groups=new Map();
     for(const record of records){
       const ref=refOf(record);
@@ -74,7 +74,8 @@
       const front=split.frontTime,back=split.backTime;
       groups.get(key).rows.push({
         id,date:pace.dateKey(ref.date),number:Number(ref.raceNumber||ref.r),name:ref.raceName||ref.name||'',
-        total:Number((front+back).toFixed(6)),front,back,interpolated:split.interpolated,ranks:{}
+        total:Number((front+back).toFixed(6)),front,back,interpolated:split.interpolated,ranks:{},
+        ...(includeLaps?{laps:parsed.laps,segments:parsed.segments}:{})
       });
     }
     for(const {rows} of groups.values()){
@@ -90,11 +91,13 @@
     return [...groups.values()].sort((a,b)=>b.rows.length-a.rows.length||a.key.localeCompare(b.key,'ja'));
   }
 
-  function loadIndex(records){
+  function loadIndex(records,{timings}={}){
     const index=new Map();
-    for(const {rows} of build(records)){
-      if(rows.length<5)continue;
-      for(const row of rows)index.set(row.id,row.ranks.load.percent);
+    for(const {rows} of build(records,{includeLaps:!!timings})){
+      for(const row of rows){
+        if(rows.length>=5)index.set(row.id,row.ranks.load.percent);
+        timings?.set(row.id,{total:row.total,laps:row.laps,segments:row.segments,rank:row.ranks.total,count:rows.length});
+      }
     }
     return index;
   }

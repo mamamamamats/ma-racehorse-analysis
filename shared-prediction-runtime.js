@@ -14,16 +14,17 @@
     const date=E.dateKey(r.raceRef?.date);return date&&date<scoringContext.date;
   }):[];
   const linkIndex=L.index(pastReviews,{days:raceDays});
-  let raceLevel,loads;
+  let raceLevel,loads,timings;
   const scoringRuns=new Map();
   const activeVersion=[E.VERSION,E.LEGACY_VERSION].includes(engineVersion)?engineVersion:E.versionForDate(scoringContext.date);
   if(activeVersion===E.VERSION||includeHorseHistory){
     if(loadSource!==sourceReviews){loadSource=sourceReviews;loadByDate.clear();}
-    if(!loadByDate.has(scoringContext.date)){
-      if(loadByDate.size>=12)loadByDate.delete(loadByDate.keys().next().value);
-      loadByDate.set(scoringContext.date,R.loadIndex(pastReviews));
+    if(!loadByDate.has(scoringContext.date)||(includeHorseHistory&&!loadByDate.get(scoringContext.date).timings)){
+      if(!loadByDate.has(scoringContext.date)&&loadByDate.size>=12)loadByDate.delete(loadByDate.keys().next().value);
+      const raceTimings=includeHorseHistory?new Map():null;
+      loadByDate.set(scoringContext.date,{loads:R.loadIndex(pastReviews,{timings:raceTimings}),timings:raceTimings});
     }
-    loads=loadByDate.get(scoringContext.date);
+    ({loads,timings}=loadByDate.get(scoringContext.date));
     if(activeVersion===E.VERSION)raceLevel=horse=>{
       const result=R.horseLevel(horse,run=>L.resolve(run,linkIndex,{horseName:horse.name}).record,loads,{includeRuns:includeHorseHistory});
       if(includeHorseHistory)scoringRuns.set(horse.name,result.runs);
@@ -47,7 +48,7 @@
           const distance=Number(ref?.distance)||course.distance;
           const going=ref?.trackCondition||String(run.track||'').match(/不良|稍重|重|良/)?.[0];
           const conditions=[ref?.venue||course.venue,ref?.surface||course.surface,distance?distance+'m':'',going].filter(Boolean).join('・')||run.track;
-          if(!history.has(id))history.set(id,{date,name,conditions,evaluation:run.eval,comment:run.comment,level:R.loadGrade(percent),percent});
+          if(!history.has(id))history.set(id,{date,name,conditions,evaluation:run.eval,comment:run.comment,level:R.loadGrade(percent),percent,timing:timings?.get(id)});
           else if(history.get(id).evaluation!==run.eval)history.get(id).evaluation=null;
         }
       }
@@ -59,15 +60,10 @@
     if(includeHorseHistory){
       const runs=[...history.values()];
       row.recentReviews=runs.slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3);
-      row.raceLevelHighlights=(scoringRuns.get(row.name)||[]).filter(run=>run.points>0)
-        .map(({id,points})=>({...history.get(id),points}))
+      const positiveRuns=(scoringRuns.get(row.name)||[]).filter(run=>run.points>0);
+      row.raceLevelPositiveCount=positiveRuns.length;
+      row.raceLevelHighlights=positiveRuns.map(({id,points})=>({...history.get(id),points}))
         .sort((a,b)=>b.points-a.points||a.percent-b.percent||b.date.localeCompare(a.date)).slice(0,3);
-      const comparable=runs.filter(run=>Number.isFinite(run.percent)&&['S','A','B','C','D','good','mid','bad'].includes(run.evaluation));
-      row.raceLevelSummary=comparable.length?{
-        count:comparable.length,
-        percent:comparable.reduce((sum,run)=>sum+run.percent,0)/comparable.length,
-        review:comparable.reduce((sum,run)=>sum+aiEvalScore(run.evaluation),0)/comparable.length
-      }:null;
     }
   }
   lastResult.selection=window.PacePredictionModel.select({result:lastResult,evidence,cohort:lastResult.basis.rows.map(r=>({raceId:r.raceId||r._docId,pattern:pattern(r)}))});

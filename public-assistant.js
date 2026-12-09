@@ -159,22 +159,16 @@
   function reviewRun(run){
     const evaluation=['S','A','B','C','D','F','good','mid','bad'].includes(run.evaluation)?aiNormEval(run.evaluation):null;
     const comment=String(run.comment||'').trim();
+    const timing=run.timing;
+    const rank=timing?.rank?.percent==null?'':` · 同条件で上位${num(timing.rank.percent)}%（${timing.rank.place}位／${timing.count}件）`;
+    const laps=timing?.laps.map((seconds,index)=>`${timing.segments[index]===200?'':timing.segments[index]+'m '}${num(seconds)}`).join(' − ');
     return `<details class="pa-run-review"><summary>
-      <span class="pa-recent-race"><strong>${E(run.name)}</strong><small>${E(historyDate(run.date))}${run.conditions?' · '+E(run.conditions):''}</small></span>
+      <span class="pa-recent-race"><strong>${E(run.name)}</strong><small>${E(historyDate(run.date))}${run.conditions?' · '+E(run.conditions):''}</small><small>決着時計 ${timing?RaceConditionSummary.formatTime(timing.total)+rank:'未確認'}</small></span>
       <span class="pa-recent-grades">
         ${run.level?`<span class="pa-history-grade pa-history-level" data-grade="${E(run.level)}">レースレベル ${E(run.level)}</span>`:''}
         <span class="pa-history-grade" data-grade="${E(evaluation)}">馬の回顧 ${evaluation||'—'}</span>
       </span>
-    </summary><p class="pa-run-comment">${comment?E(comment):'回顧コメントは未登録です。'}</p></details>`;
-  }
-  function raceLevelSummary(summary){
-    if(!summary)return '<p class="pa-muted">平均に使える過去走がありません。</p>';
-    const grade=window.RaceLapRanking.loadGrade(summary.percent);
-    const reviewGrades=['D','C','B','A','S'];
-    const distance=grade=>Math.abs(aiEvalScore(grade)-summary.review);
-    const closest=Math.min(...reviewGrades.map(distance));
-    const review=reviewGrades.filter(grade=>distance(grade)===closest).join('〜');
-    return `<p class="pa-level-summary">${summary.count}走の平均は、<strong>レースレベル ${grade}相当</strong>（上位${num(summary.percent)}%）、<strong>馬の回顧 ${review}相当</strong>です。</p>`;
+    </summary>${laps?`<p class="pa-muted">区間ラップ（秒） ${laps}</p>`:'<p class="pa-muted">区間ラップ未確認</p>'}<p class="pa-run-comment">${comment?E(comment):'回顧コメントは未登録です。'}</p></details>`;
   }
   function horseFoot(h){
     const bonuses=Object.entries(h.aptitudeBonuses||{}).filter(([,value])=>value>0);
@@ -182,15 +176,19 @@
       `<li><span>${E(publicLabels[key])} <small>${h[key+'Stats'].count}走</small></span><b>+${num(value,2)}</b></li>`
     ).join('')}</ul>`:'<p class="pa-muted">適性加点なし</p>';
     const scoredRuns=h.raceLevelHighlights||[];
+    const raceBasis=h.raceLevelCount
+      ? `採点対象${h.raceLevelCount}走のうち、プラス点が付いたのは${h.raceLevelPositiveCount||0}走です。`
+      : 'この予想でのレース加点はありません。';
     const levelSummary=scoredRuns.length
-      ? `<p class="pa-level-highlights-title">採点の高かったレース</p><ul class="pa-recent-reviews">${scoredRuns.map(run=>`<li>${reviewRun(run)}</li>`).join('')}</ul>`
+      ? `<p class="pa-level-highlights-title">プラス点が高かったレース</p><ul class="pa-recent-reviews">${scoredRuns.map(run=>`<li>${reviewRun(run)}</li>`).join('')}</ul>`
       : '';
     const recent=h.recentReviews||[];
     return `<div class="pa-horse-evidence">
       <section><h4>評価の強み</h4>${strengths}</section>
       <section><h4>過去走のレースレベル</h4>
         ${h.customScore!=null&&h.raceLevelBonus>0?`<ul class="pa-aptitude-bonuses"><li><span>レース加点</span><b>+${num(h.raceLevelBonus,2)}</b></li></ul>`:''}
-        ${raceLevelSummary(h.raceLevelSummary)}${levelSummary}
+        <p class="pa-muted">レースレベルは、同じ競馬場・芝ダート・距離・馬場で、前半と後半のラップの速さを合わせて判定します。レースレベルごとの点に馬の回顧評価の係数を掛け、採点対象の全走で平均し、その75%をレース加点にします。回顧Fは平均から除きます。</p>
+        <p class="pa-muted">${raceBasis}</p>${levelSummary}
       </section>
       <section><h4>直近の回顧</h4>
         ${recent.length?`<ol class="pa-recent-reviews">${recent.map(run=>`<li>${reviewRun(run)}</li>`).join('')}</ol>`:'<p class="pa-muted">開催日を確認できる過去走がありません</p>'}
