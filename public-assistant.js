@@ -153,10 +153,28 @@
     const vals=keys.map(k=>h.factors?.[k]!=null&&Number.isFinite(Number(h.factors[k]))?Math.max(0,Math.min(6,Number(h.factors[k]))):null),poly=vals.map((v,i)=>xy(i,v??0).join(',')).join(' ');
     return `<svg class="pa-radar" viewBox="0 0 300 300" role="img" aria-label="${E(h.name)}の6項目評価。各軸0から6、欠測は点線表示"><defs><radialGradient id="${gradientId}"><stop stop-color="#79edc9" stop-opacity=".32"/><stop offset="1" stop-color="#79edc9" stop-opacity=".04"/></radialGradient></defs><circle cx="150" cy="150" r="110" fill="url(#${gradientId})"/>${[1,2,3,4,5,6].map(v=>`<polygon points="${points(v)}" fill="none" stroke="#9bbed4" stroke-opacity="${v===6?.3:.12}" stroke-width="${v===6?1.4:1}"/>`).join('')}${keys.map((_,i)=>{const [x,y]=xy(i,6);return `<line x1="150" y1="150" x2="${x}" y2="${y}" stroke="#9bbed4" stroke-opacity=".15"/>`;}).join('')}<polygon data-score points="${poly}" fill="#79edc92b" stroke="${mint}" stroke-width="2.4" ${vals.includes(null)?'stroke-dasharray="5 3"':''}/>${vals.map((v,i)=>{if(v==null)return '';const [x,y]=xy(i,v);return `<circle cx="${x}" cy="${y}" r="4" fill="${mint}" stroke="#173c3a" stroke-width="2"/>`;}).join('')}${keys.map((k,i)=>{const [x,y]=xy(i,8);return `<text x="${x}" y="${y}" fill="#c4d3e3" font-size="11" text-anchor="middle" dominant-baseline="middle">${short[i]}<tspan x="${x}" dy="16" fill="${vals[i]==null?'#8290a4':mint}" font-size="14" font-weight="700">${vals[i]==null?'未評価':num(vals[i])}</tspan></text>`;}).join('')}</svg>`;
   };
-  function radarValues(h){return `<div class="pa-axis-values">${Object.keys(publicLabels).map(k=>`<div><small>${E(publicLabels[k])}</small><b>${h.factors[k]==null?'—':num(Number(h.factors[k]))}</b></div>`).join('')}</div>`;}
+  function historyDate(date){
+    return date.replace(/^(\d{4})(\d{2})(\d{2})$/,'$1/$2/$3');
+  }
   function horseFoot(h){
-    const strongest=Object.entries(h.factors||{}).filter(([,v])=>v!=null&&Number.isFinite(Number(v))).sort((a,b)=>b[1]-a[1]).slice(0,2).map(([k,v])=>`${publicLabels[k]} ${num(Number(v))}`).join(' / ');
-    return `<div class="pa-horse-foot"><p class="pa-interpretation">${E(SI.interpretation(h))}</p><p class="pa-muted">${strongest?'評価の強み：'+E(strongest):'評価履歴が足りないため判断を保留'}</p><div>${['venue','distance','condition','lap'].map(k=>{const stat=h[k+'Stats'];return `<span class="pa-tag${stat?.count>=3?' mint':''}">${E(publicLabels[k])} ${stat?.count||0}走</span>`;}).join('')}</div><details style="margin:10px 0"><summary class="pa-muted">採点根拠と注意点</summary><p class="pa-muted">${E(publicHorseExplanation(h))}</p><p class="pa-muted">${E(h.lapStats?`ラップ照合：過去${h.lapStats.total}走中${h.lapStats.linked}走を同一芝・ダートの回顧と照合。同じラップ型${h.lapStats.matching}走のうちS〜D評価${h.lapStats.count}走を平均。距離・競馬場・クラスは限定しません。`:'ラップの判断材料は読み込み後に表示します。')}</p><p class="pa-muted">基礎点 ${num(h.baseScore,2)} ＋ 適性加点 ${num(h.bonusScore,2)} ＋ レース加点 ${num(h.raceLevelBonus,2)}。${h.raceLevelPoint==null?'レース点は未評価。':`通算${h.raceLevelCount}走のレース点 ${num(h.raceLevelPoint,2)} × 0.75。`}</p></details>${h.name&&h.known?btn('この馬の過去走を見る',`PA.openHorse(${JSON.stringify(h.name)})`,true):''}</div>`;
+    const bonuses=Object.entries(h.aptitudeBonuses||{}).filter(([,value])=>value>0);
+    const strengths=bonuses.length?`<ul class="pa-aptitude-bonuses">${bonuses.map(([key,value])=>
+      `<li><span>${E(publicLabels[key])} <small>${h[key+'Stats'].count}走</small></span><b>+${num(value,2)}</b></li>`
+    ).join('')}</ul>`:'<p class="pa-muted">適性加点なし</p>';
+    const {count=0,best,rated=0}=h.highLevelExperience||{};
+    const levelSummary=best
+      ? `<p><strong>S・Aのレースに${count}走</strong><small class="pa-muted"> ／ レベル判定${rated}走</small></p><p class="pa-level-example"><span class="pa-history-grade" data-grade="${E(best.level)}">レース ${E(best.level)}</span> ${E(best.name)} <small class="pa-muted">上位${num(best.percent)}%</small></p>`
+      : `<p class="pa-muted">${rated?`レベル判定${rated}走のうちS・Aは0走`:'レベルを判定できる過去走がありません'}</p>`;
+    const recent=h.recentReviews?.length?`<ol class="pa-recent-reviews">${h.recentReviews.map(run=>{
+      const evaluation=['S','A','B','C','D','F','good','mid','bad'].includes(run.evaluation)?aiNormEval(run.evaluation):null;
+      return `<li><span class="pa-recent-race"><strong>${E(run.name)}</strong><small>${E(historyDate(run.date))}${run.track?' · '+E(run.track):''}</small></span><span class="pa-recent-grades"><span class="pa-history-grade" data-grade="${E(evaluation)}">回顧 ${evaluation||'—'}</span>${run.level?`<span class="pa-history-grade pa-history-level" data-grade="${E(run.level)}">レース ${E(run.level)}</span>`:''}</span></li>`;
+    }).join('')}</ol>`:'<p class="pa-muted">開催日を確認できる過去走がありません</p>';
+    return `<div class="pa-horse-evidence">
+      <section><h4>評価の強み</h4>${strengths}</section>
+      <section><h4>過去走のレースレベル</h4>${levelSummary}</section>
+      <section><h4>直近の回顧</h4>${recent}</section>
+      ${h.known?btn('この馬の過去走を見る',`PA.openHorse(${JSON.stringify(h.name)})`,true):''}
+    </div>`;
   }
   PA.openHorse=name=>jumpToHorse(name);
   window.addEventListener('public-schedule-ready',refreshCurrent);
@@ -219,20 +237,17 @@
   function predictionHorseList(ranked,selection,openHorses){
     const analysis=SI.analyse(ranked),marks=new Map((selection?.picks||[]).map(h=>[String(h.num),h]));
     const extras=new Set((selection?.extraCandidates||[]).map(h=>String(h.num)));
-    const candidates=new Map(analysis.candidates.map(c=>[String(c.horse.num),c]));
     const labels={total:'総合点順',base:'基礎点順',bonus:'適性加点順'};
     const ordered=[...ranked].sort((a,b)=>Number(b.customScore!=null)-Number(a.customScore!=null)||
       (b[scoreFields[state.scoreOrder]]??0)-(a[scoreFields[state.scoreOrder]]??0)||Number(a.num)-Number(b.num));
     const list=ordered.map(h=>{
-      const id=String(h.num),pick=marks.get(id),candidate=candidates.get(id),scored=h.customScore!=null;
+      const id=String(h.num),pick=marks.get(id),scored=h.customScore!=null;
       const tag=pick?E(pick.mark):extras.has(id)?'紐候補':'';
       const rank=scored?analysis.rank(h,'customScore')+'位':'未評価';
-      const evidence=(pick?.conditions||[{sourceRuns:pick?.sourceRuns}]).filter(c=>c.sourceRuns?.length);
-      const reason=pick?`<p class="pa-muted"><b>印の根拠</b> ${E(pick.reason)}</p>${evidence.length?`<details><summary>根拠にした過去走</summary>${evidence.map(c=>`<p class="pa-muted">${c.label?E(c.label)+'：':''}${c.sourceRuns.map(r=>[r.date,r.name,r.eval+'評価'].map(E).join(' ')).join(' ／ ')}</p>`).join('')}</details>`:''}`:'';
       const key=E(id);
       return `<details data-horse-number="${key}" data-num="${key}" data-scored="${Number(scored)}" data-custom-score="${h.customScore??0}" data-base-score="${h.baseScore??0}" data-bonus-score="${h.bonusScore??0}" ${openHorses.has(id)?'open':''}>
         <summary class="pa-prediction-row"><span class="pa-prediction-mark">${tag}</span><span class="pa-prediction-horse"><strong>${key}番 ${E(h.name)}</strong><small>${E(rank)}${h.runningStyle?.label?' · '+E(h.runningStyle.label):''}</small></span><span class="pa-prediction-points"><b>${num(h.customScore,2)}</b><small>基礎 ${num(h.baseScore,2)} / 適性 ${scored?num(h.bonusScore,2):'—'} / レース ${h.raceLevelPoint==null?'—':num(h.raceLevelBonus,2)}</small></span></summary>
-        <div class="pa-horse-body">${publicRadar(h)}<div>${radarValues(h)}${reason}${candidate?`<p class="pa-muted">${candidate.rise?'条件加点で上位に浮上':'条件適性が際立つ'}（基礎${candidate.baseRank}位 → 総合${candidate.totalRank}位）</p>`:''}${horseFoot(h)}</div></div>
+        <div class="pa-horse-body">${publicRadar(h)}${horseFoot(h)}</div>
       </details>`;
     }).join('');
     const basis=selection?.mainPattern?PacePredictionModel.labels[selection.mainPattern]+'想定':'スコア順を参考';
@@ -258,7 +273,7 @@
   }
   publicRaceRanking=selected=>{
     const day={date:selected.date},venue={name:selected.venue},race={...selected.sourceRace,track:selected.track||selected.sourceRace?.track||String(selected.surface||'')+String(selected.distance||'')};
-    const result=window.SharedPredictionRuntime.calculate(day,venue,race,{weights:publicAppliedWeights,going:selected.trackCondition||'良',surfaceFilter:false,lapClass:state.lapClass||'auto',reviewRecords:state.reviews,engineVersion:state.scope==='archive'?archiveModel:undefined});
+    const result=window.SharedPredictionRuntime.calculate(day,venue,race,{weights:publicAppliedWeights,going:selected.trackCondition||'良',surfaceFilter:false,lapClass:state.lapClass||'auto',reviewRecords:state.reviews,includeHorseHistory:true,engineVersion:state.scope==='archive'?archiveModel:undefined});
     state.inputFingerprint=result.fingerprint;state.predictionEngine=result.engineVersion;state.lapSelection=result.selection;return result.ranked;
   };
   function averageLapChart(profile){
