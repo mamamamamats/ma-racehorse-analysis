@@ -1,0 +1,24 @@
+{
+  "run": "20261209-recovery",
+  "checkedAt": "2026-12-09T15:32:45.562498+00:00",
+  "officialRequests": 8,
+  "http200": 8,
+  "http403": 0,
+  "completeHistories": 8,
+  "officialHistoryRows": 169,
+  "checkedUnlinkedReviews": 21,
+  "newPreparedReviews": 0,
+  "heldReasons": {
+    "missing-app-race": 3,
+    "no-official-match": 7,
+    "generic-without-own-finish": 6,
+    "ambiguous-official-races": 5
+  },
+  "masterExportedAt": "2026-12-09T15:06:58.831Z",
+  "dbReads": 0,
+  "dbWrites": 0,
+  "savedTotalUnchanged": 24739,
+  "existingPreparedHoldsUnchanged": 5,
+  "nextBatch": "batch-078",
+  "createdBatch": false
+}
