@@ -156,6 +156,17 @@
   function historyDate(date){
     return date.replace(/^(\d{4})(\d{2})(\d{2})$/,'$1/$2/$3');
   }
+  function reviewRun(run,{showPercent=false}={}){
+    const evaluation=['S','A','B','C','D','F','good','mid','bad'].includes(run.evaluation)?aiNormEval(run.evaluation):null;
+    const comment=String(run.comment||'').trim();
+    return `<details class="pa-run-review"><summary>
+      <span class="pa-recent-race"><strong>${E(run.name)}</strong><small>${E(historyDate(run.date))}${run.conditions?' · '+E(run.conditions):''}</small></span>
+      <span class="pa-recent-grades">
+        ${run.level?`<span class="pa-history-grade pa-history-level" data-grade="${E(run.level)}">レースレベル ${E(run.level)}${showPercent?` · 上位${num(run.percent)}%`:''}</span>`:''}
+        <span class="pa-history-grade" data-grade="${E(evaluation)}">馬の回顧 ${evaluation||'—'}</span>
+      </span>
+    </summary><p class="pa-run-comment">${comment?E(comment):'回顧コメントは未登録です。'}</p></details>`;
+  }
   function horseFoot(h){
     const bonuses=Object.entries(h.aptitudeBonuses||{}).filter(([,value])=>value>0);
     const strengths=bonuses.length?`<ul class="pa-aptitude-bonuses">${bonuses.map(([key,value])=>
@@ -163,16 +174,15 @@
     ).join('')}</ul>`:'<p class="pa-muted">適性加点なし</p>';
     const {count=0,best,rated=0}=h.highLevelExperience||{};
     const levelSummary=best
-      ? `<p><strong>S・Aのレースに${count}走</strong><small class="pa-muted"> ／ レベル判定${rated}走</small></p><p class="pa-level-example"><span class="pa-history-grade" data-grade="${E(best.level)}">レース ${E(best.level)}</span> ${E(best.name)} <small class="pa-muted">上位${num(best.percent)}%</small></p>`
+      ? `<p><strong>レースレベルS・Aに${count}走出走</strong><small class="pa-muted"> ／ 判定${rated}走</small></p>${reviewRun(best,{showPercent:true})}`
       : `<p class="pa-muted">${rated?`レベル判定${rated}走のうちS・Aは0走`:'レベルを判定できる過去走がありません'}</p>`;
-    const recent=h.recentReviews?.length?`<ol class="pa-recent-reviews">${h.recentReviews.map(run=>{
-      const evaluation=['S','A','B','C','D','F','good','mid','bad'].includes(run.evaluation)?aiNormEval(run.evaluation):null;
-      return `<li><span class="pa-recent-race"><strong>${E(run.name)}</strong><small>${E(historyDate(run.date))}${run.track?' · '+E(run.track):''}</small></span><span class="pa-recent-grades"><span class="pa-history-grade" data-grade="${E(evaluation)}">回顧 ${evaluation||'—'}</span>${run.level?`<span class="pa-history-grade pa-history-level" data-grade="${E(run.level)}">レース ${E(run.level)}</span>`:''}</span></li>`;
-    }).join('')}</ol>`:'<p class="pa-muted">開催日を確認できる過去走がありません</p>';
+    const recent=h.recentReviews||[];
     return `<div class="pa-horse-evidence">
       <section><h4>評価の強み</h4>${strengths}</section>
       <section><h4>過去走のレースレベル</h4>${levelSummary}</section>
-      <section><h4>直近の回顧</h4>${recent}</section>
+      <details class="pa-recent-section"><summary>直近の回顧${recent.length?`（${recent.length}走）`:''}</summary>
+        ${recent.length?`<ol class="pa-recent-reviews">${recent.map(run=>`<li>${reviewRun(run)}</li>`).join('')}</ol>`:'<p class="pa-muted">開催日を確認できる過去走がありません</p>'}
+      </details>
       ${h.known?btn('この馬の過去走を見る',`PA.openHorse(${JSON.stringify(h.name)})`,true):''}
     </div>`;
   }
@@ -224,34 +234,20 @@
     const mains=[...unique.values()].sort((a,b)=>a.date.localeCompare(b.date)||a.venue.localeCompare(b.venue,'ja'));
     return `<div class="pa-main-pickup"><div class="pa-eyebrow">THIS WEEK / MAIN RACE</div><h3>今週のメインレース <span class="pa-tag gold">各場11R</span></h3><p class="pa-muted">開催日を切り替えず、カードから直接予想へ進めます。</p>${mains.length?`<div class="pa-main-grid">${mains.map(r=>{const key=publicRaceKey(r),active=selected&&publicRaceKey(selected)===key;return `<button type="button" class="pa-main-race${active?' selected':''}" aria-pressed="${!!active}" onclick="${E('PA.pickMain('+JSON.stringify(key)+')')}"><span class="pa-main-date">${E(displayDate(r.date))} · ${E(r.venue)} 11R</span><strong>${E(r.raceName)}</strong><span class="pa-muted">${E(r.surface)}${E(r.distance)}m <span class="pa-tag">${E(publicReviewClass({raceRef:{venue:r.venue,grade:r.sourceRace.grade}}))}</span></span><span class="pa-main-arrow">予想を見る →</span></button>`;}).join('')}</div>`:empty('今週の11Rはまだ登録されていません。開催データを読み込むと、ここに表示します。')}</div>`;
   }
-  const scoreFields={total:'customScore',base:'baseScore',bonus:'bonusScore'};
-  state.scoreOrder='total';
-  PA.setScoreOrder=value=>{
-    state.scoreOrder=Object.hasOwn(scoreFields,value)?value:'total';
-    const list=document.getElementById('paHorseList');if(!list)return;
-    const rows=[...list.children],field=scoreFields[state.scoreOrder];
-    rows.sort((a,b)=>Number(b.dataset.scored)-Number(a.dataset.scored)||
-      Number(b.dataset[field])-Number(a.dataset[field])||Number(a.dataset.num)-Number(b.dataset.num));
-    list.append(...rows);
-  };
   function predictionHorseList(ranked,selection,openHorses){
     const analysis=SI.analyse(ranked),marks=new Map((selection?.picks||[]).map(h=>[String(h.num),h]));
     const extras=new Set((selection?.extraCandidates||[]).map(h=>String(h.num)));
-    const labels={total:'総合点順',base:'基礎点順',bonus:'適性加点順'};
-    const ordered=[...ranked].sort((a,b)=>Number(b.customScore!=null)-Number(a.customScore!=null)||
-      (b[scoreFields[state.scoreOrder]]??0)-(a[scoreFields[state.scoreOrder]]??0)||Number(a.num)-Number(b.num));
-    const list=ordered.map(h=>{
+    const list=ranked.map(h=>{
       const id=String(h.num),pick=marks.get(id),scored=h.customScore!=null;
       const tag=pick?E(pick.mark):extras.has(id)?'紐候補':'';
-      const rank=scored?analysis.rank(h,'customScore')+'位':'未評価';
       const key=E(id);
-      return `<details data-horse-number="${key}" data-num="${key}" data-scored="${Number(scored)}" data-custom-score="${h.customScore??0}" data-base-score="${h.baseScore??0}" data-bonus-score="${h.bonusScore??0}" ${openHorses.has(id)?'open':''}>
-        <summary class="pa-prediction-row"><span class="pa-prediction-mark">${tag}</span><span class="pa-prediction-horse"><strong>${key}番 ${E(h.name)}</strong><small>${E(rank)}${h.runningStyle?.label?' · '+E(h.runningStyle.label):''}</small></span><span class="pa-prediction-points"><b>${num(h.customScore,2)}</b><small>基礎 ${num(h.baseScore,2)} / 適性 ${scored?num(h.bonusScore,2):'—'} / レース ${h.raceLevelPoint==null?'—':num(h.raceLevelBonus,2)}</small></span></summary>
+      return `<details data-horse-number="${key}" ${openHorses.has(id)?'open':''}>
+        <summary class="pa-prediction-row"><span class="pa-prediction-mark">${tag}</span><span class="pa-prediction-horse"><strong>${key}番 ${E(h.name)}</strong>${h.runningStyle?.label?`<span class="pa-prediction-style">${E(h.runningStyle.label)}</span>`:''}</span><span class="pa-prediction-points"><b>${num(h.customScore,2)}</b><small>基礎 ${num(h.baseScore,2)} / 適性 ${scored?num(h.bonusScore,2):'—'} / レース ${h.raceLevelPoint==null?'—':num(h.raceLevelBonus,2)}</small></span></summary>
         <div class="pa-horse-body">${publicRadar(h)}${horseFoot(h)}</div>
       </details>`;
     }).join('');
     const basis=selection?.mainPattern?PacePredictionModel.labels[selection.mainPattern]+'想定':'スコア順を参考';
-    return panel('予想・全頭評価',`<div class="pa-prediction-controls"><span class="pa-muted">印の本線 ${E(basis)}</span><label class="pa-muted">並べ替え <select class="pa-select" onchange="PA.setScoreOrder(this.value)">${Object.entries(labels).map(([key,label])=>`<option value="${key}" ${key===state.scoreOrder?'selected':''}>${label}</option>`).join('')}</select></label></div>
+    return panel('予想・全頭評価ランキング',`<div class="pa-prediction-controls"><span class="pa-muted">印の本線 ${E(basis)}</span></div>
       ${analysis.allBelow?note('評価できた馬の基礎点はいずれも3.0未満です。'):''}
       <div class="pa-list" id="paHorseList">${list}</div>${list?'':empty('出走馬が登録されていません。')}`);
   }

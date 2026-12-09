@@ -27,12 +27,10 @@ html[data-keiba-mode="public"] .public-panel{border-radius:18px;border-color:var
 
 .pa-main-alternatives{margin-top:12px}
 .pa-prediction-controls{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px}
-.pa-prediction-controls label{display:flex;align-items:center;gap:8px}
-.pa-prediction-controls .pa-select{width:auto;margin:0}
 .pa-list summary.pa-prediction-row{display:grid;grid-template-columns:3rem minmax(0,1fr) auto 1em;gap:8px;align-items:center}
 .pa-prediction-mark{color:var(--pa-gold,#efd18b);font-weight:700;text-align:center;font-size:12px}
 .pa-prediction-horse{min-width:0;overflow-wrap:anywhere}
-.pa-prediction-horse small,.pa-prediction-points small{display:block;color:var(--pa-muted);font-size:10px}
+.pa-prediction-points small{display:block;color:var(--pa-muted);font-size:10px}
 .pa-prediction-points{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .pa-prediction-points b{color:var(--pa-mint,#79edc9)}
 @media(max-width:420px){.pa-list summary.pa-prediction-row{grid-template-columns:2.4rem minmax(0,1fr) auto 1em;gap:5px;padding-inline:8px}}
@@ -49,11 +47,11 @@ html[data-keiba-mode="public"] .public-panel{border-radius:18px;border-color:var
 .pa-aptitude-bonuses li{display:flex;align-items:center;gap:8px;padding:5px 8px;border:1px solid var(--pa-line);border-radius:8px;font-size:12px}
 .pa-aptitude-bonuses small,.pa-recent-race small{color:var(--pa-muted)}
 .pa-aptitude-bonuses b{color:var(--pa-mint,#79edc9);font-variant-numeric:tabular-nums}
-.pa-level-example,.pa-recent-grades{display:flex;align-items:center;flex-wrap:wrap;gap:5px}
-.pa-recent-reviews li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0}
+.pa-recent-grades{display:flex;align-items:center;flex-wrap:wrap;gap:5px}
+.pa-recent-reviews li{padding:0}
 .pa-recent-reviews li+li{border-top:1px solid var(--pa-line)}
 .pa-recent-race{display:grid;gap:2px;min-width:0;font-size:12px;overflow-wrap:anywhere}
-.pa-recent-grades{justify-content:flex-end;flex-shrink:0;max-width:47%}
+.pa-recent-grades{justify-content:flex-end;min-width:0}
 .pa-history-grade{padding:2px 6px;border:1px solid currentColor;border-radius:5px;color:var(--pa-muted);font-size:10px;white-space:nowrap}
 .pa-history-grade[data-grade="S"]{color:#efd18b}
 .pa-history-grade[data-grade="A"]{color:#79edc9}
@@ -61,8 +59,16 @@ html[data-keiba-mode="public"] .public-panel{border-radius:18px;border-color:var
 .pa-history-grade[data-grade="D"],.pa-history-grade[data-grade="F"]{color:#eba4ae}
 .pa-horse-evidence>.pa-btn{justify-self:start}
 @media(max-width:760px){#paHorseList .pa-horse-body{gap:5px}#paHorseList .pa-radar{justify-self:center;max-width:230px}}
-.pa-history-level[data-grade="S"],.pa-level-example [data-grade="S"]{color:#ffd700}
-.pa-history-level[data-grade="A"],.pa-level-example [data-grade="A"]{color:#52c48a}
+.pa-history-level[data-grade="S"]{color:#ffd700}
+.pa-history-level[data-grade="A"]{color:#52c48a}
 .pa-history-level[data-grade="B"]{color:#7ec87e}
 .pa-history-level[data-grade="C"]{color:#81b7f5}
 .pa-history-level[data-grade="D"]{color:#e0965c}
+
+.pa-prediction-style{display:block;margin-top:3px;color:#c8d9e9;font-size:13px;font-weight:600}
+#paHorseList .pa-recent-section{padding:12px 0 0}
+#paHorseList .pa-recent-section>summary{justify-content:space-between;font-size:13px;font-weight:700}
+#paHorseList .pa-run-review{padding:7px 0;border-top:0}
+#paHorseList .pa-run-review>summary{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,46%) 1em;gap:6px}
+#paHorseList .pa-run-review .pa-history-grade{white-space:normal}
+#paHorseList .pa-run-comment{margin:7px 0 3px;padding:8px 10px;border-left:2px solid var(--pa-line);white-space:pre-wrap;overflow-wrap:anywhere}

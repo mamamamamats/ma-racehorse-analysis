@@ -37,7 +37,12 @@
           const name=record?.raceRef?.raceName||record?.raceRef?.name||run.name||'レース名未登録';
           const id=record?R.identity(record):JSON.stringify([date,name,run.track]);
           const percent=record?loads?.get(id):undefined;
-          if(!history.has(id))history.set(id,{date,name,track:run.track,evaluation:run.eval,level:R.loadGrade(percent),percent});
+          const ref=record?.raceRef;
+          const course=L.course(run);
+          const distance=Number(ref?.distance)||course.distance;
+          const going=ref?.trackCondition||String(run.track||'').match(/不良|稍重|重|良/)?.[0];
+          const conditions=[ref?.venue||course.venue,ref?.surface||course.surface,distance?distance+'m':'',going].filter(Boolean).join('・')||run.track;
+          if(!history.has(id))history.set(id,{date,name,conditions,evaluation:run.eval,comment:run.comment,level:R.loadGrade(percent),percent});
           else if(history.get(id).evaluation!==run.eval)history.get(id).evaluation=null;
         }
       }
