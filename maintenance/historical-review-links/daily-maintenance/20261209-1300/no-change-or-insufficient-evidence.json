@@ -1,0 +1,144 @@
+[
+  {
+    "horseName": "ノクターナル",
+    "sourceIndex": 0,
+    "original": {
+      "name": "1勝クラス",
+      "eval": "D",
+      "comment": "後方まま。",
+      "track": "福島ダ1700"
+    },
+    "reason": "後方ままだけでは着差・位置取りの理由・不利の有無が不明。DをBやFに変える根拠として不足するので本文不足のまま追加確認待ち。",
+    "status": "analyst-no-change-proposed-not-user-decision"
+  },
+  {
+    "horseName": "パトジュニア",
+    "sourceIndex": 7,
+    "original": {
+      "raceRef": {
+        "raceNumber": 8,
+        "surface": "ダート",
+        "track": "ダート1000",
+        "r": 8,
+        "venue": "小倉",
+        "date": "2024/7/21",
+        "grade": "1s",
+        "name": "3歳以上1勝クラス",
+        "raceName": "3歳以上1勝クラス",
+        "dayId": "day-2024-07-21",
+        "distance": 1000,
+        "trackCondition": "稍重"
+      },
+      "track": "小倉ダ1000稍重",
+      "eval": "D",
+      "comment": "スタート良かったが離れた4番手を追走して伸びきれず5着。前を離しすぎたかつ後ろの馬に伸び負けており好評価はできない。短い？",
+      "raceId": "race_day-2024-07-21_%E5%B0%8F%E5%80%89_8",
+      "name": "1勝クラス",
+      "linkVerification": {
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "going"
+        ],
+        "source": "jra-official-history",
+        "officialFieldSize": 12,
+        "verifiedAt": "2026-12-02T14:02:54Z",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021110135/9F",
+        "officialFinish": 5,
+        "officialDate": "2024/7/21",
+        "officialGoing": "稍重"
+      }
+    },
+    "reason": "5着でも後続に伸び負け好評価不可との記載。着順だけでDをBへ上げない。",
+    "status": "analyst-no-change-proposed-not-user-decision"
+  },
+  {
+    "horseName": "エアファンディタ",
+    "sourceIndex": 1,
+    "original": {
+      "raceRef": {
+        "date": "2025/11/2",
+        "surface": "芝",
+        "name": "まほろばS",
+        "raceName": "まほろばS",
+        "distance": 1600,
+        "venue": "京都",
+        "r": 11,
+        "track": "芝1600",
+        "raceNumber": 11,
+        "dayId": "day-2025-11-02",
+        "grade": "g3",
+        "trackCondition": "良"
+      },
+      "linkVerification": {
+        "source": "jra-official-history",
+        "officialFieldSize": 15,
+        "officialGoing": "良",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102017110138/D5",
+        "officialFinish": 1,
+        "officialDate": "2025/11/2",
+        "verifiedAt": "2026-12-02T15:47:10Z"
+      },
+      "comment": "出遅れて後方内から伸びて1着。ペースやや流れてハマったが加速ラップの展開を差しきれた。広いコースベストで去勢明け2戦目。末脚はある。",
+      "raceId": "race_day-2025-11-02_%E4%BA%AC%E9%83%BD_11",
+      "name": "まほろばS",
+      "eval": "S",
+      "track": "京都芝1600"
+    },
+    "reason": "ハマった記載だけでSを下げない。出遅れを克服し、加速ラップの展開を後方から差し切った根拠がある。",
+    "status": "analyst-no-change-proposed-not-user-decision"
+  },
+  {
+    "horseName": "アーニャワクワク",
+    "sourceIndex": 8,
+    "original": {
+      "linkVerification": {
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021101048/F8",
+        "source": "jra-official-history",
+        "officialGoing": "良",
+        "verifiedAt": "2026-12-02T14:02:54Z",
+        "officialFinish": 9,
+        "officialFieldSize": 16,
+        "officialDate": "2024/3/9",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ]
+      },
+      "raceId": "race_day-2024-03-09_%E9%98%AA%E7%A5%9E_1",
+      "eval": "D",
+      "name": "未勝利",
+      "raceRef": {
+        "grade": "un",
+        "surface": "ダート",
+        "r": 1,
+        "dayId": "day-2024-03-09",
+        "distance": 1200,
+        "raceName": "3歳未勝利",
+        "trackCondition": "良",
+        "track": "ダート1200",
+        "raceNumber": 1,
+        "name": "3歳未勝利",
+        "venue": "阪神",
+        "date": "2024/3/9"
+      },
+      "track": "阪神ダ1200",
+      "comment": "スタートやや出遅れて中断後方内から伸びてはいたが9着。最後まで止まってはいなかったがスタートは改善必須。メンバーレベル低いかも？？"
+    },
+    "reason": "最後まで止まっていない一方で9着・スタート課題・メンバーレベル疑問も記載。肯定的な一語だけで上げず追加確認待ち。",
+    "status": "analyst-no-change-proposed-not-user-decision"
+  }
+]

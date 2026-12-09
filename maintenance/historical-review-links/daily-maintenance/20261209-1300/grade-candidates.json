@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "mode": "proposal-only-no-apply",
+  "candidates": [
+    {
+      "id": "RG-58cc214cf0b7",
+      "horseName": "リチュアル",
+      "sourceIndex": 6,
+      "original": {
+        "eval": "D",
+        "comment": "スタートよく先行して伸びきれず5着。タフなペースで差しの届く展開だった。評価下げる必要はないが4着馬には粘り負けしている。1800ベストの印象。",
+        "track": "東京ダ2100",
+        "name": "スレイプニルS"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "タフな流れで差し馬が上位の5着、評価を下げる必要はないと明記。一方で4着馬には粘り負けしているためBと断定せずC案、着差次第でD据置。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-09"
+    },
+    {
+      "id": "RG-4e68e1a2cbe6",
+      "horseName": "リーティアコナル",
+      "sourceIndex": 6,
+      "original": {
+        "eval": "S",
+        "linkVerification": {
+          "officialFinish": 1,
+          "officialGoing": "良",
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022110040/CB",
+          "verifiedAt": "2026-12-02T14:02:54Z",
+          "officialFieldSize": 15,
+          "officialDate": "2025/8/30"
+        },
+        "track": "中京芝2200",
+        "raceRef": {
+          "surface": "芝",
+          "trackCondition": "良",
+          "track": "芝2200",
+          "venue": "中京",
+          "raceNumber": 3,
+          "name": "3歳未勝利",
+          "r": 3,
+          "date": "2025/8/30",
+          "grade": "un",
+          "raceName": "3歳未勝利",
+          "distance": 2200,
+          "dayId": "day-2025-08-30"
+        },
+        "raceId": "race_day-2025-08-30_%E4%B8%AD%E4%BA%AC_3",
+        "comment": "スタートよく先行して伸びて1着。ロスなく立ち回れて内前有利の展開が向いた。時計悪くないが高速馬場",
+        "name": "未勝利"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "内前有利にロスなく乗れた勝利で、悪くない時計も高速馬場という留保がある。未勝利勝ちだからではなく展開利と根拠の相対性からA案。時計の比較次第ではS据置。",
+      "status": "awaiting-user-approval",
+      "date": "2025/8/30",
+      "firstProposedOn": "2026-12-09"
+    },
+    {
+      "id": "RG-8e8d4394bdae",
+      "horseName": "イーブンナウ",
+      "sourceIndex": 3,
+      "original": {
+        "track": "札幌ダ1700重",
+        "eval": "S",
+        "comment": "スタートよく逃げて早めにまくられたが直線内から伸びて1着。逃げれなくても問題なかったが内をロスなく立ち回れて完璧な競馬だった。",
+        "name": "未勝利"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "早めにまくられても勝ち切り逃げ以外へ対応した材料はある一方、内をロスなく走れた完璧な競馬と本文に明記。Bへ一律に下げずA案、相手やラップ次第ではS据置。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-09"
+    }
+  ],
+  "dbReads": 0,
+  "dbWrites": 0
+}
