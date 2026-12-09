@@ -42,12 +42,20 @@
           "trackCondition": "良"
         }
       },
-      "proposedGrade": "C",
+      "proposedGrade": "F",
       "confidence": "中",
       "reason": "7着だが本文には評価を下げる必要はないと明記。具体的な着差やロスが不足するためBにはせずC案、FまたはD据置も含め承認待ち。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/4/13",
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "C",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-652f125d7cb2、RG-6caccd13dc96、RG-f76610bb3a0cはC、RG-47b70f198df2、RG-265c28b058b1はF、RG-f95ce97c2336はB",
+        "approvedAt": "2026-12-09T10:20:08.467019+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-LYikqo",
+      "savedAt": "2026-12-09T10:20:17.681Z"
     },
     {
       "id": "RG-265c28b058b1",
@@ -90,12 +98,20 @@
         "eval": "D",
         "track": "福島ダ1700稍重"
       },
-      "proposedGrade": "C",
+      "proposedGrade": "F",
       "confidence": "中",
       "reason": "前有利と外回しのロスで評価を下げる必要はない一方、着差あり・時計早くないとも明記。良い内容と断定せずBではなくC案、D据置も候補。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2024/7/14",
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "C",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-652f125d7cb2、RG-6caccd13dc96、RG-f76610bb3a0cはC、RG-47b70f198df2、RG-265c28b058b1はF、RG-f95ce97c2336はB",
+        "approvedAt": "2026-12-09T10:20:08.467019+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-LYikqo",
+      "savedAt": "2026-12-09T10:20:17.681Z"
     },
     {
       "id": "RG-a4b898dc6832",
@@ -164,5 +180,6 @@
     }
   ],
   "dbReads": 0,
-  "dbWrites": 0
+  "dbWrites": 0,
+  "latestApprovalRecord": "maintenance/review-grade-audit/20261209/plan.json"
 }

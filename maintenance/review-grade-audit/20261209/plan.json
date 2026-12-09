@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "source": "maintenance/review-grade-audit/20261209/source-selection.json.gz",
+  "sourceSha256": "6a33c6e6980bb7905a5d94ca97f137c2519bb1282a403c859040057efe78eb19",
+  "authorization": "指定6IDだけをC3件・F2件・B1件へ保存。未指定候補は承認されていない。",
+  "updates": [
+    {
+      "id": "RG-652f125d7cb2",
+      "horseName": "エンヤラヴフェイス",
+      "sourceIndex": 17,
+      "original": {
+        "eval": "S",
+        "track": "中山芝1600稍重",
+        "comment": "スタート五分だったがやや行き足つかず中団後方追走し、早めに仕掛けて直線伸びてはいたが９着。内をロスなく立ち回れてはいたが前有利の展開が向いていないため見直しは可能。直線外に出してからは失速はしていないため完璧にハマれば？だんだん内でも走れるようになってきた。",
+        "name": "NZT"
+      },
+      "reason": "前有利が向かず9着でも見直し可能との本文だが、Sを裏付ける強い内容までは断定されていない。着差不明なのでC・据置も含め再確認。",
+      "status": "apply",
+      "proposedGrade": "C",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-652f125d7cb2、RG-6caccd13dc96、RG-f76610bb3a0cはC、RG-47b70f198df2、RG-265c28b058b1はF、RG-f95ce97c2336はB",
+        "approvedAt": "2026-12-09T10:20:08.467019+00:00"
+      }
+    },
+    {
+      "id": "RG-6caccd13dc96",
+      "horseName": "イノキ",
+      "sourceIndex": 12,
+      "original": {
+        "comment": "中団から伸びきれず5着。最後まで止まってはいないがうまく捌けた。砂かぶっても走れた。先行したいか。",
+        "name": "1勝クラス",
+        "raceRef": {
+          "grade": "1s",
+          "raceNumber": 6,
+          "dayId": "day-2025-05-04",
+          "track": "ダート1400",
+          "distance": 1400,
+          "raceName": "3歳1勝クラス",
+          "date": "2025/5/4",
+          "venue": "東京",
+          "r": 6,
+          "trackCondition": "稍重",
+          "surface": "ダート",
+          "name": "3歳1勝クラス"
+        },
+        "eval": "D",
+        "track": "東京ダ1400稍重",
+        "raceId": "race_day-2025-05-04_%E6%9D%B1%E4%BA%AC_6",
+        "linkVerification": {
+          "officialFieldSize": 16,
+          "verifiedAt": "2026-11-26T09:41:32.721Z",
+          "source": "jra-official-history",
+          "officialDate": "2025/5/4",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialFinish": 5,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022100757/A2"
+        }
+      },
+      "reason": "5着でも最後まで止まらず、砂を被って走れている。着差が不明のためCも検討し、5着だけを理由に上げない。",
+      "status": "apply",
+      "proposedGrade": "C",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-652f125d7cb2、RG-6caccd13dc96、RG-f76610bb3a0cはC、RG-47b70f198df2、RG-265c28b058b1はF、RG-f95ce97c2336はB",
+        "approvedAt": "2026-12-09T10:20:08.467019+00:00"
+      }
+    },
+    {
+      "id": "RG-f76610bb3a0c",
+      "horseName": "カウンターセブン",
+      "sourceIndex": 5,
+      "original": {
+        "comment": "スタートよく先行して伸びきれず5着。番手からスムーズな競馬も上位に伸び負け。小倉で",
+        "eval": "D",
+        "track": "中山芝1200",
+        "name": "袖ヶ浦特別"
+      },
+      "reason": "番手からスムーズな5着で伸び負け。Dが厳しすぎる可能性の確認案で、着差次第ではC・据置も候補。",
+      "status": "apply",
+      "proposedGrade": "C",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-652f125d7cb2、RG-6caccd13dc96、RG-f76610bb3a0cはC、RG-47b70f198df2、RG-265c28b058b1はF、RG-f95ce97c2336はB",
+        "approvedAt": "2026-12-09T10:20:08.467019+00:00"
+      }
+    },
+    {
+      "id": "RG-47b70f198df2",
+      "horseName": "シルフズミスチーフ",
+      "sourceIndex": 11,
+      "original": {
+        "track": "中山ダ1200",
+        "eval": "D",
+        "raceId": "race_day-2025-04-13_%E4%B8%AD%E5%B1%B1_8",
+        "name": "1勝クラス",
+        "comment": "中団から伸びきれず7着。直線時点で前とはなされすぎていた。評価下げる必要はない。",
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022110001/FE",
+          "officialFinish": 7,
+          "officialFieldSize": 16,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-26T15:29:41.133Z",
+          "source": "jra-official-history",
+          "officialDate": "2025/4/13"
+        },
+        "raceRef": {
+          "distance": 1200,
+          "raceNumber": 8,
+          "raceName": "3歳1勝クラス",
+          "grade": "1s",
+          "dayId": "day-2025-04-13",
+          "date": "2025/4/13",
+          "track": "ダート1200",
+          "name": "3歳1勝クラス",
+          "r": 8,
+          "surface": "ダート",
+          "venue": "中山",
+          "trackCondition": "良"
+        }
+      },
+      "reason": "7着だが本文には評価を下げる必要はないと明記。具体的な着差やロスが不足するためBにはせずC案、FまたはD据置も含め承認待ち。",
+      "status": "apply",
+      "proposedGrade": "F",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-652f125d7cb2、RG-6caccd13dc96、RG-f76610bb3a0cはC、RG-47b70f198df2、RG-265c28b058b1はF、RG-f95ce97c2336はB",
+        "approvedAt": "2026-12-09T10:20:08.467019+00:00"
+      }
+    },
+    {
+      "id": "RG-265c28b058b1",
+      "horseName": "タイセイアディクト",
+      "sourceIndex": 19,
+      "original": {
+        "name": "1勝クラス",
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialFieldSize": 15,
+          "verifiedAt": "2026-11-25T23:44:13.195Z",
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021106126/E7",
+          "officialDate": "2024/7/14",
+          "officialFinish": 5
+        },
+        "raceId": "race_day-2024-07-14_%E7%A6%8F%E5%B3%B6_12",
+        "raceRef": {
+          "track": "ダート1700",
+          "venue": "福島",
+          "r": 12,
+          "grade": "1s",
+          "surface": "ダート",
+          "raceName": "3歳以上1勝クラス",
+          "distance": 1700,
+          "name": "3歳以上1勝クラス",
+          "trackCondition": "稍重",
+          "raceNumber": 12,
+          "dayId": "day-2024-07-14",
+          "date": "2024/7/14"
+        },
+        "comment": "行き足つかず後方からまくっていって伸びきれず5着。ペース早くなく前有利の展開が向いておらず外を回すロスもあったため評価を下げる必要はない。着差はあるためスタート改善して展開向く必要あり。時計は早くない。",
+        "eval": "D",
+        "track": "福島ダ1700稍重"
+      },
+      "reason": "前有利と外回しのロスで評価を下げる必要はない一方、着差あり・時計早くないとも明記。良い内容と断定せずBではなくC案、D据置も候補。",
+      "status": "apply",
+      "proposedGrade": "F",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-652f125d7cb2、RG-6caccd13dc96、RG-f76610bb3a0cはC、RG-47b70f198df2、RG-265c28b058b1はF、RG-f95ce97c2336はB",
+        "approvedAt": "2026-12-09T10:20:08.467019+00:00"
+      }
+    },
+    {
+      "id": "RG-f95ce97c2336",
+      "horseName": "サルヴィアーノ",
+      "sourceIndex": 2,
+      "original": {
+        "comment": "中団から伸びきれず6着。前残りの展開が向かず評価を下げる必要はない。距離短縮よいか",
+        "name": "高湯温泉特別",
+        "track": "福島芝1800",
+        "eval": "D"
+      },
+      "reason": "前残りが向かなかった6着で、評価を下げる必要はないと本文が明示。着差不足なのでBへ上げずC案、D据置も含め確認。",
+      "status": "apply",
+      "proposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-652f125d7cb2、RG-6caccd13dc96、RG-f76610bb3a0cはC、RG-47b70f198df2、RG-265c28b058b1はF、RG-f95ce97c2336はB",
+        "approvedAt": "2026-12-09T10:20:08.467019+00:00"
+      }
+    }
+  ]
+}

@@ -94,12 +94,20 @@
         "track": "福島芝1800",
         "eval": "D"
       },
-      "proposedGrade": "C",
+      "proposedGrade": "B",
       "confidence": "中",
       "reason": "前残りが向かなかった6着で、評価を下げる必要はないと本文が明示。着差不足なのでBへ上げずC案、D据置も含め確認。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
-      "firstProposedOn": "2026-12-09"
+      "firstProposedOn": "2026-12-09",
+      "originalProposedGrade": "C",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-652f125d7cb2、RG-6caccd13dc96、RG-f76610bb3a0cはC、RG-47b70f198df2、RG-265c28b058b1はF、RG-f95ce97c2336はB",
+        "approvedAt": "2026-12-09T10:20:08.467019+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-LYikqo",
+      "savedAt": "2026-12-09T10:20:17.681Z"
     },
     {
       "id": "RG-59e4795c1541",
@@ -120,5 +128,6 @@
     }
   ],
   "dbReads": 0,
-  "dbWrites": 0
+  "dbWrites": 0,
+  "latestApprovalRecord": "maintenance/review-grade-audit/20261209/plan.json"
 }

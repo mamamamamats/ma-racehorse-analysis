@@ -294,11 +294,19 @@
         "comment": "スタート五分だったがやや行き足つかず中団後方追走し、早めに仕掛けて直線伸びてはいたが９着。内をロスなく立ち回れてはいたが前有利の展開が向いていないため見直しは可能。直線外に出してからは失速はしていないため完璧にハマれば？だんだん内でも走れるようになってきた。",
         "name": "NZT"
       },
-      "proposedGrade": "B",
+      "proposedGrade": "C",
       "confidence": "中",
       "reason": "前有利が向かず9着でも見直し可能との本文だが、Sを裏付ける強い内容までは断定されていない。着差不明なのでC・据置も含め再確認。",
-      "status": "awaiting-user-approval",
-      "date": null
+      "status": "saved-user-approved",
+      "date": null,
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-652f125d7cb2、RG-6caccd13dc96、RG-f76610bb3a0cはC、RG-47b70f198df2、RG-265c28b058b1はF、RG-f95ce97c2336はB",
+        "approvedAt": "2026-12-09T10:20:08.467019+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-LYikqo",
+      "savedAt": "2026-12-09T10:20:17.681Z"
     },
     {
       "id": "RG-c91c136b9cbd",
@@ -350,5 +358,6 @@
     }
   ],
   "dbReads": 0,
-  "dbWrites": 0
+  "dbWrites": 0,
+  "latestApprovalRecord": "maintenance/review-grade-audit/20261209/plan.json"
 }

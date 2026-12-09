@@ -634,15 +634,23 @@
           "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022100757/A2"
         }
       },
-      "proposedGrade": "B",
+      "proposedGrade": "C",
       "confidence": "中",
       "reason": "5着でも最後まで止まらず、砂を被って走れている。着差が不明のためCも検討し、5着だけを理由に上げない。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": "2025/5/4",
       "sourceHorseUpdatedAt": {
         "seconds": 1795741983,
         "nanoseconds": 43000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-652f125d7cb2、RG-6caccd13dc96、RG-f76610bb3a0cはC、RG-47b70f198df2、RG-265c28b058b1はF、RG-f95ce97c2336はB",
+        "approvedAt": "2026-12-09T10:20:08.467019+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-LYikqo",
+      "savedAt": "2026-12-09T10:20:17.681Z"
     },
     {
       "id": "RG-c9ae4d0a7ccf",
@@ -705,17 +713,26 @@
         "track": "中山芝1200",
         "name": "袖ヶ浦特別"
       },
-      "proposedGrade": "B",
+      "proposedGrade": "C",
       "confidence": "中",
       "reason": "番手からスムーズな5着で伸び負け。Dが厳しすぎる可能性の確認案で、着差次第ではC・据置も候補。",
-      "status": "awaiting-user-approval",
+      "status": "saved-user-approved",
       "date": null,
       "sourceHorseUpdatedAt": {
         "seconds": 1796651070,
         "nanoseconds": 716000000
-      }
+      },
+      "originalProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-652f125d7cb2、RG-6caccd13dc96、RG-f76610bb3a0cはC、RG-47b70f198df2、RG-265c28b058b1はF、RG-f95ce97c2336はB",
+        "approvedAt": "2026-12-09T10:20:08.467019+00:00"
+      },
+      "savedRun": "maintenance/review-grade-audit/20261209/run-LYikqo",
+      "savedAt": "2026-12-09T10:20:17.681Z"
     }
   ],
   "dbReads": 0,
-  "dbWrites": 0
+  "dbWrites": 0,
+  "latestApprovalRecord": "maintenance/review-grade-audit/20261209/plan.json"
 }
