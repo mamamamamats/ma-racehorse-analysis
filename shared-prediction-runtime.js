@@ -59,8 +59,16 @@
     if(includeHorseHistory){
       const runs=[...history.values()];
       row.recentReviews=runs.slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3);
-      row.raceLevelRuns=(scoringRuns.get(row.name)||[]).map(({id,points})=>({...history.get(id),points}))
-        .sort((a,b)=>b.points-a.points||a.percent-b.percent||b.date.localeCompare(a.date));
+      row.raceLevelHighlights=(scoringRuns.get(row.name)||[]).filter(run=>run.points>0)
+        .map(({id,points})=>({...history.get(id),points}))
+        .sort((a,b)=>b.points-a.points||a.percent-b.percent||b.date.localeCompare(a.date)).slice(0,3);
+      row.raceLevelDistribution={};
+      for(const run of runs){
+        const level=run.level||'未判定';
+        const grade=['S','A','B','C','D','F','good','mid','bad'].includes(run.evaluation)?aiNormEval(run.evaluation):'未評価';
+        const counts=row.raceLevelDistribution[level]??={};
+        counts[grade]=(counts[grade]||0)+1;
+      }
     }
   }
   lastResult.selection=window.PacePredictionModel.select({result:lastResult,evidence,cohort:lastResult.basis.rows.map(r=>({raceId:r.raceId||r._docId,pattern:pattern(r)}))});

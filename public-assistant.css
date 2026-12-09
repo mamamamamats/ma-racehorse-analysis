@@ -66,9 +66,24 @@ html[data-keiba-mode="public"] .public-panel{border-radius:18px;border-color:var
 .pa-history-level[data-grade="D"]{color:#e0965c}
 
 .pa-prediction-style{display:block;margin-top:3px;color:#c8d9e9;font-size:13px;font-weight:600}
-#paHorseList .pa-level-runs{padding:12px 0 0}
-#paHorseList .pa-level-runs>summary{justify-content:space-between;font-size:13px;font-weight:700}
 #paHorseList .pa-run-review{padding:7px 0;border-top:0}
 #paHorseList .pa-run-review>summary{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,46%) 1em;gap:6px}
 #paHorseList .pa-run-review .pa-history-grade{white-space:normal}
 #paHorseList .pa-run-comment{margin:7px 0 3px;padding:8px 10px;border-left:2px solid var(--pa-line);white-space:pre-wrap;overflow-wrap:anywhere}
+
+.pa-level-chart{max-width:228px;margin:6px 0 10px;padding:9px 10px;border:1px solid var(--pa-line);border-radius:8px}
+.pa-level-chart figcaption{display:flex;justify-content:space-between;gap:5px;margin-bottom:5px;font-size:11px;font-weight:700}
+.pa-level-chart figcaption small{color:var(--pa-muted);font-size:10px;font-weight:400}
+.pa-level-chart-row{display:grid;grid-template-columns:30px minmax(0,1fr) 40px;align-items:center;gap:4px;line-height:1.6;font-size:10px}
+.pa-level-chart-row>span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.pa-level-chart-track{display:flex;height:8px;overflow:hidden;background:#77879928;border-radius:2px}
+.pa-level-chart-track span{background:var(--review-color,#7e8998)}
+.pa-level-chart-legend{display:flex;align-items:center;flex-wrap:wrap;gap:4px 7px;margin-top:6px;font-size:10px;color:var(--pa-muted)}
+.pa-level-chart-legend span::before{content:'';display:inline-block;width:6px;height:6px;margin-right:3px;background:var(--review-color,#7e8998)}
+.pa-level-chart [data-eval="S"]{--review-color:#f7d468}
+.pa-level-chart [data-eval="A"]{--review-color:#77e0b5}
+.pa-level-chart [data-eval="B"]{--review-color:#80adf3}
+.pa-level-chart [data-eval="C"]{--review-color:#c9a7ed}
+.pa-level-chart [data-eval="D"]{--review-color:#f7ae78}
+.pa-level-chart [data-eval="F"]{--review-color:#e784a0}
+.pa-level-highlights-title{font-weight:600}

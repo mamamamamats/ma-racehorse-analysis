@@ -164,26 +164,44 @@
       <span class="pa-recent-grades">
         ${run.level?`<span class="pa-history-grade pa-history-level" data-grade="${E(run.level)}">レースレベル ${E(run.level)}</span>`:''}
         <span class="pa-history-grade" data-grade="${E(evaluation)}">馬の回顧 ${evaluation||'—'}</span>
-        ${run.points!=null?`<span class="pa-history-grade">平均前 ${num(run.points,2)}点</span>`:''}
       </span>
     </summary><p class="pa-run-comment">${comment?E(comment):'回顧コメントは未登録です。'}</p></details>`;
+  }
+  function raceLevelChart(distribution){
+    const levels=['S','A','B','C','D','未判定'];
+    const grades=['S','A','B','C','D','F','未評価'];
+    const total=Object.values(distribution).flatMap(counts=>Object.values(counts)).reduce((sum,count)=>sum+count,0);
+    if(!total)return '<p class="pa-muted">開催日を確認できる過去走がありません</p>';
+    const percent=new Intl.NumberFormat('ja-JP',{maximumFractionDigits:1,style:'percent'});
+    const share=count=>percent.format(count/total);
+    const rows=levels.filter(level=>distribution[level]).map(level=>{
+      const counts=distribution[level],present=grades.filter(grade=>counts[grade]);
+      const count=present.reduce((sum,grade)=>sum+counts[grade],0);
+      const breakdown=present.map(grade=>grade+' '+counts[grade]+'走').join('、');
+      const bars=present.map(grade=>`<span data-eval="${grade}" style="width:${100*counts[grade]/total}%" title="回顧 ${grade} ${counts[grade]}走"></span>`).join('');
+      return `<div class="pa-level-chart-row" role="img" aria-label="レースレベル ${level} ${share(count)}、回顧の内訳 ${breakdown}">
+        <b aria-hidden="true">${level}</b><span class="pa-level-chart-track" aria-hidden="true">${bars}</span><span aria-hidden="true">${share(count)}</span>
+      </div>`;
+    }).join('');
+    return `<figure class="pa-level-chart">
+      <figcaption>出走割合 <small>開催日確認済み ${total}走</small></figcaption>
+      ${rows}
+      <div class="pa-level-chart-legend">回顧 ${grades.filter(grade=>levels.some(level=>distribution[level]?.[grade])).map(grade=>`<span data-eval="${grade}">${grade}</span>`).join('')}</div>
+    </figure>`;
   }
   function horseFoot(h){
     const bonuses=Object.entries(h.aptitudeBonuses||{}).filter(([,value])=>value>0);
     const strengths=bonuses.length?`<ul class="pa-aptitude-bonuses">${bonuses.map(([key,value])=>
       `<li><span>${E(publicLabels[key])} <small>${h[key+'Stats'].count}走</small></span><b>+${num(value,2)}</b></li>`
     ).join('')}</ul>`:'<p class="pa-muted">適性加点なし</p>';
-    const scoredRuns=h.raceLevelRuns||[];
+    const scoredRuns=h.raceLevelHighlights||[];
     const levelSummary=scoredRuns.length
-      ? `<p>レース加点 <strong>+${num(h.raceLevelBonus,2)}点</strong></p>
-        <details class="pa-level-runs"><summary>採点に使ったレース（${scoredRuns.length}走）</summary>
-          <ul class="pa-recent-reviews">${scoredRuns.map(run=>`<li>${reviewRun(run)}</li>`).join('')}</ul>
-        </details>`
-      : '<p class="pa-muted">レース加点に使った過去走はありません。</p>';
+      ? `<p class="pa-level-highlights-title">採点の高かったレース</p><ul class="pa-recent-reviews">${scoredRuns.map(run=>`<li>${reviewRun(run)}</li>`).join('')}</ul>`
+      : '';
     const recent=h.recentReviews||[];
     return `<div class="pa-horse-evidence">
       <section><h4>評価の強み</h4>${strengths}</section>
-      <section><h4>過去走のレースレベル</h4>${levelSummary}</section>
+      <section><h4>過去走のレースレベル</h4>${raceLevelChart(h.raceLevelDistribution||{})}${levelSummary}</section>
       <section><h4>直近の回顧</h4>
         ${recent.length?`<ol class="pa-recent-reviews">${recent.map(run=>`<li>${reviewRun(run)}</li>`).join('')}</ol>`:'<p class="pa-muted">開催日を確認できる過去走がありません</p>'}
       </section>
