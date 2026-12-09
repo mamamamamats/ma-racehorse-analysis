@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "mode": "proposal-only-no-apply",
+  "candidates": [
+    {
+      "id": "RG-bd8d20bd2ecc",
+      "horseName": "カルプスペルシュ",
+      "sourceIndex": 12,
+      "original": {
+        "eval": "D",
+        "comment": "スタート五分で中団から早めに仕掛けて伸びきれず5着。内前有利の展開で一つ後ろの位置だったため評価を下げる必要はないが新馬戦ほどのキレはなかった。距離伸ばしてはどうか。",
+        "track": "函館芝1200",
+        "name": "函館2歳S"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "5着だが位置取りと内前有利が向かず、評価を下げる必要はないと明記。一方で新馬戦ほどのキレはないのでA等へ上げる根拠とはせずB案、着差次第ではC・D据置。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-09"
+    },
+    {
+      "id": "RG-34c2d15c7b47",
+      "horseName": "グディンナ",
+      "sourceIndex": 7,
+      "original": {
+        "track": "函館ダ1700",
+        "raceId": "race_day-2024-06-30_%E5%87%BD%E9%A4%A8_2",
+        "eval": "D",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "officialFinish": 5,
+          "officialDate": "2024/6/30",
+          "verifiedAt": "2026-11-27T00:23:59.915Z",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021102162/86",
+          "officialFieldSize": 14
+        },
+        "comment": "スタートよく先行して粘りきれず5着。まくってくる馬がおりマイペースに先行できなかった。差し決着になっているため評価を下げる必要はない。楽な展開で見直し",
+        "raceRef": {
+          "raceName": "3歳未勝利",
+          "name": "3歳未勝利",
+          "distance": 1700,
+          "venue": "函館",
+          "trackCondition": "良",
+          "date": "2024/6/30",
+          "r": 2,
+          "track": "ダート1700",
+          "dayId": "day-2024-06-30",
+          "surface": "ダート",
+          "raceNumber": 2,
+          "grade": "un"
+        },
+        "name": "未勝利"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "差し決着で先行馬に厳しく、評価を下げる必要はない・楽な展開で見直しと本文に明記。Dとの不整合を確認するB案。",
+      "status": "awaiting-user-approval",
+      "date": "2024/6/30",
+      "firstProposedOn": "2026-12-09"
+    },
+    {
+      "id": "RG-c90a7b1a1654",
+      "horseName": "タイセイアディクト",
+      "sourceIndex": 18,
+      "original": {
+        "raceId": "race_day-2024-09-14_%E4%B8%AD%E5%B1%B1_8",
+        "track": "中山ダ1800",
+        "eval": "D",
+        "raceRef": {
+          "track": "ダート1800",
+          "venue": "中山",
+          "raceName": "3歳以上1勝クラス",
+          "distance": 1800,
+          "surface": "ダート",
+          "grade": "1s",
+          "raceNumber": 8,
+          "trackCondition": "良",
+          "name": "3歳以上1勝クラス",
+          "dayId": "day-2024-09-14",
+          "date": "2024/9/14",
+          "r": 8
+        },
+        "name": "1勝クラス",
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021106126/E7",
+          "officialFinish": 4,
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-25T23:44:13.195Z",
+          "officialDate": "2024/9/14",
+          "officialFieldSize": 15,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        },
+        "comment": "スタート早くなく中団後方からまくっていって伸びきれず4着。内前有利の展開が向いておらずロスの多い競馬であったため評価を下げる必要はないがスタート改善しないと毎回こうなる。ペース流れてさしの届きそうな展開で。"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "4着だが内前有利が向かず外をまくるロスがあり、評価を下げる必要はないと明記。B案だがスタート改善の留保は保持する。",
+      "status": "awaiting-user-approval",
+      "date": "2024/9/14",
+      "firstProposedOn": "2026-12-09"
+    },
+    {
+      "id": "RG-b978f2bc24a4",
+      "horseName": "ロードフロリゼル",
+      "sourceIndex": 9,
+      "original": {
+        "comment": "スタート五分も控えて後ろから伸びきれず5着。内前有利の展開が向いておらず外を回すロスがあったため評価を下げる必要はない。道中ロスなく立ち回った馬が上位。",
+        "track": "福島芝1800",
+        "raceRef": {
+          "dayId": "day-2024-07-14",
+          "grade": "un",
+          "distance": 1800,
+          "raceName": "2歳未勝利",
+          "date": "2024/7/14",
+          "surface": "芝",
+          "name": "2歳未勝利",
+          "venue": "福島",
+          "trackCondition": "良",
+          "r": 2,
+          "track": "芝1800",
+          "raceNumber": 2
+        },
+        "eval": "D",
+        "linkVerification": {
+          "officialFieldSize": 8,
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022100621/8F",
+          "officialFinish": 5,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialGoing": "良",
+          "officialDate": "2024/7/14",
+          "verifiedAt": "2026-11-27T05:38:57.878Z"
+        },
+        "raceId": "race_day-2024-07-14_%E7%A6%8F%E5%B3%B6_2",
+        "name": "2歳未勝利"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "5着だが内前有利と外回しのロスで評価を下げる必要はないと明記。着順だけでなく不利と本文の判断に基づくB案。",
+      "status": "awaiting-user-approval",
+      "date": "2024/7/14",
+      "firstProposedOn": "2026-12-09"
+    },
+    {
+      "id": "RG-d7818788759d",
+      "horseName": "ナリノシャーウッド",
+      "sourceIndex": 2,
+      "original": {
+        "name": "3歳以上1勝クラス",
+        "comment": "後方まま。直線時点で後ろすぎてノーチャンス。",
+        "track": "中京ダ1800",
+        "eval": "D"
+      },
+      "proposedGrade": "F",
+      "confidence": "中",
+      "reason": "回顧は直線時点の位置が後ろすぎてノーチャンスとのみ記載。能力が低いDとするより参考外Fが適切かを確認したい。後方にいた理由や着差が不明なのでFを断定せず、D据置も含め必ずユーザー承認待ち。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-09"
+    }
+  ],
+  "dbReads": 0,
+  "dbWrites": 0
+}
