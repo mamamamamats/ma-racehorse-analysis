@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "mode": "proposal-only-no-apply",
+  "candidates": [
+    {
+      "id": "RG-04e30ecb0554",
+      "horseName": "セイルロケット",
+      "sourceIndex": 5,
+      "original": {
+        "comment": "先行して伸び切れず6着。ロスなく立ち回れてスムーズな競馬だった。完璧に走れた。",
+        "eval": "S",
+        "name": "未勝利",
+        "track": "中京ダ1200"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "未勝利6着でロスなくスムーズ・完璧に走れたと記載。Sを裏付ける強い内容や不利克服の根拠なし。着差不明なのでB案とし、C等も含め承認待ち。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-09"
+    },
+    {
+      "id": "RG-c49760cc7d79",
+      "horseName": "シンエンペラー",
+      "sourceIndex": 7,
+      "original": {
+        "track": "中山芝2000",
+        "eval": "S",
+        "name": "ホープフルS",
+        "comment": "先行して内から早めに抜け出したが二着。完璧な競馬で素直に高評価はできない。レガレイラとは能力に差がありそう。好位で競馬できたのは収穫。"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "G1で2着という実績は尊重する一方、完璧な競馬で素直に高評価不可・勝ち馬と能力差と本文に記載。Bに一律変更せずA案、G1での相対評価からS据置も含め確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-09"
+    },
+    {
+      "id": "RG-aba0eda04827",
+      "horseName": "ケーヴァラ",
+      "sourceIndex": 8,
+      "original": {
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021106054/E7",
+          "officialGoing": "良",
+          "verifiedAt": "2026-12-02T15:47:10Z",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFieldSize": 15,
+          "source": "jra-official-history",
+          "officialFinish": 3,
+          "officialDate": "2024/6/15"
+        },
+        "name": "未勝利",
+        "track": "京都ダ1900",
+        "raceId": "race_day-2024-06-15_%E4%BA%AC%E9%83%BD_6",
+        "comment": "スタートよく中団前目につけて直線伸びて3着。道中内を走って、まくる馬がいたためポジションを下げていたが直線しっかり伸びた。スムーズな競馬で着順以上の評価はできない。時計は早くはない。",
+        "raceRef": {
+          "date": "2024/6/15",
+          "surface": "ダート",
+          "r": 6,
+          "name": "3歳未勝利",
+          "venue": "京都",
+          "trackCondition": "良",
+          "track": "ダート1900",
+          "dayId": "day-2024-06-15",
+          "raceNumber": 6,
+          "raceName": "3歳未勝利",
+          "grade": "un",
+          "distance": 1900
+        },
+        "eval": "D"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "3着で直線はしっかり伸びたという本文に対しDが厳しすぎる可能性。スムーズで着順以上不可・時計早くないという留保は保ち、B案とC・据置を確認。",
+      "status": "awaiting-user-approval",
+      "date": "2024/6/15",
+      "firstProposedOn": "2026-12-09"
+    },
+    {
+      "id": "RG-f95ce97c2336",
+      "horseName": "サルヴィアーノ",
+      "sourceIndex": 2,
+      "original": {
+        "comment": "中団から伸びきれず6着。前残りの展開が向かず評価を下げる必要はない。距離短縮よいか",
+        "name": "高湯温泉特別",
+        "track": "福島芝1800",
+        "eval": "D"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "前残りが向かなかった6着で、評価を下げる必要はないと本文が明示。着差不足なのでBへ上げずC案、D据置も含め確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-09"
+    },
+    {
+      "id": "RG-59e4795c1541",
+      "horseName": "チムニートップス",
+      "sourceIndex": 2,
+      "original": {
+        "comment": "中団内から伸びきれず5着。ロスなく走れて力出しきれたが上位と差を詰めきれず。プラス16キロ。",
+        "name": "1勝クラス",
+        "track": "中京ダ1800",
+        "eval": "D"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "ロスなく力を出し切った5着で差を詰められない一方、大崩れの記載もない。着差不明なのでC案、強い内容と評価せずD据置も候補。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-09"
+    }
+  ],
+  "dbReads": 0,
+  "dbWrites": 0
+}

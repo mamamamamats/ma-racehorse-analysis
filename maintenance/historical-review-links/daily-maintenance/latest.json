@@ -1,13 +1,13 @@
 {
-  "run": "20261209-1300",
-  "report": "maintenance/historical-review-links/daily-maintenance/20261209-1300/README.md",
-  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261209-1300/grade-candidates.json",
-  "pendingGradeCandidates": 53,
+  "run": "20261209-1500",
+  "report": "maintenance/historical-review-links/daily-maintenance/20261209-1500/README.md",
+  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261209-1500/grade-candidates.json",
+  "pendingGradeCandidates": 58,
   "newPreparedReviews": 0,
   "nextBatch": "batch-078",
   "dbReads": 0,
   "dbWrites": 0,
-  "updatedAt": "2026-12-09T04:02:18.745784+00:00",
+  "updatedAt": "2026-12-09T05:59:57.492687+00:00",
   "lastGradeApprovalReport": "maintenance/review-grade-audit/20261207/README.md",
   "lastApplyRun": "20261208-1630",
   "applyReport": "maintenance/historical-review-links/daily-maintenance/20261208-1630/README.md",
@@ -19,14 +19,15 @@
     "maintenance/historical-review-links/daily-maintenance/20261208-1500/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261209-0900/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261209-1100/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261209-1300/grade-candidates.json"
+    "maintenance/historical-review-links/daily-maintenance/20261209-1300/grade-candidates.json",
+    "maintenance/historical-review-links/daily-maintenance/20261209-1500/grade-candidates.json"
   ],
-  "newGradeCandidates": 3,
-  "applyHandoff": "No new confirmed links. Keep five known holds without DB retries; grades require separate approval.",
+  "newGradeCandidates": 5,
+  "applyHandoff": "No new verified links. Keep five known holds without DB retries. All 58 grade proposals remain unapproved.",
   "lastApplyResult": "no-new-candidates-no-db-access",
   "lastApplyDbReads": 0,
   "lastApplyDbWrites": 0,
   "lastApplyCheckedAt": "2026-12-08T07:35:03.465754+00:00",
-  "pendingGradeCandidatesToday": 12,
+  "pendingGradeCandidatesToday": 17,
   "pendingGradeCandidatesCarried": 41
 }
