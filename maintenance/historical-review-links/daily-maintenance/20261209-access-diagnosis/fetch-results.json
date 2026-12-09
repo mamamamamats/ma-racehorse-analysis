@@ -1,0 +1,44 @@
+[
+  {
+    "key": "jra-home",
+    "url": "https://www.jra.go.jp/",
+    "capturedAt": "2026-12-09T14:08:32.370139+00:00",
+    "status": 403,
+    "headers": {
+      "server": "envoy",
+      "mime-version": "1.0",
+      "content-type": "text/html",
+      "content-length": "371",
+      "cache-control": "max-age=20",
+      "expires": "Wed, 09 Dec 2026 14:08:52 GMT",
+      "date": "Wed, 09 Dec 2026 14:08:32 GMT",
+      "x-envoy-upstream-service-time": "160",
+      "connection": "close"
+    },
+    "bytes": 371,
+    "sha256": "bd884ab5b9718eb98800d7de108dc20aee000ef3bd3bede22762d91dce22bfd0",
+    "accessDenied": true,
+    "akamaiErrorReference": true
+  },
+  {
+    "key": "jra-database-entry",
+    "url": "https://www.jra.go.jp/JRADB/",
+    "capturedAt": "2026-12-09T14:08:32.980653+00:00",
+    "status": 403,
+    "headers": {
+      "server": "envoy",
+      "mime-version": "1.0",
+      "content-type": "text/html",
+      "content-length": "381",
+      "cache-control": "max-age=20",
+      "expires": "Wed, 09 Dec 2026 14:08:53 GMT",
+      "date": "Wed, 09 Dec 2026 14:08:33 GMT",
+      "x-envoy-upstream-service-time": "167",
+      "connection": "close"
+    },
+    "bytes": 381,
+    "sha256": "d3377689efc01dfb34e6d416d4db6d251a2f6c6615581784866270cbfac27e1a",
+    "accessDenied": true,
+    "akamaiErrorReference": true
+  }
+]
