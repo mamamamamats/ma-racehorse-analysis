@@ -1,0 +1,18 @@
+{
+  "id": "batch-078",
+  "preparedAt": "2026-12-10T02:07:46.320Z",
+  "officialHistories": 4,
+  "completeOfficialHistories": 4,
+  "confirmedHorses": 2,
+  "confirmedReviews": 10,
+  "heldReviews": 8,
+  "heldReasons": {
+    "generic-without-own-finish": 4,
+    "missing-app-race": 1,
+    "no-official-match": 3
+  },
+  "dbReads": 0,
+  "dbWrites": 0,
+  "planSha256": "5f89f7a946be15c76802d0d685003b30b24d2a27269f56ca7523783a7b772d0e",
+  "fullDatabaseMatchingComplete": false
+}

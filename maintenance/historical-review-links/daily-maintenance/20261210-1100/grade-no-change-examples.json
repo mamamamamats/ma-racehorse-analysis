@@ -1,0 +1,88 @@
+[
+  {
+    "horseName": "セクシーブーケ",
+    "sourceIndex": 7,
+    "original": {
+      "eval": "S",
+      "name": "未勝利",
+      "raceId": "race_day-2024-06-08_%E5%87%BD%E9%A4%A8_6",
+      "raceRef": {
+        "surface": "ダート",
+        "venue": "函館",
+        "name": "3歳未勝利",
+        "distance": 1700,
+        "date": "2024/6/8",
+        "r": 6,
+        "grade": "un",
+        "raceName": "3歳未勝利",
+        "raceNumber": 6,
+        "dayId": "day-2024-06-08",
+        "trackCondition": "良",
+        "track": "ダート1700"
+      },
+      "track": "函館ダ1700",
+      "linkVerification": {
+        "officialGoing": "良",
+        "officialFieldSize": 14,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021110103/89",
+        "officialDate": "2024/6/8",
+        "officialFinish": 1,
+        "verifiedAt": "2026-12-02T14:01:03Z",
+        "source": "jra-official-history"
+      },
+      "comment": "スタートやや出遅れて後方からまくっていって押し切って1着。ロスの多い競馬であったがうまく捲れてスムーズな競馬だった。後ろをしっかり引き離しているためここでは力上位だった。"
+    },
+    "reason": "出遅れ後にまくるロスと後続を引き離した根拠があり、未勝利やスムーズという単語だけでSを下げない。"
+  },
+  {
+    "horseName": "ロカヒ",
+    "sourceIndex": 3,
+    "original": {
+      "comment": "後ろから早めに仕掛けて伸びて1着。マイペースで逃げる逃げ馬を加速ラップで差しきれた。小頭数も能力見せた。多頭数ではもう少しスタート決めたい。",
+      "track": "京都ダ1800",
+      "eval": "S",
+      "name": "1勝クラス"
+    },
+    "reason": "逃げ馬を加速ラップで差し切ったという能力の根拠を保持し、小頭数だけでSを下げない。"
+  },
+  {
+    "horseName": "イェルマーク",
+    "sourceIndex": 0,
+    "original": {
+      "comment": "中団から伸びきれず12着。砂を被らず走れたがかなりのハイペースで外回すロス。1,2,3番手内を走った馬が上位。着差あり評価はできない",
+      "eval": "D",
+      "track": "中山ダ1200稍重",
+      "name": "1勝クラス"
+    },
+    "reason": "外回しのロスとハイペースがあっても、着差があり評価不可とも明記。単語だけでD→Fに変えない。"
+  },
+  {
+    "horseName": "プリスクリプション",
+    "sourceIndex": 0,
+    "original": {
+      "eval": "D",
+      "name": "未勝利",
+      "comment": "後方まま。前有利の展開が向かず。",
+      "track": "小倉ダ1700"
+    },
+    "reason": "後方・前有利のみでは能力を測れないレースと断定できず、D→Fを提案しない。"
+  },
+  {
+    "horseName": "レディーエンジェル",
+    "sourceIndex": 8,
+    "original": {
+      "name": "ファンタジーS",
+      "track": "京都芝1400m 良 牝馬限定",
+      "eval": "D",
+      "comment": "ハイペースを先行して大敗。展開が向かなかったとはいえ負けすぎ。"
+    },
+    "reason": "展開不向きと同時に負けすぎとも記載。Dを一律Fへ変えない。"
+  }
+]
