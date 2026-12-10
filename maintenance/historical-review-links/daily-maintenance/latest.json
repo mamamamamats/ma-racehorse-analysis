@@ -9,8 +9,8 @@
   "dbWrites": 0,
   "updatedAt": "2026-12-10T06:00:18.983574+00:00",
   "lastGradeApprovalReport": "maintenance/review-grade-audit/20261209/README.md",
-  "lastApplyRun": "20261209-1630",
-  "applyReport": "maintenance/historical-review-links/daily-maintenance/20261209-1630/README.md",
+  "lastApplyRun": "20261210-1630",
+  "applyReport": "maintenance/historical-review-links/daily-maintenance/20261210-1630/README.md",
   "nightlyReport": "maintenance/historical-review-links/daily-maintenance/20261210/README.md",
   "gradeCandidateFiles": [
     "maintenance/historical-review-links/daily-maintenance/20261208-0900/grade-candidates.json",
@@ -27,11 +27,11 @@
     "maintenance/historical-review-links/daily-maintenance/20261210-1500/grade-candidates.json"
   ],
   "newGradeCandidates": 2,
-  "applyHandoff": "32 new verified links in batches 078 (10), 079 (11), 080 (11), nine distinct horses, are prepared only for authorized 16:30 apply with latest per-horse body/grade/order/updateTime preconditions. Keep five old holds without DB retries. Today 16 grade candidates unapproved: do not apply. Never rerun saved 58 grade corrections.",
-  "lastApplyResult": "no-new-candidates-no-db-access",
-  "lastApplyDbReads": 0,
-  "lastApplyDbWrites": 0,
-  "lastApplyCheckedAt": "2026-12-09T07:38:45.240616+00:00",
+  "applyHandoff": "Batches 078/079/080 fully saved (32 reviews / 9 horses), completion records persisted. Five old changed-review holds remain without retry. Sixteen grade candidates still unapproved; do not apply or rerun saved 58 corrections.",
+  "lastApplyResult": "saved-32-reviews-9-horses",
+  "lastApplyDbReads": 9,
+  "lastApplyDbWrites": 9,
+  "lastApplyCheckedAt": "2026-12-10T07:30:12.194Z",
   "pendingGradeCandidatesToday": 16,
   "pendingGradeCandidatesCarried": 0,
   "lastGradeApprovalAt": "2026-12-09T12:49:45.201Z",
@@ -47,5 +47,7 @@
   "cachedOfficialHistories": "maintenance/historical-review-links/daily-maintenance/20261210-1500/histories.json",
   "officialAcquisitionResumed": true,
   "officialAcquisitionAutomationUpdatedAt": "2026-12-09T15:37:17.018345+00:00",
-  "nextPreparationScheduledAt": "2026-12-11T09:00:00+09:00"
+  "nextPreparationScheduledAt": "2026-12-11T09:00:00+09:00",
+  "lastApplyDbErrors": 0,
+  "lastApplySavedReviews": 32
 }
