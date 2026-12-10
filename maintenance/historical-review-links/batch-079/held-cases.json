@@ -1,0 +1,130 @@
+[
+  {
+    "horse": "ダイチノナポリ",
+    "index": 1,
+    "run": {
+      "comment": "スタートよく番手から粘って2着。スムーズな競馬もかなりタフなペースで勝ち馬に展開向いた。休み明けプラス12キロで時計は悪くなく楽なペースなら",
+      "name": "3歳以上1勝クラス",
+      "track": "京都芝1800",
+      "eval": "A"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2026/10/25",
+      "2026/10/11"
+    ]
+  },
+  {
+    "horse": "ダイチノナポリ",
+    "index": 5,
+    "run": {
+      "name": "2歳未勝利",
+      "eval": "B",
+      "track": "小倉芝1200",
+      "comment": "スタート五分で中団から伸びきれず4着。うまく外出せたがやや競り負け。ほとんど差はない。"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2025/7/6"
+    ]
+  },
+  {
+    "horse": "ゴールドアクセス",
+    "index": 4,
+    "run": {
+      "name": "1勝クラス",
+      "eval": "D",
+      "comment": "行き足つかず後方まま。後ろすぎたがジリ足。上がり早かった？",
+      "track": "阪神芝2200"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2026/6/6"
+    ]
+  },
+  {
+    "horse": "ゴールドアクセス",
+    "index": 5,
+    "run": {
+      "track": "阪神芝2400",
+      "eval": "A",
+      "name": "未勝利",
+      "comment": "スタート五分で中団から伸びて1着。折り合いギリギリもスローペースの展開でスムーズな競馬で力出しきれた。距離対応も時計早くはない。"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2026/3/22"
+    ]
+  },
+  {
+    "horse": "サノノスウィフト",
+    "index": 0,
+    "run": {
+      "name": "未勝利",
+      "track": "小倉芝1200",
+      "comment": "行き足つかず後方まま。",
+      "eval": "D"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/2/23"
+    ]
+  },
+  {
+    "horse": "サノノスウィフト",
+    "index": 1,
+    "run": {
+      "comment": "行き足つかず後方まま。後ろすぎたがジリ足。",
+      "eval": "D",
+      "track": "新潟芝1400",
+      "name": "2歳未勝利"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/9/1"
+    ]
+  },
+  {
+    "horse": "サノノスウィフト",
+    "index": 2,
+    "run": {
+      "track": "札幌芝1200",
+      "eval": "D",
+      "comment": "後方まま",
+      "name": "2歳未勝利"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/8/11"
+    ]
+  },
+  {
+    "horse": "サノノスウィフト",
+    "index": 3,
+    "run": {
+      "name": "2歳未勝利",
+      "track": "函館芝1200",
+      "eval": "B",
+      "comment": "スタート良かったがズルズル後退。"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2024/7/6",
+      "2024/6/29"
+    ]
+  },
+  {
+    "horse": "スリーラーケン",
+    "index": 1,
+    "run": {
+      "track": "京都ダ1800稍重",
+      "name": "1勝クラス",
+      "comment": "先行して伸びず",
+      "eval": "C"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2026/5/23"
+    ]
+  }
+]

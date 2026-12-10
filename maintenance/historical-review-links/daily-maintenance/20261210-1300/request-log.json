@@ -1,0 +1,39 @@
+[
+  {
+    "key": "gold",
+    "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002023104506/C5",
+    "httpStatus": 200,
+    "capturedAt": "2026-12-10T03:59:30+00:00",
+    "countedUniqueHorse": true
+  },
+  {
+    "key": "sano",
+    "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022102029/C6",
+    "httpStatus": 200,
+    "capturedAt": "2026-12-10T03:59:45+00:00",
+    "countedUniqueHorse": true
+  },
+  {
+    "key": "three",
+    "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022102312/3D",
+    "httpStatus": 200,
+    "capturedAt": "2026-12-10T04:00:11+00:00",
+    "countedUniqueHorse": true
+  },
+  {
+    "key": "daichi",
+    "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002023109106/AC",
+    "httpStatus": 200,
+    "capturedAt": "2026-12-10T04:00:21+00:00",
+    "countedUniqueHorse": true
+  },
+  {
+    "key": "duplicate-gold-check",
+    "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002023104506/C5",
+    "httpStatus": 200,
+    "capturedAt": "2026-12-10T03:59:52+00:00",
+    "countedUniqueHorse": false,
+    "htmlSha256": "b3c0e9b1cd062b2a82666cede781755c8b321a5d75ad4af702280583a799a61e",
+    "reason": "Manual command copied wrong profile URL once; response was preserved, not used as evidence for Three Raken. Correct named profile fetched and heading verified afterward."
+  }
+]

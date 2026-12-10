@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "mode": "proposal-only-no-apply",
+  "candidates": [
+    {
+      "id": "RG-6e7dcb21840f",
+      "horseName": "エトヴプレ",
+      "sourceIndex": 5,
+      "original": {
+        "track": "京都芝1200",
+        "name": "葵S",
+        "eval": "D",
+        "comment": "スタート五分で中断内から伸びきれず4着。前が止まらない展開であったため大きく評価を下げる必要はない。内をロスなく立ち回れてはいた。粘り込む形が理想のためスタートでもっと前にいきたかった。久しぶりの1200でペースが早かったか。"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "4着で前が止まらない展開が向かず、大きく評価を下げる必要はないと本文に明記。内をロスなく走れた点とスタート課題は残すが、DよりBが整合的かを確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-10"
+    },
+    {
+      "id": "RG-149d8b96d0b0",
+      "horseName": "オブシディアーナ",
+      "sourceIndex": 6,
+      "original": {
+        "name": "未勝利",
+        "eval": "D",
+        "track": "東京ダ1400",
+        "comment": "中団から伸びきれず5着。やや位置が後ろだった。止まってはいないが時計は早くない。距離このくらいが良さそう。"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "5着で止まってはいない一方、時計は早くないと明記。Dは低すぎる可能性があるがBへ一律に上げずC案とし、着差不足のためD据置も含め確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-10"
+    },
+    {
+      "id": "RG-529c81771c10",
+      "horseName": "オルゴーリオ",
+      "sourceIndex": 0,
+      "original": {
+        "comment": "スタートよく先行して伸びきれず7着。もっと強気でも良かったか。最後まで止まってはいないがキレ負けした印象。",
+        "name": "2勝クラス",
+        "eval": "D",
+        "track": "東京ダ1400"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "7着だが最後まで止まってはいない・キレ負けと記載。能力をほぼ評価しないDとの整合をC案で確認。着差と条件の裏付けがなく、B以上は提案しない。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-10"
+    }
+  ]
+}
