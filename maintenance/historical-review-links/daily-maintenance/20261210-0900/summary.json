@@ -1,0 +1,28 @@
+{
+  "run": "20261210-0900",
+  "checkedAt": "2026-12-10T00:07:30.401789+00:00",
+  "masterExportedAt": "2026-12-09T15:06:58.831Z",
+  "sourceZipSha256": "7eca1b9088bb34b79ab1273cfc046ea7406a9179959ff46d1f65daa9d10f5512",
+  "officialRequests": 6,
+  "http200": 6,
+  "http403": 0,
+  "completeOfficialHistories": 6,
+  "officialHistoryRows": 114,
+  "unlinkedReviewsChecked": 19,
+  "newPreparedReviews": 0,
+  "heldReasons": {
+    "generic-without-own-finish": 11,
+    "no-official-match": 2,
+    "missing-app-race": 3,
+    "ambiguous-official-races": 3
+  },
+  "gradeHorses": 8,
+  "gradeReviewsInSource": 83,
+  "gradeSDReviewsChecked": 24,
+  "newGradeCandidates": 4,
+  "pendingGradeCandidates": 4,
+  "savedLinksTotal": 24739,
+  "existingPreparedHolds": 5,
+  "dbReads": 0,
+  "dbWrites": 0
+}

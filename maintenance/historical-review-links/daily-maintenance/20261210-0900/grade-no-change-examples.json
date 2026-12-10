@@ -1,0 +1,88 @@
+[
+  {
+    "horseName": "ファムエレガンテ",
+    "sourceIndex": 5,
+    "original": {
+      "name": "妙見山S",
+      "comment": "スタートよく逃げて押し切って1着。かなりハイペースも押し切れた。後ろを離してかなりハマった印象あり。時計は優秀。思い切っていく展開があっているか。",
+      "eval": "S",
+      "track": "阪神ダ1200"
+    },
+    "reason": "ハマったとの記載だけで下げず、ハイペースを押し切り時計優秀というSの積極的根拠を保持。"
+  },
+  {
+    "horseName": "ファムエレガンテ",
+    "sourceIndex": 7,
+    "original": {
+      "name": "妙高特別",
+      "comment": "スタートよく先行して伸びて1着。砂を被らず競馬できたが終始3,4頭分外回すロスがあった。後半ラップ失速していない。中央場所でどうか",
+      "eval": "S",
+      "track": "新潟ダ1200"
+    },
+    "reason": "外3〜4頭分のロスと後半ラップが失速しないという能力面の根拠がありS維持。"
+  },
+  {
+    "horseName": "バハルダール",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "後方から伸びきれず10着。後ろすぎた。展開待ち。",
+      "name": "ブリリアントS",
+      "track": "東京ダ2100稍重",
+      "eval": "D"
+    },
+    "reason": "後ろすぎたとの記載だけでは10着DをFへ変更しない。着差・不利の追加根拠待ち。"
+  },
+  {
+    "horseName": "フォレストゲート",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "後方まま。",
+      "name": "1勝クラス",
+      "track": "中山ダ1800",
+      "eval": "D"
+    },
+    "reason": "後方ままの短文のみでは能力低下か参考外か判断できず、D→Fを提案しない。"
+  },
+  {
+    "horseName": "ヴェロクオーレ",
+    "sourceIndex": 5,
+    "original": {
+      "track": "中京ダ1400",
+      "eval": "D",
+      "name": "四日市特別",
+      "comment": "スタートよく先行して伸びきれず5着。やや前離しすぎたがスムーズな競馬で伸び負け。上位の時計は結構早い。外枠",
+      "raceRef": {
+        "trackCondition": "良",
+        "venue": "中京",
+        "distance": 1400,
+        "r": 6,
+        "track": "ダート1400",
+        "surface": "ダート",
+        "date": "2025/7/26",
+        "raceName": "四日市特別",
+        "name": "四日市特別",
+        "raceNumber": 6,
+        "dayId": "day-2025-07-26",
+        "grade": "op"
+      },
+      "raceId": "race_day-2025-07-26_%E4%B8%AD%E4%BA%AC_6",
+      "linkVerification": {
+        "officialFinish": 5,
+        "verifiedAt": "2026-12-02T04:24:40Z",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021101397/68",
+        "officialFieldSize": 16,
+        "officialGoing": "良",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "source": "jra-official-history",
+        "officialDate": "2025/7/26"
+      }
+    },
+    "reason": "5着だがスムーズに伸び負けともあり、上位の時計が早いという理由だけでD→Bへ上げない。"
+  }
+]
