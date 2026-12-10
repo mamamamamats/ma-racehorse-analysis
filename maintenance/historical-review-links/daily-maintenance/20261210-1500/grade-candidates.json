@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "mode": "proposal-only-no-apply",
+  "candidates": [
+    {
+      "id": "RG-0fbd73bb03f0",
+      "horseName": "ゲンパチルシファー",
+      "sourceIndex": 4,
+      "original": {
+        "eval": "D",
+        "track": "阪神ダ1800",
+        "name": "アンタレスS",
+        "comment": "スタートやや出遅れて後方から伸び切れず。前が止まらないため評価を下げる必要はないがスタート改善したい"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "前が止まらない展開で評価を下げる必要はないと本文に明記。一方で着順・着差が書かれずスタート課題も残るので一律BやFにはせず、D→Cの見直し候補として確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-10"
+    },
+    {
+      "id": "RG-9a096a521b40",
+      "horseName": "デルマプラクリティ",
+      "sourceIndex": 8,
+      "original": {
+        "track": "2024/2/4東京芝1600",
+        "comment": "中団内から直線外に出して伸びきれず8着。直線フラフラしておりまっすぐ走れていなかった。まっすぐ走れるようになれば？かなり前有利の展開のため大きく評価を落とす必要はないが高評価はできない。",
+        "eval": "D",
+        "name": "新馬"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "8着だが前有利の展開と直線でフラつくロスがあり、大きく評価を落とす必要はないと明記。高評価はできないとも記載されているためB以上にせずC案。着差不足のためD据置も含め承認待ち。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-10"
+    }
+  ]
+}

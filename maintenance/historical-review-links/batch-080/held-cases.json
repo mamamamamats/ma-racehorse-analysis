@@ -1,0 +1,118 @@
+[
+  {
+    "horse": "バレアリックシー",
+    "index": 0,
+    "run": {
+      "name": "3歳未勝利",
+      "track": "中京ダ1800",
+      "comment": "後方まま。",
+      "eval": "D"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/3/22"
+    ]
+  },
+  {
+    "horse": "バレアリックシー",
+    "index": 1,
+    "run": {
+      "name": "未勝利",
+      "track": "中山ダ1800稍重",
+      "comment": "中団前目からズルズル後退。",
+      "eval": "C"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/3/8"
+    ]
+  },
+  {
+    "horse": "ブライトビギニング",
+    "index": 0,
+    "run": {
+      "name": "3歳以上1勝クラス",
+      "eval": "D",
+      "comment": "先行して伸びず。負けすぎ。",
+      "track": "函館ダ1700"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2026/6/20"
+    ]
+  },
+  {
+    "horse": "ブライトビギニング",
+    "index": 1,
+    "run": {
+      "track": "東京ダ1400重",
+      "eval": "D",
+      "name": "1勝クラス",
+      "comment": "先行して伸びきれず5着。スムーズな競馬で前有利の馬場と展開が向いて伸び負け。力出し切った"
+    },
+    "status": "duplicate-review-target"
+  },
+  {
+    "horse": "ブライトビギニング",
+    "index": 2,
+    "run": {
+      "comment": "行き足ついて逃げて粘り切れず5着。スローペースの展開が向いて上位には伸び負け。力出し切ったか。",
+      "track": "東京ダ1400重",
+      "eval": "B",
+      "name": "1勝クラス"
+    },
+    "status": "duplicate-review-target"
+  },
+  {
+    "horse": "ブライトビギニング",
+    "index": 3,
+    "run": {
+      "track": "中山芝2000",
+      "name": "1勝クラス",
+      "comment": "後方まま。後ろすぎた。",
+      "eval": "C"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/9/13"
+    ]
+  },
+  {
+    "horse": "ブライトビギニング",
+    "index": 4,
+    "run": {
+      "name": "未勝利",
+      "eval": "C",
+      "comment": "中団から伸びず。",
+      "track": "東京ダ1400稍重"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/5/4"
+    ]
+  },
+  {
+    "horse": "テイエムスティール",
+    "index": 3,
+    "run": {
+      "name": "3歳以上1勝クラス",
+      "comment": "行き足つかず中団後方から伸びて3着。位置悪くスローペースの展開で直線もやや追い出し遅れたがいい足使えた。51キロでもスタート出れず。",
+      "eval": "B",
+      "track": "中京芝1600"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "テイエムスティール",
+    "index": 5,
+    "run": {
+      "eval": "B",
+      "track": "阪神芝1400",
+      "name": "フィリーズレビュー",
+      "comment": "行き足つかず後方から伸び切れず11着。後ろすぎて進路も切り替えるロス。しかしスタート課題で出直し。"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "run": "20261210-1500",
+  "checkedAt": "2026-12-10T06:00:18.983574+00:00",
+  "masterExportedAt": "2026-12-09T15:06:58.831Z",
+  "officialRequests": 4,
+  "http200": 4,
+  "http403": 0,
+  "completeOfficialHistories": 4,
+  "officialHistoryRows": 39,
+  "unlinkedReviewsChecked": 20,
+  "newPreparedReviews": 11,
+  "newPreparedHorses": 3,
+  "newBatch": "batch-080",
+  "heldReviews": 9,
+  "heldReasons": {
+    "generic-without-own-finish": 5,
+    "duplicate-review-target": 2,
+    "no-official-match": 2
+  },
+  "savedLinksTotal": 24739,
+  "allPreparedReviews": 24776,
+  "unappliedReviews": 37,
+  "previousHolds": 5,
+  "todayNewPreparedReviews": 32,
+  "gradeHorses": 8,
+  "gradeReviewsInSource": 72,
+  "gradeSDReviewsChecked": 27,
+  "newGradeCandidates": 2,
+  "pendingGradeCandidates": 16,
+  "dbReads": 0,
+  "dbWrites": 0
+}
