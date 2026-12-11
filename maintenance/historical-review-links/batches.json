@@ -566,6 +566,12 @@
       "plan": "maintenance/historical-review-links/batch-081/plan.json",
       "sha256": "32d975d358e4c320fd774de6fdbc013f2172f1effe8877ffb4ba1a51325fb4fd",
       "checkpoint": ".local/historical-review-links/batch-081/checkpoint.json"
+    },
+    {
+      "id": "batch-082",
+      "plan": "maintenance/historical-review-links/batch-082/plan.json",
+      "sha256": "7fdb5e7acf2ca6e6dca33ec6311d61a9e780a29e6abec93b7cbad93a27e824db",
+      "checkpoint": ".local/historical-review-links/batch-082/checkpoint.json"
     }
   ]
 }
