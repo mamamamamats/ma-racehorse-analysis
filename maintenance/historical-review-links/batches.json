@@ -565,25 +565,29 @@
       "id": "batch-081",
       "plan": "maintenance/historical-review-links/batch-081/plan.json",
       "sha256": "32d975d358e4c320fd774de6fdbc013f2172f1effe8877ffb4ba1a51325fb4fd",
-      "checkpoint": ".local/historical-review-links/batch-081/checkpoint.json"
+      "checkpoint": ".local/historical-review-links/batch-081/checkpoint.json",
+      "completed": "maintenance/historical-review-links/batch-081/completed.json"
     },
     {
       "id": "batch-082",
       "plan": "maintenance/historical-review-links/batch-082/plan.json",
       "sha256": "7fdb5e7acf2ca6e6dca33ec6311d61a9e780a29e6abec93b7cbad93a27e824db",
-      "checkpoint": ".local/historical-review-links/batch-082/checkpoint.json"
+      "checkpoint": ".local/historical-review-links/batch-082/checkpoint.json",
+      "completed": "maintenance/historical-review-links/batch-082/completed.json"
     },
     {
       "id": "batch-083",
       "plan": "maintenance/historical-review-links/batch-083/plan.json",
       "sha256": "c6ab522a88b5572afee42af8fa62e89006360ea2f3cc5c56aff916ae0a1037c2",
-      "checkpoint": ".local/historical-review-links/batch-083/checkpoint.json"
+      "checkpoint": ".local/historical-review-links/batch-083/checkpoint.json",
+      "completed": "maintenance/historical-review-links/batch-083/completed.json"
     },
     {
       "id": "batch-084",
       "plan": "maintenance/historical-review-links/batch-084/plan.json",
       "sha256": "ea70f12bfe65d55e0480f1114b52fa4982e2ddc31d9792be8a6689ce24a9053b",
-      "checkpoint": ".local/historical-review-links/batch-084/checkpoint.json"
+      "checkpoint": ".local/historical-review-links/batch-084/checkpoint.json",
+      "completed": "maintenance/historical-review-links/batch-084/completed.json"
     }
   ]
 }

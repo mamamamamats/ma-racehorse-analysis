@@ -1,0 +1,33 @@
+{
+  "run": "20261211-1630",
+  "mode": "apply-prepared-only",
+  "startedAt": "2026-12-11T07:31:09.284Z",
+  "finishedAt": "2026-12-11T07:31:27.677Z",
+  "appliedBatches": [
+    "batch-081",
+    "batch-082",
+    "batch-083",
+    "batch-084"
+  ],
+  "newSavedReviews": 40,
+  "savedHorses": 15,
+  "alreadyLinkedReviews": 0,
+  "skippedReviews": 0,
+  "cumulativeSavedReviews": 24811,
+  "pendingPreparedReviews": 5,
+  "pendingPreparedHorses": 2,
+  "pendingGradeCandidates": 38,
+  "gradeChanges": 0,
+  "dbReads": 15,
+  "dbWrites": 15,
+  "dbErrors": 0,
+  "publicIndexChanged": true,
+  "publicIndexLinks": 24811,
+  "publicIndexSha256": "74c46e5202dbcb87c0b97dc5353d2dced26bf9214f7bf408423361df9032bf3a",
+  "publicCheck": "pending",
+  "publicMasterZipChanged": false,
+  "pauseFlagChanged": false,
+  "fullMasterExportPerformed": false,
+  "originalBodyGradeOrderPreserved": true,
+  "identityMismatchReviewsUntouched": true
+}

@@ -9,8 +9,8 @@
   "dbWrites": 0,
   "updatedAt": "2026-12-11T05:59:55.645355+00:00",
   "lastGradeApprovalReport": "maintenance/review-grade-audit/20261209/README.md",
-  "lastApplyRun": "20261210-1630",
-  "applyReport": "maintenance/historical-review-links/daily-maintenance/20261210-1630/README.md",
+  "lastApplyRun": "20261211-1630",
+  "applyReport": "maintenance/historical-review-links/daily-maintenance/20261211-1630/README.md",
   "nightlyReport": "maintenance/historical-review-links/daily-maintenance/20261211/README.md",
   "gradeCandidateFiles": [
     "maintenance/historical-review-links/daily-maintenance/20261208-0900/grade-candidates.json",
@@ -31,11 +31,11 @@
     "maintenance/historical-review-links/daily-maintenance/20261211-1500/grade-candidates.json"
   ],
   "newGradeCandidates": 4,
-  "applyHandoff": "40 new verified links in batches 081 (15), 082 (10), 083 (10), 084 (5), fifteen horses, are prepared-only for authorized 16:30 apply after latest per-horse preconditions. Batches 078-080 saved 12/10, do not reread. Keep five old holds without DB retries. Thirty-eight grade candidates unapproved (16 carried + 22 today), do not apply. Kuriko Baro debut date conflict held; do not guess or fix. Saved 58 grade corrections must not be rerun.",
-  "lastApplyResult": "saved-32-reviews-9-horses",
-  "lastApplyDbReads": 9,
-  "lastApplyDbWrites": 9,
-  "lastApplyCheckedAt": "2026-12-10T07:30:12.194Z",
+  "applyHandoff": "Batches 081/082/083/084 fully saved (40 reviews / 15 horses), completion records persisted. Five old changed-review holds remain without retry. Thirty-eight grade candidates still unapproved; do not apply or rerun saved 58 corrections. Kuriko Baro identity date conflict remains untouched.",
+  "lastApplyResult": "saved-40-reviews-15-horses",
+  "lastApplyDbReads": 15,
+  "lastApplyDbWrites": 15,
+  "lastApplyCheckedAt": "2026-12-11T07:31:27.677Z",
   "pendingGradeCandidatesToday": 22,
   "pendingGradeCandidatesCarried": 16,
   "lastGradeApprovalAt": "2026-12-09T12:49:45.201Z",
@@ -53,5 +53,5 @@
   "officialAcquisitionAutomationUpdatedAt": "2026-12-09T15:37:17.018345+00:00",
   "nextPreparationScheduledAt": "2026-12-12T09:00:00+09:00",
   "lastApplyDbErrors": 0,
-  "lastApplySavedReviews": 32
+  "lastApplySavedReviews": 40
 }
