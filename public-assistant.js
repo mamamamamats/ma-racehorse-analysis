@@ -187,7 +187,7 @@
       <section><h4>評価の強み</h4>${strengths}</section>
       <section><h4>過去走のレースレベル</h4>
         ${h.customScore!=null&&h.raceLevelBonus>0?`<ul class="pa-aptitude-bonuses"><li><span>レース加点</span><b>+${num(h.raceLevelBonus,2)}</b></li></ul>`:''}
-        <p class="pa-muted">レースレベルは、同じ競馬場・芝ダート・距離・馬場で、前半と後半のラップの速さを合わせて判定します。レースレベルごとの点に馬の回顧評価の係数を掛け、採点対象の全走で平均し、その75%をレース加点にします。回顧Fは平均から除きます。</p>
+        <p class="pa-muted">レースレベルは、同じ競馬場・芝ダート・距離・馬場で、前半と後半のラップの速さを合わせて判定します。レースレベルが高く、そのレースでの馬の回顧評価も高いほど、プラス点が大きくなります。</p>
         <p class="pa-muted">${raceBasis}</p>${levelSummary}
       </section>
       <section><h4>直近の回顧</h4>
@@ -247,17 +247,26 @@
   function predictionHorseList(ranked,selection,openHorses){
     const analysis=SI.analyse(ranked),marks=new Map((selection?.picks||[]).map(h=>[String(h.num),h]));
     const extras=new Set((selection?.extraCandidates||[]).map(h=>String(h.num)));
+    const scoreMax=window.ScoreDisplayScale.maximum(publicAppliedWeights);
     const list=ranked.map(h=>{
       const id=String(h.num),pick=marks.get(id),scored=h.customScore!=null;
       const tag=pick?E(pick.mark):extras.has(id)?'紐候補':'';
       const key=E(id);
+      const partsText=`基礎 ${num(h.baseScore,2)} / 適性 ${scored?num(h.bonusScore,2):'—'} / レース ${h.raceLevelPoint==null?'—':num(h.raceLevelBonus,2)}`;
+      let remaining=scoreMax;
+      const segments=[['base',h.baseScore],['aptitude',h.bonusScore],['race',h.raceLevelBonus]].map(([part,value])=>{
+        const shown=scored&&Number.isFinite(value)?Math.min(remaining,Math.max(0,value)):0;
+        remaining-=shown;
+        return `<i class="pa-prediction-segment ${part}" style="width:${100*shown/scoreMax}%"></i>`;
+      }).join('');
+      const bar=`<span class="pa-prediction-bar" data-score-max="${scoreMax}"><span class="pa-prediction-track" role="img" aria-label="${E(scored?partsText+`。バー上限${scoreMax}点`:'未評価')}" title="${E(scored?partsText:'未評価')}">${segments}</span><small class="pa-prediction-bar-values">${E(partsText)}</small></span>`;
       return `<details data-horse-number="${key}" ${openHorses.has(id)?'open':''}>
-        <summary class="pa-prediction-row"><span class="pa-prediction-mark">${tag}</span><span class="pa-prediction-horse"><strong>${key}番 ${E(h.name)}</strong>${h.runningStyle?.label?`<span class="pa-prediction-style">${E(h.runningStyle.label)}</span>`:''}</span><span class="pa-prediction-points"><b>${num(h.customScore,2)}</b><small>基礎 ${num(h.baseScore,2)} / 適性 ${scored?num(h.bonusScore,2):'—'} / レース ${h.raceLevelPoint==null?'—':num(h.raceLevelBonus,2)}</small></span></summary>
+        <summary class="pa-prediction-row"><span class="pa-prediction-mark">${tag}</span><span class="pa-prediction-horse"><strong>${key}番 ${E(h.name)}</strong>${h.runningStyle?.label?`<span class="pa-prediction-style">${E(h.runningStyle.label)}</span>`:''}</span>${bar}<span class="pa-prediction-points"><b>${num(h.customScore,2)}</b><small>${E(partsText)}</small></span></summary>
         <div class="pa-horse-body">${publicRadar(h)}${horseFoot(h)}</div>
       </details>`;
     }).join('');
     const basis=selection?.mainPattern?PacePredictionModel.labels[selection.mainPattern]+'想定':'スコア順を参考';
-    return panel('予想・全頭評価ランキング',`<div class="pa-prediction-controls"><span class="pa-muted">印の本線 ${E(basis)}</span></div>
+    return panel('予想・全頭評価ランキング',`<div class="pa-prediction-controls"><span class="pa-muted">印の本線 ${E(basis)}</span><span class="pa-prediction-bar-legend"><span><i class="base"></i>基礎点</span><span><i class="aptitude"></i>適性加点</span><span><i class="race"></i>レースレベル加点</span><small>バー上限 ${scoreMax}点</small></span></div>
       ${analysis.allBelow?note('評価できた馬の基礎点はいずれも3.0未満です。'):''}
       <div class="pa-list" id="paHorseList">${list}</div>${list?'':empty('出走馬が登録されていません。')}`);
   }
