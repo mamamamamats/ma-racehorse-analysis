@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "mode": "proposal-only-no-apply",
+  "candidates": [
+    {
+      "id": "RG-da44e31210f3",
+      "horseName": "シーク",
+      "sourceIndex": 7,
+      "original": {
+        "track": "京都芝1600重",
+        "eval": "S",
+        "comment": "スタート悪くなく先行して粘って3着。完璧な競馬で伸びる外を通れていた。スローペースで展開も向いていたが上位の馬に完敗。",
+        "name": "新馬2024/6/23"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "新馬3着だが完璧な競馬・伸びる外を通りスローも向いて上位に完敗と明記。新馬というクラスではなく本文とSの不整合をB案で確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-11"
+    },
+    {
+      "id": "RG-bf1bb8709aa6",
+      "horseName": "シスター",
+      "sourceIndex": 5,
+      "original": {
+        "comment": "中団後ろから伸びきれず7着。位置悪く内前有利の展開が向かず。大きくは止まっていない。時計早くはない。",
+        "track": "中山ダ1200",
+        "name": "1勝クラス",
+        "eval": "D"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "7着だが位置が悪く内前有利が向かず、大きく止まっていないと記載。時計は早くないので一律B以上にはせずD→C案、着差不明のためD据置も含め確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-11"
+    },
+    {
+      "id": "RG-105d42f4cfac",
+      "horseName": "スリーアイランド",
+      "sourceIndex": 1,
+      "original": {
+        "eval": "D",
+        "comment": "スタート早くなく後方から伸びきれず9着。後ろすぎて直線も進路探すロス。着順ほど負けてはいないがスタート",
+        "name": "UHB杯",
+        "track": "札幌芝1200"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "9着だが後方位置と直線で進路を探すロスがあり、着順ほど負けていないと明記。スタート課題を残し、高評価ではなくD→C案として確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-11"
+    },
+    {
+      "id": "RG-7465c60a9e09",
+      "horseName": "スリーアイランド",
+      "sourceIndex": 2,
+      "original": {
+        "name": "北九州記念",
+        "eval": "D",
+        "track": "小倉芝1200",
+        "comment": "中団前目から伸びきれず8着。直線やや進路塞がれたかつハイペースで差し有利の展開がやや向かず。斤量はかなり軽かった。"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "8着だが直線で進路が塞がれ、差し有利も向かなかったと記載。斤量は軽いという留保も尊重し、一律BやFにせずC案として確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-11"
+    }
+  ]
+}

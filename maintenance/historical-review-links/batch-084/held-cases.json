@@ -1,0 +1,91 @@
+[
+  {
+    "horse": "カセノコンコルド",
+    "index": 2,
+    "run": {
+      "eval": "D",
+      "name": "2歳未勝利",
+      "track": "京都ダ1400重",
+      "comment": "行き足つかず後方まま。"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/10/5"
+    ]
+  },
+  {
+    "horse": "カイトベルク",
+    "index": 0,
+    "run": {
+      "track": "東京ダ1600",
+      "eval": "C",
+      "comment": "逃げて失速。",
+      "name": "1勝クラス"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/6/21"
+    ]
+  },
+  {
+    "horse": "カイトベルク",
+    "index": 2,
+    "run": {
+      "name": "未勝利",
+      "eval": "C",
+      "comment": "先行してズルズル後退。",
+      "track": "東京ダ2100"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/2/9"
+    ]
+  },
+  {
+    "horse": "クリコバロー",
+    "index": 0,
+    "run": {
+      "name": "2歳未勝利",
+      "comment": "後方まま。後ろすぎたがジリ足。",
+      "eval": "D",
+      "track": "中京ダ1800"
+    },
+    "status": "horse-identity-anchor-mismatch"
+  },
+  {
+    "horse": "クリコバロー",
+    "index": 1,
+    "run": {
+      "eval": "C",
+      "track": "京都ダ1800",
+      "name": "2歳未勝利",
+      "comment": "中団後ろから伸びきれず8着。後ろすぎた。大きく離されてはいる。スタート"
+    },
+    "status": "horse-identity-anchor-mismatch"
+  },
+  {
+    "horse": "クリコバロー",
+    "index": 2,
+    "run": {
+      "eval": "D",
+      "comment": "後方まま。後ろすぎ",
+      "track": "阪神ダ1800",
+      "name": "2歳未勝利"
+    },
+    "status": "horse-identity-anchor-mismatch"
+  },
+  {
+    "horse": "スカイスプレンダー",
+    "index": 2,
+    "run": {
+      "name": "ゆりかもめ賞",
+      "comment": "スタートイマイチで後ろから向正面でまくって番手から伸びて1着。ドスローペースでうまく動けた。手応え十分もスタートかなり課題",
+      "eval": "B",
+      "track": "東京芝2400"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2026/2/10"
+    ]
+  }
+]
