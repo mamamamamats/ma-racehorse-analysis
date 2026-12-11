@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "mode": "proposal-only-no-apply",
+  "candidates": [
+    {
+      "id": "RG-48b3a8569fef",
+      "horseName": "リノラナキラ",
+      "sourceIndex": 4,
+      "original": {
+        "track": "福島芝1800",
+        "comment": "スタート五分で中団前目につけて直線伸び切れず5着。不利などは受けておらず高評価はできない。展開が完璧に向いていたわけでもないため展開向けば。",
+        "eval": "S",
+        "name": "未勝利"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "5着で不利がなく高評価できないと本文に明記。展開が完璧に向いたわけではないという留保は残すが、Sとは不整合でB案。未勝利というクラスを理由に下げるのではない。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-11"
+    },
+    {
+      "id": "RG-ea6ada46441a",
+      "horseName": "マテンロウサン",
+      "sourceIndex": 4,
+      "original": {
+        "name": "1勝クラス",
+        "comment": "スタート悪くなく先行して伸びて1着。スムーズな競馬で内前有利の展開が向いた。折り合い欠きながら勝ちきれたのは評価できるがメンバーレベルは疑問。休み明けプラス22キロで成長著しければ",
+        "track": "阪神芝1600",
+        "eval": "S"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "折り合いを欠きながら勝った点は評価する一方、内前有利が向いたスムーズな競馬でメンバーレベルにも疑問と記載。Sを断定する根拠が不足するため、能力を残したA案として確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-11"
+    },
+    {
+      "id": "RG-290728b718df",
+      "horseName": "マテンロウサン",
+      "sourceIndex": 7,
+      "original": {
+        "track": "札幌芝1800重",
+        "comment": "行き足ついて先行して伸びきれず6着。差しの届く展開が向いていなかったため評価を下げる必要はない。ややジリ足で馬場も得意ではないか。",
+        "eval": "D",
+        "name": "札幌2歳S"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "6着だが差しの届く展開が向かず評価を下げる必要はないと明記。ジリ足と馬場適性への疑問も残るので一律B以上にはせずC案、着差次第でD据置も含め確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-11"
+    },
+    {
+      "id": "RG-4d8fa4b88ed4",
+      "horseName": "ラスク",
+      "sourceIndex": 5,
+      "original": {
+        "eval": "D",
+        "track": "京都ダ1800 次走小注目",
+        "name": "未勝利",
+        "comment": "スタート悪くなく中団から伸びきれず5着。４コーナースムーズに進出できずやや追い出しが遅れたか。直線最後まで伸びていたため見直しは可能。時計は早くはないが人気ないようなら。"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "5着で4角からの進出・追い出しにロスがあり、直線最後まで伸びて見直し可能と明記。Dは低すぎる可能性。時計は早くないのでA以上にせずB案として確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-11"
+    },
+    {
+      "id": "RG-df4e79cf85d2",
+      "horseName": "レッドクレメンス",
+      "sourceIndex": 3,
+      "original": {
+        "name": "1勝クラス",
+        "track": "中京ダ1800",
+        "comment": "スタート五分で中団から伸び切れず5着。ジリ足だったが外枠で終始外を回すロスがあったため大きく評価を下げる必要はない。",
+        "eval": "D"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "5着で終始外を回すロスがあり、大きく評価を下げる必要はないと本文に明記。ジリ足という留保を残し、DよりBが整合するか確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-11"
+    }
+  ]
+}
