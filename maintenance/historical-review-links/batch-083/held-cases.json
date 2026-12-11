@@ -1,0 +1,88 @@
+[
+  {
+    "horse": "マーレリアン",
+    "index": 1,
+    "run": {
+      "name": "2歳未勝利",
+      "track": "中山芝1600",
+      "comment": "スタート早くなく二の足で中団につけたが伸びず。",
+      "eval": "C"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/12/15"
+    ]
+  },
+  {
+    "horse": "マーレリアン",
+    "index": 2,
+    "run": {
+      "track": "中山ダ1800",
+      "name": "2歳未勝利",
+      "comment": "大敗。",
+      "eval": "D"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/9/14"
+    ]
+  },
+  {
+    "horse": "モズジェネラル",
+    "index": 2,
+    "run": {
+      "name": "3歳以上1勝クラス",
+      "track": "京都ダ1400",
+      "comment": "スタートよく先行して伸びきれず5着。かなりスタート良かったが逆にスタートよすぎたか。ペース早くはなかったが番手の馬のスパートやや早くついていったため最後苦しくなったかも。休み明けプラス10キロで状態上がればもう少し僅差だった可能性あり大きく評価は下げず。",
+      "eval": "B"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2026/11/14",
+      "2026/10/10"
+    ]
+  },
+  {
+    "horse": "リドルトリガー",
+    "index": 2,
+    "run": {
+      "eval": "D",
+      "track": "東京ダ1400",
+      "comment": "逃げて粘りきれず11着。マイペースで走れてジリ足。",
+      "name": "3歳以上1勝クラス"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2026/11/14",
+      "2026/10/4"
+    ]
+  },
+  {
+    "horse": "リドルトリガー",
+    "index": 3,
+    "run": {
+      "name": "1勝クラス",
+      "track": "中京ダ1800",
+      "eval": "C",
+      "comment": "中団後ろまま。"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/12/7"
+    ]
+  },
+  {
+    "horse": "リドルトリガー",
+    "index": 4,
+    "run": {
+      "name": "1勝クラス",
+      "comment": "後方から伸びきれず。後ろすぎ。",
+      "track": "東京ダ1300",
+      "eval": "C"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/11/8"
+    ]
+  }
+]

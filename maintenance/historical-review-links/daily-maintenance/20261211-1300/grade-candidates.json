@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "mode": "proposal-only-no-apply",
+  "candidates": [
+    {
+      "id": "RG-f38b320e2986",
+      "horseName": "カフジニホニウム",
+      "sourceIndex": 2,
+      "original": {
+        "track": "京都ダ1200",
+        "eval": "S",
+        "comment": "スタート行き足ついて先行して直線伸びて2着。終始内をロスなく立ち回れており前有利の展開も向いていたため素直に高評価はできない。勝ち馬が完璧な競馬のため着差は気にしなくて良い",
+        "name": "未勝利"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着だが終始内をロスなく立ち回り前有利も向いて、素直に高評価できないと明記。勝ち馬と着差ほど差がないという見立ては残すがSは過大な可能性がありB案。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-11"
+    },
+    {
+      "id": "RG-c0e8ab6b4efb",
+      "horseName": "カフジニホニウム",
+      "sourceIndex": 4,
+      "original": {
+        "track": "阪神ダ1200稍重",
+        "eval": "S",
+        "comment": "スタート良かったが中団前目に控えて直線外から伸びて３着。内前有利の展開の中やや外を回すロスがあったため見直しは可能上位と差はないが５着馬とも差はない。短縮は良かった。",
+        "name": "未勝利"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "内前有利の中でやや外を回したロスは評価する一方、3着で5着馬とも差がないと記載。Sに必要な強い時計等の根拠が不明なのでA案として確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-11"
+    },
+    {
+      "id": "RG-d7c6a5ebe6d8",
+      "horseName": "オオタニサーン",
+      "sourceIndex": 3,
+      "original": {
+        "name": "1勝クラス",
+        "comment": "スタート悪くなく4番手から伸びきれず4着。初芝でも走れたがスムーズな競馬でやや伸び負け。逃げ馬を活かせすぎたかつペースが流れてしまったのは影響したか？展開はまれば",
+        "track": "函館芝1200",
+        "eval": "D"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "初芝で4着を確保した一方、スムーズに走って伸び負けと記載。大きく崩れた根拠がなくDは低すぎる可能性がありB案。着差不明のためC・D据置も含め確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-11"
+    },
+    {
+      "id": "RG-e4d60b3464bb",
+      "horseName": "オオタニサーン",
+      "sourceIndex": 4,
+      "original": {
+        "track": "東京ダ1400",
+        "name": "未勝利",
+        "eval": "S",
+        "comment": "スタートイマイチも行き足ついて先行して直線伸びて1着。スムーズな競馬で直線時点でやや後ろを離しておりはまった印象はあるが時計もまずまずでの勝利。休み明けでプラス10キロも成長したか。もち時計通りにスムーズに走れれば上のクラスでもチャンスあるかも。スタートはやや不安。今回は完璧。"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "持ち時計とまずまずの勝ち時計は評価してAを残すが、スムーズでハマり今回は完璧と記載。Sを断定するほどのロス克服・ラップ根拠は本文から不明。未勝利勝ちという理由ではなくA案で確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-11"
+    },
+    {
+      "id": "RG-4c2fc95ff4fa",
+      "horseName": "カラヴァジェスティ",
+      "sourceIndex": 1,
+      "original": {
+        "eval": "D",
+        "comment": "中団から伸びきれず5着。スムーズな競馬で直線時点で前の馬が上位も差を詰めきれず。止まっているわけではない。小頭数でスタート今後もでれるか。現状東京ベスト",
+        "track": "東京芝1400",
+        "name": "2勝クラス"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "5着で差を詰めきれない一方、止まっているわけではない・現状東京ベストと記載。小頭数という留保もあるため一律Bへ上げず、Dとの整合をC案で確認。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-11"
+    },
+    {
+      "id": "RG-f7b3f2f21760",
+      "horseName": "カンタベリーバイク",
+      "sourceIndex": 7,
+      "original": {
+        "track": "函館芝1200",
+        "eval": "D",
+        "comment": "出遅れて後方まま。参加できていない。",
+        "name": "新馬2024/6/29"
+      },
+      "proposedGrade": "F",
+      "confidence": "高",
+      "reason": "出遅れて後方まま、参加できていないと明記。能力不足のDではなく能力を評価しにくい参考外Fの候補。Fは高評価ではなく、本人の当該回顧への承認が必要。",
+      "status": "awaiting-user-approval",
+      "date": null,
+      "firstProposedOn": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "run": "20261211-1300",
+  "checkedAt": "2026-12-11T04:01:54.299796+00:00",
+  "masterExportedAt": "2026-12-09T15:06:58.831Z",
+  "officialRequests": 4,
+  "http200": 4,
+  "http403": 0,
+  "completeOfficialHistories": 4,
+  "officialHistoryRows": 40,
+  "unlinkedReviewsChecked": 16,
+  "newPreparedReviews": 10,
+  "newPreparedHorses": 4,
+  "newBatch": "batch-083",
+  "heldReviews": 6,
+  "heldReasons": {
+    "generic-without-own-finish": 4,
+    "ambiguous-official-races": 2
+  },
+  "savedLinksTotal": 24771,
+  "allPreparedReviews": 24811,
+  "unappliedReviews": 40,
+  "previousHolds": 5,
+  "todayNewPreparedReviews": 35,
+  "gradeHorses": 8,
+  "gradeReviewsInSource": 64,
+  "gradeSDReviewsChecked": 24,
+  "newGradeCandidates": 6,
+  "todayGradeCandidates": 18,
+  "carriedGradeCandidates": 16,
+  "pendingGradeCandidates": 34,
+  "dbReads": 0,
+  "dbWrites": 0
+}
