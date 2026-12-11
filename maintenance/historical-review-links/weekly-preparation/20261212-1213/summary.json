@@ -1,0 +1,37 @@
+{
+  "dates": [
+    "2026/12/12",
+    "2026/12/13"
+  ],
+  "officialRaces": 72,
+  "listedHorses": 977,
+  "activeHorses": 974,
+  "publicDataHorses": 588,
+  "missingPublicDataHorses": 386,
+  "reviews": 4128,
+  "screenedSDReviews": 1347,
+  "flaggedReviewsInspected": 192,
+  "newGradeCandidates": 106,
+  "carriedGradeCandidates": 38,
+  "newPreparedReviews": 506,
+  "newPreparedHorses": 205,
+  "matchingCounts": {
+    "no-official-match": 215,
+    "missing-app-race": 154,
+    "ambiguous-official-races": 184,
+    "generic-without-own-finish": 254,
+    "confirmed": 509,
+    "horse-identity-anchor-mismatch": 54,
+    "duplicate-review-target": 4
+  },
+  "dbReads": 0,
+  "dbWrites": 0,
+  "nextBatch": "batch-086",
+  "heldUnlinkedReviews": 868,
+  "runnerStatusCounts": {
+    "matching-held": 248,
+    "new-links-prepared": 205,
+    "public-json-horse-not-found": 386,
+    "no-eligible-unlinked-review": 135
+  }
+}

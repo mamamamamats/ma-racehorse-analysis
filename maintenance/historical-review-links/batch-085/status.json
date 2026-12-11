@@ -1,0 +1,22 @@
+{
+  "id": "batch-085",
+  "preparedAt": "2026-12-11T11:05:01.545Z",
+  "officialHistories": 237,
+  "completeOfficialHistories": 237,
+  "confirmedHorses": 205,
+  "confirmedReviews": 506,
+  "heldReviews": 186,
+  "heldReasons": {
+    "ambiguous-official-races": 27,
+    "generic-without-own-finish": 76,
+    "no-official-match": 31,
+    "missing-app-race": 28,
+    "horse-identity-anchor-mismatch": 19,
+    "duplicate-review-target": 2,
+    "whole-review-metadata-conflict": 3
+  },
+  "dbReads": 0,
+  "dbWrites": 0,
+  "planSha256": "61d62a5ca31c1747fd803531f84bdb18921f9e42ebba5f5bdee60832b6003bd9",
+  "fullDatabaseMatchingComplete": false
+}

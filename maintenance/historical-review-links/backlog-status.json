@@ -674,10 +674,18 @@
       "pendingReviews": 0,
       "pendingHorses": 0,
       "plan": "maintenance/historical-review-links/batch-084/plan.json"
+    },
+    {
+      "id": "batch-085",
+      "confirmedReviews": 506,
+      "completedReviews": 0,
+      "pendingReviews": 506,
+      "pendingHorses": 205,
+      "plan": "maintenance/historical-review-links/batch-085/plan.json"
     }
   ],
-  "confirmedReviews": 24816,
+  "confirmedReviews": 25322,
   "completedReviews": 24811,
-  "pendingReviews": 5,
-  "pendingHorses": 2
+  "pendingReviews": 511,
+  "pendingHorses": 207
 }
