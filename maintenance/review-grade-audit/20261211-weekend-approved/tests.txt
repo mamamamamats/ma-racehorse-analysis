@@ -1,0 +1,112 @@
+✔ rechecks latest review by content, keeps latest order and raw Firestore types, updates only races with precondition (4.00134ms)
+✔ rerun after commit or interrupted checkpoint does not produce a second write (0.284913ms)
+✔ changed reviews, duplicate text, other saved IDs, and an occupied target are held without writes (0.450399ms)
+✔ prepared default preview works from another directory without Firestore reads or writes (123.798735ms)
+apply: read 1, saved 1 horses / 1 reviews
+{
+  "mode": "apply",
+  "planSha256": "f1505be5cafc507bc76a492c322f1040f5594224dbac6f16341d780a55129bbd",
+  "plannedReviews": 2,
+  "knownCompletedReviews": 0,
+  "pendingHorses": 2,
+  "pendingReviews": 2,
+  "selectedHorses": 2,
+  "readHorses": 1,
+  "savedHorses": 1,
+  "linkedReviews": 1,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": {
+    "name": "B",
+    "error": "Firestore HTTP 429 RESOURCE_EXHAUSTED"
+  },
+  "backupDirectory": "/tmp/historical-links-test-1m1wpq/backups/run-nVqNR2"
+}
+check-live: read 1, saved 0 horses / 0 reviews
+{
+  "mode": "check-live",
+  "planSha256": "f1505be5cafc507bc76a492c322f1040f5594224dbac6f16341d780a55129bbd",
+  "plannedReviews": 2,
+  "knownCompletedReviews": 1,
+  "pendingHorses": 1,
+  "pendingReviews": 1,
+  "selectedHorses": 1,
+  "readHorses": 1,
+  "savedHorses": 0,
+  "linkedReviews": 0,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null,
+  "backupDirectory": "/tmp/historical-links-test-1m1wpq/backups/run-jFnjty",
+  "readyReviews": 1
+}
+apply: read 1, saved 1 horses / 1 reviews
+{
+  "mode": "apply",
+  "planSha256": "f1505be5cafc507bc76a492c322f1040f5594224dbac6f16341d780a55129bbd",
+  "plannedReviews": 2,
+  "knownCompletedReviews": 1,
+  "pendingHorses": 1,
+  "pendingReviews": 1,
+  "selectedHorses": 1,
+  "readHorses": 1,
+  "savedHorses": 1,
+  "linkedReviews": 1,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null,
+  "backupDirectory": "/tmp/historical-links-test-1m1wpq/backups/run-BzGCup"
+}
+{
+  "mode": "offline-preview",
+  "planSha256": "f1505be5cafc507bc76a492c322f1040f5594224dbac6f16341d780a55129bbd",
+  "plannedReviews": 2,
+  "knownCompletedReviews": 2,
+  "pendingHorses": 0,
+  "pendingReviews": 0,
+  "selectedHorses": 0,
+  "readHorses": 0,
+  "savedHorses": 0,
+  "linkedReviews": 0,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null
+}
+✔ quota stops immediately; successful checkpoint survives retry and read-only check never commits (22.728024ms)
+✔ a later date/course correction cannot be overwritten by a prepared match with identical prose (0.365944ms)
+✔ compatible live raceRef annotations and their original Firestore types survive linking (0.237042ms)
+{
+  "mode": "offline-preview",
+  "planSha256": "75ec172337b912f5b8181a61a5434de2c54920451e7920da5e60371eef83b23d",
+  "plannedReviews": 1,
+  "knownCompletedReviews": 1,
+  "pendingHorses": 0,
+  "pendingReviews": 0,
+  "selectedHorses": 0,
+  "readHorses": 0,
+  "savedHorses": 0,
+  "linkedReviews": 0,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null
+}
+✔ persisted non-default completion records survive a fresh workspace without live reads (3.47019ms)
+✔ missing reviews do not shift alignment: each review matches its own official facts (2.800173ms)
+✔ two official starts remain ambiguous even if only one appears in app starting lists (0.257112ms)
+✔ same course alone or vague generic text does not authorize a link (0.204433ms)
+✔ incomplete official history, different horse identity, missing app cards and duplicate targets are held (0.326816ms)
+✔ first-sentence own placing supports kanji and ignores another horse and position numbers (0.190423ms)
+✔ course, explicit going, age restriction and obstacle type must agree (0.171225ms)
+✔ date-and-venue in a debut title can validate identity without assuming review chronology (0.421166ms)
+✔ only grade changes; latest links, comments, order and update precondition are retained (2.540598ms)
+✔ changed, ambiguous or conflicting records are skipped and pending decisions rejected (0.391251ms)
+✔ F requires explicit approval; approved F excludes the run without changing its text (0.366786ms)
+✔ D corrections require explicit approval and retain all other review fields (0.350361ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 343.665671
