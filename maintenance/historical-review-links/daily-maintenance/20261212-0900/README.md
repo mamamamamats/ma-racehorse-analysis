@@ -29,3 +29,9 @@ DB読み取り0・書き込み0。評価・公開索引・アプリデータ・�
 - 22件は全体回顧メタデータ・公式馬場の矛盾確認が必要。現在の記録を正しいと推測して自動修正しない。
 - 次回はエコロカディス、エティエンヌ、コウセキ等の未確認馬へ進み、既存履歴が使える場合は再取得しない。新規取得が必要なら公式の実際のリンクから通常HTTPで1件ずつ取得、403でその回の取得を止める。メトロポリターナは除外。
 - [本文点検ログ](grade-screening-log.json)、[選択した照合入力](source-selection.json.gz)、[完全履歴](histories.json)、[集計](summary.json)から再開可能。DBは使わない。
+
+## 再現用入力の注意
+
+全体照合の入力を`matching-master.json.gz`と`matching-histories.json.gz`へ固定保存し、全体で22候補になることを完全再現した。`source-selection.json.gz`と`histories.json`は目視確認対象の抜粋であり、全体の再現入力ではない。馬名の正規化で同一キーになる複数レコードがあり、抜粋入力では選ばれるレコードが変わって32候補になるため、抜粋で増えた10候補は採用していない。全体のレコード競合が残ることを明記し、推測による新規紐付けは行わない。
+
+固定全体入力2ファイルをgzip展開し、`plan-historical-review-links.cjs --master 展開マスター --histories 展開履歴 --out 任意出力`で22候補を再現できる。検証記録は[verification.json](verification.json)。
