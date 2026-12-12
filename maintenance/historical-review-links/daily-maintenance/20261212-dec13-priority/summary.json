@@ -36,5 +36,11 @@
   "dbErrors": 0,
   "skipped": 0,
   "appScoringChanges": false,
-  "gradeChanges": 0
+  "gradeChanges": 0,
+  "skippedIncompleteDebutReviews": 40,
+  "skippedIncompleteDebutReasons": {
+    "debut-missing-explicit-own-finish": 37,
+    "debut-missing-explicit-date": 3
+  },
+  "allUnresolvedReviewCount": 488
 }
