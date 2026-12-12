@@ -20,22 +20,6 @@
       "n": 12
     },
     {
-      "name": "ポッドコンティ",
-      "n": 11
-    },
-    {
-      "name": "マリブオレンジ",
-      "n": 11
-    },
-    {
-      "name": "モヴレクス",
-      "n": 11
-    },
-    {
-      "name": "ラージギャラリー",
-      "n": 11
-    },
-    {
       "name": "リヴァイデント",
       "n": 11
     },
@@ -43282,7 +43266,7 @@
       "n": 5
     }
   ],
-  "lastUpdatedAt": "2026-12-12T01:59:13.289124+00:00",
+  "lastUpdatedAt": "2026-12-12T03:59:24.995666+00:00",
   "priorityUpdate": {
     "report": "maintenance/historical-review-links/weekly-preparation/20261212-1213/README.md",
     "runners": "maintenance/historical-review-links/weekly-preparation/20261212-1213/runners-status.json",
@@ -43312,10 +43296,10 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261212-1100",
-    "report": "maintenance/historical-review-links/daily-maintenance/20261212-1100/README.md",
+    "run": "20261212-1300",
+    "report": "maintenance/historical-review-links/daily-maintenance/20261212-1300/README.md",
     "newPreparedReviews": 0,
-    "heldReviews": 11,
+    "heldReviews": 14,
     "dbReads": 0,
     "dbWrites": 0
   },
@@ -43813,6 +43797,19 @@
       "sdReviewsChecked": 22,
       "newCandidates": 7,
       "report": "maintenance/historical-review-links/daily-maintenance/20261212-1100/README.md"
+    },
+    {
+      "run": "20261212-1300",
+      "horses": [
+        "ポッドコンティ",
+        "マリブオレンジ",
+        "モヴレクス",
+        "ラージギャラリー"
+      ],
+      "sdReviewsChecked": 24,
+      "newCandidates": 6,
+      "mixedReviewContentHolds": 1,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261212-1300/README.md"
     }
   ],
   "lastGradeApproval": {
@@ -44564,6 +44561,25 @@
         "generic-without-own-finish": 3,
         "no-official-match": 4,
         "missing-app-race": 1
+      }
+    },
+    {
+      "run": "20261212-1300",
+      "histories": "maintenance/historical-review-links/daily-maintenance/20261212-1300/histories.json",
+      "horses": [
+        "ポッドコンティ",
+        "マリブオレンジ",
+        "モヴレクス",
+        "ラージギャラリー"
+      ],
+      "complete": 4,
+      "unlinkedReviewsChecked": 14,
+      "newPreparedReviews": 0,
+      "heldReasons": {
+        "generic-without-own-finish": 6,
+        "missing-app-race": 2,
+        "no-official-match": 1,
+        "ambiguous-official-races": 5
       }
     }
   ]
