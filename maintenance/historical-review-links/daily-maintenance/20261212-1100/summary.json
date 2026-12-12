@@ -1,0 +1,30 @@
+{
+  "run": "20261212-1100",
+  "startedAtUTC": "2026-12-12T01:57:00Z",
+  "finishedAtUTC": "2026-12-12T01:59:13.289124+00:00",
+  "officialProfilesFetched": 0,
+  "completeOfficialHistoriesReused": 4,
+  "newUnprocessedHorsesChecked": [
+    "エコロカディス",
+    "エティエンヌ",
+    "コウセキ",
+    "ハイケンス"
+  ],
+  "unlinkedReviewsChecked": 11,
+  "newPreparedReviews": 0,
+  "heldReviews": 11,
+  "heldReasons": {
+    "ambiguous-official-races": 3,
+    "generic-without-own-finish": 3,
+    "no-official-match": 4,
+    "missing-app-race": 1
+  },
+  "sdReviewsChecked": 22,
+  "newGradeCandidates": 7,
+  "pendingGradeCandidates": 49,
+  "completedLinks": 25317,
+  "pendingPreparedLinks": 5,
+  "nextBatch": "batch-086",
+  "dbReads": 0,
+  "dbWrites": 0
+}

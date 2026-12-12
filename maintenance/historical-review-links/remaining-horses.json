@@ -20,22 +20,6 @@
       "n": 12
     },
     {
-      "name": "エコロカディス",
-      "n": 11
-    },
-    {
-      "name": "エティエンヌ",
-      "n": 11
-    },
-    {
-      "name": "コウセキ",
-      "n": 11
-    },
-    {
-      "name": "ハイケンス",
-      "n": 11
-    },
-    {
       "name": "ポッドコンティ",
       "n": 11
     },
@@ -43298,7 +43282,7 @@
       "n": 5
     }
   ],
-  "lastUpdatedAt": "2026-12-11T23:59:56.010157+00:00",
+  "lastUpdatedAt": "2026-12-12T01:59:13.289124+00:00",
   "priorityUpdate": {
     "report": "maintenance/historical-review-links/weekly-preparation/20261212-1213/README.md",
     "runners": "maintenance/historical-review-links/weekly-preparation/20261212-1213/runners-status.json",
@@ -43328,10 +43312,10 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261212-0900",
-    "report": "maintenance/historical-review-links/daily-maintenance/20261212-0900/README.md",
+    "run": "20261212-1100",
+    "report": "maintenance/historical-review-links/daily-maintenance/20261212-1100/README.md",
     "newPreparedReviews": 0,
-    "heldCandidateMatches": 22,
+    "heldReviews": 11,
     "dbReads": 0,
     "dbWrites": 0
   },
@@ -43817,6 +43801,18 @@
       "sdReviewsChecked": 28,
       "newCandidates": 4,
       "report": "maintenance/historical-review-links/daily-maintenance/20261212-0900/README.md"
+    },
+    {
+      "run": "20261212-1100",
+      "horses": [
+        "エコロカディス",
+        "エティエンヌ",
+        "コウセキ",
+        "ハイケンス"
+      ],
+      "sdReviewsChecked": 22,
+      "newCandidates": 7,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261212-1100/README.md"
     }
   ],
   "lastGradeApproval": {
@@ -44549,6 +44545,25 @@
       "heldReasons": {
         "whole-review-metadata-conflict": 18,
         "official-going-not-reproducible": 4
+      }
+    },
+    {
+      "run": "20261212-1100",
+      "histories": "maintenance/historical-review-links/daily-maintenance/20261212-1100/histories.json",
+      "horses": [
+        "エコロカディス",
+        "エティエンヌ",
+        "コウセキ",
+        "ハイケンス"
+      ],
+      "complete": 4,
+      "unlinkedReviewsChecked": 11,
+      "newPreparedReviews": 0,
+      "heldReasons": {
+        "ambiguous-official-races": 3,
+        "generic-without-own-finish": 3,
+        "no-official-match": 4,
+        "missing-app-race": 1
       }
     }
   ]

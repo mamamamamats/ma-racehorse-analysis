@@ -1,0 +1,151 @@
+[
+  {
+    "horse": "エコロカディス",
+    "index": 3,
+    "run": {
+      "track": "小倉ダ1000",
+      "comment": "競走除外",
+      "name": "1勝クラス",
+      "eval": "F"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2026/2/22",
+      "2026/2/8"
+    ]
+  },
+  {
+    "horse": "エコロカディス",
+    "index": 6,
+    "run": {
+      "comment": "中団前目から伸びきれず。ジリ足。",
+      "track": "新潟ダ1200",
+      "name": "1勝クラス",
+      "eval": "D"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/7/26"
+    ]
+  },
+  {
+    "horse": "エコロカディス",
+    "index": 9,
+    "run": {
+      "comment": "先行して伸びず。伸びに欠ける。",
+      "name": "3歳未勝利",
+      "eval": "C",
+      "track": "中山ダ1800"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2025/1/26",
+      "2025/1/13"
+    ]
+  },
+  {
+    "horse": "エティエンヌ",
+    "index": 4,
+    "run": {
+      "comment": "行き足つかず後方から伸びきれず10着。前が止まらない高速馬場。展開待ちでもう少し上がりかかる馬場の方があっている。",
+      "track": "中山ダ1200",
+      "name": "京葉S",
+      "eval": "D"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "エティエンヌ",
+    "index": 5,
+    "run": {
+      "comment": "後方から伸びきれず7着。位置悪く馬群の間を突いていた。展開待ち。",
+      "track": "京都ダ1200",
+      "name": "大和S",
+      "eval": "D"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2026/2/10"
+    ]
+  },
+  {
+    "horse": "ハイケンス",
+    "index": 0,
+    "run": {
+      "comment": "逃げたがまくられて粘れず。マイペースで走れず厳しい展開。ノーチャンスも負けすぎ。",
+      "name": "1勝クラス",
+      "eval": "F",
+      "track": "新潟ダ1800稍重"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2026/5/3"
+    ]
+  },
+  {
+    "horse": "ハイケンス",
+    "index": 1,
+    "run": {
+      "track": "中京ダ1400",
+      "eval": "C",
+      "name": "1勝クラス",
+      "comment": "行き足つかず中団後ろまま。位置悪く外を走った馬が上位の中内を走っていたがジリ足。休み明け"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2026/3/21",
+      "2025/12/7"
+    ]
+  },
+  {
+    "horse": "ハイケンス",
+    "index": 3,
+    "run": {
+      "comment": "中団後方まま。位置悪かったがジリ足。",
+      "name": "1勝クラス",
+      "eval": "D",
+      "track": "京都ダ1400不"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/10/4"
+    ]
+  },
+  {
+    "horse": "コウセキ",
+    "index": 4,
+    "run": {
+      "name": "鹿ヶ谷特別",
+      "eval": "B",
+      "comment": "スタートよく先行して粘って3着。内前残りの展開が向いた。上位と差を詰めれず。",
+      "track": "京都芝1200"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "コウセキ",
+    "index": 7,
+    "run": {
+      "eval": "B",
+      "name": "勝浦特別",
+      "track": "中山芝1200",
+      "comment": "逃げて粘って2着。マイペースで走れてスムーズな競馬。内前有利の展開が向いた。力出し切った。"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "コウセキ",
+    "index": 11,
+    "run": {
+      "name": "未勝利",
+      "eval": "S",
+      "track": "京都芝1200",
+      "comment": "逃げて押し切って1着。スムーズな競馬で内前有利の展開が向いた。楽なペース。"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  }
+]
