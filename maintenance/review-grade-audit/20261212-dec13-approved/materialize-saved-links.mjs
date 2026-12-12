@@ -1,0 +1,21 @@
+/* Offline JSON refresh from successful batch086 receipts. No DB or network. */
+import fs from 'node:fs/promises';import path from 'node:path';import {fileURLToPath}from'node:url';import {gunzipSync}from'node:zlib';import {spawnSync}from'node:child_process';import assert from'node:assert/strict';import {prepareHorse,decode}from'../../../scripts/apply-historical-review-links.mjs';
+const dir=path.dirname(fileURLToPath(import.meta.url)),root=path.resolve(dir,'../../..'),archive=JSON.parse(gunzipSync(await fs.readFile(path.join(root,'maintenance/historical-review-links/batch-086/receipts-run-XYsyJt.json.gz')))),files=new Map(archive.files.map(f=>[f.name,JSON.parse(f.content)])),plan=JSON.parse(await fs.readFile(path.join(dir,'plan.json'))),patches=[];
+for(const[file,c]of files){if(!file.endsWith('.commit.json'))continue;const raw=files.get(file.replace('.commit.json','.before.json')),p=prepareHorse(raw,c.entries);assert.equal(p.accepted.length,c.entries.length);assert.equal(c.response.writeResults.length,1);const old=decode(raw.fields.races),next=decode(p.write.update.fields.races);for(const u of c.entries){const found=old.map((r,i)=>['name','track','comment','eval'].every(k=>(r[k]||'')===(u.original[k]||''))?i:-1).filter(i=>i>=0);assert.equal(found.length,1);const after=next[found[0]];assert.equal(after.raceId,u.raceId);patches.push({horseName:u.horseName,original:u.original,after,commitTime:c.response.commitTime});}}
+assert.equal(patches.length,146);
+const py=`import sys,json,pathlib,zipfile,hashlib,datetime
+x=json.load(sys.stdin);p=pathlib.Path(x['root'])/'keiba-data.json.zip';raw=p.read_bytes();z=zipfile.ZipFile(p);name=z.namelist()[0];old=json.loads(z.read(name));data=json.loads(z.read(name));horses={h['name']:h for h in data['horses']};approved={(u['horseName'],u['original'].get('name',''),u['original'].get('track',''),u['original'].get('comment','')):u['proposedGrade'] for u in x['approved']};changed=set();checked=0
+for item in x['patches']:
+ h=horses[item['horseName']];o=item['original'];matches=[r for r in h['races'] if all(r.get(k,'')==o.get(k,'') for k in ['name','track','comment'])];assert len(matches)==1,(item['horseName'],len(matches));r=matches[0];key=(item['horseName'],o.get('name',''),o.get('track',''),o.get('comment',''));assert r['eval']==approved.get(key,o['eval']),(item['horseName'],'unexpected public grade');after=item['after'];assert not r.get('raceId') or r['raceId']==after['raceId'];
+ if r.get('raceId')==after['raceId']:checked+=1;continue
+ before=json.loads(json.dumps(r))
+ for k in ['raceId','raceRef','linkVerification']:r[k]=after[k]
+ assert {k:v for k,v in before.items() if k not in ['raceId','raceRef','linkVerification']}=={k:v for k,v in r.items() if k not in ['raceId','raceRef','linkVerification']}
+ if before!=r:
+  changed.add(item['horseName']);current=h.get('_publicSnapshotAt','');commit=item['commitTime'];
+  if not isinstance(current,str) or not current or current<commit:h['_publicSnapshotAt']=commit;h['archiveUpdatedAt']=commit
+ checked+=1
+assert old['raceDays']==data['raceDays'] and old['memos']==data['memos'] and old['exportedAt']==data['exportedAt'];assert len(old['horses'])==len(data['horses']);assert [h['name'] for h in old['horses']]==[h['name'] for h in data['horses']];assert all(h==data['horses'][i] for i,h in enumerate(old['horses']) if h['name'] not in changed)
+with zipfile.ZipFile(str(p)+'.tmp','w',zipfile.ZIP_DEFLATED,compresslevel=9) as zz:zz.writestr(name,json.dumps(data,ensure_ascii=False,separators=(',',':')))
+pathlib.Path(str(p)+'.tmp').replace(p);print(json.dumps({'verifiedSavedLinks':checked,'newlyMaterializedHorseCount':len(changed),'newlyMaterializedHorses':sorted(changed),'onlyLinkFieldsChanged':True,'gradesCommentsOrderPreserved':True,'baselineExportedAtUnchanged':data['exportedAt'],'beforeSha256':hashlib.sha256(raw).hexdigest(),'afterSha256':hashlib.sha256(p.read_bytes()).hexdigest(),'extraDbReads':0,'dbWrites':0}))`;
+const p=spawnSync('python',['-c',py],{input:JSON.stringify({root,patches,approved:plan.updates}),encoding:'utf8',maxBuffer:16*1024*1024});if(p.status!==0)throw Error(p.stderr);await fs.writeFile(path.join(dir,'link-materialization.json'),JSON.stringify(JSON.parse(p.stdout),null,2)+'\n');console.log(p.stdout);

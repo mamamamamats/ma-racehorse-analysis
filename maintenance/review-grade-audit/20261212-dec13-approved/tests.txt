@@ -1,0 +1,16 @@
+✔ all immutable batches validate and preview all pending entries offline from any directory (916.416421ms)
+✔ each newly packaged entry reproduces its unique official match, without duplicates or unverifiable URLs (1157.220254ms)
+✔ archived source responses retain their hashes and the recorded number of retrievals (1100.351775ms)
+✔ dated debut opt-in requires exact date, own finish and course and preserves default exclusion (199.885469ms)
+✔ only grade changes; latest links, comments, order and update precondition are retained (2.671196ms)
+✔ changed, ambiguous or conflicting records are skipped and pending decisions rejected (0.480022ms)
+✔ F requires explicit approval; approved F excludes the run without changing its text (0.298429ms)
+✔ D corrections require explicit approval and retain all other review fields (0.335234ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3550.647375

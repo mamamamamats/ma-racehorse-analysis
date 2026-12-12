@@ -44299,11 +44299,14 @@
     }
   ],
   "lastGradeApproval": {
-    "report": "maintenance/review-grade-audit/20261211-weekend-approved/README.md",
-    "saved": 106,
-    "run": "run-6p4W73",
-    "candidateFile": "maintenance/historical-review-links/weekly-preparation/20261212-1213/grade-candidates.json",
-    "status": "saved"
+    "run": "run-uho9Hg",
+    "report": "maintenance/review-grade-audit/20261212-dec13-approved/README.md",
+    "saved": 34,
+    "candidateFile": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/grade-candidates.json",
+    "status": "saved",
+    "dbReads": 33,
+    "dbWrites": 33,
+    "errors": 0
   },
   "userDeferredHorses": [
     {
@@ -45374,5 +45377,11 @@
     "dbReads": 0,
     "dbWrites": 0,
     "errors": 0
+  },
+  "lastPublicJsonRefresh": {
+    "report": "maintenance/review-grade-audit/20261212-dec13-approved/README.md",
+    "verifiedGrades": 34,
+    "materializedSavedLinks": 146,
+    "extraDbReads": 0
   }
 }

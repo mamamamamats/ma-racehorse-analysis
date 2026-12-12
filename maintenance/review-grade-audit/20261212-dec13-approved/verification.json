@@ -1,0 +1,18 @@
+{
+  "publicZipSha256": "d9a784ba9144cec782a758a9c4cf64e17fde01ab6dcbc666bf2386c564092f52",
+  "approvedReviewsVerified": 34,
+  "savedLinksVerified": 146,
+  "override": "RG-a0770fd86486=F",
+  "dbReads": 33,
+  "dbWrites": 33,
+  "extraVerificationDbReads": 0,
+  "dbErrors": 0,
+  "skipped": 0,
+  "protectedFilesUnchanged": [
+    "verified-review-links.json",
+    "maintenance/historical-review-links/db-write-pause.json",
+    "maintenance/historical-review-links/batch-086/plan.json",
+    "maintenance/historical-review-links/batches.json"
+  ],
+  "noNewOrEditedReviewTextFoundOnJsonRefresh": true
+}
