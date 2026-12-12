@@ -1,0 +1,23 @@
+{
+  "run": "20261212-1630",
+  "checkedAtUTC": "2026-12-12T07:29:03.922815+00:00",
+  "startedAtUTC": "2026-12-12T07:28:06Z",
+  "dbOperationsStarted": false,
+  "reason": "No eligible newly prepared links; five existing changed-review holds are not authorized for blind retry",
+  "dbPauseFlag": false,
+  "newLinkedReviews": 0,
+  "completedReviews": 25317,
+  "pendingReviews": 5,
+  "pendingHorses": 2,
+  "pendingGradeCandidates": 57,
+  "newGradeCandidatesToday": 19,
+  "gradeReport": "maintenance/historical-review-links/daily-maintenance/20261212/README.md",
+  "publicIndexChanged": false,
+  "applicationDataChanged": false,
+  "dbReadAttempts": 0,
+  "dbWriteAttempts": 0,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "dbErrors": 0,
+  "liveQuotaStatus": "not checked; no database request made"
+}
