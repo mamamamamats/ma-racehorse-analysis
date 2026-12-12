@@ -1,0 +1,17 @@
+{
+  "protectedFilesUnchanged": {
+    "keiba-data.json.zip": "da3bf51e89a103af026b5f04525c9f9a2e3e88f8423a8464c6a886c842ed57a2",
+    "verified-review-links.json": "18ca22fcf9813696aa623cadb7304eb951366aabf4a3000ef0f1a45d4d0b05c4",
+    "maintenance/historical-review-links/batches.json": "8897e230d4f4a091cda783b00845ad78e9a896238f2249e137cbc1737f725491",
+    "maintenance/historical-review-links/backlog-status.json": "8a047cbba78923398b14fb00dbf4a0b7300743cae7b9a094d9d204a5b0e704df",
+    "maintenance/historical-review-links/db-write-pause.json": "2f792eae2795e9834fac82eaf235d68075da5710003b85dc8027998451e3e1c3",
+    "maintenance/historical-review-links/batch-085/plan.json": "61d62a5ca31c1747fd803531f84bdb18921f9e42ebba5f5bdee60832b6003bd9"
+  },
+  "testsPassed": 10,
+  "originalReviewsUnchanged": true,
+  "newCandidatesUnique": true,
+  "existingCandidatesPreserved": 2,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "newHttpRequests": 0
+}

@@ -1,0 +1,44 @@
+{
+  "fullReplayInputs": [
+    {
+      "path": "maintenance/historical-review-links/daily-maintenance/20261212-0900/matching-master.json.gz",
+      "sha256": "79d1881239e796ac52765b6e5a6785b1151906e70f34e2f3c681c9956f4c00b7"
+    },
+    {
+      "path": "maintenance/historical-review-links/daily-maintenance/20261212-0900/matching-histories.json.gz",
+      "sha256": "3dd2de94af81499a45223b734f517e1fb0c02d4c97491955dc93347f3ec702f0"
+    }
+  ],
+  "officialHistories": [
+    {
+      "horseName": "リヴァイデント",
+      "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021103490/52",
+      "retrievedAt": "2026-12-09T15:35:40+00:00",
+      "complete": true,
+      "rawSourceLocation": "maintenance/historical-review-links/daily-maintenance/20261209-recovery/ and 20261210-0900/; see those source manifests"
+    },
+    {
+      "horseName": "アナレクタ",
+      "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021103532/09",
+      "retrievedAt": "2026-12-10T00:05:15+00:00",
+      "complete": true,
+      "rawSourceLocation": "maintenance/historical-review-links/daily-maintenance/20261209-recovery/ and 20261210-0900/; see those source manifests"
+    },
+    {
+      "horseName": "ヴァンヤール",
+      "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102018101087/2E",
+      "retrievedAt": "2026-12-10T00:04:38+00:00",
+      "complete": true,
+      "rawSourceLocation": "maintenance/historical-review-links/daily-maintenance/20261209-recovery/ and 20261210-0900/; see those source manifests"
+    },
+    {
+      "horseName": "ヴェロクオーレ",
+      "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021101397/68",
+      "retrievedAt": "2026-12-10T00:05:00+00:00",
+      "complete": true,
+      "rawSourceLocation": "maintenance/historical-review-links/daily-maintenance/20261209-recovery/ and 20261210-0900/; see those source manifests"
+    }
+  ],
+  "sourceZipSha256": "da3bf51e89a103af026b5f04525c9f9a2e3e88f8423a8464c6a886c842ed57a2",
+  "sourceExportedAt": "2026-12-11T12:33:48.390Z"
+}

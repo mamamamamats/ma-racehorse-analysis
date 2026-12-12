@@ -1,0 +1,18 @@
+✔ all immutable batches validate and preview all pending entries offline from any directory (773.795037ms)
+✔ each newly packaged entry reproduces its unique official match, without duplicates or unverifiable URLs (1096.841938ms)
+✔ archived source responses retain their hashes and the recorded number of retrievals (467.178182ms)
+✔ missing reviews do not shift alignment: each review matches its own official facts (3.177016ms)
+✔ two official starts remain ambiguous even if only one appears in app starting lists (0.293411ms)
+✔ same course alone or vague generic text does not authorize a link (0.20654ms)
+✔ incomplete official history, different horse identity, missing app cards and duplicate targets are held (0.396907ms)
+✔ first-sentence own placing supports kanji and ignores another horse and position numbers (0.195594ms)
+✔ course, explicit going, age restriction and obstacle type must agree (0.177347ms)
+✔ date-and-venue in a debut title can validate identity without assuming review chronology (0.460933ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2475.426707

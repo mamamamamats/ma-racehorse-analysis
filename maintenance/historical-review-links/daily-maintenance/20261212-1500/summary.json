@@ -1,0 +1,31 @@
+{
+  "run": "20261212-1500",
+  "startedAtUTC": "2026-12-12T05:56:27Z",
+  "finishedAtUTC": "2026-12-12T05:58:38.792714+00:00",
+  "officialProfilesFetched": 0,
+  "completeOfficialHistoriesReused": 4,
+  "newUnprocessedHorsesChecked": [
+    "リヴァイデント",
+    "ヴァンヤール",
+    "ヴェロクオーレ",
+    "アナレクタ"
+  ],
+  "unlinkedReviewsChecked": 16,
+  "newPreparedReviews": 0,
+  "heldReviews": 16,
+  "heldReasons": {
+    "generic-without-own-finish": 8,
+    "ambiguous-official-races": 4,
+    "no-official-match": 2,
+    "missing-app-race": 2
+  },
+  "sdReviewsChecked": 19,
+  "newGradeCandidates": 2,
+  "existingCandidatesPreserved": 2,
+  "pendingGradeCandidates": 57,
+  "completedLinks": 25317,
+  "pendingPreparedLinks": 5,
+  "nextBatch": "batch-086",
+  "dbReads": 0,
+  "dbWrites": 0
+}

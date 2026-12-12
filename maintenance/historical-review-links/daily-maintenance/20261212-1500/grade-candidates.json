@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-71db023baaf6",
+      "horseName": "リヴァイデント",
+      "sourceIndex": 7,
+      "original": {
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 7,
+          "officialDate": "2024/11/30",
+          "verifiedAt": "2026-12-02T02:48:20Z",
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021103490/52",
+          "officialFieldSize": 13,
+          "officialGoing": "良"
+        },
+        "raceRef": {
+          "name": "3歳以上1勝クラス",
+          "raceName": "3歳以上1勝クラス",
+          "venue": "中京",
+          "date": "2024/11/30",
+          "dayId": "day-2024-11-30",
+          "raceNumber": 3,
+          "surface": "ダート",
+          "trackCondition": "良",
+          "grade": "1s",
+          "distance": 1800,
+          "r": 3,
+          "track": "ダート1800"
+        },
+        "comment": "スタート五分で中団につけたが早めに仕掛ける馬が多く直線後方から伸びきれず7着。直線時点で位置下げすぎた。止まってはいない。",
+        "track": "中京ダ1800",
+        "raceId": "race_day-2024-11-30_%E4%B8%AD%E4%BA%AC_3",
+        "name": "1勝クラス",
+        "eval": "D"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "7着だが早めの進出に対応できず位置を下げ、直線時点で後ろすぎたと記載。止まってはいない一方、明確な強い競馬の根拠もなくDから一段の見直し案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-12"
+    },
+    {
+      "id": "RG-f16ae201bcd5",
+      "horseName": "ヴェロクオーレ",
+      "sourceIndex": 5,
+      "original": {
+        "raceId": "race_day-2025-07-26_%E4%B8%AD%E4%BA%AC_6",
+        "track": "中京ダ1400",
+        "linkVerification": {
+          "officialFinish": 5,
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021101397/68",
+          "officialDate": "2025/7/26",
+          "verifiedAt": "2026-12-02T04:24:40Z",
+          "officialGoing": "良",
+          "officialFieldSize": 16
+        },
+        "raceRef": {
+          "trackCondition": "良",
+          "venue": "中京",
+          "distance": 1400,
+          "date": "2025/7/26",
+          "dayId": "day-2025-07-26",
+          "surface": "ダート",
+          "name": "四日市特別",
+          "raceNumber": 6,
+          "r": 6,
+          "track": "ダート1400",
+          "raceName": "四日市特別",
+          "grade": "op"
+        },
+        "comment": "スタートよく先行して伸びきれず5着。やや前離しすぎたがスムーズな競馬で伸び負け。上位の時計は結構早い。外枠",
+        "name": "四日市特別",
+        "eval": "D"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "スムーズに走って伸び負けた5着だが上位の時計は早いとの記載。高評価にはせず、Dから一段だけ見直す案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-12"
+    }
+  ]
+}

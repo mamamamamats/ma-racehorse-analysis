@@ -1,0 +1,592 @@
+[
+  {
+    "horseName": "リヴァイデント",
+    "sourceIndex": 0,
+    "original": {
+      "eval": "D",
+      "name": "1勝クラス",
+      "comment": "後方まま。",
+      "track": "中京芝2000稍重"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "大敗・ジリ足の記載、または変更根拠不足。ヴェロクオーレのS2着はスタートで脚を使った根拠もあり今回は現評価を維持。"
+  },
+  {
+    "horseName": "リヴァイデント",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "後方まま。後ろすぎ。",
+      "eval": "D",
+      "name": "1勝クラス",
+      "track": "新潟芝1600稍重"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "大敗・ジリ足の記載、または変更根拠不足。ヴェロクオーレのS2着はスタートで脚を使った根拠もあり今回は現評価を維持。"
+  },
+  {
+    "horseName": "リヴァイデント",
+    "sourceIndex": 4,
+    "original": {
+      "track": "京都芝2200",
+      "name": "1勝クラス",
+      "eval": "D",
+      "comment": "スタートイマイチで後方から伸びきれず7着。後ろで前有利の展開向かずも内をロスなく立ち回れた割にはジリ足。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "大敗・ジリ足の記載、または変更根拠不足。ヴェロクオーレのS2着はスタートで脚を使った根拠もあり今回は現評価を維持。"
+  },
+  {
+    "horseName": "リヴァイデント",
+    "sourceIndex": 6,
+    "original": {
+      "name": "1勝クラス",
+      "eval": "D",
+      "track": "中京ダ1800",
+      "comment": "スタート五分も控えて中断後ろから伸びきれず。ジリ足。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "大敗・ジリ足の記載、または変更根拠不足。ヴェロクオーレのS2着はスタートで脚を使った根拠もあり今回は現評価を維持。"
+  },
+  {
+    "horseName": "リヴァイデント",
+    "sourceIndex": 7,
+    "original": {
+      "linkVerification": {
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFinish": 7,
+        "officialDate": "2024/11/30",
+        "verifiedAt": "2026-12-02T02:48:20Z",
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021103490/52",
+        "officialFieldSize": 13,
+        "officialGoing": "良"
+      },
+      "raceRef": {
+        "name": "3歳以上1勝クラス",
+        "raceName": "3歳以上1勝クラス",
+        "venue": "中京",
+        "date": "2024/11/30",
+        "dayId": "day-2024-11-30",
+        "raceNumber": 3,
+        "surface": "ダート",
+        "trackCondition": "良",
+        "grade": "1s",
+        "distance": 1800,
+        "r": 3,
+        "track": "ダート1800"
+      },
+      "comment": "スタート五分で中団につけたが早めに仕掛ける馬が多く直線後方から伸びきれず7着。直線時点で位置下げすぎた。止まってはいない。",
+      "track": "中京ダ1800",
+      "raceId": "race_day-2024-11-30_%E4%B8%AD%E4%BA%AC_3",
+      "name": "1勝クラス",
+      "eval": "D"
+    },
+    "decision": "new-proposal",
+    "candidateId": "RG-71db023baaf6",
+    "reason": "7着だが早めの進出に対応できず位置を下げ、直線時点で後ろすぎたと記載。止まってはいない一方、明確な強い競馬の根拠もなくDから一段の見直し案。"
+  },
+  {
+    "horseName": "リヴァイデント",
+    "sourceIndex": 10,
+    "original": {
+      "eval": "D",
+      "name": "未勝利",
+      "track": "福島芝2000",
+      "comment": "行き足つかず後方まま、"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "大敗・ジリ足の記載、または変更根拠不足。ヴェロクオーレのS2着はスタートで脚を使った根拠もあり今回は現評価を維持。"
+  },
+  {
+    "horseName": "ヴァンヤール",
+    "sourceIndex": 0,
+    "original": {
+      "raceRef": {
+        "surface": "ダート",
+        "track": "ダート1900",
+        "grade": "g3",
+        "raceNumber": 11,
+        "distance": 1900,
+        "date": "2026/5/23",
+        "dayId": "day-2026-05-23",
+        "raceName": "平安S",
+        "r": 11,
+        "name": "平安S",
+        "venue": "京都",
+        "trackCondition": "稍重"
+      },
+      "linkVerification": {
+        "source": "jra-official-history",
+        "verifiedAt": "2026-12-02T04:24:40Z",
+        "officialDate": "2026/5/23",
+        "officialFieldSize": 16,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102018101087/2E",
+        "officialFinish": 5,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "going"
+        ],
+        "officialGoing": "稍重"
+      },
+      "raceId": "race_day-2026-05-23_%E4%BA%AC%E9%83%BD_11",
+      "eval": "D",
+      "name": "平安S",
+      "track": "京都ダ1900稍重",
+      "comment": "後方から早めに動いて伸びきれず5着。タフな展開は向いたが4コーナーで内目をついて若干進出遅れた印象。最後まで止まっておらず人気以上に走れたが今後も展開待ち"
+    },
+    "decision": "existing-candidate-preserved",
+    "candidateId": "RG-86d82544d5aa",
+    "reason": "12/10の未承認候補を保持し重複提案しない。"
+  },
+  {
+    "horseName": "ヴェロクオーレ",
+    "sourceIndex": 1,
+    "original": {
+      "track": "京都ダ1400",
+      "raceRef": {
+        "name": "羅生門S",
+        "date": "2026/1/17",
+        "raceName": "羅生門S",
+        "surface": "ダート",
+        "grade": "g3",
+        "track": "ダート1400",
+        "trackCondition": "良",
+        "raceNumber": 11,
+        "r": 11,
+        "venue": "京都",
+        "distance": 1400,
+        "dayId": "day-2026-01-17"
+      },
+      "comment": "スタートよく逃げて粘りきれず6着。番手の勝ち馬に早めに被されたがマイペースでは走れており評価はできない。もう少し走れるはずだが？",
+      "raceId": "race_day-2026-01-17_%E4%BA%AC%E9%83%BD_11",
+      "linkVerification": {
+        "officialDate": "2026/1/17",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021101397/68",
+        "officialGoing": "良",
+        "verifiedAt": "2026-12-02T04:24:40Z",
+        "officialFieldSize": 16,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFinish": 6,
+        "source": "jra-official-history"
+      },
+      "eval": "D",
+      "name": "羅生門S"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "大敗・ジリ足の記載、または変更根拠不足。ヴェロクオーレのS2着はスタートで脚を使った根拠もあり今回は現評価を維持。"
+  },
+  {
+    "horseName": "ヴェロクオーレ",
+    "sourceIndex": 3,
+    "original": {
+      "raceId": "race_day-2025-10-18_%E4%BA%AC%E9%83%BD_9",
+      "track": "京都ダ1400稍重",
+      "comment": "先行して伸びて1着。スムーズな競馬で前有利の展開と馬場が向いた。完勝も馬群で揉まれてどうか。",
+      "name": "2勝クラス",
+      "eval": "S",
+      "linkVerification": {
+        "officialFieldSize": 12,
+        "officialFinish": 1,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "going"
+        ],
+        "officialDate": "2025/10/18",
+        "verifiedAt": "2026-12-02T04:24:40Z",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021101397/68",
+        "source": "jra-official-history",
+        "officialGoing": "稍重"
+      },
+      "raceRef": {
+        "dayId": "day-2025-10-18",
+        "r": 9,
+        "raceName": "3歳以上2勝クラス",
+        "venue": "京都",
+        "raceNumber": 9,
+        "track": "ダート1400",
+        "date": "2025/10/18",
+        "surface": "ダート",
+        "grade": "2s",
+        "trackCondition": "稍重",
+        "distance": 1400,
+        "name": "3歳以上2勝クラス"
+      }
+    },
+    "decision": "existing-candidate-preserved",
+    "candidateId": "RG-87b5a33c44b1",
+    "reason": "12/10の未承認候補を保持し重複提案しない。"
+  },
+  {
+    "horseName": "ヴェロクオーレ",
+    "sourceIndex": 5,
+    "original": {
+      "raceId": "race_day-2025-07-26_%E4%B8%AD%E4%BA%AC_6",
+      "track": "中京ダ1400",
+      "linkVerification": {
+        "officialFinish": 5,
+        "source": "jra-official-history",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021101397/68",
+        "officialDate": "2025/7/26",
+        "verifiedAt": "2026-12-02T04:24:40Z",
+        "officialGoing": "良",
+        "officialFieldSize": 16
+      },
+      "raceRef": {
+        "trackCondition": "良",
+        "venue": "中京",
+        "distance": 1400,
+        "date": "2025/7/26",
+        "dayId": "day-2025-07-26",
+        "surface": "ダート",
+        "name": "四日市特別",
+        "raceNumber": 6,
+        "r": 6,
+        "track": "ダート1400",
+        "raceName": "四日市特別",
+        "grade": "op"
+      },
+      "comment": "スタートよく先行して伸びきれず5着。やや前離しすぎたがスムーズな競馬で伸び負け。上位の時計は結構早い。外枠",
+      "name": "四日市特別",
+      "eval": "D"
+    },
+    "decision": "new-proposal",
+    "candidateId": "RG-f16ae201bcd5",
+    "reason": "スムーズに走って伸び負けた5着だが上位の時計は早いとの記載。高評価にはせず、Dから一段だけ見直す案。"
+  },
+  {
+    "horseName": "ヴェロクオーレ",
+    "sourceIndex": 6,
+    "original": {
+      "linkVerification": {
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021101397/68",
+        "officialFieldSize": 12,
+        "source": "jra-official-history",
+        "officialGoing": "重",
+        "verifiedAt": "2026-12-02T04:24:40Z",
+        "officialDate": "2025/3/16",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "going"
+        ],
+        "officialFinish": 2
+      },
+      "comment": "スタートイマイチも二の足で先行して粘って2着。スタートでかなり足を使ってしまった分か。前有利の馬場は向いていた。スタート",
+      "track": "阪神ダ1400重",
+      "raceId": "race_day-2025-03-16_%E9%98%AA%E7%A5%9E_12",
+      "raceRef": {
+        "dayId": "day-2025-03-16",
+        "distance": 1400,
+        "venue": "阪神",
+        "trackCondition": "重",
+        "track": "ダート1400",
+        "surface": "ダート",
+        "date": "2025/3/16",
+        "r": 12,
+        "grade": "2s",
+        "raceName": "4歳以上2勝クラス",
+        "raceNumber": 12,
+        "name": "4歳以上2勝クラス"
+      },
+      "eval": "S",
+      "name": "2勝クラス"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "大敗・ジリ足の記載、または変更根拠不足。ヴェロクオーレのS2着はスタートで脚を使った根拠もあり今回は現評価を維持。"
+  },
+  {
+    "horseName": "ヴェロクオーレ",
+    "sourceIndex": 9,
+    "original": {
+      "raceId": "race_day-2024-08-17_%E4%B8%AD%E4%BA%AC_2",
+      "name": "未勝利",
+      "eval": "D",
+      "linkVerification": {
+        "officialFieldSize": 16,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFinish": 6,
+        "source": "jra-official-history",
+        "officialDate": "2024/8/17",
+        "officialGoing": "良",
+        "verifiedAt": "2026-12-02T04:24:40Z",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021101397/68"
+      },
+      "raceRef": {
+        "name": "3歳未勝利",
+        "raceNumber": 2,
+        "r": 2,
+        "distance": 1800,
+        "venue": "中京",
+        "date": "2024/8/17",
+        "dayId": "day-2024-08-17",
+        "surface": "ダート",
+        "trackCondition": "良",
+        "raceName": "3歳未勝利",
+        "grade": "un",
+        "track": "ダート1800"
+      },
+      "track": "中京ダ1800",
+      "comment": "スタート悪くなく中団前目から伸び切れず6着。ジリ足で上位とは離されているため評価はできない。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "大敗・ジリ足の記載、または変更根拠不足。ヴェロクオーレのS2着はスタートで脚を使った根拠もあり今回は現評価を維持。"
+  },
+  {
+    "horseName": "アナレクタ",
+    "sourceIndex": 0,
+    "original": {
+      "comment": "中断前目から伸びず。ジリ足。",
+      "track": "京都芝1200稍重",
+      "eval": "D",
+      "name": "1勝クラス"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "大敗・ジリ足の記載、または変更根拠不足。ヴェロクオーレのS2着はスタートで脚を使った根拠もあり今回は現評価を維持。"
+  },
+  {
+    "horseName": "アナレクタ",
+    "sourceIndex": 1,
+    "original": {
+      "raceRef": {
+        "trackCondition": "良",
+        "dayId": "day-2025-04-20",
+        "raceName": "医王寺特別",
+        "venue": "福島",
+        "surface": "芝",
+        "date": "2025/4/20",
+        "track": "芝1200",
+        "grade": "op",
+        "raceNumber": 9,
+        "name": "医王寺特別",
+        "distance": 1200,
+        "r": 9
+      },
+      "linkVerification": {
+        "officialFieldSize": 15,
+        "officialGoing": "良",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course"
+        ],
+        "verifiedAt": "2026-12-02T04:24:40Z",
+        "officialDate": "2025/4/20",
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021103532/09",
+        "officialFinish": 10
+      },
+      "track": "福島芝1200",
+      "comment": "中断後方まま。後ろすぎたがジリ足。",
+      "name": "医王寺特別",
+      "eval": "D",
+      "raceId": "race_day-2025-04-20_%E7%A6%8F%E5%B3%B6_9"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "大敗・ジリ足の記載、または変更根拠不足。ヴェロクオーレのS2着はスタートで脚を使った根拠もあり今回は現評価を維持。"
+  },
+  {
+    "horseName": "アナレクタ",
+    "sourceIndex": 2,
+    "original": {
+      "raceRef": {
+        "raceName": "4歳以上1勝クラス",
+        "dayId": "day-2025-02-15",
+        "raceNumber": 6,
+        "r": 6,
+        "venue": "小倉",
+        "name": "4歳以上1勝クラス",
+        "grade": "1s",
+        "track": "芝1200",
+        "date": "2025/2/15",
+        "surface": "芝",
+        "trackCondition": "良",
+        "distance": 1200
+      },
+      "name": "1勝クラス",
+      "eval": "D",
+      "comment": "先行して伸びきれず9着。ジリ足。",
+      "track": "小倉芝1200",
+      "linkVerification": {
+        "source": "jra-official-history",
+        "officialFieldSize": 18,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialGoing": "良",
+        "officialDate": "2025/2/15",
+        "verifiedAt": "2026-12-02T04:24:40Z",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021103532/09",
+        "officialFinish": 9
+      },
+      "raceId": "race_day-2025-02-15_%E5%B0%8F%E5%80%89_6"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "大敗・ジリ足の記載、または変更根拠不足。ヴェロクオーレのS2着はスタートで脚を使った根拠もあり今回は現評価を維持。"
+  },
+  {
+    "horseName": "アナレクタ",
+    "sourceIndex": 3,
+    "original": {
+      "track": "中京ダ1200",
+      "name": "1勝クラス",
+      "eval": "D",
+      "comment": "後方まま。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "大敗・ジリ足の記載、または変更根拠不足。ヴェロクオーレのS2着はスタートで脚を使った根拠もあり今回は現評価を維持。"
+  },
+  {
+    "horseName": "アナレクタ",
+    "sourceIndex": 5,
+    "original": {
+      "comment": "スタート悪くなく中団前目から伸びきれず10着。前が止まらなかったがジリ足。",
+      "eval": "D",
+      "name": "1勝クラス",
+      "linkVerification": {
+        "verifiedAt": "2026-12-02T04:24:40Z",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "source": "jra-official-history",
+        "officialDate": "2024/10/27",
+        "officialFieldSize": 15,
+        "officialFinish": 10,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021103532/09",
+        "officialGoing": "良"
+      },
+      "raceRef": {
+        "trackCondition": "良",
+        "raceName": "3歳以上1勝クラス",
+        "date": "2024/10/27",
+        "track": "ダート1200",
+        "grade": "1s",
+        "name": "3歳以上1勝クラス",
+        "raceNumber": 8,
+        "r": 8,
+        "venue": "京都",
+        "surface": "ダート",
+        "distance": 1200,
+        "dayId": "day-2024-10-27"
+      },
+      "track": "京都ダ1200",
+      "raceId": "race_day-2024-10-27_%E4%BA%AC%E9%83%BD_8"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "大敗・ジリ足の記載、または変更根拠不足。ヴェロクオーレのS2着はスタートで脚を使った根拠もあり今回は現評価を維持。"
+  },
+  {
+    "horseName": "アナレクタ",
+    "sourceIndex": 6,
+    "original": {
+      "name": "1勝クラス",
+      "eval": "D",
+      "raceRef": {
+        "trackCondition": "良",
+        "dayId": "day-2024-08-03",
+        "raceNumber": 8,
+        "distance": 1200,
+        "venue": "新潟",
+        "grade": "1s",
+        "raceName": "3歳以上1勝クラス",
+        "track": "ダート1200",
+        "name": "3歳以上1勝クラス",
+        "r": 8,
+        "surface": "ダート",
+        "date": "2024/8/3"
+      },
+      "raceId": "race_day-2024-08-03_%E6%96%B0%E6%BD%9F_8",
+      "comment": "スタート悪くなく中団前目につけたが伸びず10着。スタート後急に追走に苦労しているように見えた。伸びに欠ける。",
+      "linkVerification": {
+        "verifiedAt": "2026-12-02T04:24:40Z",
+        "officialFinish": 10,
+        "officialFieldSize": 15,
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021103532/09",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialDate": "2024/8/3",
+        "officialGoing": "良"
+      },
+      "track": "新潟ダ1200"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "大敗・ジリ足の記載、または変更根拠不足。ヴェロクオーレのS2着はスタートで脚を使った根拠もあり今回は現評価を維持。"
+  },
+  {
+    "horseName": "アナレクタ",
+    "sourceIndex": 7,
+    "original": {
+      "track": "阪神ダ1200",
+      "comment": "スタート五分で中団から伸びず。前有利の展開ではあったがやや負けすぎ。",
+      "name": "1勝クラス",
+      "eval": "D"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "大敗・ジリ足の記載、または変更根拠不足。ヴェロクオーレのS2着はスタートで脚を使った根拠もあり今回は現評価を維持。"
+  }
+]

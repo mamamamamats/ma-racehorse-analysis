@@ -1,0 +1,100 @@
+[
+  {
+    "id": "RG-86d82544d5aa",
+    "horseName": "ヴァンヤール",
+    "sourceIndex": 0,
+    "original": {
+      "name": "平安S",
+      "comment": "後方から早めに動いて伸びきれず5着。タフな展開は向いたが4コーナーで内目をついて若干進出遅れた印象。最後まで止まっておらず人気以上に走れたが今後も展開待ち",
+      "track": "京都ダ1900稍重",
+      "eval": "D",
+      "raceId": "race_day-2026-05-23_%E4%BA%AC%E9%83%BD_11",
+      "raceRef": {
+        "date": "2026/5/23",
+        "grade": "g3",
+        "name": "平安S",
+        "distance": 1900,
+        "surface": "ダート",
+        "trackCondition": "稍重",
+        "track": "ダート1900",
+        "r": 11,
+        "dayId": "day-2026-05-23",
+        "venue": "京都",
+        "raceNumber": 11,
+        "raceName": "平安S"
+      },
+      "linkVerification": {
+        "officialGoing": "稍重",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102018101087/2E",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "going"
+        ],
+        "officialFieldSize": 16,
+        "officialFinish": 5,
+        "source": "jra-official-history",
+        "officialDate": "2026/5/23",
+        "verifiedAt": "2026-12-02T04:24:40Z"
+      }
+    },
+    "proposedGrade": "B",
+    "confidence": "中",
+    "reason": "5着で最後まで止まらず人気以上、4角で進出が遅れたと明記。展開は向いたのでA以上とはせずB案。着差や相対レベル不明のためC・据置も含め承認待ち。",
+    "status": "awaiting-user-approval",
+    "date": "2026/5/23",
+    "firstProposedOn": "2026-12-10"
+  },
+  {
+    "id": "RG-87b5a33c44b1",
+    "horseName": "ヴェロクオーレ",
+    "sourceIndex": 3,
+    "original": {
+      "linkVerification": {
+        "verifiedAt": "2026-12-02T04:24:40Z",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021101397/68",
+        "officialDate": "2025/10/18",
+        "officialFinish": 1,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "going"
+        ],
+        "source": "jra-official-history",
+        "officialFieldSize": 12,
+        "officialGoing": "稍重"
+      },
+      "track": "京都ダ1400稍重",
+      "comment": "先行して伸びて1着。スムーズな競馬で前有利の展開と馬場が向いた。完勝も馬群で揉まれてどうか。",
+      "raceRef": {
+        "track": "ダート1400",
+        "r": 9,
+        "surface": "ダート",
+        "dayId": "day-2025-10-18",
+        "distance": 1400,
+        "grade": "2s",
+        "trackCondition": "稍重",
+        "raceNumber": 9,
+        "raceName": "3歳以上2勝クラス",
+        "date": "2025/10/18",
+        "name": "3歳以上2勝クラス",
+        "venue": "京都"
+      },
+      "raceId": "race_day-2025-10-18_%E4%BA%AC%E9%83%BD_9",
+      "eval": "S",
+      "name": "2勝クラス"
+    },
+    "proposedGrade": "B",
+    "confidence": "高",
+    "reason": "勝利自体ではなく、スムーズな競馬で前有利の展開と馬場が向いたと本文に明記。Sを支える時計・強いラップ・不利克服の根拠がなくB案。未勝利勝ちという理由の引下げではない。",
+    "status": "awaiting-user-approval",
+    "date": "2025/10/18",
+    "firstProposedOn": "2026-12-10"
+  }
+]

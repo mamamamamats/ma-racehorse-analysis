@@ -20,22 +20,6 @@
       "n": 12
     },
     {
-      "name": "リヴァイデント",
-      "n": 11
-    },
-    {
-      "name": "ヴァンヤール",
-      "n": 11
-    },
-    {
-      "name": "ヴェロクオーレ",
-      "n": 11
-    },
-    {
-      "name": "アナレクタ",
-      "n": 10
-    },
-    {
       "name": "ウィウィルウィン",
       "n": 10
     },
@@ -43266,7 +43250,7 @@
       "n": 5
     }
   ],
-  "lastUpdatedAt": "2026-12-12T03:59:24.995666+00:00",
+  "lastUpdatedAt": "2026-12-12T05:58:38.792714+00:00",
   "priorityUpdate": {
     "report": "maintenance/historical-review-links/weekly-preparation/20261212-1213/README.md",
     "runners": "maintenance/historical-review-links/weekly-preparation/20261212-1213/runners-status.json",
@@ -43296,10 +43280,10 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261212-1300",
-    "report": "maintenance/historical-review-links/daily-maintenance/20261212-1300/README.md",
+    "run": "20261212-1500",
+    "report": "maintenance/historical-review-links/daily-maintenance/20261212-1500/README.md",
     "newPreparedReviews": 0,
-    "heldReviews": 14,
+    "heldReviews": 16,
     "dbReads": 0,
     "dbWrites": 0
   },
@@ -43810,6 +43794,19 @@
       "newCandidates": 6,
       "mixedReviewContentHolds": 1,
       "report": "maintenance/historical-review-links/daily-maintenance/20261212-1300/README.md"
+    },
+    {
+      "run": "20261212-1500",
+      "horses": [
+        "リヴァイデント",
+        "ヴァンヤール",
+        "ヴェロクオーレ",
+        "アナレクタ"
+      ],
+      "sdReviewsChecked": 19,
+      "newCandidates": 2,
+      "existingCandidatesPreserved": 2,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261212-1500/README.md"
     }
   ],
   "lastGradeApproval": {
@@ -44580,6 +44577,25 @@
         "missing-app-race": 2,
         "no-official-match": 1,
         "ambiguous-official-races": 5
+      }
+    },
+    {
+      "run": "20261212-1500",
+      "histories": "maintenance/historical-review-links/daily-maintenance/20261212-1500/histories.json",
+      "horses": [
+        "リヴァイデント",
+        "ヴァンヤール",
+        "ヴェロクオーレ",
+        "アナレクタ"
+      ],
+      "complete": 4,
+      "unlinkedReviewsChecked": 16,
+      "newPreparedReviews": 0,
+      "heldReasons": {
+        "generic-without-own-finish": 8,
+        "ambiguous-official-races": 4,
+        "no-official-match": 2,
+        "missing-app-race": 2
       }
     }
   ]
