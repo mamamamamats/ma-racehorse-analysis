@@ -1,0 +1,46 @@
+{
+  "targetDate": "2026/12/13",
+  "source": "one Firestore raceDays document",
+  "sourceUpdateTime": "2026-12-12T08:03:59.341637Z",
+  "capturedAt": "2026-12-12T10:54:02.578253+00:00",
+  "races": 35,
+  "horsesInEntryLists": 483,
+  "venues": [
+    {
+      "name": "中山",
+      "races": 11
+    },
+    {
+      "name": "阪神",
+      "races": 12
+    },
+    {
+      "name": "中京",
+      "races": 12
+    }
+  ],
+  "zip": {
+    "beforeDays": 327,
+    "afterDays": 328,
+    "beforeSha256": "d9a784ba9144cec782a758a9c4cf64e17fde01ab6dcbc666bf2386c564092f52",
+    "afterSha256": "af07f3ed56161a084c1a51d6317f663c7177caf74a91dfce84c64cefa2adb333",
+    "horsesUnchanged": true,
+    "memosUnchanged": true,
+    "otherDaysUnchanged": true,
+    "fullExportedAtUnchanged": "2026-12-11T12:33:48.390Z"
+  },
+  "archive": {
+    "beforeDays": 326,
+    "afterDays": 327,
+    "addedFiles": [
+      "raceDays/2026-12-91775cc80214496f.json"
+    ],
+    "previousGeneration": "bbb26bcc0da4e19189ac5cbe652dd6a53ffd500ccbb0fc5d6987ed4d9245faef",
+    "generation": "9a6dbce9f8285867a5b6571910c79cd586c6e256de47d6bda822f3ea2f6c723a",
+    "deltaCutoffPreserved": true,
+    "untouchedCollectionsPreserved": true,
+    "oldChunkFilesRetained": true
+  },
+  "dbReads": 1,
+  "dbWrites": 0
+}

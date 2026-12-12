@@ -1,0 +1,19 @@
+✔ monthly archive is deterministic, strips account UID, separates positions and does not rewrite unchanged files (6.871043ms)
+✔ changing one month leaves unrelated monthly paths and hashes stable (8.822468ms)
+✔ snapshot baseline is merged with timestamped deltas and reused without a second database scan (4.546537ms)
+✔ writes and transactions receive server timestamps and invalidate their collection cache (2.7593ms)
+✔ missing archive falls back to paginated Firestore and explicit full refresh remains available (2.378927ms)
+✔ explicit full refresh also replaces monthly cached results (2.484907ms)
+✔ ordinary refresh uses the JSON baseline and timestamp delta, never an unbounded full scan (2.60056ms)
+✔ quota failures retain published data in editor mode and pause repeated reads (3.507685ms)
+✔ editor permission errors are reported rather than hidden as quota fallback (1.939377ms)
+✔ a refreshed review archive can advance only its own cutoff without hiding updates to other collections (4.970504ms)
+✔ editor can display published baseline while Firebase connection is unavailable (1.852526ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 149.56994

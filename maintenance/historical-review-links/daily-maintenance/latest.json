@@ -91,5 +91,13 @@
     "maintenance/historical-review-links/daily-maintenance/20261212-1100/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261212-1300/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261212-1500/grade-candidates.json"
-  ]
+  ],
+  "lastPublicScheduleRefresh": {
+    "date": "2026/12/13",
+    "report": "maintenance/public-data-refresh/20261212-dec13/README.md",
+    "dbReads": 1,
+    "dbWrites": 0,
+    "races": 35,
+    "note": "Public ZIP and monthly raceDays refreshed; use current ZIP rather than old frozen masters for new work."
+  }
 }
