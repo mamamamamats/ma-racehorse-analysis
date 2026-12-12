@@ -1,0 +1,23 @@
+{
+  "commit": "924c189",
+  "allFilesVerified": true,
+  "files": {
+    "keiba-data.json.zip": {
+      "sha256": "af07f3ed56161a084c1a51d6317f663c7177caf74a91dfce84c64cefa2adb333",
+      "checkedAt": "2026-12-12T11:01:00.540804+00:00"
+    },
+    "prediction-data/manifest.json": {
+      "sha256": "84c322e6df7383f1a6533cd8b8364a6b5f653eaec05aa64346b4211640d2ba8e",
+      "checkedAt": "2026-12-12T11:01:00.703307+00:00"
+    },
+    "prediction-data/raceDays/2026-12-91775cc80214496f.json": {
+      "sha256": "91775cc80214496f2498fd0b798ea71b08e1522d0f16c5c9ea4e027dfbf7ebfe",
+      "checkedAt": "2026-12-12T11:01:00.893129+00:00"
+    }
+  },
+  "jsonPrimaryCheck": {
+    "jsonHttpStatus": 404,
+    "zipFallbackExpected": true
+  },
+  "extraDbReads": 0
+}
