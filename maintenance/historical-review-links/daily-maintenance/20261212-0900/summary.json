@@ -1,0 +1,29 @@
+{
+  "run": "20261212-0900",
+  "startedAtUTC": "2026-12-11T23:57:11Z",
+  "finishedAtUTC": "2026-12-11T23:59:56.010157+00:00",
+  "sourceExportedAt": "2026-12-11T12:33:48.390Z",
+  "sourceZipSha256": "da3bf51e89a103af026b5f04525c9f9a2e3e88f8423a8464c6a886c842ed57a2",
+  "officialProfilesFetched": 0,
+  "cachedCompleteOfficialHistoriesScreened": 3952,
+  "newUnprocessedHorsesChecked": [
+    "ケープアグラス",
+    "ダブルメッセージ",
+    "ラブコメディ",
+    "インユアパレス"
+  ],
+  "candidateMatchesChecked": 22,
+  "newPreparedReviews": 0,
+  "heldCandidateMatches": 22,
+  "heldReasons": {
+    "whole-review-metadata-conflict": 18,
+    "official-going-not-reproducible": 4
+  },
+  "newGradeCandidates": 4,
+  "pendingGradeCandidates": 42,
+  "completedLinks": 25317,
+  "pendingPreparedLinks": 5,
+  "nextBatch": "batch-086",
+  "dbReads": 0,
+  "dbWrites": 0
+}

@@ -1,0 +1,38 @@
+✔ all immutable batches validate and preview all pending entries offline from any directory (704.732408ms)
+✔ each newly packaged entry reproduces its unique official match, without duplicates or unverifiable URLs (1101.217259ms)
+✖ archived source responses retain their hashes and the recorded number of retrievals (496.731495ms)
+✔ missing reviews do not shift alignment: each review matches its own official facts (3.292404ms)
+✔ two official starts remain ambiguous even if only one appears in app starting lists (0.259452ms)
+✔ same course alone or vague generic text does not authorize a link (0.206802ms)
+✔ incomplete official history, different horse identity, missing app cards and duplicate targets are held (0.392712ms)
+✔ first-sentence own placing supports kanji and ignores another horse and position numbers (0.18564ms)
+✔ course, explicit going, age restriction and obstacle type must agree (0.173942ms)
+✔ date-and-venue in a debut title can validate identity without assuming review chronology (0.466103ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 9
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2450.609392
+
+✖ failing tests:
+
+test at tests/historical-review-backlog.test.mjs:16:1
+✖ archived source responses retain their hashes and the recorded number of retrievals (496.731495ms)
+  Error: ENOENT: no such file or directory, open '/workspace/work/ma-racehorse-analysis/maintenance/historical-review-links/batch-085/source-responses.json.gz'
+      at Object.openSync (node:fs:621:18)
+      at Object.readFileSync (node:fs:487:35)
+      at TestContext.<anonymous> (file:///workspace/work/ma-racehorse-analysis/tests/historical-review-backlog.test.mjs:17:225)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    errno: -2,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: '/workspace/work/ma-racehorse-analysis/maintenance/historical-review-links/batch-085/source-responses.json.gz'
+  }

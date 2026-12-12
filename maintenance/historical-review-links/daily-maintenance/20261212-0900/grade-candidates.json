@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-7ffbb1da4882",
+      "horseName": "ケープアグラス",
+      "sourceIndex": 3,
+      "original": {
+        "comment": "スタート悪くなく4,5番手から伸びきれず5着。ロスなく走れて内前有利の展開が向いた。力出し切って大きく止まっているわけではない。",
+        "track": "中山ダ1200稍重",
+        "name": "2勝クラス",
+        "eval": "D"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "5着で展開が向いて力を出し切ったが、大きく止まっていないと明記。高評価にはしない一方Dが低すぎる可能性。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-12"
+    },
+    {
+      "id": "RG-b6dbfc836829",
+      "horseName": "ケープアグラス",
+      "sourceIndex": 6,
+      "original": {
+        "track": "新潟ダ1200",
+        "comment": "後方まま。直線時点で流石に後ろすぎ。スタート",
+        "name": "2勝クラス",
+        "eval": "D"
+      },
+      "proposedGrade": "F",
+      "confidence": "中",
+      "reason": "直線時点で後ろすぎたと記載。能力不足のDとして扱うより、能力を評価しにくいFか承認待ちで確認。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-12"
+    },
+    {
+      "id": "RG-cf0fe3a56308",
+      "horseName": "ケープアグラス",
+      "sourceIndex": 11,
+      "original": {
+        "track": "新潟ダ1200",
+        "comment": "やや出遅れて中断後ろから伸びきれず6着。直線時点で後ろすぎたため評価を下げる必要はない。スタート決められれば",
+        "eval": "D",
+        "name": "未勝利"
+      },
+      "proposedGrade": "F",
+      "confidence": "中",
+      "reason": "直線時点で後ろすぎ、評価を下げる必要はないと明記。出遅れ・位置取りで能力判定が難しい回顧としてF案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-12"
+    },
+    {
+      "id": "RG-1331650adb37",
+      "horseName": "インユアパレス",
+      "sourceIndex": 8,
+      "original": {
+        "raceId": "race_day-2025-03-23_%E4%B8%AD%E5%B1%B1_11",
+        "comment": "中団後ろから伸びきれず11着。後ろすぎたかつ進路なかった。スタートよられてスタート出られなかったらしい。評価下げず",
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021110126/1B",
+          "source": "jra-official-history",
+          "officialGoing": "良",
+          "verifiedAt": "2026-12-01T15:03:13Z",
+          "officialFieldSize": 16,
+          "officialFinish": 11,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialDate": "2025/3/23"
+        },
+        "name": "千葉S",
+        "eval": "S",
+        "raceRef": {
+          "raceNumber": 11,
+          "dayId": "day-2025-03-23",
+          "distance": 1200,
+          "trackCondition": "良",
+          "venue": "中山",
+          "name": "千葉S",
+          "grade": "g3",
+          "r": 11,
+          "track": "ダート1200",
+          "date": "2025/3/23",
+          "raceName": "千葉S",
+          "surface": "ダート"
+        },
+        "track": "中山ダ1200"
+      },
+      "proposedGrade": "F",
+      "confidence": "高",
+      "reason": "11着だが後方かつ進路なし・スタートで寄られ評価を下げずと記載。能力を高く採点するSではなく能力判定を保留するF案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-12"
+    }
+  ]
+}
