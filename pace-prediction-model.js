@@ -1,6 +1,6 @@
 /* Scenario selection is separate from the unchanged six-axis score. */
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.PacePredictionModel=api;})(globalThis,()=>{
- 'use strict';const VERSION='lap-selection-v1',labels={front_loaded:'前傾',back_loaded:'後傾',even:'平均型'},patterns=Object.keys(labels);
+ 'use strict';const VERSION='lap-selection-v2',labels={front_loaded:'前傾',back_loaded:'後傾',even:'平均型'},patterns=Object.keys(labels);
  const pattern=v=>patterns.includes(v)?v:null;
  const sort=(a,b)=>b.selectionScore-a.selectionScore||Number(a.num)-Number(b.num);
  function explain(h,result){
@@ -37,12 +37,15 @@
    let star=stars.get(String(winner.num));if(!star){star={...winner,mark:'☆',role:'alternative',conditions:[],reason:''};stars.set(String(winner.num),star);}star.conditions.push({pattern:s.pattern,label:s.label,count:winner.count,average:winner.average,score:winner.selectionScore,raceIds:winner.raceIds,sourceRuns:winner.sourceRuns});
   }
   for(const star of stars.values()){star.rank=picks.length+1;star.reason=star.conditions.map(c=>`${c.label}想定なら◎／過去評価 ${c.average.toFixed(2)}（${c.count}走）`).join('。');picks.push(star);}
-  for(const pick of picks){const row=known.find(h=>String(h.num)===String(pick.num));pick.reason=explain(row,result)+pick.reason;}
-  // Display-only candidates: never append to picks or change saved marks.
+  // Freeze the cutoff before adding stars so candidates cannot lower it for later horses.
   const markedNums=new Set(picks.map(h=>String(h.num))),lowestMarkedScore=picks.length?Math.min(...picks.map(h=>h.originalScore)):null;
-  const extraCandidates=lowestMarkedScore==null?[]:known.filter(h=>!markedNums.has(String(h.num))&&h.score>=3&&h.score+0.5+1e-9>=lowestMarkedScore).map(h=>({num:h.num,name:h.name,score:h.score,scoreRank:h.rank}));
+  for(const h of known){
+   if(markedNums.has(String(h.num))||lowestMarkedScore==null||h.score<3||h.score+0.5+1e-9<lowestMarkedScore)continue;
+   picks.push({num:h.num,name:h.name,scoreRank:h.rank,originalScore:h.score,selectionScore:h.score,rank:picks.length+1,mark:'☆',role:'extra',conditions:[],reason:'紐候補。総合スコア3.0点以上で、印付き最低点（'+lowestMarkedScore.toFixed(2)+'点）との差が0.5点以内。'});
+  }
+  for(const pick of picks){const row=known.find(h=>String(h.num)===String(pick.num));pick.reason=explain(row,result)+pick.reason;}
   const fieldStyles={escape:0,forward:0,mixed:0,unknown:0};for(const h of result.ranked){const s=h.runningStyle;const label=s?.label||'';if(!s?.known)fieldStyles.unknown++;else if(label==='逃げ中心')fieldStyles.escape++;else if(label==='先行中心')fieldStyles.forward++;else fieldStyles.mixed++;}
-  return {version:VERSION,fieldStyles,mainPattern,mainBasis:profile?{pattern:profile.pattern,count:profile.count,delta:profile.delta}:null,counts,referenceRaces:n,minRuns,minRaces,picks,extraCandidates,lowestMarkedScore,scenarios,notes:'暫定ルール：同条件の平均ラップ5R以上から、6要素のラップ適性と同じ前傾・後傾・平均型を本線にする。各型の過去評価でラップ軸を置換し二重加点しない。逃げ・先行頭数から型は変更しない。☆は全評価馬に2走以上の比較根拠がある場合の単独1位のみ。'};
+  return {version:VERSION,fieldStyles,mainPattern,mainBasis:profile?{pattern:profile.pattern,count:profile.count,delta:profile.delta}:null,counts,referenceRaces:n,minRuns,minRaces,picks,extraCandidates:[],lowestMarkedScore,scenarios,notes:'暫定ルール：同条件の平均ラップ5R以上から、6要素のラップ適性と同じ前傾・後傾・平均型を本線にする。各型の過去評価でラップ軸を置換し二重加点しない。逃げ・先行頭数から型は変更しない。☆は別のラップ構成で全評価馬に2走以上の比較根拠がある場合の単独1位と、総合スコア3.0点以上でそれまでの印付き最低点から0.5点以内の紐候補。'};
  }
  return {VERSION,labels,pattern,explain,select};
 });

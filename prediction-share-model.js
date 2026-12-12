@@ -72,7 +72,7 @@
   const visual=lapVisual(card,pad,y+10,width);body+=visual.body;y=visual.end;
   if(card.interpolated){body+=t(pad,y,'距離の前後半で比較（半分にまたがる区間は按分）',21,'#91a8b7');y+=36;}
   y+=10;body+=`<line x1="${pad}" y1="${y}" x2="1016" y2="${y}" stroke="#354653"/>`;y+=40;
-  block=lines('印外の紐候補：'+(card.extras.length?card.extras.map(h=>`${h.num}番 ${h.name}${h.score==null?'':'（'+h.score.toFixed(2)+'点）'}`).join(' ／ '):'該当なし'),pad,y,width,23,'#adbdc9',33);body+=block.body;y+=block.height+34;
+  if(card.extras.length){block=lines('印外の紐候補：'+card.extras.map(h=>`${h.num}番 ${h.name}${h.score==null?'':'（'+h.score.toFixed(2)+'点）'}`).join(' ／ '),pad,y,width,23,'#adbdc9',33);body+=block.body;y+=block.height+34;}
   block=lines('前傾・後傾は前後半の形。ハイ・スローとは別の分類。',pad,y,width,20,'#849aa9',29);body+=block.body;y+=block.height;
   block=lines('表示時点の評価による参考予想'+(card.createdLabel?' ／ 作成 '+card.createdLabel:''),pad,y,width,18,'#849aa9',27);body+=block.body;y+=block.height+50;
   const height=Math.max(1350,Math.ceil(y));
