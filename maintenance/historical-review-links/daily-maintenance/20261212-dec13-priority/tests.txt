@@ -1,0 +1,112 @@
+✔ rechecks latest review by content, keeps latest order and raw Firestore types, updates only races with precondition (4.172864ms)
+✔ rerun after commit or interrupted checkpoint does not produce a second write (0.251038ms)
+✔ changed reviews, duplicate text, other saved IDs, and an occupied target are held without writes (0.559311ms)
+✔ prepared default preview works from another directory without Firestore reads or writes (89.183742ms)
+apply: read 1, saved 1 horses / 1 reviews
+{
+  "mode": "apply",
+  "planSha256": "f1505be5cafc507bc76a492c322f1040f5594224dbac6f16341d780a55129bbd",
+  "plannedReviews": 2,
+  "knownCompletedReviews": 0,
+  "pendingHorses": 2,
+  "pendingReviews": 2,
+  "selectedHorses": 2,
+  "readHorses": 1,
+  "savedHorses": 1,
+  "linkedReviews": 1,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": {
+    "name": "B",
+    "error": "Firestore HTTP 429 RESOURCE_EXHAUSTED"
+  },
+  "backupDirectory": "/tmp/historical-links-test-jzDKP2/backups/run-UYFlhZ"
+}
+check-live: read 1, saved 0 horses / 0 reviews
+{
+  "mode": "check-live",
+  "planSha256": "f1505be5cafc507bc76a492c322f1040f5594224dbac6f16341d780a55129bbd",
+  "plannedReviews": 2,
+  "knownCompletedReviews": 1,
+  "pendingHorses": 1,
+  "pendingReviews": 1,
+  "selectedHorses": 1,
+  "readHorses": 1,
+  "savedHorses": 0,
+  "linkedReviews": 0,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null,
+  "backupDirectory": "/tmp/historical-links-test-jzDKP2/backups/run-U2jJVt",
+  "readyReviews": 1
+}
+apply: read 1, saved 1 horses / 1 reviews
+{
+  "mode": "apply",
+  "planSha256": "f1505be5cafc507bc76a492c322f1040f5594224dbac6f16341d780a55129bbd",
+  "plannedReviews": 2,
+  "knownCompletedReviews": 1,
+  "pendingHorses": 1,
+  "pendingReviews": 1,
+  "selectedHorses": 1,
+  "readHorses": 1,
+  "savedHorses": 1,
+  "linkedReviews": 1,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null,
+  "backupDirectory": "/tmp/historical-links-test-jzDKP2/backups/run-GVxO8K"
+}
+{
+  "mode": "offline-preview",
+  "planSha256": "f1505be5cafc507bc76a492c322f1040f5594224dbac6f16341d780a55129bbd",
+  "plannedReviews": 2,
+  "knownCompletedReviews": 2,
+  "pendingHorses": 0,
+  "pendingReviews": 0,
+  "selectedHorses": 0,
+  "readHorses": 0,
+  "savedHorses": 0,
+  "linkedReviews": 0,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null
+}
+✔ quota stops immediately; successful checkpoint survives retry and read-only check never commits (21.955ms)
+✔ a later date/course correction cannot be overwritten by a prepared match with identical prose (0.366221ms)
+✔ compatible live raceRef annotations and their original Firestore types survive linking (0.252479ms)
+{
+  "mode": "offline-preview",
+  "planSha256": "75ec172337b912f5b8181a61a5434de2c54920451e7920da5e60371eef83b23d",
+  "plannedReviews": 1,
+  "knownCompletedReviews": 1,
+  "pendingHorses": 0,
+  "pendingReviews": 0,
+  "selectedHorses": 0,
+  "readHorses": 0,
+  "savedHorses": 0,
+  "linkedReviews": 0,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null
+}
+✔ persisted non-default completion records survive a fresh workspace without live reads (3.585881ms)
+✔ all immutable batches validate and preview all pending entries offline from any directory (835.321757ms)
+✔ each newly packaged entry reproduces its unique official match, without duplicates or unverifiable URLs (1225.949612ms)
+✔ archived source responses retain their hashes and the recorded number of retrievals (1018.572725ms)
+✔ dated debut opt-in requires exact date, own finish and course and preserves default exclusion (205.141951ms)
+✔ missing reviews do not shift alignment: each review matches its own official facts (3.208335ms)
+✔ two official starts remain ambiguous even if only one appears in app starting lists (0.321804ms)
+✔ same course alone or vague generic text does not authorize a link (0.209134ms)
+✔ incomplete official history, different horse identity, missing app cards and duplicate targets are held (0.330216ms)
+✔ first-sentence own placing supports kanji and ignores another horse and position numbers (0.234192ms)
+✔ course, explicit going, age restriction and obstacle type must agree (0.179209ms)
+✔ date-and-venue in a debut title can validate identity without assuming review chronology (0.430026ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3657.864176

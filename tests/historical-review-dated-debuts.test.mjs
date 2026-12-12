@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import os from 'node:os';import path from 'node:path';import {spawnSync} from 'node:child_process';
+test('dated debut opt-in requires exact date, own finish and course and preserves default exclusion',()=>{
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'dated-debut-'));
+ try{const original={name:'新馬2025/7/5',track:'東京芝1600',comment:'先行して伸びて1着。',eval:'B'},history={name:'テストホース',complete:true,url:'https://www.jra.go.jp/JRADB/accessU.html?CNAME=test',asOf:'2026/12/12',races:[{date:'2025/7/5',venue:'東京',name:'2歳新馬',track:'芝1600',going:'良',finish:1,fieldSize:10}]};
+ const master={raceDays:[{id:'day-2025-07-05',date:'2025/7/5',venues:[{name:'東京',races:[{r:1,name:'2歳新馬',track:'芝1600',horses:[{name:'テストホース',num:1}]}]}]}],horses:[{name:'テストホース',races:[original]}]};
+ const run=(opt=true)=>{fs.writeFileSync(path.join(dir,'master.json'),JSON.stringify(master));fs.writeFileSync(path.join(dir,'histories.json'),JSON.stringify([history]));const result=spawnSync(process.execPath,['scripts/plan-historical-review-links.cjs','--master',path.join(dir,'master.json'),'--histories',path.join(dir,'histories.json'),'--out',path.join(dir,'out.json'),...(opt?['--include-dated-debuts']:[])],{encoding:'utf8'});assert.equal(result.status,0,result.stderr);return JSON.parse(fs.readFileSync(path.join(dir,'out.json')));};
+ assert.equal(run(false).updates.length,0);const good=run();assert.equal(good.updates.length,1);assert.deepEqual(good.updates[0].original,original);assert(good.updates[0].verification.evidence.includes('own-finish'));assert(good.updates[0].verification.evidence.includes('date-in-review'));
+ original.comment='先行した。';assert.equal(run().updates.length,0);original.comment='先行して2着。';assert.equal(run().updates.length,0);original.comment='先行して1着。';original.name='新馬';assert.equal(run().updates.length,0);original.name='新馬2025/7/5';original.track='東京ダ1600';assert.equal(run().updates.length,0);
+ }finally{fs.rmSync(dir,{recursive:true,force:true});}
+});

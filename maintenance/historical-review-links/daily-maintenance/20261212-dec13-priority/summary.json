@@ -1,0 +1,40 @@
+{
+  "run": "20261212-dec13-priority",
+  "finishedAtUTC": "2026-12-12T08:49:49.761250+00:00",
+  "targetDate": "2026/12/13",
+  "officialRaces": 36,
+  "activeHorses": 492,
+  "publicDataHorses": 298,
+  "publicDataMissingHorses": 194,
+  "removedSincePreviousCard": [
+    "ミクソロジー"
+  ],
+  "publicReviews": 2137,
+  "sdReviewsScreened": 636,
+  "flaggedReviewsInspectedWithPriorLogs": 181,
+  "newGradeCandidates": 34,
+  "existingFocusedCandidates": 0,
+  "focusedGradeCandidates": 34,
+  "pendingGradeCandidatesGlobal": 91,
+  "newSavedLinks": 146,
+  "newSavedHorses": 146,
+  "completedLinks": 25463,
+  "priorPendingLinks": 5,
+  "unlinkedHeldReviews": 448,
+  "heldReasons": {
+    "ambiguous-official-races": 100,
+    "generic-without-own-finish": 129,
+    "no-official-match": 104,
+    "missing-app-race": 80,
+    "horse-identity-anchor-mismatch": 32,
+    "official-history-not-current": 1,
+    "whole-review-metadata-conflict": 2
+  },
+  "newHttpRequests": 56,
+  "dbReads": 146,
+  "dbWrites": 146,
+  "dbErrors": 0,
+  "skipped": 0,
+  "appScoringChanges": false,
+  "gradeChanges": 0
+}

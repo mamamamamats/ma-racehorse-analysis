@@ -1,0 +1,20 @@
+{
+  "id": "batch-086",
+  "preparedAt": "2026-12-12T08:43:32.184Z",
+  "officialHistories": 156,
+  "completeOfficialHistories": 156,
+  "confirmedHorses": 146,
+  "confirmedReviews": 146,
+  "heldReviews": 203,
+  "heldReasons": {
+    "generic-without-own-finish": 69,
+    "ambiguous-official-races": 49,
+    "no-official-match": 39,
+    "missing-app-race": 44,
+    "whole-review-metadata-conflict": 2
+  },
+  "dbReads": 0,
+  "dbWrites": 0,
+  "planSha256": "305c7339a25b97b9ce52f999784ec26b24da47cce67db96acc6776741a7118b3",
+  "fullDatabaseMatchingComplete": false
+}
