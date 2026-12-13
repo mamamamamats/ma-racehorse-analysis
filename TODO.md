@@ -1,3 +1,9 @@
+## 2026/12/13 回顧メンテナンス
+
+- 第87バッチ7件・3頭は準備のみ、16:30の反映タスクへ。従来保留5件は維持。
+- 評価は未承認58件。新規1件は原文付き[本日候補](maintenance/historical-review-links/daily-maintenance/20261213/README.md)。
+- 未確定5回顧と次回の取得先は[引継ぎ](maintenance/historical-review-links/daily-maintenance/20261213-0900/README.md)。日中DB読み書き0件を継続。
+
 # 紐付け準備の続き（2026-11-29）
 
 - [x] 第74バッチ：25頭275件をオフライン照合、公式応答・保留・再開位置を保存。DB読み書き0件。

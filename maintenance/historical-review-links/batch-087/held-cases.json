@@ -1,0 +1,45 @@
+[
+  {
+    "horse": "ゼンダンサクラ",
+    "index": 0,
+    "run": {
+      "name": "未勝利",
+      "comment": "スタート五分で中団につけたが4コーナーでずるずる後退。",
+      "track": "福島芝1800",
+      "eval": "C"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2024/6/29",
+      "2024/4/7"
+    ]
+  },
+  {
+    "horse": "タガノフルチャンス",
+    "index": 0,
+    "run": {
+      "eval": "D",
+      "track": "京都ダ1900",
+      "name": "未勝利",
+      "comment": "スタート五分で中団につけて直線伸びきれず。前の馬が残り展開ではあったが内をロスなく立ち回れており離されているため評価はできない。"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/5/19"
+    ]
+  },
+  {
+    "horse": "タガノフルチャンス",
+    "index": 2,
+    "run": {
+      "eval": "D",
+      "name": "未勝利",
+      "track": "阪神ダ1800",
+      "comment": "スタートよく先行したが伸びず。スタートよくなったのは収穫だがそこまで早くないペースの中直線見せ場がなかったのは評価はできない"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/3/2"
+    ]
+  }
+]

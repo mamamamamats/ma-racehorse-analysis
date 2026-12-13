@@ -1,0 +1,69 @@
+[
+  {
+    "horse": "ゼンダンサクラ",
+    "index": 0,
+    "run": {
+      "name": "未勝利",
+      "comment": "スタート五分で中団につけたが4コーナーでずるずる後退。",
+      "track": "福島芝1800",
+      "eval": "C"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2024/6/29",
+      "2024/4/7"
+    ]
+  },
+  {
+    "horse": "タガノフルチャンス",
+    "index": 0,
+    "run": {
+      "eval": "D",
+      "track": "京都ダ1900",
+      "name": "未勝利",
+      "comment": "スタート五分で中団につけて直線伸びきれず。前の馬が残り展開ではあったが内をロスなく立ち回れており離されているため評価はできない。"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/5/19"
+    ]
+  },
+  {
+    "horse": "タガノフルチャンス",
+    "index": 2,
+    "run": {
+      "eval": "D",
+      "name": "未勝利",
+      "track": "阪神ダ1800",
+      "comment": "スタートよく先行したが伸びず。スタートよくなったのは収穫だがそこまで早くないペースの中直線見せ場がなかったのは評価はできない"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/3/2"
+    ]
+  },
+  {
+    "horse": "ゼンダンサクラ",
+    "index": 3,
+    "run": {
+      "eval": "B",
+      "track": "2023/12/9 中山芝1600",
+      "name": "新馬",
+      "comment": "中団やや外目を追走。伸び切れず９着。展開が向いていないため大きく評価を落とす必要はないが高評価もできない。全く人気がないようなら。"
+    },
+    "status": "debut-not-eligible-for-automatic-planner",
+    "reason": "日付2023/12/9がtrackにあり、着順9着は第2文。既存runDate/finish抽出ではどちらも取得できず、明示オプションの条件を満たさない。原文を書き換えて通さず追加照合待ち。"
+  },
+  {
+    "horse": "ナムラソラン",
+    "index": 3,
+    "run": {
+      "name": "新馬2025/9/13",
+      "comment": "後方まま。",
+      "track": "阪神ダ1400",
+      "eval": "D"
+    },
+    "status": "debut-without-own-finish",
+    "reason": "日付はあるが「後方まま」のみで本人着順がない。日付だけで新馬戦を確定しない。"
+  }
+]

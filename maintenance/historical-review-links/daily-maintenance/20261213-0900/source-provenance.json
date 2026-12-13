@@ -1,0 +1,47 @@
+{
+  "source": "local-public-ZIP-no-DB",
+  "sourceZipSha256": "7ba9abcd536d849d5cf7bf908b2d14dd313cd69a9c0e697f91eaadd0f5298f0d",
+  "sourceExportedAt": "2026-12-12T14:58:48.737Z",
+  "masterHorses": 13365,
+  "masterRaceDays": 328,
+  "replayMaster": "maintenance/historical-review-links/batch-087/matching-master.json.gz",
+  "replayMasterSha256": "e8da5dc2d103b07e2f3f0a1457a2f869550da1d181c671614280ad49da73f371",
+  "officialHistories": "maintenance/historical-review-links/batch-087/official-histories.json",
+  "officialHistoriesSha256": "895087fa78644e4dfc0a8decbb4f77ae320104e61d6a89f2389bea46c61502a1",
+  "sourcesManifest": "maintenance/historical-review-links/batch-087/sources-manifest.json",
+  "rawFiles": [
+    {
+      "path": "maintenance/historical-review-links/batch-087/matching-master.json.gz",
+      "sha256": "e8da5dc2d103b07e2f3f0a1457a2f869550da1d181c671614280ad49da73f371"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-087/profile-01.headers.gz",
+      "sha256": "a36255cb5970cd88680d3e908e789fcdd4133fb24adc39e7d7bd363efdca6687"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-087/profile-01.html.gz",
+      "sha256": "542458922206b3702c966f06cc0e701ea2656e73cc2d8b16a4d112b818cfa999"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-087/profile-02.headers.gz",
+      "sha256": "a9a01699b3b9b5a965e9a6bf4a9135817ea112d8704e73e984afdcfab5a2a4cb"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-087/profile-02.html.gz",
+      "sha256": "6307bc758a5637fbf2782854e6c375b01c286a0df28158f876c206375daeb109"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-087/profile-03.headers.gz",
+      "sha256": "651947caeca236352dd696030a8c8b4eb4179e9fdfafb1852d0d98d99e747d1d"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-087/profile-03.html.gz",
+      "sha256": "fe7672241c0561585088fb8b1387a3f3deebac73d3feb077021bef145d8a8320"
+    }
+  ],
+  "priorityPreviousReport": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/README.md",
+  "priorityPreviouslyCheckedActiveRunners": 492,
+  "priorityPublicHorseData": 298,
+  "priorityStillMissingPublicHorseData": 194,
+  "note": "当日出走馬は12/11・12/12の優先確認を再利用。今回新たに全体側の次の3頭を取得・確認。公開未収録194頭が現ZIPにも未収録であることを確認。"
+}

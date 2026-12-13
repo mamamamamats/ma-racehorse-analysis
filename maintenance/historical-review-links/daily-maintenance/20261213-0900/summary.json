@@ -1,0 +1,41 @@
+{
+  "run": "20261213-0900",
+  "startedAtUTC": "2026-12-13T00:04:58Z",
+  "finishedAtUTC": "2026-12-13T00:12:10.610857+00:00",
+  "officialProfilesFetched": 3,
+  "officialHttpStatusCounts": {
+    "200": 3
+  },
+  "completeOfficialHistories": 3,
+  "officialHistoryRows": 18,
+  "newUnprocessedHorsesChecked": [
+    "ゼンダンサクラ",
+    "タガノフルチャンス",
+    "ナムラソラン"
+  ],
+  "reviewsChecked": 12,
+  "sdReviewsChecked": 8,
+  "newPreparedReviews": 7,
+  "newPreparedHorses": 3,
+  "heldReviews": 5,
+  "heldReasons": {
+    "ambiguous-official-races": 1,
+    "generic-without-own-finish": 2,
+    "debut-not-eligible-for-automatic-planner": 1,
+    "debut-without-own-finish": 1
+  },
+  "newGradeCandidates": 1,
+  "pendingGradeCandidates": 58,
+  "completedLinks": 25463,
+  "confirmedPreparedLinksTotal": 25475,
+  "pendingPreparedLinks": 12,
+  "priorApplyHolds": 5,
+  "nextBatch": "batch-088",
+  "dbReads": 0,
+  "dbWrites": 0,
+  "dbErrors": 0,
+  "remainingUnprocessedHorses": 6987,
+  "horsesWithHeldReviews": 3493,
+  "offlineTestsPassed": 23,
+  "offlineValidation": "maintenance/historical-review-links/daily-maintenance/20261213-0900/offline-validation.json"
+}

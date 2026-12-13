@@ -1,0 +1,417 @@
+{
+  "report": {
+    "masterExportedAt": "2026-12-12T14:58:48.737Z",
+    "officialHorses": 3,
+    "updates": 7,
+    "counts": {
+      "ambiguous-official-races": 1,
+      "confirmed": 7,
+      "generic-without-own-finish": 2
+    }
+  },
+  "updates": [
+    {
+      "horseName": "ゼンダンサクラ",
+      "original": {
+        "track": "新潟芝2000",
+        "eval": "D",
+        "comment": "スタートやや外によれて中断後方から伸びきれず8着。外差し有利な馬場が向いていたため評価はできない。",
+        "name": "未勝利"
+      },
+      "raceId": "race_day-2024-05-18_%E6%96%B0%E6%BD%9F_5",
+      "raceRef": {
+        "date": "2024/5/18",
+        "dayId": "day-2024-05-18",
+        "venue": "新潟",
+        "raceName": "3歳未勝利",
+        "name": "3歳未勝利",
+        "raceNumber": 5,
+        "r": 5,
+        "track": "芝2000",
+        "surface": "芝",
+        "distance": 2000,
+        "grade": "un",
+        "trackCondition": "良"
+      },
+      "verification": {
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021106165/9B",
+        "officialDate": "2024/5/18",
+        "officialFinish": 8,
+        "officialFieldSize": 16,
+        "officialGoing": "良",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "verifiedAt": "2026-12-13T00:07:17.752Z"
+      }
+    },
+    {
+      "horseName": "ゼンダンサクラ",
+      "original": {
+        "name": "未勝利",
+        "comment": "スタート微妙だったが行き足ついて中団につけたが出入りの激しい展開で直線中団後方から伸び切れず7着。直線時点で後ろすぎたため見直しは可能。スタートもう少し改善したい",
+        "track": "福島芝1800",
+        "eval": "B"
+      },
+      "raceId": "race_day-2024-04-07_%E7%A6%8F%E5%B3%B6_5",
+      "raceRef": {
+        "date": "2024/4/7",
+        "dayId": "day-2024-04-07",
+        "venue": "福島",
+        "raceName": "3歳未勝利",
+        "name": "3歳未勝利",
+        "raceNumber": 5,
+        "r": 5,
+        "track": "芝1800",
+        "surface": "芝",
+        "distance": 1800,
+        "grade": "un",
+        "trackCondition": "良"
+      },
+      "verification": {
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021106165/9B",
+        "officialDate": "2024/4/7",
+        "officialFinish": 7,
+        "officialFieldSize": 16,
+        "officialGoing": "良",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "verifiedAt": "2026-12-13T00:07:17.752Z"
+      }
+    },
+    {
+      "horseName": "タガノフルチャンス",
+      "original": {
+        "eval": "D",
+        "comment": "立ち上がるようなスタートで行き足つかず後方からまくっていったが伸び切れず8着。ペースが早い中でまくっていったため流石に厳しすぎた印象。見直しは可能もスタート悪くなってしまった。",
+        "track": "京都ダ1800",
+        "name": "未勝利"
+      },
+      "raceId": "race_day-2024-05-12_%E4%BA%AC%E9%83%BD_2",
+      "raceRef": {
+        "date": "2024/5/12",
+        "dayId": "day-2024-05-12",
+        "venue": "京都",
+        "raceName": "3歳未勝利",
+        "name": "3歳未勝利",
+        "raceNumber": 2,
+        "r": 2,
+        "track": "ダート1800",
+        "surface": "ダート",
+        "distance": 1800,
+        "grade": "un",
+        "trackCondition": "良"
+      },
+      "verification": {
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021107108/9C",
+        "officialDate": "2024/5/12",
+        "officialFinish": 8,
+        "officialFieldSize": 15,
+        "officialGoing": "良",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "verifiedAt": "2026-12-13T00:07:17.754Z"
+      }
+    },
+    {
+      "horseName": "タガノフルチャンス",
+      "original": {
+        "eval": "C",
+        "comment": "スタート出遅れて後方から早めにまくって直線中団外から伸びきれず５着。出遅れ、外を回す、直線一回若干つまる不利などが重なっていたため見直し可能。スタートの改善は必須。",
+        "name": "新馬2024/2/11",
+        "track": "京都ダ1800"
+      },
+      "raceId": "race_day-2024-02-11_%E4%BA%AC%E9%83%BD_3",
+      "raceRef": {
+        "date": "2024/2/11",
+        "dayId": "day-2024-02-11",
+        "venue": "京都",
+        "raceName": "3歳新馬2024/2/11 (日)京都",
+        "name": "3歳新馬2024/2/11 (日)京都",
+        "raceNumber": 3,
+        "r": 3,
+        "track": "ダート1800",
+        "surface": "ダート",
+        "distance": 1800,
+        "grade": "new",
+        "trackCondition": "良"
+      },
+      "verification": {
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021107108/9C",
+        "officialDate": "2024/2/11",
+        "officialFinish": 5,
+        "officialFieldSize": 14,
+        "officialGoing": "良",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "date-in-review"
+        ],
+        "verifiedAt": "2026-12-13T00:07:17.754Z"
+      }
+    },
+    {
+      "horseName": "ナムラソラン",
+      "original": {
+        "comment": "スタートイマイチも二の足で中団後ろにつけて伸びきれず9着。位置悪かったが斤量軽くジリ足。",
+        "name": "2歳未勝利",
+        "track": "阪神ダ1400",
+        "eval": "D"
+      },
+      "raceId": "race_day-2025-12-13_%E9%98%AA%E7%A5%9E_1",
+      "raceRef": {
+        "date": "2025/12/13",
+        "dayId": "day-2025-12-13",
+        "venue": "阪神",
+        "raceName": "2歳未勝利",
+        "name": "2歳未勝利",
+        "raceNumber": 1,
+        "r": 1,
+        "track": "ダート1400",
+        "surface": "ダート",
+        "distance": 1400,
+        "grade": "un",
+        "trackCondition": "良"
+      },
+      "verification": {
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106222/4B",
+        "officialDate": "2025/12/13",
+        "officialFinish": 9,
+        "officialFieldSize": 15,
+        "officialGoing": "良",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "verifiedAt": "2026-12-13T00:07:17.754Z"
+      }
+    },
+    {
+      "horseName": "ナムラソラン",
+      "original": {
+        "eval": "D",
+        "track": "京都ダ1400",
+        "comment": "中団から伸びきれず5着。斤量軽かったが上位には離された。",
+        "name": "2歳未勝利"
+      },
+      "raceId": "race_day-2025-10-12_%E4%BA%AC%E9%83%BD_1",
+      "raceRef": {
+        "date": "2025/10/12",
+        "dayId": "day-2025-10-12",
+        "venue": "京都",
+        "raceName": "2歳未勝利",
+        "name": "2歳未勝利",
+        "raceNumber": 1,
+        "r": 1,
+        "track": "ダート1400",
+        "surface": "ダート",
+        "distance": 1400,
+        "grade": "un",
+        "trackCondition": "良"
+      },
+      "verification": {
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106222/4B",
+        "officialDate": "2025/10/12",
+        "officialFinish": 5,
+        "officialFieldSize": 12,
+        "officialGoing": "良",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "verifiedAt": "2026-12-13T00:07:17.754Z"
+      }
+    },
+    {
+      "horseName": "ナムラソラン",
+      "original": {
+        "track": "阪神ダ1400",
+        "name": "2勝未勝利",
+        "eval": "D",
+        "comment": "スタートイマイチで中団後ろから伸びきれず6着。位置悪かったが上位と着差ある。スタート"
+      },
+      "raceId": "race_day-2025-09-27_%E9%98%AA%E7%A5%9E_1",
+      "raceRef": {
+        "date": "2025/9/27",
+        "dayId": "day-2025-09-27",
+        "venue": "阪神",
+        "raceName": "2歳未勝利",
+        "name": "2歳未勝利",
+        "raceNumber": 1,
+        "r": 1,
+        "track": "ダート1400",
+        "surface": "ダート",
+        "distance": 1400,
+        "grade": "un",
+        "trackCondition": "良"
+      },
+      "verification": {
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106222/4B",
+        "officialDate": "2025/9/27",
+        "officialFinish": 6,
+        "officialFieldSize": 15,
+        "officialGoing": "良",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "verifiedAt": "2026-12-13T00:07:17.754Z"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "horse": "ゼンダンサクラ",
+      "index": 0,
+      "run": {
+        "name": "未勝利",
+        "comment": "スタート五分で中団につけたが4コーナーでずるずる後退。",
+        "track": "福島芝1800",
+        "eval": "C"
+      },
+      "status": "ambiguous-official-races",
+      "candidateDates": [
+        "2024/6/29",
+        "2024/4/7"
+      ]
+    },
+    {
+      "horse": "ゼンダンサクラ",
+      "index": 1,
+      "run": {
+        "track": "新潟芝2000",
+        "eval": "D",
+        "comment": "スタートやや外によれて中断後方から伸びきれず8着。外差し有利な馬場が向いていたため評価はできない。",
+        "name": "未勝利"
+      },
+      "status": "confirmed"
+    },
+    {
+      "horse": "ゼンダンサクラ",
+      "index": 2,
+      "run": {
+        "name": "未勝利",
+        "comment": "スタート微妙だったが行き足ついて中団につけたが出入りの激しい展開で直線中団後方から伸び切れず7着。直線時点で後ろすぎたため見直しは可能。スタートもう少し改善したい",
+        "track": "福島芝1800",
+        "eval": "B"
+      },
+      "status": "confirmed"
+    },
+    {
+      "horse": "タガノフルチャンス",
+      "index": 0,
+      "run": {
+        "eval": "D",
+        "track": "京都ダ1900",
+        "name": "未勝利",
+        "comment": "スタート五分で中団につけて直線伸びきれず。前の馬が残り展開ではあったが内をロスなく立ち回れており離されているため評価はできない。"
+      },
+      "status": "generic-without-own-finish",
+      "candidateDates": [
+        "2024/5/19"
+      ]
+    },
+    {
+      "horse": "タガノフルチャンス",
+      "index": 1,
+      "run": {
+        "eval": "D",
+        "comment": "立ち上がるようなスタートで行き足つかず後方からまくっていったが伸び切れず8着。ペースが早い中でまくっていったため流石に厳しすぎた印象。見直しは可能もスタート悪くなってしまった。",
+        "track": "京都ダ1800",
+        "name": "未勝利"
+      },
+      "status": "confirmed"
+    },
+    {
+      "horse": "タガノフルチャンス",
+      "index": 2,
+      "run": {
+        "eval": "D",
+        "name": "未勝利",
+        "track": "阪神ダ1800",
+        "comment": "スタートよく先行したが伸びず。スタートよくなったのは収穫だがそこまで早くないペースの中直線見せ場がなかったのは評価はできない"
+      },
+      "status": "generic-without-own-finish",
+      "candidateDates": [
+        "2024/3/2"
+      ]
+    },
+    {
+      "horse": "タガノフルチャンス",
+      "index": 3,
+      "run": {
+        "eval": "C",
+        "comment": "スタート出遅れて後方から早めにまくって直線中団外から伸びきれず５着。出遅れ、外を回す、直線一回若干つまる不利などが重なっていたため見直し可能。スタートの改善は必須。",
+        "name": "新馬2024/2/11",
+        "track": "京都ダ1800"
+      },
+      "status": "confirmed"
+    },
+    {
+      "horse": "ナムラソラン",
+      "index": 0,
+      "run": {
+        "comment": "スタートイマイチも二の足で中団後ろにつけて伸びきれず9着。位置悪かったが斤量軽くジリ足。",
+        "name": "2歳未勝利",
+        "track": "阪神ダ1400",
+        "eval": "D"
+      },
+      "status": "confirmed"
+    },
+    {
+      "horse": "ナムラソラン",
+      "index": 1,
+      "run": {
+        "eval": "D",
+        "track": "京都ダ1400",
+        "comment": "中団から伸びきれず5着。斤量軽かったが上位には離された。",
+        "name": "2歳未勝利"
+      },
+      "status": "confirmed"
+    },
+    {
+      "horse": "ナムラソラン",
+      "index": 2,
+      "run": {
+        "track": "阪神ダ1400",
+        "name": "2勝未勝利",
+        "eval": "D",
+        "comment": "スタートイマイチで中団後ろから伸びきれず6着。位置悪かったが上位と着差ある。スタート"
+      },
+      "status": "confirmed"
+    }
+  ]
+}
