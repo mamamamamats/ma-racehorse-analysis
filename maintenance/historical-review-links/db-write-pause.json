@@ -1,6 +1,16 @@
 {
-  "paused": false,
-  "resumedAt": "2026-11-28T08:29:53.357703+00:00",
-  "authorization": "新たなユーザー指示：S76までの更新実施OK、指定10件の評価を優先。17時以降の明示的再開。S77以降とDを保存しない。最初のDBエラーで停止。",
-  "previousPauseRecord": "maintenance/review-grade-audit/20261129/pause-before-S76-authorized-resume.json"
+  "paused": true,
+  "stoppedAt": "2026-12-13T07:35:12.501Z",
+  "reason": {
+    "error": "Firestore HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded.\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+    "at": "2026-12-13T07:35:12.501Z"
+  },
+  "note": "No further DB calls or retries; retain prepared work.",
+  "task": "20261213-1630",
+  "batch": "batch-087",
+  "horse": "ゼンダンサクラ",
+  "readAttempts": 1,
+  "successfulReads": 0,
+  "writeAttempts": 0,
+  "successfulWrites": 0
 }

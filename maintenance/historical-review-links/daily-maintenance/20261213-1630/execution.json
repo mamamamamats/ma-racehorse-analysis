@@ -1,0 +1,35 @@
+{
+  "startedAt": "2026-12-13T07:35:11.183Z",
+  "readAttempts": 1,
+  "writeAttempts": 0,
+  "successfulReads": 0,
+  "successfulWrites": 0,
+  "dbErrors": 1,
+  "stopped": {
+    "name": "ゼンダンサクラ",
+    "error": "Firestore HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded.\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
+  },
+  "results": [
+    {
+      "batch": "batch-087",
+      "mode": "apply",
+      "planSha256": "fe6122581f9f610588bbd5c389378f08345e2a6f2adfab01ade1e369b816e60c",
+      "plannedReviews": 7,
+      "knownCompletedReviews": 0,
+      "pendingHorses": 3,
+      "pendingReviews": 7,
+      "selectedHorses": 3,
+      "readHorses": 0,
+      "savedHorses": 0,
+      "linkedReviews": 0,
+      "alreadyLinkedReviews": 0,
+      "skipped": [],
+      "stopped": {
+        "name": "ゼンダンサクラ",
+        "error": "Firestore HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded.\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
+      },
+      "backupDirectory": "/workspace/work/ma-racehorse-analysis/.local/historical-review-links/batch-087/run-3fdByI"
+    }
+  ],
+  "finishedAt": "2026-12-13T07:35:12.506Z"
+}

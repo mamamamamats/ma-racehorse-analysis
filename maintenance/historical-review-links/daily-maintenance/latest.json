@@ -9,8 +9,8 @@
   "dbWrites": 0,
   "updatedAt": "2026-12-13T06:06:50.998864+00:00",
   "lastGradeApprovalReport": "maintenance/review-grade-audit/20261212-dec13-approved/README.md",
-  "lastApplyRun": "20261212-1630",
-  "applyReport": "maintenance/historical-review-links/daily-maintenance/20261212-1630/README.md",
+  "lastApplyRun": "20261213-1630",
+  "applyReport": "maintenance/historical-review-links/daily-maintenance/20261213-1630/README.md",
   "nightlyReport": "maintenance/historical-review-links/daily-maintenance/20261213/README.md",
   "gradeCandidateFiles": [
     "maintenance/historical-review-links/daily-maintenance/20261208-0900/grade-candidates.json",
@@ -41,11 +41,11 @@
     "maintenance/historical-review-links/daily-maintenance/20261213-1500/grade-candidates.json"
   ],
   "newGradeCandidates": 3,
-  "applyHandoff": "Batch087:7 + Batch088:13 + Batch089:12 + Batch090:8 =40 confirmed links,17 horses prepared only. Prior5 apply holds stay held. Pending63 grade candidates require approval. Do not reapply approved58/106/34 grades or batch085/086. DB0 this run.",
-  "lastApplyResult": "no-eligible-new-links-existing-five-holds-preserved",
+  "applyHandoff": "DB PAUSED after first read HTTP429 quota. No retry or automatic reset. Batch087:7 +088:13 +089:12 +090:8 =40 ready links remain. Prior5 holds unchanged.63 grade candidates unapproved. Resume requires explicit authorization; start from Zendan Sakura batch087 with fresh live checks.",
+  "lastApplyResult": "stopped-first-read-quota-exceeded-no-writes",
   "lastApplyDbReads": 0,
   "lastApplyDbWrites": 0,
-  "lastApplyCheckedAt": "2026-12-12T07:29:03.922815+00:00",
+  "lastApplyCheckedAt": "2026-12-13T07:36:55.844065+00:00",
   "pendingGradeCandidatesToday": 6,
   "pendingGradeCandidatesCarried": 57,
   "lastGradeApprovalAt": "2026-12-12T09:18:01.154Z",
@@ -62,7 +62,7 @@
   "officialAcquisitionResumed": true,
   "officialAcquisitionAutomationUpdatedAt": "2026-12-09T15:37:17.018345+00:00",
   "nextPreparationScheduledAt": "2026-12-14T09:00:00+09:00",
-  "lastApplyDbErrors": 0,
+  "lastApplyDbErrors": 1,
   "lastApplySavedReviews": 0,
   "lastManualApplyReport": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/README.md",
   "lastManualApplySavedReviews": 146,
@@ -107,5 +107,9 @@
     "dbWrites": 0,
     "races": 35,
     "note": "Public ZIP and monthly raceDays refreshed; use current ZIP rather than old frozen masters for new work."
-  }
+  },
+  "lastApplyDbReadAttempts": 1,
+  "dbPaused": true,
+  "pendingPreparedReviews": 45,
+  "cumulativeSavedReviews": 25463
 }
