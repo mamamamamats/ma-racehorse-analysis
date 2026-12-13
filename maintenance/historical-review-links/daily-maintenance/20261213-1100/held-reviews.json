@@ -1,0 +1,57 @@
+[
+  {
+    "horse": "バタフライ",
+    "index": 0,
+    "run": {
+      "comment": "逃げて粘って3着。マイペースで走れてスローペースの展開が向いた。完璧な競馬でハマった。",
+      "eval": "B",
+      "track": "京都芝1400",
+      "name": "ファンタジーS"
+    },
+    "status": "no-official-match",
+    "candidateDates": [],
+    "reason": "公式履歴は2026/10/31京都芝1400・3着だが名称が「ファンタジー」と短縮。アプリは「ファンタジーS」。日付限定の公式結果で正式名の確認が必要。部分一致で確定しない。"
+  },
+  {
+    "horse": "フォーエバーラブ",
+    "index": 1,
+    "run": {
+      "name": "2歳未勝利",
+      "eval": "D",
+      "track": "中山芝1200",
+      "comment": "後方まま。後ろすぎたがジリ足。外枠"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/9/28"
+    ]
+  },
+  {
+    "horse": "フォーエバーラブ",
+    "index": 2,
+    "run": {
+      "name": "2歳未勝利",
+      "track": "中京芝1600",
+      "eval": "C",
+      "comment": "先行して伸びず。また外枠"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2025/12/13",
+      "2025/8/10"
+    ]
+  },
+  {
+    "horse": "マイネルクオリア",
+    "index": 3,
+    "run": {
+      "comment": "スタート五分で中団から伸びきれず10着。ジリ足で上位には完敗。",
+      "eval": "D",
+      "track": "東京芝2000",
+      "name": "プリンシパルS"
+    },
+    "status": "no-official-match",
+    "candidateDates": [],
+    "reason": "公式履歴は2026/5/3東京芝2000・10着だが名称が「プリンシパル」と短縮。アプリは「プリンシパルS」。公式結果の正式名を追加確認するまで保留。"
+  }
+]

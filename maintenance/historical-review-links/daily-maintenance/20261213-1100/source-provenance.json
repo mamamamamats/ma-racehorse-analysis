@@ -1,0 +1,61 @@
+{
+  "source": "local-public-ZIP-no-DB",
+  "sourceZipSha256": "7ba9abcd536d849d5cf7bf908b2d14dd313cd69a9c0e697f91eaadd0f5298f0d",
+  "sourceExportedAt": "2026-12-12T14:58:48.737Z",
+  "masterHorses": 13365,
+  "masterRaceDays": 328,
+  "replayMaster": "maintenance/historical-review-links/batch-088/matching-master.json.gz",
+  "replayMasterSha256": "78edcd2cdedafffcc42cfa66e73e62feb4530556dbca399b274ac8ce0ea85591",
+  "officialHistories": "maintenance/historical-review-links/batch-088/official-histories.json",
+  "officialHistoriesSha256": "86212b949735b6979d26470d37698b7b96798f6460f3f506683f42af1c6f563e",
+  "sourcesManifest": "maintenance/historical-review-links/batch-088/sources-manifest.json",
+  "rawFiles": [
+    {
+      "path": "maintenance/historical-review-links/batch-088/matching-master.json.gz",
+      "sha256": "78edcd2cdedafffcc42cfa66e73e62feb4530556dbca399b274ac8ce0ea85591"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-088/profile-01.headers.gz",
+      "sha256": "60cad428292d20455d2b40661bd8052ae576ef7d9ae358898ed0d4bf62f0aef0"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-088/profile-01.html.gz",
+      "sha256": "0c8878a36e9675417d3172e74047f9944e05b845517dff38d88e2ae0fbaaf1aa"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-088/profile-02.headers.gz",
+      "sha256": "705f8b1a1552c11c2dc4706ac194ccc26d1a59f0ccc9d2df86eb62426814600c"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-088/profile-02.html.gz",
+      "sha256": "a88d8aebaf69397cd42bdc83776a567e5c0e06ed30926d542f88cb82e25c8f44"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-088/profile-03.headers.gz",
+      "sha256": "ccf8e3df3d22d330ab124c27955e7220587d3d9df479876434b5579fa904e534"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-088/profile-03.html.gz",
+      "sha256": "811282e124afa7ea772871f1d4bc7c35352d9187733b0710f95ef7b4837d3346"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-088/profile-04.headers.gz",
+      "sha256": "162f2f26c98774a97a504950ca2ca5439a5ccd1066b1bce617584355fde35e3b"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-088/profile-04.html.gz",
+      "sha256": "db6ef43c03dd85179b4f1d9678e5861615c7b5035fc432cadbe40f463c0d1305"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-088/profile-05.headers.gz",
+      "sha256": "6d653fc9d93d19eb5941fe230a7f0ee831008b22b48ffad69f2c0a35bcf392cf"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-088/profile-05.html.gz",
+      "sha256": "fc37f4aded2d2d4416f5e26ea9d88202b6a23142327c4c61e1950a8c03c180c6"
+    }
+  ],
+  "priorityPreviousReport": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/README.md",
+  "priorityUnchangedSource": true,
+  "note": "本日対象の前回公式確認資料を再利用。今回の新規取得は全体側の次の5頭。馬名を完全一致させ、既存の完全履歴がないことを確認してから取得。"
+}

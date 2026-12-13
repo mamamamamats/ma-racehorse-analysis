@@ -14,5 +14,6 @@ test('each newly packaged entry reproduces its unique official match, without du
  }
 });
 test('archived source responses retain their hashes and the recorded number of retrievals',()=>{
- for(const batch of registry.batches){const dir=path.dirname(path.join(root,batch.plan)),file=path.join(dir,'sources-manifest.json');if(!fs.existsSync(file))continue;const source=JSON.parse(fs.readFileSync(file)),archive=fs.readFileSync(path.join(dir,'source-responses.json.gz'));assert.equal(createHash('sha256').update(archive).digest('hex'),source.sourceArchiveSha256);assert.equal(JSON.parse(gunzipSync(archive)).files.length,source.files);}
+ for(const batch of registry.batches){const dir=path.dirname(path.join(root,batch.plan)),file=path.join(dir,'sources-manifest.json');if(!fs.existsSync(file))continue;const original=JSON.parse(fs.readFileSync(file)),source=Array.isArray(original)?JSON.parse(fs.readFileSync(path.join(dir,'source-archive-manifest.json'))):original,archive=fs.readFileSync(path.join(dir,'source-responses.json.gz'));assert.equal(createHash('sha256').update(archive).digest('hex'),source.sourceArchiveSha256);const files=JSON.parse(gunzipSync(archive)).files;assert.equal(files.length,source.files);
+ if(Array.isArray(original)){assert.equal(original.length,files.length);for(const item of original){const saved=files.find(f=>f.key===item.key);assert.ok(saved);assert.equal(saved.htmlSha256,item.htmlSha256);assert.equal(createHash('sha256').update(Buffer.from(saved.htmlBase64,'base64')).digest('hex'),item.htmlSha256);}}}
 });

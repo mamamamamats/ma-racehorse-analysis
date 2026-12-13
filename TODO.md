@@ -1,3 +1,9 @@
+## 2026/12/13 11時 回顧メンテナンス追記
+
+- 第87の7件＋第88の13件、計20件・8頭は準備のみ。16:30へ引継ぎ。従来保留5件は維持。
+- 評価未承認59件。本日新規2件の[原文付き一覧](maintenance/historical-review-links/daily-maintenance/20261213/README.md)。
+- 短縮名2件の公式結果確認、他保留・次回取得先は[11時引継ぎ](maintenance/historical-review-links/daily-maintenance/20261213-1100/README.md)。日中DB読み書き0件。
+
 ## 2026/12/13 回顧メンテナンス
 
 - 第87バッチ7件・3頭は準備のみ、16:30の反映タスクへ。従来保留5件は維持。

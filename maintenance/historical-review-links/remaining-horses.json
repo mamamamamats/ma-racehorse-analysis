@@ -9956,10 +9956,6 @@
       "n": 3
     },
     {
-      "name": "バタフライ",
-      "n": 3
-    },
-    {
       "name": "バッドガール",
       "n": 3
     },
@@ -10317,10 +10313,6 @@
     },
     {
       "name": "フェルミアーク",
-      "n": 3
-    },
-    {
-      "name": "フォーエバーラブ",
       "n": 3
     },
     {
@@ -10805,10 +10797,6 @@
     },
     {
       "name": "マイネルアルゴー",
-      "n": 3
-    },
-    {
-      "name": "マイネルクオリア",
       "n": 3
     },
     {
@@ -11580,10 +11568,6 @@
       "n": 3
     },
     {
-      "name": "ランブルスコ",
-      "n": 3
-    },
-    {
       "name": "ランワールドワン",
       "n": 3
     },
@@ -11613,10 +11597,6 @@
     },
     {
       "name": "リアライズブライト",
-      "n": 3
-    },
-    {
-      "name": "リアルジャパン",
       "n": 3
     },
     {
@@ -42695,6 +42675,21 @@
       "name": "ナムラソラン",
       "heldReviews": 1,
       "report": "maintenance/historical-review-links/daily-maintenance/20261213-0900/README.md"
+    },
+    {
+      "name": "バタフライ",
+      "heldReviews": 1,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261213-1100/README.md"
+    },
+    {
+      "name": "フォーエバーラブ",
+      "heldReviews": 2,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261213-1100/README.md"
+    },
+    {
+      "name": "マイネルクオリア",
+      "heldReviews": 1,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261213-1100/README.md"
     }
   ],
   "recentProfileLookupPending": [
@@ -43731,7 +43726,7 @@
       "n": 5
     }
   ],
-  "lastUpdatedAt": "2026-12-13T00:11:00.021688+00:00",
+  "lastUpdatedAt": "2026-12-13T02:04:18.918523+00:00",
   "priorityUpdate": {
     "report": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/README.md",
     "runners": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/runners-status.json",
@@ -43765,11 +43760,11 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261213-0900",
-    "report": "maintenance/historical-review-links/daily-maintenance/20261213-0900/README.md",
-    "batch": "batch-087",
-    "newPreparedReviews": 7,
-    "heldReviews": 5,
+    "run": "20261213-1100",
+    "report": "maintenance/historical-review-links/daily-maintenance/20261213-1100/README.md",
+    "batch": "batch-088",
+    "newPreparedReviews": 13,
+    "heldReviews": 4,
     "dbReads": 0,
     "dbWrites": 0
   },
@@ -44043,13 +44038,13 @@
   ],
   "officialAccessState": {
     "status": "HTTP200-full-profile-body",
-    "lastCheckedAt": "2026-12-13T00:11:00.021688+00:00",
+    "lastCheckedAt": "2026-12-13T02:04:18.918523+00:00",
     "nextHorseCandidates": [
-      "バタフライ",
-      "フォーエバーラブ",
-      "マイネルクオリア",
-      "ランブルスコ",
-      "リアルジャパン"
+      "ロードスタニング",
+      "アレックスケー",
+      "ウインドオブヘヴン",
+      "カレンハウ",
+      "カーボフリオ"
     ],
     "policy": "Resume acquisition slowly on new horses; use cached full histories and stop new requests for the run after a renewed 403. Keep Metropolitan deferred. DB0 during preparation.",
     "lastManualAttempt": "maintenance/historical-review-links/daily-maintenance/20261209-manual/README.md",
@@ -44313,6 +44308,20 @@
       "sdReviewsChecked": 8,
       "newCandidates": 1,
       "report": "maintenance/historical-review-links/daily-maintenance/20261213-0900/README.md"
+    },
+    {
+      "run": "20261213-1100",
+      "horses": [
+        "バタフライ",
+        "フォーエバーラブ",
+        "マイネルクオリア",
+        "ランブルスコ",
+        "リアルジャパン"
+      ],
+      "reviewsChecked": 19,
+      "sdReviewsChecked": 5,
+      "newCandidates": 1,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261213-1100/README.md"
     }
   ],
   "lastGradeApproval": {
@@ -45395,6 +45404,20 @@
       "complete": 3,
       "reviewsChecked": 12,
       "newPreparedReviews": 7
+    },
+    {
+      "run": "20261213-1100",
+      "histories": "maintenance/historical-review-links/batch-088/official-histories.json",
+      "horses": [
+        "バタフライ",
+        "フォーエバーラブ",
+        "マイネルクオリア",
+        "ランブルスコ",
+        "リアルジャパン"
+      ],
+      "complete": 5,
+      "reviewsChecked": 19,
+      "newPreparedReviews": 13
     }
   ],
   "lastApplyCheck": {
