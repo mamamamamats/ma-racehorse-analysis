@@ -1,0 +1,65 @@
+{
+  "source": "local-public-ZIP-no-DB",
+  "sourceZipSha256": "7e39672906ac368f4e9980d6fee18cf50d0f55ae7b56359b0220550211fe6472",
+  "sourceExportedAt": "2026-12-13T02:29:12.163Z",
+  "masterHorses": 13365,
+  "masterRaceDays": 328,
+  "replayMaster": "maintenance/historical-review-links/batch-090/matching-master.json.gz",
+  "replayMasterSha256": "388e6bf9acbf3a4f3bb3eb0a1cf46f7373635adb296c7fdbd84d8a01ed1e765a",
+  "officialHistories": "maintenance/historical-review-links/batch-090/official-histories.json",
+  "officialHistoriesSha256": "00c2c4330dba01561847bc04408960763687d8a26a46fc3423ab67f44289475b",
+  "sourcesManifest": "maintenance/historical-review-links/batch-090/sources-manifest.json",
+  "rawFiles": [
+    {
+      "path": "maintenance/historical-review-links/batch-090/matching-master.json.gz",
+      "sha256": "388e6bf9acbf3a4f3bb3eb0a1cf46f7373635adb296c7fdbd84d8a01ed1e765a"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-090/profile-01.headers.gz",
+      "sha256": "df000e161d65fd26b550b9bfac86d6bee527558e39e3527f074a893282bfcfa4"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-090/profile-01.html.gz",
+      "sha256": "171dcaf1b00f7cd27f3f4bff549f2d9bbf87b765422dd40c6ed93018566fda9d"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-090/profile-02.headers.gz",
+      "sha256": "d60e136e92f3f3a62b515172c9072f461e5d234a6a527debcdf19b9f49e9ab2b"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-090/profile-02.html.gz",
+      "sha256": "24236f973703c1e1e37320d2e2548f86749c01b4fd0d884aa341c2e5604b1077"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-090/profile-03.headers.gz",
+      "sha256": "f1e1ca3a5dbcd3ce4281a5be563d59f38049ca26cb1cedfb9af9917da99adbbe"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-090/profile-03.html.gz",
+      "sha256": "bac7c66f4c94d299c19675f4bb340c63d90c780b7597148769dbaf4f393da20a"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-090/profile-04.headers.gz",
+      "sha256": "2001dc438e68d20826a918456d2674808678cb9e372a2bd8fedaf1bda932c19c"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-090/profile-04.html.gz",
+      "sha256": "a9cf97c87cc22dacb9f4c686622d7e5c3e6357e344d1abaa9569b9852b4aaa24"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-090/profile-05.headers.gz",
+      "sha256": "fadd8210c6cab5ef277df5ced3e01acdaa2d72448599841a5fa84590c64e9fdc"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-090/profile-05.html.gz",
+      "sha256": "a543b5b609865e8358f28d66958265304b875ba5c39049d49d44849f2bb0f71d"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-090/source-responses.json.gz",
+      "sha256": "762af095cf43333e109448a4e2fb590b30b71b6f07dbd357ba4c74c759274530"
+    }
+  ],
+  "priorityPreviousReport": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/README.md",
+  "newlyAvailablePriorityHorses": [],
+  "note": "ZIPは2026/12/13 02:29 UTC版へ更新済み。以前の入力を上書きせず今回固定入力に保存。当日対象の未収録194頭は引き続き未収録。"
+}

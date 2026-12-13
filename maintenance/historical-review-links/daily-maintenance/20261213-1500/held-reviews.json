@@ -1,0 +1,84 @@
+[
+  {
+    "horse": "コスモタキシード",
+    "index": 0,
+    "run": {
+      "track": "阪神ダ1800稍重",
+      "comment": "先行して伸びず。",
+      "name": "2歳未勝利",
+      "eval": "C"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/12/21"
+    ],
+    "reason": "本人着順が本文にない。公式履歴の候補が1件でも、それだけで未勝利戦の回顧を紐付けない。"
+  },
+  {
+    "horse": "コスモタキシード",
+    "index": 1,
+    "run": {
+      "name": "2歳未勝利",
+      "comment": "中団から伸びきれず。スローペースの展開が向かずも着差ある。",
+      "eval": "C",
+      "track": "中京ダ1800"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/12/13"
+    ],
+    "reason": "本人着順が本文にない。公式履歴の候補が1件でも、それだけで未勝利戦の回顧を紐付けない。"
+  },
+  {
+    "horse": "ゴートゥービッツン",
+    "index": 0,
+    "run": {
+      "name": "2歳未勝利",
+      "eval": "D",
+      "track": "札幌芝1500稍重",
+      "comment": "先行してズルズル後退"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2026/8/8"
+    ],
+    "reason": "本人着順が本文にない。公式履歴の候補が1件でも、それだけで未勝利戦の回顧を紐付けない。"
+  },
+  {
+    "horse": "サイモンセレーノ",
+    "index": 2,
+    "run": {
+      "eval": "C",
+      "name": "3歳以上1勝クラス",
+      "track": "新潟ダ1800",
+      "comment": "行き足ついて4,5番手から伸びきれず5着。4コーナーで内に入れて2着馬の後ろ走れたが最後は着差つけられた。51キロで評価はできない"
+    },
+    "status": "no-official-match",
+    "candidateDates": [],
+    "reason": "回顧は新潟ダ1800・1勝クラス5着。完全公式履歴の同条件は2026/8/8の4着で着順矛盾。近い日付や配列順で代用せず、元文の修正も行わない。"
+  },
+  {
+    "horse": "コスモタキシード",
+    "index": 2,
+    "run": {
+      "eval": "D",
+      "name": "新馬2025/11/16",
+      "track": "京都ダ1800",
+      "comment": "行き足つかず後方まま。後ろすぎ"
+    },
+    "status": "debut-without-own-finish",
+    "reason": "日付はあるが本人着順の記載がなく、明示オプションの新馬戦確認条件を満たさない。"
+  },
+  {
+    "horse": "サイモンセレーノ",
+    "index": 3,
+    "run": {
+      "comment": "中団後方まま。後ろすぎ。",
+      "eval": "D",
+      "track": "中山芝1600重",
+      "name": "新馬2025/12/21"
+    },
+    "status": "debut-without-own-finish",
+    "reason": "日付はあるが本人着順の記載がなく、明示オプションの新馬戦確認条件を満たさない。"
+  }
+]

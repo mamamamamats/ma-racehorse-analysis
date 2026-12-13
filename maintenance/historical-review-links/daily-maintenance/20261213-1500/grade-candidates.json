@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-9d389439fd29",
+      "horseName": "クロスボーダー",
+      "sourceIndex": 0,
+      "original": {
+        "comment": "先行して伸びきれず4着。スムーズな競馬で前残りの展開が向いた。スタートでれた。初だーと",
+        "name": "2歳未勝利",
+        "track": "京都ダ1400",
+        "eval": "D"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "初ダートで好スタートから先行して4着。展開が向いて伸び負けておりB以上にはせず、DよりCが整合するかの見直し案。着差は未記載なので大崩れしていないとは断定しない。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-13"
+    },
+    {
+      "id": "RG-915c9e4ff789",
+      "horseName": "クロスボーダー",
+      "sourceIndex": 2,
+      "original": {
+        "name": "新馬2025/8/30",
+        "eval": "D",
+        "track": "中京芝1400",
+        "comment": "先行して伸びきれず5着。スムーズな競馬で前有利の展開が向いた。"
+      },
+      "proposedGrade": "C",
+      "confidence": "低",
+      "reason": "スムーズに先行し有利な展開で5着。高評価の根拠は弱いが、DとCの境界を確認する候補。着差・失速の程度が不明で、C案の確信は低く据置も含めて承認待ち。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-13"
+    },
+    {
+      "id": "RG-27eab7d4f789",
+      "horseName": "グランワールド",
+      "sourceIndex": 2,
+      "original": {
+        "eval": "D",
+        "track": "中京ダ1800",
+        "name": "新馬2025/8/3",
+        "comment": "中団後ろから伸びきれず6着。直線時点で前と差がありすぎた。止まってはいないがスタート課題。"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "6着だが直線時点で前との差が大きく、止まってはいないと明記。位置取り・スタートの影響があり、能力不足DよりCへ一段だけ見直す案。着差不明のためBやFにはしない。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-13"
+    }
+  ]
+}

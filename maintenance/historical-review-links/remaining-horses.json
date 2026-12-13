@@ -13688,10 +13688,6 @@
       "n": 2
     },
     {
-      "name": "クロスボーダー",
-      "n": 2
-    },
-    {
       "name": "クロスレジーナ",
       "n": 2
     },
@@ -13761,10 +13757,6 @@
     },
     {
       "name": "グランマエストロ",
-      "n": 2
-    },
-    {
-      "name": "グランワールド",
       "n": 2
     },
     {
@@ -13952,10 +13944,6 @@
       "n": 2
     },
     {
-      "name": "コスモタキシード",
-      "n": 2
-    },
-    {
       "name": "コスモチャンティ",
       "n": 2
     },
@@ -14052,10 +14040,6 @@
       "n": 2
     },
     {
-      "name": "ゴートゥービッツン",
-      "n": 2
-    },
-    {
       "name": "ゴーフォアブローク",
       "n": 2
     },
@@ -14117,10 +14101,6 @@
     },
     {
       "name": "サイナシュア",
-      "n": 2
-    },
-    {
-      "name": "サイモンセレーノ",
       "n": 2
     },
     {
@@ -42675,6 +42655,21 @@
       "name": "ロードスタニング",
       "heldReviews": 2,
       "report": "maintenance/historical-review-links/daily-maintenance/20261213-1300/README.md"
+    },
+    {
+      "name": "コスモタキシード",
+      "heldReviews": 3,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261213-1500/README.md"
+    },
+    {
+      "name": "ゴートゥービッツン",
+      "heldReviews": 1,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261213-1500/README.md"
+    },
+    {
+      "name": "サイモンセレーノ",
+      "heldReviews": 2,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261213-1500/README.md"
     }
   ],
   "recentProfileLookupPending": [
@@ -43711,7 +43706,7 @@
       "n": 5
     }
   ],
-  "lastUpdatedAt": "2026-12-13T04:04:45.396558+00:00",
+  "lastUpdatedAt": "2026-12-13T06:06:50.998864+00:00",
   "priorityUpdate": {
     "report": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/README.md",
     "runners": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/runners-status.json",
@@ -43745,11 +43740,11 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261213-1300",
-    "report": "maintenance/historical-review-links/daily-maintenance/20261213-1300/README.md",
-    "batch": "batch-089",
-    "newPreparedReviews": 12,
-    "heldReviews": 2,
+    "run": "20261213-1500",
+    "report": "maintenance/historical-review-links/daily-maintenance/20261213-1500/README.md",
+    "batch": "batch-090",
+    "newPreparedReviews": 8,
+    "heldReviews": 6,
     "dbReads": 0,
     "dbWrites": 0
   },
@@ -44023,13 +44018,13 @@
   ],
   "officialAccessState": {
     "status": "HTTP200-full-profile-body",
-    "lastCheckedAt": "2026-12-13T04:04:45.396558+00:00",
+    "lastCheckedAt": "2026-12-13T06:06:50.998864+00:00",
     "nextHorseCandidates": [
-      "クロスボーダー",
-      "グランワールド",
-      "コスモタキシード",
-      "ゴートゥービッツン",
-      "サイモンセレーノ"
+      "サーブルディアマン",
+      "シエルルビー",
+      "ショパンコンクール",
+      "ジーティーピカソ",
+      "スナークホクサイ"
     ],
     "policy": "Resume acquisition slowly on new horses; use cached full histories and stop new requests for the run after a renewed 403. Keep Metropolitan deferred. DB0 during preparation.",
     "lastManualAttempt": "maintenance/historical-review-links/daily-maintenance/20261209-manual/README.md",
@@ -44321,6 +44316,20 @@
       "sdReviewsChecked": 5,
       "newCandidates": 1,
       "report": "maintenance/historical-review-links/daily-maintenance/20261213-1300/README.md"
+    },
+    {
+      "run": "20261213-1500",
+      "horses": [
+        "クロスボーダー",
+        "グランワールド",
+        "コスモタキシード",
+        "ゴートゥービッツン",
+        "サイモンセレーノ"
+      ],
+      "reviewsChecked": 15,
+      "sdReviewsChecked": 7,
+      "newCandidates": 3,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261213-1500/README.md"
     }
   ],
   "lastGradeApproval": {
@@ -45431,6 +45440,20 @@
       "complete": 5,
       "reviewsChecked": 16,
       "newPreparedReviews": 12
+    },
+    {
+      "run": "20261213-1500",
+      "histories": "maintenance/historical-review-links/batch-090/official-histories.json",
+      "horses": [
+        "クロスボーダー",
+        "グランワールド",
+        "コスモタキシード",
+        "ゴートゥービッツン",
+        "サイモンセレーノ"
+      ],
+      "complete": 5,
+      "reviewsChecked": 15,
+      "newPreparedReviews": 8
     }
   ],
   "lastApplyCheck": {

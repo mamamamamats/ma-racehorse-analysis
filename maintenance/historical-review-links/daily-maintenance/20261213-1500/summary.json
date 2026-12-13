@@ -1,0 +1,44 @@
+{
+  "run": "20261213-1500",
+  "startedAtUTC": "2026-12-13T06:03:19Z",
+  "finishedAtUTC": "2026-12-13T06:07:58.286714+00:00",
+  "officialProfilesFetched": 5,
+  "officialHttpStatusCounts": {
+    "200": 5
+  },
+  "completeOfficialHistories": 5,
+  "officialHistoryRows": 37,
+  "newUnprocessedHorsesChecked": [
+    "クロスボーダー",
+    "グランワールド",
+    "コスモタキシード",
+    "ゴートゥービッツン",
+    "サイモンセレーノ"
+  ],
+  "reviewsChecked": 15,
+  "sdReviewsChecked": 7,
+  "newPreparedReviews": 8,
+  "newPreparedHorses": 4,
+  "heldReviews": 6,
+  "heldReasons": {
+    "generic-without-own-finish": 3,
+    "no-official-match": 1,
+    "debut-without-own-finish": 2
+  },
+  "newGradeCandidates": 3,
+  "pendingGradeCandidates": 63,
+  "todayPreparedReviews": 40,
+  "todayGradeCandidates": 6,
+  "completedLinks": 25463,
+  "confirmedPreparedLinksTotal": 25508,
+  "pendingPreparedLinks": 45,
+  "priorApplyHolds": 5,
+  "nextBatch": "batch-091",
+  "dbReads": 0,
+  "dbWrites": 0,
+  "dbErrors": 0,
+  "remainingUnprocessedHorses": 6972,
+  "horsesWithHeldReviews": 3500,
+  "offlineTestsPassed": 23,
+  "offlineValidation": "maintenance/historical-review-links/daily-maintenance/20261213-1500/offline-validation.json"
+}
