@@ -1,0 +1,42 @@
+{
+  "run": "20261213-1300",
+  "startedAtUTC": "2026-12-13T04:00:51Z",
+  "finishedAtUTC": "2026-12-13T04:05:24.875098+00:00",
+  "officialProfilesFetched": 5,
+  "officialHttpStatusCounts": {
+    "200": 5
+  },
+  "completeOfficialHistories": 5,
+  "officialHistoryRows": 40,
+  "newUnprocessedHorsesChecked": [
+    "ロードスタニング",
+    "アレックスケー",
+    "ウインドオブヘヴン",
+    "カレンハウ",
+    "カーボフリオ"
+  ],
+  "reviewsChecked": 16,
+  "sdReviewsChecked": 5,
+  "newPreparedReviews": 12,
+  "newPreparedHorses": 5,
+  "heldReviews": 2,
+  "heldReasons": {
+    "missing-app-race": 2
+  },
+  "newGradeCandidates": 1,
+  "pendingGradeCandidates": 60,
+  "todayPreparedReviews": 32,
+  "todayGradeCandidates": 3,
+  "completedLinks": 25463,
+  "confirmedPreparedLinksTotal": 25500,
+  "pendingPreparedLinks": 37,
+  "priorApplyHolds": 5,
+  "nextBatch": "batch-090",
+  "dbReads": 0,
+  "dbWrites": 0,
+  "dbErrors": 0,
+  "remainingUnprocessedHorses": 6977,
+  "horsesWithHeldReviews": 3497,
+  "offlineTestsPassed": 23,
+  "offlineValidation": "maintenance/historical-review-links/daily-maintenance/20261213-1300/offline-validation.json"
+}

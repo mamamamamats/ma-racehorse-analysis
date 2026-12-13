@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-574d9992d5da",
+      "horseName": "ロードスタニング",
+      "sourceIndex": 3,
+      "original": {
+        "comment": "スタートよく先行して伸びて1着。スムーズな競馬で前有利の展開が向いた。完璧な競馬もラップ失速していない。時計に対応できるか",
+        "track": "京都芝2000",
+        "eval": "S",
+        "name": "未勝利"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "先行してスムーズに勝ち、前有利の展開が向いた完璧な競馬と明記。ラップを失速せず勝った点は残す一方、時計への対応は未確認でSの根拠は不足するためB案。未勝利勝ちそのものを理由には下げない。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-13"
+    }
+  ]
+}

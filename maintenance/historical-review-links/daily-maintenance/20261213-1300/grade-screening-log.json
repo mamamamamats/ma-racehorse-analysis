@@ -1,0 +1,212 @@
+[
+  {
+    "horseName": "ロードスタニング",
+    "sourceIndex": 0,
+    "original": {
+      "comment": "13着。通過順位1→1→2→1番手。推定上がり3F 35.8秒。最終角の順位から12つ下がり、勝ち馬と1.0秒差。前半スローペースも後半一気にペースアップする展開でラップも早じかけで上位は追い込み馬。先行馬は総崩れで一度参考外",
+      "eval": "F",
+      "track": "京都芝2000",
+      "name": "3歳以上1勝クラス",
+      "raceId": "race_day-2026-11-07_%E4%BA%AC%E9%83%BD_12"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "展開・着順だけでの明確な評価変更根拠は不足。現在の評価を保持。"
+  },
+  {
+    "horseName": "ロードスタニング",
+    "sourceIndex": 1,
+    "original": {
+      "name": "3歳以上1勝クラス",
+      "comment": "中団から伸びきれず5着。外枠も小頭数でロス最小限に走れたが差を詰めきれず。この日は内を立ち回った馬が上位にくる馬場で外からは厳しかったか？止まってはいないがそこまでキレるタイプではない？",
+      "eval": "B",
+      "track": "中京芝2000"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "展開・着順だけでの明確な評価変更根拠は不足。現在の評価を保持。"
+  },
+  {
+    "horseName": "ロードスタニング",
+    "sourceIndex": 2,
+    "original": {
+      "comment": "行き足ついて先行して伸びきれず10着。やや外回すロスもスムーズな競馬でジリ足。馬場合わず？",
+      "track": "阪神芝2400稍重",
+      "eval": "D",
+      "name": "3歳以上1勝クラス"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "先行10着で多少外を回したがスムーズな競馬でジリ足との記載。馬場合わずは疑問形なので、今回DからFには変えない。"
+  },
+  {
+    "horseName": "ロードスタニング",
+    "sourceIndex": 3,
+    "original": {
+      "comment": "スタートよく先行して伸びて1着。スムーズな競馬で前有利の展開が向いた。完璧な競馬もラップ失速していない。時計に対応できるか",
+      "track": "京都芝2000",
+      "eval": "S",
+      "name": "未勝利"
+    },
+    "decision": "new-proposal",
+    "candidateId": "RG-574d9992d5da",
+    "reason": "先行してスムーズに勝ち、前有利の展開が向いた完璧な競馬と明記。ラップを失速せず勝った点は残す一方、時計への対応は未確認でSの根拠は不足するためB案。未勝利勝ちそのものを理由には下げない。"
+  },
+  {
+    "horseName": "ロードスタニング",
+    "sourceIndex": 4,
+    "original": {
+      "eval": "A",
+      "name": "新馬2026/1/18",
+      "track": "京都芝2000",
+      "comment": "スタート五分も控えて中団後ろから早めに仕掛けて伸びて2着。勝ち馬がマイペースでこの馬はロス多かった。位置取れれば"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "新馬2着Aは勝ち馬のマイペースに対して後方から早めに動くロスがあり、Aを維持する根拠がある。"
+  },
+  {
+    "horseName": "アレックスケー",
+    "sourceIndex": 0,
+    "original": {
+      "track": "東京ダ1400",
+      "name": "オキザリス賞",
+      "eval": "D",
+      "comment": "先行して伸びきれず10着。前残りの展開が向いてジリ足。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "前有利の展開が向いた上で伸び負け・上位と着差があるため、今回Dを上げる根拠は弱い。"
+  },
+  {
+    "horseName": "アレックスケー",
+    "sourceIndex": 1,
+    "original": {
+      "eval": "B",
+      "name": "2歳未勝利",
+      "track": "中山ダ1200重",
+      "comment": "先行して伸びて1着。スムーズな競馬で前有利の展開と馬場が向いた。揉まれず走れた"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "展開・着順だけでの明確な評価変更根拠は不足。現在の評価を保持。"
+  },
+  {
+    "horseName": "ウインドオブヘヴン",
+    "sourceIndex": 0,
+    "original": {
+      "comment": "先行して伸びきれず6着。スローペースで前有利の展開が向いて伸び負け。上位と着差ある。",
+      "eval": "D",
+      "track": "東京芝1600",
+      "name": "2歳未勝利"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "前有利の展開が向いた上で伸び負け・上位と着差があるため、今回Dを上げる根拠は弱い。"
+  },
+  {
+    "horseName": "ウインドオブヘヴン",
+    "sourceIndex": 1,
+    "original": {
+      "name": "2歳未勝利",
+      "comment": "スタート良かったが折り合いイマイチで控えて中団前目から伸びきれず4着。とまってはいないが上位とは着差ある。",
+      "track": "東京芝1600",
+      "eval": "B"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "展開・着順だけでの明確な評価変更根拠は不足。現在の評価を保持。"
+  },
+  {
+    "horseName": "ウインドオブヘヴン",
+    "sourceIndex": 2,
+    "original": {
+      "name": "新馬2025/9/15",
+      "eval": "D",
+      "track": "中山芝1600",
+      "comment": "中団から伸びきれず9着。内を走れてジリ足。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "展開・着順だけでの明確な評価変更根拠は不足。現在の評価を保持。"
+  },
+  {
+    "horseName": "カレンハウ",
+    "sourceIndex": 0,
+    "original": {
+      "name": "秋明菊賞",
+      "eval": "A",
+      "track": "京都芝1400良",
+      "raceId": "race_day-2026-11-21_%E4%BA%AC%E9%83%BD_9",
+      "comment": "1着。4角3〜4番手の集団から上がり32.8秒（最速）。勝ち時計1:20.7。2着に1 1/4馬身差。後ろ大きく離しており上がりは優秀。多頭数、ハイペース追走できれば"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "上がり32.8秒最速・後続との差という具体的な強さの根拠がありAを保持。"
+  },
+  {
+    "horseName": "カレンハウ",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "3番手から伸びたが3着。直線でやや前と離されて詰めきれず。ハナ差で差はなくラップ失速していない。揉まれて力発揮できれば。",
+      "name": "もみじS",
+      "track": "京都芝1400",
+      "eval": "B"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "展開・着順だけでの明確な評価変更根拠は不足。現在の評価を保持。"
+  },
+  {
+    "horseName": "カレンハウ",
+    "sourceIndex": 2,
+    "original": {
+      "track": "新潟芝1400",
+      "name": "ダリア賞",
+      "eval": "B",
+      "comment": "行き足ついて先行して粘って3着。内前残りの高速馬場が向いた。2着には伸び負けていないが勝ち馬には完敗。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "展開・着順だけでの明確な評価変更根拠は不足。現在の評価を保持。"
+  },
+  {
+    "horseName": "カーボフリオ",
+    "sourceIndex": 0,
+    "original": {
+      "track": "東京ダ1400",
+      "eval": "C",
+      "name": "3歳以上1勝クラス",
+      "comment": "スタートイマイチで中団後ろから伸びきれず9着。直線時点で前の馬が上位も差を詰めきれず"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "展開・着順だけでの明確な評価変更根拠は不足。現在の評価を保持。"
+  },
+  {
+    "horseName": "カーボフリオ",
+    "sourceIndex": 1,
+    "original": {
+      "eval": "B",
+      "track": "中京ダ1400",
+      "comment": "中団前目から伸び切れず7着。4コーナー大外回すロス。流石に外回しすぎな印象。休み明け。",
+      "name": "2歳未勝利"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "展開・着順だけでの明確な評価変更根拠は不足。現在の評価を保持。"
+  },
+  {
+    "horseName": "カーボフリオ",
+    "sourceIndex": 2,
+    "original": {
+      "name": "新馬2025/9/7",
+      "eval": "C",
+      "track": "中山ダ1800",
+      "comment": "中団から伸びきれず4着。直線時点で前の馬が上位。スタート自体は良かったためもう少し前目から走れれば。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "展開・着順だけでの明確な評価変更根拠は不足。現在の評価を保持。"
+  }
+]
