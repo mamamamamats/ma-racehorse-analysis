@@ -1,3 +1,4 @@
+import Going from '../review-going-model.js';
 import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import vm from 'node:vm';import builder from '../scripts/build-prediction-archive.cjs';
 const source={predictions:[{_docId:'p',predictionId:'p',createdByUid:'omit',raceId:'r',raceSnapshot:{date:'2026/11/14'},horses:[{num:1,name:'H',score:4}]}],raceResults:[{_docId:'r',raceId:'r',result:{horses:[{num:1,finish:1}]}}],raceReviews:[],raceDays:[{id:'d',date:'2026/11/14',venues:[{name:'東京',races:[{raceId:'r',r:11,name:'R',track:'芝1600良',horses:[{num:1,name:'H'}],privateDraft:'not needed'}]}]}],horses:[{name:'H',races:[{raceId:'r',eval:'A',comment:'通過順位1→1番手。'}]}],meta:{}};
 test('monthly archive is deterministic, strips account UID, separates positions and does not rewrite unchanged files',()=>{const a=builder.build(source,{startedAt:'2026-11-15T00:00:00Z',exportedAt:'2026-11-15T00:00:01Z'}),b=builder.build(source,{startedAt:'2026-11-16T00:00:00Z',exportedAt:'2026-11-16T00:00:01Z',previous:a.manifest});assert.equal(b.unchanged,true);assert.equal(b.manifest.exportedAt,a.manifest.exportedAt);assert.ok(a.manifest.files.find(f=>f.collection==='predictions').path.includes('2026-11'));const text=[...a.files.values()].join('');assert.ok(!text.includes('createdByUid'));assert.ok(!text.includes('privateDraft'));assert.equal(a.manifest.counts.positionRecords,1);for(const f of a.manifest.files)assert.equal(builder.hash(a.files.get(f.path)),f.sha256);});
@@ -37,4 +38,17 @@ test('editor can display published baseline while Firebase connection is unavail
  const f=fixture();f.env._fbFns.getDocs=async()=>{throw Object.assign(Error('Firebaseに接続できません'),{code:'unavailable'});};
  const rows=await f.env.DataArchive.read('predictions');assert.equal(rows.length,1);assert.equal(rows[0]._docId,'p');
  assert.ok(f.env.DataArchive.status().warnings.some(x=>/Firebase/.test(x)));
+});
+
+test('public-only baseline, delta reads and explicit editor writes use the same review going without touching prediction snapshots',async()=>{
+ const f=fixture();f.env.ReviewGoingModel=Going;
+ const raw={_docId:'review',raceId:'review',review:'ダート1200m・不良。1着ブルーマッキンジー。',raceRef:{trackCondition:'良',track:'ダ1200',venue:'京都',date:'2026/11/15'}};
+ const originalFetch=f.env.fetch;f.env.fetch=async url=>{if(String(url).endsWith('manifest.json')){const r=await originalFetch(url);return {...r,json:async()=>{const m=await r.json();return {...m,files:[...m.files,{collection:'raceReviews',month:'2026-11',path:'raceReviews/test.json',count:1,sha256:'unused'}]};}};}
+ if(String(url).endsWith('raceReviews/test.json')){const text=JSON.stringify({schemaVersion:1,documents:[raw]});return {ok:true,clone(){return this},text:async()=>text};}return originalFetch(url);};
+ const baseline=await f.env.DataArchive.publicBaseline('raceReviews');assert.equal(baseline[0].raceRef.trackCondition,'不良');assert.equal(f.reads.length,0);
+ f.db.raceReviews=[raw];const records=await f.env.DataArchive.read('raceReviews');assert.equal(records[0].raceRef.trackCondition,'不良');assert.equal(raw.raceRef.trackCondition,'良');
+ await f.env._fbFns.setDoc({col:'raceReviews',id:'review'},raw);assert.equal(f.writes.at(-1).data.raceRef.trackCondition,'不良');
+ await f.env._fbFns.runTransaction({},tx=>tx.set({col:'raceReviews',id:'review'},raw));assert.equal(f.writes.at(-1).data.raceRef.trackCondition,'不良');
+ await f.env._fbFns.setDoc({col:'predictions',id:'saved'},raw);assert.equal(f.writes.at(-1).data.raceRef.trackCondition,'良');
+ await f.env._fbFns.setDoc({col:'raceReviews',id:'partial'},{review:raw.review});assert.equal(f.writes.at(-1).data.raceRef,undefined);
 });

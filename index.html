@@ -175301,7 +175301,7 @@ function raceWholeReviewPanel(day,venue,race) {
         if(!(await waitForFirebase(5000))) return;
         const {doc,getDoc}=window._fbFns;
         const snap=await getDoc(doc(window._fbDb,'raceReviews',raceId));
-        if(snap.exists()) raceWholeReviewCache.set(raceId,snap.data());
+        if(snap.exists()) raceWholeReviewCache.set(raceId,window.ReviewGoingModel.normalize(snap.data()));
       } catch(e) {console.warn('レース全体回顧の取得に失敗',e);}
       finally {
         raceWholeReviewLoading.delete(raceId);
@@ -175377,6 +175377,7 @@ async function saveWholeReview(btn) {
       events:panel._wholeImportedEvents||old.events||[],
       uncertainties:panel._wholeImportedUncertainties||old.uncertainties||[],
       updatedAt:new Date().toISOString(),source:'manual-reviewed'};
+    Object.assign(data,window.ReviewGoingModel.normalize(data));
     if(panel._wholeImportedEvents&&Object.hasOwn(panel._wholeImportedEvents,'pace')&&['high','middle','mid','slow'].includes(data.events?.pace))data.paceMeta={source:'manual',pace:data.events.pace};
     await setDoc(doc(window._fbDb,'raceReviews',raceId),data,{merge:true});
     raceWholeReviewCache.set(raceId,data);
@@ -181839,6 +181840,7 @@ function simpleReviewEvents(r){
   return e&&!Array.isArray(e)&&typeof e==='object'?e:null;
 }
 function simpleReviewRef(r){
+  r=window.ReviewGoingModel?.normalize(r)||r;
   if(r.raceRef?.venue)return r.raceRef;
   for(const day of(raceDays||[]))for(const venue of(day.venues||[]))for(const race of(venue.races||[])){
     if(ensureRaceId(day,venue,race)===r.raceId)return buildRaceRef(day,venue,race);
@@ -182370,7 +182372,8 @@ async function publicHistoryMore(){
 }
 </script>
 
-<script src="data-archive.js?v=20261128-daily1"></script>
+<script src="review-going-model.js?v=20261213-review-going1"></script>
+<script src="data-archive.js?v=20261213-review-going1"></script>
 <script src="running-style-model.js?v=20261206-1"></script>
 <script src="pace-model.js?v=20261126-1"></script>
 <script src="race-lap-ranking.js?v=20261209-race-laps1"></script>
@@ -182406,7 +182409,7 @@ async function publicHistoryMore(){
 <script src="prediction-diagnosis-ui.js?v=20261209-diagnosis-summary"></script>
 <script src="verified-review-links.js?v=20261126-1"></script>
 <script src="horse-review-link-ui.js?v=20261208-race-level1"></script>
-<script src="race-review-tools.js?v=20261209-diagnosis-summary"></script>
+<script src="race-review-tools.js?v=20261213-review-going1"></script>
 <script src="day-going-settings.js?v=20261115-4"></script>
 <script src="running-style-data.js?v=20261115-8"></script>
 <script src="weight-research-ui.js?v=20261208-race-level1"></script>
@@ -182417,6 +182420,6 @@ async function publicHistoryMore(){
 <script src="pace-workspace.js?v=20261126-1"></script>
 <script src="review-chronology.js?v=20261116-1"></script>
 <script src="review-chronology-ui.js?v=20261116-1"></script>
-<script src="public-refresh.js?v=20261212-standard-revision1"></script>
+<script src="public-refresh.js?v=20261213-review-going1"></script>
 </body>
 </html>
