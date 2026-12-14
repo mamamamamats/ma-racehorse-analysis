@@ -1,0 +1,7 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {prepare} from './apply.mjs';import {encode,decode} from '../../../scripts/apply-historical-review-links.mjs';
+const plan=JSON.parse(fs.readFileSync(new URL('./plan.json',import.meta.url))),raw=r=>({name:'offline',updateTime:'2026-12-14T00:00:00Z',fields:{races:encode(r)}});
+test('approved grade preserves current links and other reviews',()=>{const u=plan.updates[0],r={...u.original,raceId:'saved-current-id',extra:'untouched'},other={comment:'other',eval:'S'};const p=prepare(raw([r,other]),[u]);assert.equal(p.accepted.length,1);assert.deepEqual(decode(p.write.update.fields.races),[{...r,eval:u.changes.eval},other]);});
+test('changed live evaluation cannot be overwritten',()=>{const u=plan.updates[0];const p=prepare(raw([{...u.original,comment:'changed'}]),[u]);assert.equal(p.write,null);assert.equal(p.skipped.length,1);});
+test('duplicate reviews cannot be silently updated',()=>{const u=plan.updates[0];assert.equal(prepare(raw([u.original,u.original]),[u]).write,null);});
+test('metadata approval cannot replace existing race identity',()=>{const u=plan.updates.find(u=>u.id==='RH-ca7c448eb70a');assert.equal(prepare(raw([{...u.original,raceId:'conflicting-id'}]),[u]).write,null);});
+test('unapproved evaluation fails closed',()=>{const u=structuredClone(plan.updates[0]);u.changes.eval='S';assert.throws(()=>prepare(raw([u.original]),[u]));});

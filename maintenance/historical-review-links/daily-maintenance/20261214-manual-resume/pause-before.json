@@ -1,0 +1,16 @@
+{
+  "paused": true,
+  "stoppedAt": "2026-12-13T07:35:12.501Z",
+  "reason": {
+    "error": "Firestore HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded.\",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+    "at": "2026-12-13T07:35:12.501Z"
+  },
+  "note": "No further DB calls or retries; retain prepared work.",
+  "task": "20261213-1630",
+  "batch": "batch-087",
+  "horse": "ゼンダンサクラ",
+  "readAttempts": 1,
+  "successfulReads": 0,
+  "writeAttempts": 0,
+  "successfulWrites": 0
+}

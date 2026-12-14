@@ -1,0 +1,110 @@
+✔ approved grade preserves current links and other reviews (2.711709ms)
+✔ changed live evaluation cannot be overwritten (0.499719ms)
+✔ duplicate reviews cannot be silently updated (0.624016ms)
+✔ metadata approval cannot replace existing race identity (0.485689ms)
+✔ unapproved evaluation fails closed (1.882815ms)
+✔ rechecks latest review by content, keeps latest order and raw Firestore types, updates only races with precondition (4.266422ms)
+✔ rerun after commit or interrupted checkpoint does not produce a second write (0.343175ms)
+✔ changed reviews, duplicate text, other saved IDs, and an occupied target are held without writes (0.547542ms)
+✔ prepared default preview works from another directory without Firestore reads or writes (145.156013ms)
+apply: read 1, saved 1 horses / 1 reviews
+{
+  "mode": "apply",
+  "planSha256": "f1505be5cafc507bc76a492c322f1040f5594224dbac6f16341d780a55129bbd",
+  "plannedReviews": 2,
+  "knownCompletedReviews": 0,
+  "pendingHorses": 2,
+  "pendingReviews": 2,
+  "selectedHorses": 2,
+  "readHorses": 1,
+  "savedHorses": 1,
+  "linkedReviews": 1,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": {
+    "name": "B",
+    "error": "Firestore HTTP 429 RESOURCE_EXHAUSTED"
+  },
+  "backupDirectory": "/tmp/historical-links-test-Nz0Bmk/backups/run-sWWOjq"
+}
+check-live: read 1, saved 0 horses / 0 reviews
+{
+  "mode": "check-live",
+  "planSha256": "f1505be5cafc507bc76a492c322f1040f5594224dbac6f16341d780a55129bbd",
+  "plannedReviews": 2,
+  "knownCompletedReviews": 1,
+  "pendingHorses": 1,
+  "pendingReviews": 1,
+  "selectedHorses": 1,
+  "readHorses": 1,
+  "savedHorses": 0,
+  "linkedReviews": 0,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null,
+  "backupDirectory": "/tmp/historical-links-test-Nz0Bmk/backups/run-zferse",
+  "readyReviews": 1
+}
+apply: read 1, saved 1 horses / 1 reviews
+{
+  "mode": "apply",
+  "planSha256": "f1505be5cafc507bc76a492c322f1040f5594224dbac6f16341d780a55129bbd",
+  "plannedReviews": 2,
+  "knownCompletedReviews": 1,
+  "pendingHorses": 1,
+  "pendingReviews": 1,
+  "selectedHorses": 1,
+  "readHorses": 1,
+  "savedHorses": 1,
+  "linkedReviews": 1,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null,
+  "backupDirectory": "/tmp/historical-links-test-Nz0Bmk/backups/run-W6NtZC"
+}
+{
+  "mode": "offline-preview",
+  "planSha256": "f1505be5cafc507bc76a492c322f1040f5594224dbac6f16341d780a55129bbd",
+  "plannedReviews": 2,
+  "knownCompletedReviews": 2,
+  "pendingHorses": 0,
+  "pendingReviews": 0,
+  "selectedHorses": 0,
+  "readHorses": 0,
+  "savedHorses": 0,
+  "linkedReviews": 0,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null
+}
+✔ quota stops immediately; successful checkpoint survives retry and read-only check never commits (27.519366ms)
+✔ a later date/course correction cannot be overwritten by a prepared match with identical prose (0.621823ms)
+✔ compatible live raceRef annotations and their original Firestore types survive linking (0.305058ms)
+{
+  "mode": "offline-preview",
+  "planSha256": "75ec172337b912f5b8181a61a5434de2c54920451e7920da5e60371eef83b23d",
+  "plannedReviews": 1,
+  "knownCompletedReviews": 1,
+  "pendingHorses": 0,
+  "pendingReviews": 0,
+  "selectedHorses": 0,
+  "readHorses": 0,
+  "savedHorses": 0,
+  "linkedReviews": 0,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null
+}
+✔ persisted non-default completion records survive a fresh workspace without live reads (4.601876ms)
+✔ only grade changes; latest links, comments, order and update precondition are retained (3.652962ms)
+✔ changed, ambiguous or conflicting records are skipped and pending decisions rejected (0.763956ms)
+✔ F requires explicit approval; approved F excludes the run without changing its text (0.287031ms)
+✔ D corrections require explicit approval and retain all other review fields (0.663916ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 445.701231

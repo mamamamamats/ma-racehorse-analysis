@@ -44379,9 +44379,9 @@
   "lastGradeApproval": {
     "run": "20261214-user-approved",
     "approvedGradeChanges": 67,
-    "applied": 0,
+    "applied": 67,
     "report": "maintenance/review-grade-audit/20261214-user-approved/README.md",
-    "status": "approved-awaiting-db-resume"
+    "status": "applied-and-public-json-patched"
   },
   "userDeferredHorses": [
     {
@@ -45554,17 +45554,29 @@
     }
   ],
   "lastApplyCheck": {
-    "run": "20261214-1630",
-    "newLinkedReviews": 0,
-    "completedReviews": 25463,
-    "pendingReviews": 73,
-    "dbReadAttempts": 0,
-    "dbReads": 0,
-    "dbWrites": 0,
-    "report": "maintenance/historical-review-links/daily-maintenance/20261214-1630/README.md",
-    "paused": true,
-    "errors": 0,
-    "skippedReason": "existing-db-pause"
+    "run": "20261214-manual-resume",
+    "authorization": "User explicit DB反映 on 2026-12-14; manual run after scheduled window",
+    "newLinkedReviews": 70,
+    "registeredBatchLinksAdded": 68,
+    "userConfirmedMetadataLinksAdded": 2,
+    "completedBatchLinks": 25531,
+    "completedLinksIncludingUserConfirmed": 25533,
+    "pendingBatchReviews": 5,
+    "pendingBatchHorses": 2,
+    "gradeChanges": 67,
+    "gradeSkipped": 0,
+    "dbReadAttempts": 80,
+    "dbReads": 80,
+    "dbWriteAttempts": 78,
+    "dbWrites": 78,
+    "dbErrors": 0,
+    "extraPublicExportDbReads": 0,
+    "finishedAtUTC": "2026-12-14T08:30:36.422Z",
+    "pauseFlagChanged": true,
+    "paused": false,
+    "publicZipPatchedHorses": 70,
+    "approvalReport": "maintenance/review-grade-audit/20261214-user-approved/README.md",
+    "report": "maintenance/historical-review-links/daily-maintenance/20261214-manual-resume/README.md"
   },
   "lastPublicJsonRefresh": {
     "report": "maintenance/review-grade-audit/20261212-dec13-approved/README.md",
@@ -45578,20 +45590,28 @@
       "review": "新馬2026/1/4",
       "reason": "app京都芝1600 vs official京都芝1800",
       "report": "maintenance/historical-review-links/daily-maintenance/20261214-1100/README.md",
-      "status": "user-confirmed-awaiting-preflight",
+      "status": "resolved-and-applied",
       "confirmedCourse": "京都芝1800",
       "confirmedDate": "2026/1/4",
-      "confirmationReport": "maintenance/review-grade-audit/20261214-user-approved/README.md"
+      "confirmationReport": "maintenance/review-grade-audit/20261214-user-approved/README.md",
+      "resolvedReport": "maintenance/historical-review-links/daily-maintenance/20261214-manual-resume/README.md"
     },
     {
       "horseName": "メイショウヒタカミ",
       "review": "2歳未勝利",
       "reason": "same course multiple official starts; no own finish; grade proposal held",
       "report": "maintenance/historical-review-links/daily-maintenance/20261214-1300/README.md",
-      "status": "user-confirmed-awaiting-preflight",
+      "status": "resolved-and-applied",
       "confirmedCourse": "京都芝1800",
       "confirmedDate": "2025/11/22",
-      "confirmationReport": "maintenance/review-grade-audit/20261214-user-approved/README.md"
+      "confirmationReport": "maintenance/review-grade-audit/20261214-user-approved/README.md",
+      "resolvedReport": "maintenance/historical-review-links/daily-maintenance/20261214-manual-resume/README.md"
     }
-  ]
+  ],
+  "userConfirmedSupplementalLinks": {
+    "count": 2,
+    "plan": "maintenance/review-grade-audit/20261214-user-approved/plan.json",
+    "receipts": "maintenance/review-grade-audit/20261214-user-approved/run-5UG5lA",
+    "publicSource": "keiba-data.json.zip"
+  }
 }
