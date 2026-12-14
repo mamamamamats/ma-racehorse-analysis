@@ -44377,14 +44377,11 @@
     }
   ],
   "lastGradeApproval": {
-    "run": "run-uho9Hg",
-    "report": "maintenance/review-grade-audit/20261212-dec13-approved/README.md",
-    "saved": 34,
-    "candidateFile": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/grade-candidates.json",
-    "status": "saved",
-    "dbReads": 33,
-    "dbWrites": 33,
-    "errors": 0
+    "run": "20261214-user-approved",
+    "approvedGradeChanges": 67,
+    "applied": 0,
+    "report": "maintenance/review-grade-audit/20261214-user-approved/README.md",
+    "status": "approved-awaiting-db-resume"
   },
   "userDeferredHorses": [
     {
@@ -45557,16 +45554,17 @@
     }
   ],
   "lastApplyCheck": {
-    "run": "20261213-1630",
-    "report": "maintenance/historical-review-links/daily-maintenance/20261213-1630/README.md",
+    "run": "20261214-1630",
     "newLinkedReviews": 0,
     "completedReviews": 25463,
-    "pendingReviews": 45,
-    "dbReadAttempts": 1,
+    "pendingReviews": 73,
+    "dbReadAttempts": 0,
     "dbReads": 0,
     "dbWrites": 0,
-    "errors": 1,
-    "paused": true
+    "report": "maintenance/historical-review-links/daily-maintenance/20261214-1630/README.md",
+    "paused": true,
+    "errors": 0,
+    "skippedReason": "existing-db-pause"
   },
   "lastPublicJsonRefresh": {
     "report": "maintenance/review-grade-audit/20261212-dec13-approved/README.md",
@@ -45579,13 +45577,21 @@
       "horseName": "タイキルッジェーロ",
       "review": "新馬2026/1/4",
       "reason": "app京都芝1600 vs official京都芝1800",
-      "report": "maintenance/historical-review-links/daily-maintenance/20261214-1100/README.md"
+      "report": "maintenance/historical-review-links/daily-maintenance/20261214-1100/README.md",
+      "status": "user-confirmed-awaiting-preflight",
+      "confirmedCourse": "京都芝1800",
+      "confirmedDate": "2026/1/4",
+      "confirmationReport": "maintenance/review-grade-audit/20261214-user-approved/README.md"
     },
     {
       "horseName": "メイショウヒタカミ",
       "review": "2歳未勝利",
       "reason": "same course multiple official starts; no own finish; grade proposal held",
-      "report": "maintenance/historical-review-links/daily-maintenance/20261214-1300/README.md"
+      "report": "maintenance/historical-review-links/daily-maintenance/20261214-1300/README.md",
+      "status": "user-confirmed-awaiting-preflight",
+      "confirmedCourse": "京都芝1800",
+      "confirmedDate": "2025/11/22",
+      "confirmationReport": "maintenance/review-grade-audit/20261214-user-approved/README.md"
     }
   ]
 }
