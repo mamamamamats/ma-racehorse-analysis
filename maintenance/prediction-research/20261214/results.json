@@ -1,0 +1,8303 @@
+{
+  "schemaVersion": 1,
+  "target": "top3 model, top1 selected horse win and place measured separately",
+  "datasetRaces": 131,
+  "horseRows": 1660,
+  "minimumTrainRaces": 36,
+  "testRaces": 93,
+  "trainingOnlyRaces": 38,
+  "folds": [
+    {
+      "testDate": "20261114",
+      "trainRaces": 38,
+      "testRaces": 11,
+      "trainDates": [
+        "20261004",
+        "20261011",
+        "20261012",
+        "20261018",
+        "20261025",
+        "20261031",
+        "20261101",
+        "20261107",
+        "20261108"
+      ],
+      "selectedWeight": "weight_standard"
+    },
+    {
+      "testDate": "20261115",
+      "trainRaces": 49,
+      "testRaces": 10,
+      "trainDates": [
+        "20261004",
+        "20261011",
+        "20261012",
+        "20261018",
+        "20261025",
+        "20261031",
+        "20261101",
+        "20261107",
+        "20261108",
+        "20261114"
+      ],
+      "selectedWeight": "weight_bonus_half"
+    },
+    {
+      "testDate": "20261121",
+      "trainRaces": 59,
+      "testRaces": 5,
+      "trainDates": [
+        "20261004",
+        "20261011",
+        "20261012",
+        "20261018",
+        "20261025",
+        "20261031",
+        "20261101",
+        "20261107",
+        "20261108",
+        "20261114",
+        "20261115"
+      ],
+      "selectedWeight": "weight_bonus_half"
+    },
+    {
+      "testDate": "20261122",
+      "trainRaces": 64,
+      "testRaces": 6,
+      "trainDates": [
+        "20261004",
+        "20261011",
+        "20261012",
+        "20261018",
+        "20261025",
+        "20261031",
+        "20261101",
+        "20261107",
+        "20261108",
+        "20261114",
+        "20261115",
+        "20261121"
+      ],
+      "selectedWeight": "weight_overall6_distance1_going1"
+    },
+    {
+      "testDate": "20261123",
+      "trainRaces": 70,
+      "testRaces": 9,
+      "trainDates": [
+        "20261004",
+        "20261011",
+        "20261012",
+        "20261018",
+        "20261025",
+        "20261031",
+        "20261101",
+        "20261107",
+        "20261108",
+        "20261114",
+        "20261115",
+        "20261121",
+        "20261122"
+      ],
+      "selectedWeight": "weight_bonus_none"
+    },
+    {
+      "testDate": "20261128",
+      "trainRaces": 79,
+      "testRaces": 2,
+      "trainDates": [
+        "20261004",
+        "20261011",
+        "20261012",
+        "20261018",
+        "20261025",
+        "20261031",
+        "20261101",
+        "20261107",
+        "20261108",
+        "20261114",
+        "20261115",
+        "20261121",
+        "20261122",
+        "20261123"
+      ],
+      "selectedWeight": "weight_bonus_none"
+    },
+    {
+      "testDate": "20261129",
+      "trainRaces": 81,
+      "testRaces": 8,
+      "trainDates": [
+        "20261004",
+        "20261011",
+        "20261012",
+        "20261018",
+        "20261025",
+        "20261031",
+        "20261101",
+        "20261107",
+        "20261108",
+        "20261114",
+        "20261115",
+        "20261121",
+        "20261122",
+        "20261123",
+        "20261128"
+      ],
+      "selectedWeight": "weight_bonus_none"
+    },
+    {
+      "testDate": "20261130",
+      "trainRaces": 89,
+      "testRaces": 5,
+      "trainDates": [
+        "20261004",
+        "20261011",
+        "20261012",
+        "20261018",
+        "20261025",
+        "20261031",
+        "20261101",
+        "20261107",
+        "20261108",
+        "20261114",
+        "20261115",
+        "20261121",
+        "20261122",
+        "20261123",
+        "20261128",
+        "20261129"
+      ],
+      "selectedWeight": "weight_bonus_half"
+    },
+    {
+      "testDate": "20261205",
+      "trainRaces": 94,
+      "testRaces": 12,
+      "trainDates": [
+        "20261004",
+        "20261011",
+        "20261012",
+        "20261018",
+        "20261025",
+        "20261031",
+        "20261101",
+        "20261107",
+        "20261108",
+        "20261114",
+        "20261115",
+        "20261121",
+        "20261122",
+        "20261123",
+        "20261128",
+        "20261129",
+        "20261130"
+      ],
+      "selectedWeight": "weight_bonus_half"
+    },
+    {
+      "testDate": "20261206",
+      "trainRaces": 106,
+      "testRaces": 8,
+      "trainDates": [
+        "20261004",
+        "20261011",
+        "20261012",
+        "20261018",
+        "20261025",
+        "20261031",
+        "20261101",
+        "20261107",
+        "20261108",
+        "20261114",
+        "20261115",
+        "20261121",
+        "20261122",
+        "20261123",
+        "20261128",
+        "20261129",
+        "20261130",
+        "20261205"
+      ],
+      "selectedWeight": "weight_bonus_half"
+    },
+    {
+      "testDate": "20261212",
+      "trainRaces": 114,
+      "testRaces": 17,
+      "trainDates": [
+        "20261004",
+        "20261011",
+        "20261012",
+        "20261018",
+        "20261025",
+        "20261031",
+        "20261101",
+        "20261107",
+        "20261108",
+        "20261114",
+        "20261115",
+        "20261121",
+        "20261122",
+        "20261123",
+        "20261128",
+        "20261129",
+        "20261130",
+        "20261205",
+        "20261206"
+      ],
+      "selectedWeight": "weight_bonus_half"
+    }
+  ],
+  "metrics": {
+    "outOfTimeCumulative": {
+      "score": {
+        "races": 93,
+        "wins": 11,
+        "places": 29,
+        "winRate": 0.11827956989247312,
+        "placeRate": 0.3118279569892473,
+        "winRateWilson95": [
+          0.06734437805470361,
+          0.19949855404672862
+        ],
+        "placeRateWilson95": [
+          0.22672869251325084,
+          0.411855851480413
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 6420.0,
+          "percent": 69.03225806451613
+        },
+        "placeROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 5910.0,
+          "percent": 63.54838709677419
+        }
+      },
+      "previous_spec_lr": {
+        "races": 93,
+        "wins": 13,
+        "places": 30,
+        "winRate": 0.13978494623655913,
+        "placeRate": 0.3225806451612903,
+        "winRateWilson95": [
+          0.083547228757091,
+          0.22460032688792245
+        ],
+        "placeRateWilson95": [
+          0.2362494439071286,
+          0.42298741185832583
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 6010.0,
+          "percent": 64.6236559139785
+        },
+        "placeROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 5980.0,
+          "percent": 64.3010752688172
+        },
+        "auc": 0.597534929436111,
+        "logLoss": 0.5169671562830603,
+        "brier": 0.16831530993798227
+      },
+      "full_counts_lr": {
+        "races": 93,
+        "wins": 10,
+        "places": 26,
+        "winRate": 0.10752688172043011,
+        "placeRate": 0.27956989247311825,
+        "winRateWilson95": [
+          0.05946307023190993,
+          0.18672755009773168
+        ],
+        "placeRateWilson95": [
+          0.19850339172000364,
+          0.37812421695828824
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 3370.0,
+          "percent": 36.236559139784944
+        },
+        "placeROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 5510.0,
+          "percent": 59.24731182795699
+        },
+        "auc": 0.6152681759556089,
+        "logLoss": 0.5133327579745732,
+        "brier": 0.1668649630961863
+      },
+      "extended_lr": {
+        "races": 93,
+        "wins": 14,
+        "places": 29,
+        "winRate": 0.15053763440860216,
+        "placeRate": 0.3118279569892473,
+        "winRateWilson95": [
+          0.0918417702189162,
+          0.23695809719788796
+        ],
+        "placeRateWilson95": [
+          0.22672869251325084,
+          0.411855851480413
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 5440.0,
+          "percent": 58.494623655913976
+        },
+        "placeROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 6150.0,
+          "percent": 66.12903225806451
+        },
+        "auc": 0.5942172032397597,
+        "logLoss": 0.5278538608368489,
+        "brier": 0.17130532537410995
+      },
+      "extended_without_layoff": {
+        "races": 93,
+        "wins": 14,
+        "places": 28,
+        "winRate": 0.15053763440860216,
+        "placeRate": 0.3010752688172043,
+        "winRateWilson95": [
+          0.0918417702189162,
+          0.23695809719788796
+        ],
+        "placeRateWilson95": [
+          0.21726302757387256,
+          0.40066920464800065
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 6230.0,
+          "percent": 66.98924731182795
+        },
+        "placeROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 6240.0,
+          "percent": 67.09677419354838
+        },
+        "auc": 0.5946775377495034,
+        "logLoss": 0.527353258120317,
+        "brier": 0.17106322231556892
+      },
+      "extended_without_style_pace": {
+        "races": 93,
+        "wins": 11,
+        "places": 27,
+        "winRate": 0.11827956989247312,
+        "placeRate": 0.2903225806451613,
+        "winRateWilson95": [
+          0.06734437805470361,
+          0.19949855404672862
+        ],
+        "placeRateWilson95": [
+          0.20785401544334214,
+          0.38942590500674046
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 4240.0,
+          "percent": 45.59139784946237
+        },
+        "placeROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 5660.0,
+          "percent": 60.86021505376344
+        },
+        "auc": 0.6114133928312231,
+        "logLoss": 0.5143258214626605,
+        "brier": 0.1675069851898385
+      },
+      "extended_without_course_change": {
+        "races": 93,
+        "wins": 15,
+        "places": 30,
+        "winRate": 0.16129032258064516,
+        "placeRate": 0.3225806451612903,
+        "winRateWilson95": [
+          0.1002507837734874,
+          0.24920139541510739
+        ],
+        "placeRateWilson95": [
+          0.2362494439071286,
+          0.42298741185832583
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 6700.0,
+          "percent": 72.04301075268818
+        },
+        "placeROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 6540.0,
+          "percent": 70.3225806451613
+        },
+        "auc": 0.5963861667406243,
+        "logLoss": 0.5267397272732063,
+        "brier": 0.17083305194892154
+      },
+      "weight_train_selected": {
+        "races": 93,
+        "wins": 16,
+        "places": 33,
+        "winRate": 0.17204301075268819,
+        "placeRate": 0.3548387096774194,
+        "winRateWilson95": [
+          0.1087656386118496,
+          0.2613388523485358
+        ],
+        "placeRateWilson95": [
+          0.2651287507612402,
+          0.4560650403195863
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 6900.0,
+          "percent": 74.19354838709677
+        },
+        "placeROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 6140.0,
+          "percent": 66.02150537634408
+        }
+      },
+      "weight_standard": {
+        "races": 93,
+        "wins": 11,
+        "places": 29,
+        "winRate": 0.11827956989247312,
+        "placeRate": 0.3118279569892473,
+        "winRateWilson95": [
+          0.06734437805470361,
+          0.19949855404672862
+        ],
+        "placeRateWilson95": [
+          0.22672869251325084,
+          0.411855851480413
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 6420.0,
+          "percent": 69.03225806451613
+        },
+        "placeROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 5910.0,
+          "percent": 63.54838709677419
+        }
+      },
+      "weight_venue6_distance1_going1": {
+        "races": 93,
+        "wins": 12,
+        "places": 30,
+        "winRate": 0.12903225806451613,
+        "placeRate": 0.3225806451612903,
+        "winRateWilson95": [
+          0.07537736320204348,
+          0.21211788067117937
+        ],
+        "placeRateWilson95": [
+          0.2362494439071286,
+          0.42298741185832583
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 10970.0,
+          "percent": 117.95698924731182
+        },
+        "placeROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 6390.0,
+          "percent": 68.70967741935483
+        }
+      },
+      "weight_venue4_distance2_going2": {
+        "races": 93,
+        "wins": 13,
+        "places": 30,
+        "winRate": 0.13978494623655913,
+        "placeRate": 0.3225806451612903,
+        "winRateWilson95": [
+          0.083547228757091,
+          0.22460032688792245
+        ],
+        "placeRateWilson95": [
+          0.2362494439071286,
+          0.42298741185832583
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 11740.0,
+          "percent": 126.23655913978494
+        },
+        "placeROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 6510.0,
+          "percent": 70.0
+        }
+      },
+      "weight_form5_overall4": {
+        "races": 93,
+        "wins": 13,
+        "places": 32,
+        "winRate": 0.13978494623655913,
+        "placeRate": 0.34408602150537637,
+        "winRateWilson95": [
+          0.083547228757091,
+          0.22460032688792245
+        ],
+        "placeRateWilson95": [
+          0.2554506870336849,
+          0.445090792275351
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 7330.0,
+          "percent": 78.81720430107526
+        },
+        "placeROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 6650.0,
+          "percent": 71.50537634408602
+        }
+      },
+      "weight_lap6_venue4": {
+        "races": 93,
+        "wins": 12,
+        "places": 30,
+        "winRate": 0.12903225806451613,
+        "placeRate": 0.3225806451612903,
+        "winRateWilson95": [
+          0.07537736320204348,
+          0.21211788067117937
+        ],
+        "placeRateWilson95": [
+          0.2362494439071286,
+          0.42298741185832583
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 9590.0,
+          "percent": 103.11827956989248
+        },
+        "placeROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 6270.0,
+          "percent": 67.41935483870968
+        }
+      },
+      "weight_overall6_distance1_going1": {
+        "races": 93,
+        "wins": 15,
+        "places": 33,
+        "winRate": 0.16129032258064516,
+        "placeRate": 0.3548387096774194,
+        "winRateWilson95": [
+          0.1002507837734874,
+          0.24920139541510739
+        ],
+        "placeRateWilson95": [
+          0.2651287507612402,
+          0.4560650403195863
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 10960.0,
+          "percent": 117.84946236559139
+        },
+        "placeROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 7010.0,
+          "percent": 75.3763440860215
+        }
+      },
+      "weight_bonus_half": {
+        "races": 93,
+        "wins": 17,
+        "places": 37,
+        "winRate": 0.1827956989247312,
+        "placeRate": 0.3978494623655914,
+        "winRateWilson95": [
+          0.11737896085455078,
+          0.27337784187762526
+        ],
+        "placeRateWilson95": [
+          0.3043342343812164,
+          0.49946880378677255
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 8910.0,
+          "percent": 95.80645161290323
+        },
+        "placeROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 7190.0,
+          "percent": 77.31182795698925
+        }
+      },
+      "weight_bonus_none": {
+        "races": 93,
+        "wins": 16,
+        "places": 35,
+        "winRate": 0.17204301075268819,
+        "placeRate": 0.3763440860215054,
+        "winRateWilson95": [
+          0.1087656386118496,
+          0.2613388523485358
+        ],
+        "placeRateWilson95": [
+          0.284634567575601,
+          0.4778638470488067
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 7430.0,
+          "percent": 79.89247311827957
+        },
+        "placeROI": {
+          "races": 93,
+          "stakeJPY": 9300,
+          "returnJPY": 6910.0,
+          "percent": 74.3010752688172
+        }
+      },
+      "paired": {
+        "previous_spec_lr": {
+          "sameRaces": 93,
+          "gain": 13,
+          "loss": 12,
+          "placeRateDifferencePP": 1.0752688172043012,
+          "dateBlockBootstrap95PP": [
+            -8.237745098039214,
+            11.11423220973781
+          ],
+          "independentDates": 11,
+          "pairedBinomialP": 1.0
+        },
+        "full_counts_lr": {
+          "sameRaces": 93,
+          "gain": 12,
+          "loss": 15,
+          "placeRateDifferencePP": -3.225806451612903,
+          "dateBlockBootstrap95PP": [
+            -11.627906976744185,
+            7.6923076923076925
+          ],
+          "independentDates": 11,
+          "pairedBinomialP": 0.7011080384254456
+        },
+        "extended_lr": {
+          "sameRaces": 93,
+          "gain": 18,
+          "loss": 18,
+          "placeRateDifferencePP": 0.0,
+          "dateBlockBootstrap95PP": [
+            -6.923267326732674,
+            10.590196078431362
+          ],
+          "independentDates": 11,
+          "pairedBinomialP": 1.0
+        },
+        "weight_train_selected": {
+          "sameRaces": 93,
+          "gain": 9,
+          "loss": 5,
+          "placeRateDifferencePP": 4.301075268817205,
+          "dateBlockBootstrap95PP": [
+            -2.5316455696202533,
+            10.589016137428418
+          ],
+          "independentDates": 11,
+          "pairedBinomialP": 0.4239501953125
+        }
+      }
+    },
+    "weekend": {
+      "score": {
+        "races": 17,
+        "wins": 2,
+        "places": 7,
+        "winRate": 0.11764705882352941,
+        "placeRate": 0.4117647058823529,
+        "winRateWilson95": [
+          0.03287977376379267,
+          0.3433635059488588
+        ],
+        "placeRateWilson95": [
+          0.2161105679021481,
+          0.6399455735700021
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 620.0,
+          "percent": 36.470588235294116
+        },
+        "placeROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1200.0,
+          "percent": 70.58823529411765
+        }
+      },
+      "previous_spec_lr": {
+        "races": 17,
+        "wins": 5,
+        "places": 9,
+        "winRate": 0.29411764705882354,
+        "placeRate": 0.5294117647058824,
+        "winRateWilson95": [
+          0.1327998961029523,
+          0.5313311006653985
+        ],
+        "placeRateWilson95": [
+          0.30963235060004424,
+          0.7383489355759056
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1920.0,
+          "percent": 112.94117647058823
+        },
+        "placeROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1540.0,
+          "percent": 90.58823529411765
+        },
+        "auc": 0.6862745098039217,
+        "logLoss": 0.5459604253511716,
+        "brier": 0.1829367514133394
+      },
+      "full_counts_lr": {
+        "races": 17,
+        "wins": 1,
+        "places": 7,
+        "winRate": 0.058823529411764705,
+        "placeRate": 0.4117647058823529,
+        "winRateWilson95": [
+          0.010460400984997564,
+          0.26982030637575405
+        ],
+        "placeRateWilson95": [
+          0.2161105679021481,
+          0.6399455735700021
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 300.0,
+          "percent": 17.647058823529413
+        },
+        "placeROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1380.0,
+          "percent": 81.17647058823529
+        },
+        "auc": 0.7120503830671341,
+        "logLoss": 0.5206962645672194,
+        "brier": 0.17281737921203683
+      },
+      "extended_lr": {
+        "races": 17,
+        "wins": 2,
+        "places": 6,
+        "winRate": 0.11764705882352941,
+        "placeRate": 0.35294117647058826,
+        "winRateWilson95": [
+          0.03287977376379267,
+          0.3433635059488588
+        ],
+        "placeRateWilson95": [
+          0.17309720397243744,
+          0.5869963651478132
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1010.0,
+          "percent": 59.411764705882355
+        },
+        "placeROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1260.0,
+          "percent": 74.11764705882354
+        },
+        "auc": 0.6688741721854305,
+        "logLoss": 0.5334963312477481,
+        "brier": 0.17633961579654597
+      },
+      "extended_without_layoff": {
+        "races": 17,
+        "wins": 2,
+        "places": 6,
+        "winRate": 0.11764705882352941,
+        "placeRate": 0.35294117647058826,
+        "winRateWilson95": [
+          0.03287977376379267,
+          0.3433635059488588
+        ],
+        "placeRateWilson95": [
+          0.17309720397243744,
+          0.5869963651478132
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1010.0,
+          "percent": 59.411764705882355
+        },
+        "placeROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1260.0,
+          "percent": 74.11764705882354
+        },
+        "auc": 0.6688741721854305,
+        "logLoss": 0.5332252423216131,
+        "brier": 0.1763379658073257
+      },
+      "extended_without_style_pace": {
+        "races": 17,
+        "wins": 2,
+        "places": 7,
+        "winRate": 0.11764705882352941,
+        "placeRate": 0.4117647058823529,
+        "winRateWilson95": [
+          0.03287977376379267,
+          0.3433635059488588
+        ],
+        "placeRateWilson95": [
+          0.2161105679021481,
+          0.6399455735700021
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 970.0,
+          "percent": 57.05882352941177
+        },
+        "placeROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1430.0,
+          "percent": 84.11764705882354
+        },
+        "auc": 0.7080249318270354,
+        "logLoss": 0.5219454056796436,
+        "brier": 0.17300599331328967
+      },
+      "extended_without_course_change": {
+        "races": 17,
+        "wins": 2,
+        "places": 6,
+        "winRate": 0.11764705882352941,
+        "placeRate": 0.35294117647058826,
+        "winRateWilson95": [
+          0.03287977376379267,
+          0.3433635059488588
+        ],
+        "placeRateWilson95": [
+          0.17309720397243744,
+          0.5869963651478132
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1010.0,
+          "percent": 59.411764705882355
+        },
+        "placeROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1260.0,
+          "percent": 74.11764705882354
+        },
+        "auc": 0.6680950525905726,
+        "logLoss": 0.5330719451495171,
+        "brier": 0.17618617856820032
+      },
+      "weight_train_selected": {
+        "races": 17,
+        "wins": 2,
+        "places": 10,
+        "winRate": 0.11764705882352941,
+        "placeRate": 0.5882352941176471,
+        "winRateWilson95": [
+          0.03287977376379267,
+          0.3433635059488588
+        ],
+        "placeRateWilson95": [
+          0.3600544264299978,
+          0.7838894320978518
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 620.0,
+          "percent": 36.470588235294116
+        },
+        "placeROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1640.0,
+          "percent": 96.47058823529412
+        }
+      },
+      "weight_standard": {
+        "races": 17,
+        "wins": 2,
+        "places": 7,
+        "winRate": 0.11764705882352941,
+        "placeRate": 0.4117647058823529,
+        "winRateWilson95": [
+          0.03287977376379267,
+          0.3433635059488588
+        ],
+        "placeRateWilson95": [
+          0.2161105679021481,
+          0.6399455735700021
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 620.0,
+          "percent": 36.470588235294116
+        },
+        "placeROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1200.0,
+          "percent": 70.58823529411765
+        }
+      },
+      "weight_venue6_distance1_going1": {
+        "races": 17,
+        "wins": 2,
+        "places": 7,
+        "winRate": 0.11764705882352941,
+        "placeRate": 0.4117647058823529,
+        "winRateWilson95": [
+          0.03287977376379267,
+          0.3433635059488588
+        ],
+        "placeRateWilson95": [
+          0.2161105679021481,
+          0.6399455735700021
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 620.0,
+          "percent": 36.470588235294116
+        },
+        "placeROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1230.0,
+          "percent": 72.3529411764706
+        }
+      },
+      "weight_venue4_distance2_going2": {
+        "races": 17,
+        "wins": 2,
+        "places": 6,
+        "winRate": 0.11764705882352941,
+        "placeRate": 0.35294117647058826,
+        "winRateWilson95": [
+          0.03287977376379267,
+          0.3433635059488588
+        ],
+        "placeRateWilson95": [
+          0.17309720397243744,
+          0.5869963651478132
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 620.0,
+          "percent": 36.470588235294116
+        },
+        "placeROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1050.0,
+          "percent": 61.76470588235294
+        }
+      },
+      "weight_form5_overall4": {
+        "races": 17,
+        "wins": 2,
+        "places": 7,
+        "winRate": 0.11764705882352941,
+        "placeRate": 0.4117647058823529,
+        "winRateWilson95": [
+          0.03287977376379267,
+          0.3433635059488588
+        ],
+        "placeRateWilson95": [
+          0.2161105679021481,
+          0.6399455735700021
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 620.0,
+          "percent": 36.470588235294116
+        },
+        "placeROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1200.0,
+          "percent": 70.58823529411765
+        }
+      },
+      "weight_lap6_venue4": {
+        "races": 17,
+        "wins": 2,
+        "places": 7,
+        "winRate": 0.11764705882352941,
+        "placeRate": 0.4117647058823529,
+        "winRateWilson95": [
+          0.03287977376379267,
+          0.3433635059488588
+        ],
+        "placeRateWilson95": [
+          0.2161105679021481,
+          0.6399455735700021
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 620.0,
+          "percent": 36.470588235294116
+        },
+        "placeROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1230.0,
+          "percent": 72.3529411764706
+        }
+      },
+      "weight_overall6_distance1_going1": {
+        "races": 17,
+        "wins": 2,
+        "places": 7,
+        "winRate": 0.11764705882352941,
+        "placeRate": 0.4117647058823529,
+        "winRateWilson95": [
+          0.03287977376379267,
+          0.3433635059488588
+        ],
+        "placeRateWilson95": [
+          0.2161105679021481,
+          0.6399455735700021
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 620.0,
+          "percent": 36.470588235294116
+        },
+        "placeROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1230.0,
+          "percent": 72.3529411764706
+        }
+      },
+      "weight_bonus_half": {
+        "races": 17,
+        "wins": 2,
+        "places": 10,
+        "winRate": 0.11764705882352941,
+        "placeRate": 0.5882352941176471,
+        "winRateWilson95": [
+          0.03287977376379267,
+          0.3433635059488588
+        ],
+        "placeRateWilson95": [
+          0.3600544264299978,
+          0.7838894320978518
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 620.0,
+          "percent": 36.470588235294116
+        },
+        "placeROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1640.0,
+          "percent": 96.47058823529412
+        }
+      },
+      "weight_bonus_none": {
+        "races": 17,
+        "wins": 2,
+        "places": 10,
+        "winRate": 0.11764705882352941,
+        "placeRate": 0.5882352941176471,
+        "winRateWilson95": [
+          0.03287977376379267,
+          0.3433635059488588
+        ],
+        "placeRateWilson95": [
+          0.3600544264299978,
+          0.7838894320978518
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 620.0,
+          "percent": 36.470588235294116
+        },
+        "placeROI": {
+          "races": 17,
+          "stakeJPY": 1700,
+          "returnJPY": 1640.0,
+          "percent": 96.47058823529412
+        }
+      },
+      "paired": {
+        "previous_spec_lr": {
+          "sameRaces": 17,
+          "gain": 3,
+          "loss": 1,
+          "placeRateDifferencePP": 11.76470588235294,
+          "dateBlockBootstrap95PP": null,
+          "independentDates": 1,
+          "pairedBinomialP": 0.625
+        },
+        "full_counts_lr": {
+          "sameRaces": 17,
+          "gain": 2,
+          "loss": 2,
+          "placeRateDifferencePP": 0.0,
+          "dateBlockBootstrap95PP": null,
+          "independentDates": 1,
+          "pairedBinomialP": 1.0
+        },
+        "extended_lr": {
+          "sameRaces": 17,
+          "gain": 3,
+          "loss": 4,
+          "placeRateDifferencePP": -5.88235294117647,
+          "dateBlockBootstrap95PP": null,
+          "independentDates": 1,
+          "pairedBinomialP": 1.0
+        },
+        "weight_train_selected": {
+          "sameRaces": 17,
+          "gain": 3,
+          "loss": 0,
+          "placeRateDifferencePP": 17.647058823529413,
+          "dateBlockBootstrap95PP": null,
+          "independentDates": 1,
+          "pairedBinomialP": 0.25
+        }
+      }
+    },
+    "beforeWeekend": {
+      "score": {
+        "races": 76,
+        "wins": 9,
+        "places": 22,
+        "winRate": 0.11842105263157894,
+        "placeRate": 0.2894736842105263,
+        "winRateWilson95": [
+          0.06356819004179068,
+          0.2099921775079194
+        ],
+        "placeRateWilson95": [
+          0.19961016825622824,
+          0.3995955517711981
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206"
+        ],
+        "winROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 5800.0,
+          "percent": 76.3157894736842
+        },
+        "placeROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 4710.0,
+          "percent": 61.973684210526315
+        }
+      },
+      "previous_spec_lr": {
+        "races": 76,
+        "wins": 8,
+        "places": 21,
+        "winRate": 0.10526315789473684,
+        "placeRate": 0.27631578947368424,
+        "winRateWilson95": [
+          0.054311261828219104,
+          0.1941994632232051
+        ],
+        "placeRateWilson95": [
+          0.18840242353991465,
+          0.3857536539892258
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206"
+        ],
+        "winROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 4090.0,
+          "percent": 53.81578947368421
+        },
+        "placeROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 4440.0,
+          "percent": 58.421052631578945
+        },
+        "auc": 0.5801713510848125,
+        "logLoss": 0.5110393826476771,
+        "brier": 0.1653259059116441
+      },
+      "full_counts_lr": {
+        "races": 76,
+        "wins": 9,
+        "places": 19,
+        "winRate": 0.11842105263157894,
+        "placeRate": 0.25,
+        "winRateWilson95": [
+          0.06356819004179068,
+          0.2099921775079194
+        ],
+        "placeRateWilson95": [
+          0.1662892740828634,
+          0.35776751844970534
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206"
+        ],
+        "winROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 3070.0,
+          "percent": 40.39473684210526
+        },
+        "placeROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 4130.0,
+          "percent": 54.3421052631579
+        },
+        "auc": 0.5903137327416174,
+        "logLoss": 0.5118272637117044,
+        "brier": 0.1656479711372776
+      },
+      "extended_lr": {
+        "races": 76,
+        "wins": 12,
+        "places": 23,
+        "winRate": 0.15789473684210525,
+        "placeRate": 0.3026315789473684,
+        "winRateWilson95": [
+          0.09269497050182374,
+          0.2560143245427439
+        ],
+        "placeRateWilson95": [
+          0.21091334677752482,
+          0.4133420157481873
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206"
+        ],
+        "winROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 4430.0,
+          "percent": 58.28947368421053
+        },
+        "placeROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 4890.0,
+          "percent": 64.34210526315789
+        },
+        "auc": 0.576547090729783,
+        "logLoss": 0.5267002383439323,
+        "brier": 0.1702760473727617
+      },
+      "extended_without_layoff": {
+        "races": 76,
+        "wins": 12,
+        "places": 22,
+        "winRate": 0.15789473684210525,
+        "placeRate": 0.2894736842105263,
+        "winRateWilson95": [
+          0.09269497050182374,
+          0.2560143245427439
+        ],
+        "placeRateWilson95": [
+          0.19961016825622824,
+          0.3995955517711981
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206"
+        ],
+        "winROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 5220.0,
+          "percent": 68.6842105263158
+        },
+        "placeROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 4980.0,
+          "percent": 65.52631578947368
+        },
+        "auc": 0.5765840729783037,
+        "logLoss": 0.5261527107431291,
+        "brier": 0.16998478285672794
+      },
+      "extended_without_style_pace": {
+        "races": 76,
+        "wins": 9,
+        "places": 20,
+        "winRate": 0.11842105263157894,
+        "placeRate": 0.2631578947368421,
+        "winRateWilson95": [
+          0.06356819004179068,
+          0.2099921775079194
+        ],
+        "placeRateWilson95": [
+          0.17729398962172482,
+          0.3718124454091297
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206"
+        ],
+        "winROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 3270.0,
+          "percent": 43.026315789473685
+        },
+        "placeROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 4230.0,
+          "percent": 55.6578947368421
+        },
+        "auc": 0.5877835305719921,
+        "logLoss": 0.512767971248257,
+        "brier": 0.16638269405528677
+      },
+      "extended_without_course_change": {
+        "races": 76,
+        "wins": 13,
+        "places": 24,
+        "winRate": 0.17105263157894737,
+        "placeRate": 0.3157894736842105,
+        "winRateWilson95": [
+          0.10278019055272239,
+          0.27097874699013114
+        ],
+        "placeRateWilson95": [
+          0.22230854157063415,
+          0.42699646345336384
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206"
+        ],
+        "winROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 5690.0,
+          "percent": 74.86842105263158
+        },
+        "placeROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 5280.0,
+          "percent": 69.47368421052632
+        },
+        "auc": 0.5788584812623274,
+        "logLoss": 0.5254450835373614,
+        "brier": 0.1697385867899192
+      },
+      "weight_train_selected": {
+        "races": 76,
+        "wins": 14,
+        "places": 23,
+        "winRate": 0.18421052631578946,
+        "placeRate": 0.3026315789473684,
+        "winRateWilson95": [
+          0.11302595895203016,
+          0.28578262108910923
+        ],
+        "placeRateWilson95": [
+          0.21091334677752482,
+          0.4133420157481873
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206"
+        ],
+        "winROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 6280.0,
+          "percent": 82.63157894736842
+        },
+        "placeROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 4500.0,
+          "percent": 59.21052631578947
+        }
+      },
+      "weight_standard": {
+        "races": 76,
+        "wins": 9,
+        "places": 22,
+        "winRate": 0.11842105263157894,
+        "placeRate": 0.2894736842105263,
+        "winRateWilson95": [
+          0.06356819004179068,
+          0.2099921775079194
+        ],
+        "placeRateWilson95": [
+          0.19961016825622824,
+          0.3995955517711981
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206"
+        ],
+        "winROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 5800.0,
+          "percent": 76.3157894736842
+        },
+        "placeROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 4710.0,
+          "percent": 61.973684210526315
+        }
+      },
+      "weight_venue6_distance1_going1": {
+        "races": 76,
+        "wins": 10,
+        "places": 23,
+        "winRate": 0.13157894736842105,
+        "placeRate": 0.3026315789473684,
+        "winRateWilson95": [
+          0.07306881567918964,
+          0.22554119436880626
+        ],
+        "placeRateWilson95": [
+          0.21091334677752482,
+          0.4133420157481873
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206"
+        ],
+        "winROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 10350.0,
+          "percent": 136.18421052631578
+        },
+        "placeROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 5160.0,
+          "percent": 67.89473684210526
+        }
+      },
+      "weight_venue4_distance2_going2": {
+        "races": 76,
+        "wins": 11,
+        "places": 24,
+        "winRate": 0.14473684210526316,
+        "placeRate": 0.3157894736842105,
+        "winRateWilson95": [
+          0.08278516269157667,
+          0.24087448985470516
+        ],
+        "placeRateWilson95": [
+          0.22230854157063415,
+          0.42699646345336384
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206"
+        ],
+        "winROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 11120.0,
+          "percent": 146.31578947368422
+        },
+        "placeROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 5460.0,
+          "percent": 71.84210526315789
+        }
+      },
+      "weight_form5_overall4": {
+        "races": 76,
+        "wins": 11,
+        "places": 25,
+        "winRate": 0.14473684210526316,
+        "placeRate": 0.32894736842105265,
+        "winRateWilson95": [
+          0.08278516269157667,
+          0.24087448985470516
+        ],
+        "placeRateWilson95": [
+          0.23379273635816047,
+          0.44056191116412347
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206"
+        ],
+        "winROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 6710.0,
+          "percent": 88.28947368421052
+        },
+        "placeROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 5450.0,
+          "percent": 71.71052631578948
+        }
+      },
+      "weight_lap6_venue4": {
+        "races": 76,
+        "wins": 10,
+        "places": 23,
+        "winRate": 0.13157894736842105,
+        "placeRate": 0.3026315789473684,
+        "winRateWilson95": [
+          0.07306881567918964,
+          0.22554119436880626
+        ],
+        "placeRateWilson95": [
+          0.21091334677752482,
+          0.4133420157481873
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206"
+        ],
+        "winROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 8970.0,
+          "percent": 118.02631578947368
+        },
+        "placeROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 5040.0,
+          "percent": 66.3157894736842
+        }
+      },
+      "weight_overall6_distance1_going1": {
+        "races": 76,
+        "wins": 13,
+        "places": 26,
+        "winRate": 0.17105263157894737,
+        "placeRate": 0.34210526315789475,
+        "winRateWilson95": [
+          0.10278019055272239,
+          0.27097874699013114
+        ],
+        "placeRateWilson95": [
+          0.24536326817494702,
+          0.4540410218456228
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206"
+        ],
+        "winROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 10340.0,
+          "percent": 136.05263157894737
+        },
+        "placeROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 5780.0,
+          "percent": 76.05263157894737
+        }
+      },
+      "weight_bonus_half": {
+        "races": 76,
+        "wins": 15,
+        "places": 27,
+        "winRate": 0.19736842105263158,
+        "placeRate": 0.35526315789473684,
+        "winRateWilson95": [
+          0.12341987279754299,
+          0.3004383497418823
+        ],
+        "placeRateWilson95": [
+          0.2570177876603489,
+          0.4674361448585067
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206"
+        ],
+        "winROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 8290.0,
+          "percent": 109.07894736842105
+        },
+        "placeROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 5550.0,
+          "percent": 73.02631578947368
+        }
+      },
+      "weight_bonus_none": {
+        "races": 76,
+        "wins": 14,
+        "places": 25,
+        "winRate": 0.18421052631578946,
+        "placeRate": 0.32894736842105265,
+        "winRateWilson95": [
+          0.11302595895203016,
+          0.28578262108910923
+        ],
+        "placeRateWilson95": [
+          0.23379273635816047,
+          0.44056191116412347
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206"
+        ],
+        "winROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 6810.0,
+          "percent": 89.60526315789474
+        },
+        "placeROI": {
+          "races": 76,
+          "stakeJPY": 7600,
+          "returnJPY": 5270.0,
+          "percent": 69.34210526315789
+        }
+      },
+      "paired": {
+        "previous_spec_lr": {
+          "sameRaces": 76,
+          "gain": 10,
+          "loss": 11,
+          "placeRateDifferencePP": -1.3157894736842104,
+          "dateBlockBootstrap95PP": [
+            -10.449725058915945,
+            10.770270270270267
+          ],
+          "independentDates": 10,
+          "pairedBinomialP": 1.0
+        },
+        "full_counts_lr": {
+          "sameRaces": 76,
+          "gain": 10,
+          "loss": 13,
+          "placeRateDifferencePP": -3.9473684210526314,
+          "dateBlockBootstrap95PP": [
+            -13.208240843507213,
+            8.86245479204339
+          ],
+          "independentDates": 10,
+          "pairedBinomialP": 0.6776394844055176
+        },
+        "extended_lr": {
+          "sameRaces": 76,
+          "gain": 15,
+          "loss": 14,
+          "placeRateDifferencePP": 1.3157894736842104,
+          "dateBlockBootstrap95PP": [
+            -7.24703557312253,
+            12.281376518218618
+          ],
+          "independentDates": 10,
+          "pairedBinomialP": 1.0
+        },
+        "weight_train_selected": {
+          "sameRaces": 76,
+          "gain": 6,
+          "loss": 5,
+          "placeRateDifferencePP": 1.3157894736842104,
+          "dateBlockBootstrap95PP": [
+            -4.0,
+            6.8493150684931505
+          ],
+          "independentDates": 10,
+          "pairedBinomialP": 1.0
+        }
+      }
+    }
+  },
+  "factorContributions": {
+    "overall": {
+      "referencePlaces": 30,
+      "withoutPlaces": 33,
+      "placeRateLossWhenRemovedPP": -3.2258064516129057,
+      "definition": "drop only this direct factor column, refit same LR; derived aptitude bonus kept, so not a causal total factor effect",
+      "standardizedCoefficientMean": 0.18041102851696342,
+      "latestCoefficient": 0.14945167450275104
+    },
+    "venue_factor": {
+      "referencePlaces": 30,
+      "withoutPlaces": 32,
+      "placeRateLossWhenRemovedPP": -2.1505376344086056,
+      "definition": "drop only this direct factor column, refit same LR; derived aptitude bonus kept, so not a causal total factor effect",
+      "standardizedCoefficientMean": 0.07203391669544425,
+      "latestCoefficient": 0.017556391052397813
+    },
+    "distance_factor": {
+      "referencePlaces": 30,
+      "withoutPlaces": 33,
+      "placeRateLossWhenRemovedPP": -3.2258064516129057,
+      "definition": "drop only this direct factor column, refit same LR; derived aptitude bonus kept, so not a causal total factor effect",
+      "standardizedCoefficientMean": 0.14963579028419763,
+      "latestCoefficient": 0.1675103837814446
+    },
+    "going_factor": {
+      "referencePlaces": 30,
+      "withoutPlaces": 29,
+      "placeRateLossWhenRemovedPP": 1.0752688172043001,
+      "definition": "drop only this direct factor column, refit same LR; derived aptitude bonus kept, so not a causal total factor effect",
+      "standardizedCoefficientMean": 0.05583827836956275,
+      "latestCoefficient": 0.07708303343424466
+    },
+    "form": {
+      "referencePlaces": 30,
+      "withoutPlaces": 29,
+      "placeRateLossWhenRemovedPP": 1.0752688172043001,
+      "definition": "drop only this direct factor column, refit same LR; derived aptitude bonus kept, so not a causal total factor effect",
+      "standardizedCoefficientMean": 0.04494992177191159,
+      "latestCoefficient": 0.03364100132896825
+    },
+    "lap": {
+      "referencePlaces": 30,
+      "withoutPlaces": 32,
+      "placeRateLossWhenRemovedPP": -2.1505376344086056,
+      "definition": "drop only this direct factor column, refit same LR; derived aptitude bonus kept, so not a causal total factor effect",
+      "standardizedCoefficientMean": 0.009314013069963673,
+      "latestCoefficient": 0.017495800286309645
+    }
+  },
+  "coefficientsByFold": [
+    {
+      "testDate": "20261114",
+      "trainRaces": 38,
+      "coefficients": {
+        "numeric__overall": 0.22165512968492815,
+        "numeric__venue_factor": 0.10354810227149888,
+        "numeric__distance_factor": 0.09705875207514594,
+        "numeric__going_factor": -0.07631786723002298,
+        "numeric__form": 0.0799278370699485,
+        "numeric__lap": 0.12524147244378972,
+        "numeric__bonus": -0.00453828143850191,
+        "numeric__missingindicator_venue_factor": 0.01106638178382643,
+        "numeric__missingindicator_distance_factor": -0.10473945998981311,
+        "numeric__missingindicator_going_factor": 0.06847478127918771,
+        "numeric__missingindicator_lap": 0.2328250262727588
+      }
+    },
+    {
+      "testDate": "20261115",
+      "trainRaces": 49,
+      "coefficients": {
+        "numeric__overall": 0.14337274189977303,
+        "numeric__venue_factor": 0.13220068833658732,
+        "numeric__distance_factor": 0.084437149028433,
+        "numeric__going_factor": -0.03613011793477068,
+        "numeric__form": 0.19400004065079027,
+        "numeric__lap": 0.01958725551834578,
+        "numeric__bonus": -0.04892668658347945,
+        "numeric__missingindicator_venue_factor": 0.021813787508008112,
+        "numeric__missingindicator_distance_factor": -0.13580001780872075,
+        "numeric__missingindicator_going_factor": 0.05421208812801501,
+        "numeric__missingindicator_lap": 0.16934445041379578
+      }
+    },
+    {
+      "testDate": "20261121",
+      "trainRaces": 59,
+      "coefficients": {
+        "numeric__overall": 0.21324620961296414,
+        "numeric__venue_factor": 0.15227845375073756,
+        "numeric__distance_factor": 0.10947090243357618,
+        "numeric__going_factor": 0.02800205087872619,
+        "numeric__form": 0.11062455109495009,
+        "numeric__lap": -0.0349078516218324,
+        "numeric__bonus": -0.02399023883562545,
+        "numeric__missingindicator_venue_factor": 0.024745050718570732,
+        "numeric__missingindicator_distance_factor": -0.13856511866156015,
+        "numeric__missingindicator_going_factor": 0.02892355845255836,
+        "numeric__missingindicator_form": -0.08560348704543204,
+        "numeric__missingindicator_lap": 0.20769054114204732
+      }
+    },
+    {
+      "testDate": "20261122",
+      "trainRaces": 64,
+      "coefficients": {
+        "numeric__overall": 0.16866795748807895,
+        "numeric__venue_factor": 0.10644508282170798,
+        "numeric__distance_factor": 0.13516189478597232,
+        "numeric__going_factor": 0.06898519452924255,
+        "numeric__form": 0.0759653835142592,
+        "numeric__lap": -0.02680613247176076,
+        "numeric__bonus": -0.03807234694992726,
+        "numeric__missingindicator_venue_factor": 0.05046052142389137,
+        "numeric__missingindicator_distance_factor": -0.134366808555095,
+        "numeric__missingindicator_going_factor": -0.011508150379831248,
+        "numeric__missingindicator_form": -0.08113539534065722,
+        "numeric__missingindicator_lap": 0.17187653321847698
+      }
+    },
+    {
+      "testDate": "20261123",
+      "trainRaces": 70,
+      "coefficients": {
+        "numeric__overall": 0.2293779396218601,
+        "numeric__venue_factor": 0.08770036551954924,
+        "numeric__distance_factor": 0.1643728598338749,
+        "numeric__going_factor": 0.08884519943936854,
+        "numeric__form": 0.02270907857851165,
+        "numeric__lap": -0.05298510845625768,
+        "numeric__bonus": -0.07209791051835629,
+        "numeric__missingindicator_venue_factor": 0.05082917697054899,
+        "numeric__missingindicator_distance_factor": -0.11856944724586284,
+        "numeric__missingindicator_going_factor": -0.025854110233555667,
+        "numeric__missingindicator_form": -0.07964703107088379,
+        "numeric__missingindicator_lap": 0.14363190704941853
+      }
+    },
+    {
+      "testDate": "20261128",
+      "trainRaces": 79,
+      "coefficients": {
+        "numeric__overall": 0.20068143399958563,
+        "numeric__venue_factor": 0.0551598709691678,
+        "numeric__distance_factor": 0.16725210410161584,
+        "numeric__going_factor": 0.07737117488566836,
+        "numeric__form": -0.010385830582779696,
+        "numeric__lap": -0.0005574139259297958,
+        "numeric__bonus": -0.06547686761148057,
+        "numeric__missingindicator_venue_factor": 0.08768070040075955,
+        "numeric__missingindicator_distance_factor": -0.12867343641391238,
+        "numeric__missingindicator_going_factor": -0.03493846160003188,
+        "numeric__missingindicator_form": -0.07677690082830489,
+        "numeric__missingindicator_lap": 0.11183192210323632
+      }
+    },
+    {
+      "testDate": "20261129",
+      "trainRaces": 81,
+      "coefficients": {
+        "numeric__overall": 0.17935104468188398,
+        "numeric__venue_factor": 0.05043204093649235,
+        "numeric__distance_factor": 0.17638846455003027,
+        "numeric__going_factor": 0.09223880892725153,
+        "numeric__form": -0.015318403325532701,
+        "numeric__lap": 0.008575847858592176,
+        "numeric__bonus": -0.06240874358821815,
+        "numeric__missingindicator_venue_factor": 0.09621424548485447,
+        "numeric__missingindicator_distance_factor": -0.12941971771629837,
+        "numeric__missingindicator_going_factor": -0.03164228931464831,
+        "numeric__missingindicator_form": -0.07543213607828583,
+        "numeric__missingindicator_lap": 0.12171040831788311
+      }
+    },
+    {
+      "testDate": "20261130",
+      "trainRaces": 89,
+      "coefficients": {
+        "numeric__overall": 0.14667582372968183,
+        "numeric__venue_factor": 0.04384970050687641,
+        "numeric__distance_factor": 0.17914289149575138,
+        "numeric__going_factor": 0.11038255041923578,
+        "numeric__form": 0.013349984191448817,
+        "numeric__lap": 0.018866998451216123,
+        "numeric__bonus": -0.053727676951286746,
+        "numeric__missingindicator_venue_factor": 0.04320177309122888,
+        "numeric__missingindicator_distance_factor": -0.11567658905805328,
+        "numeric__missingindicator_going_factor": -0.0343453676151604,
+        "numeric__missingindicator_form": -0.07475057045350493,
+        "numeric__missingindicator_lap": 0.1310613241718153
+      }
+    },
+    {
+      "testDate": "20261205",
+      "trainRaces": 94,
+      "coefficients": {
+        "numeric__overall": 0.16303859091871895,
+        "numeric__venue_factor": 0.03766219371074632,
+        "numeric__distance_factor": 0.18549021250802628,
+        "numeric__going_factor": 0.10085135160924401,
+        "numeric__form": -0.020759178612128452,
+        "numeric__lap": 0.027946538914036947,
+        "numeric__bonus": -0.05134289036238592,
+        "numeric__missingindicator_venue_factor": 0.018805219960311446,
+        "numeric__missingindicator_distance_factor": -0.12118961491150891,
+        "numeric__missingindicator_going_factor": -0.018767690141058432,
+        "numeric__missingindicator_form": -0.07600676207157288,
+        "numeric__missingindicator_lap": 0.13014492258270427
+      }
+    },
+    {
+      "testDate": "20261206",
+      "trainRaces": 106,
+      "coefficients": {
+        "numeric__overall": 0.16900276754637197,
+        "numeric__venue_factor": 0.005540193774125222,
+        "numeric__distance_factor": 0.17970807853230303,
+        "numeric__going_factor": 0.08290968310700227,
+        "numeric__form": 0.010694675582591531,
+        "numeric__lap": -3.2632269093394074e-06,
+        "numeric__bonus": -0.043756761778175904,
+        "numeric__missingindicator_venue_factor": 0.0056114329155401155,
+        "numeric__missingindicator_distance_factor": -0.1319425563726445,
+        "numeric__missingindicator_going_factor": -0.029972407901723758,
+        "numeric__missingindicator_form": -0.07352171622982598,
+        "numeric__missingindicator_lap": 0.11970945758329292
+      }
+    },
+    {
+      "testDate": "20261212",
+      "trainRaces": 114,
+      "coefficients": {
+        "numeric__overall": 0.14945167450275104,
+        "numeric__venue_factor": 0.017556391052397813,
+        "numeric__distance_factor": 0.1675103837814446,
+        "numeric__going_factor": 0.07708303343424466,
+        "numeric__form": 0.03364100132896825,
+        "numeric__lap": 0.017495800286309645,
+        "numeric__bonus": -0.024908704952773177,
+        "numeric__missingindicator_venue_factor": 0.014090376945911432,
+        "numeric__missingindicator_distance_factor": -0.13557887116658976,
+        "numeric__missingindicator_going_factor": 0.00731631500239457,
+        "numeric__missingindicator_form": -0.07471893700377934,
+        "numeric__missingindicator_lap": 0.10568262284664773
+      }
+    }
+  ],
+  "newFactorLeaveGroupOut": {
+    "layoff": {
+      "sameRaces": 93,
+      "gain": 2,
+      "loss": 1,
+      "placeRateDifferencePP": 1.0752688172043012,
+      "dateBlockBootstrap95PP": [
+        0.0,
+        3.1578947368421053
+      ],
+      "independentDates": 11,
+      "pairedBinomialP": 1.0
+    },
+    "style_pace": {
+      "sameRaces": 93,
+      "gain": 8,
+      "loss": 6,
+      "placeRateDifferencePP": 2.1505376344086025,
+      "dateBlockBootstrap95PP": [
+        -3.3707865168539324,
+        8.235294117647058
+      ],
+      "independentDates": 11,
+      "pairedBinomialP": 0.79052734375
+    },
+    "course_change": {
+      "sameRaces": 93,
+      "gain": 0,
+      "loss": 1,
+      "placeRateDifferencePP": -1.0752688172043012,
+      "dateBlockBootstrap95PP": [
+        -3.260869565217391,
+        0.0
+      ],
+      "independentDates": 11,
+      "pairedBinomialP": 1.0
+    }
+  },
+  "weekendNewFactorLeaveGroupOut": {
+    "layoff": {
+      "sameRaces": 17,
+      "gain": 0,
+      "loss": 0,
+      "placeRateDifferencePP": 0.0,
+      "dateBlockBootstrap95PP": null,
+      "independentDates": 1,
+      "pairedBinomialP": 1.0
+    },
+    "style_pace": {
+      "sameRaces": 17,
+      "gain": 1,
+      "loss": 2,
+      "placeRateDifferencePP": -5.88235294117647,
+      "dateBlockBootstrap95PP": null,
+      "independentDates": 1,
+      "pairedBinomialP": 1.0
+    },
+    "course_change": {
+      "sameRaces": 17,
+      "gain": 0,
+      "loss": 0,
+      "placeRateDifferencePP": 0.0,
+      "dateBlockBootstrap95PP": null,
+      "independentDates": 1,
+      "pairedBinomialP": 1.0
+    }
+  },
+  "newFactorCoverage": {
+    "gap_days": {
+      "known": 657,
+      "total": 1660,
+      "coverage": 0.3957831325301205
+    },
+    "style_pos": {
+      "known": 359,
+      "total": 1660,
+      "coverage": 0.21626506024096387
+    },
+    "pace_slow_share": {
+      "known": 1259,
+      "total": 1660,
+      "coverage": 0.7584337349397591
+    },
+    "changed_venue": {
+      "known": 657,
+      "total": 1660,
+      "coverage": 0.3957831325301205
+    },
+    "distance_change": {
+      "known": 657,
+      "total": 1660,
+      "coverage": 0.3957831325301205
+    }
+  },
+  "subgroups": [
+    {
+      "groupBy": [
+        "surface"
+      ],
+      "condition": [
+        "ダート"
+      ],
+      "testRaces": 48,
+      "initialTrainRaces": 15,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 48,
+        "wins": 8,
+        "places": 16,
+        "winRate": 0.16666666666666666,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          0.08695513576485567,
+          0.295778284012556
+        ],
+        "placeRateWilson95": [
+          0.21676780694818568,
+          0.4745989029405201
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 48,
+          "stakeJPY": 4800,
+          "returnJPY": 4570.0,
+          "percent": 95.20833333333333
+        },
+        "placeROI": {
+          "races": 48,
+          "stakeJPY": 4800,
+          "returnJPY": 2940.0,
+          "percent": 61.25
+        }
+      },
+      "previousSpec": {
+        "races": 48,
+        "wins": 8,
+        "places": 16,
+        "winRate": 0.16666666666666666,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          0.08695513576485567,
+          0.295778284012556
+        ],
+        "placeRateWilson95": [
+          0.21676780694818568,
+          0.4745989029405201
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 48,
+          "stakeJPY": 4800,
+          "returnJPY": 3110.0,
+          "percent": 64.79166666666667
+        },
+        "placeROI": {
+          "races": 48,
+          "stakeJPY": 4800,
+          "returnJPY": 2980.0,
+          "percent": 62.083333333333336
+        }
+      },
+      "extended": {
+        "races": 48,
+        "wins": 9,
+        "places": 19,
+        "winRate": 0.1875,
+        "placeRate": 0.3958333333333333,
+        "winRateWilson95": [
+          0.10191390954847647,
+          0.31939867149284695
+        ],
+        "placeRateWilson95": [
+          0.2702082786059137,
+          0.5368959150745274
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 48,
+          "stakeJPY": 4800,
+          "returnJPY": 3620.0,
+          "percent": 75.41666666666667
+        },
+        "placeROI": {
+          "races": 48,
+          "stakeJPY": 4800,
+          "returnJPY": 4200.0,
+          "percent": 87.5
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface"
+      ],
+      "condition": [
+        "芝"
+      ],
+      "testRaces": 45,
+      "initialTrainRaces": 23,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 45,
+        "wins": 3,
+        "places": 13,
+        "winRate": 0.06666666666666667,
+        "placeRate": 0.28888888888888886,
+        "winRateWilson95": [
+          0.022932032599250987,
+          0.17856601963591895
+        ],
+        "placeRateWilson95": [
+          0.1773008248284927,
+          0.43368540574761577
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 45,
+          "stakeJPY": 4500,
+          "returnJPY": 1850.0,
+          "percent": 41.111111111111114
+        },
+        "placeROI": {
+          "races": 45,
+          "stakeJPY": 4500,
+          "returnJPY": 2970.0,
+          "percent": 66.0
+        }
+      },
+      "previousSpec": {
+        "races": 45,
+        "wins": 5,
+        "places": 14,
+        "winRate": 0.1111111111111111,
+        "placeRate": 0.3111111111111111,
+        "winRateWilson95": [
+          0.04840471794567186,
+          0.2349909699576858
+        ],
+        "placeRateWilson95": [
+          0.1952869926365341,
+          0.45664805577366824
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 45,
+          "stakeJPY": 4500,
+          "returnJPY": 2900.0,
+          "percent": 64.44444444444444
+        },
+        "placeROI": {
+          "races": 45,
+          "stakeJPY": 4500,
+          "returnJPY": 3000.0,
+          "percent": 66.66666666666667
+        }
+      },
+      "extended": {
+        "races": 45,
+        "wins": 5,
+        "places": 10,
+        "winRate": 0.1111111111111111,
+        "placeRate": 0.2222222222222222,
+        "winRateWilson95": [
+          0.04840471794567186,
+          0.2349909699576858
+        ],
+        "placeRateWilson95": [
+          0.12544685532626396,
+          0.36269292174756296
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 45,
+          "stakeJPY": 4500,
+          "returnJPY": 1820.0,
+          "percent": 40.44444444444444
+        },
+        "placeROI": {
+          "races": 45,
+          "stakeJPY": 4500,
+          "returnJPY": 1950.0,
+          "percent": 43.333333333333336
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "distance_band"
+      ],
+      "condition": [
+        "ダート",
+        "1401-1800"
+      ],
+      "testRaces": 19,
+      "initialTrainRaces": 8,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 19,
+        "wins": 3,
+        "places": 8,
+        "winRate": 0.15789473684210525,
+        "placeRate": 0.42105263157894735,
+        "winRateWilson95": [
+          0.05520471638534141,
+          0.37565475270329074
+        ],
+        "placeRateWilson95": [
+          0.23141891282454238,
+          0.6372409646574496
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 19,
+          "stakeJPY": 1900,
+          "returnJPY": 710.0,
+          "percent": 37.36842105263158
+        },
+        "placeROI": {
+          "races": 19,
+          "stakeJPY": 1900,
+          "returnJPY": 1470.0,
+          "percent": 77.36842105263158
+        }
+      },
+      "previousSpec": {
+        "races": 19,
+        "wins": 4,
+        "places": 7,
+        "winRate": 0.21052631578947367,
+        "placeRate": 0.3684210526315789,
+        "winRateWilson95": [
+          0.08507676632916253,
+          0.43334278443814167
+        ],
+        "placeRateWilson95": [
+          0.19149512745135075,
+          0.5896046683519692
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 19,
+          "stakeJPY": 1900,
+          "returnJPY": 1180.0,
+          "percent": 62.10526315789474
+        },
+        "placeROI": {
+          "races": 19,
+          "stakeJPY": 1900,
+          "returnJPY": 1460.0,
+          "percent": 76.84210526315789
+        }
+      },
+      "extended": {
+        "races": 19,
+        "wins": 5,
+        "places": 8,
+        "winRate": 0.2631578947368421,
+        "placeRate": 0.42105263157894735,
+        "winRateWilson95": [
+          0.11806412346782508,
+          0.487915508978151
+        ],
+        "placeRateWilson95": [
+          0.23141891282454238,
+          0.6372409646574496
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 19,
+          "stakeJPY": 1900,
+          "returnJPY": 1380.0,
+          "percent": 72.63157894736842
+        },
+        "placeROI": {
+          "races": 19,
+          "stakeJPY": 1900,
+          "returnJPY": 2110.0,
+          "percent": 111.05263157894737
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "distance_band"
+      ],
+      "condition": [
+        "ダート",
+        "1801-2200"
+      ],
+      "testRaces": 5,
+      "initialTrainRaces": 2,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 5,
+        "wins": 1,
+        "places": 3,
+        "winRate": 0.2,
+        "placeRate": 0.6,
+        "winRateWilson95": [
+          0.03622410863243014,
+          0.6244653702374747
+        ],
+        "placeRateWilson95": [
+          0.2307242812760128,
+          0.882379225767352
+        ],
+        "dates": [
+          "20261122",
+          "20261128",
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 300.0,
+          "percent": 60.0
+        },
+        "placeROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 430.0,
+          "percent": 86.0
+        }
+      },
+      "previousSpec": {
+        "races": 5,
+        "wins": 2,
+        "places": 3,
+        "winRate": 0.4,
+        "placeRate": 0.6,
+        "winRateWilson95": [
+          0.11762077423264783,
+          0.769275718723987
+        ],
+        "placeRateWilson95": [
+          0.2307242812760128,
+          0.882379225767352
+        ],
+        "dates": [
+          "20261122",
+          "20261128",
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 890.0,
+          "percent": 178.0
+        },
+        "placeROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 560.0,
+          "percent": 112.0
+        }
+      },
+      "extended": {
+        "races": 5,
+        "wins": 0,
+        "places": 2,
+        "winRate": 0.0,
+        "placeRate": 0.4,
+        "winRateWilson95": [
+          0,
+          0.43448246478317476
+        ],
+        "placeRateWilson95": [
+          0.11762077423264783,
+          0.769275718723987
+        ],
+        "dates": [
+          "20261122",
+          "20261128",
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 510.0,
+          "percent": 102.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "distance_band"
+      ],
+      "condition": [
+        "ダート",
+        "<=1400"
+      ],
+      "testRaces": 24,
+      "initialTrainRaces": 5,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 24,
+        "wins": 4,
+        "places": 5,
+        "winRate": 0.16666666666666666,
+        "placeRate": 0.20833333333333334,
+        "winRateWilson95": [
+          0.06678676328632951,
+          0.3585307064969906
+        ],
+        "placeRateWilson95": [
+          0.09244825352851857,
+          0.40470453253188665
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 24,
+          "stakeJPY": 2400,
+          "returnJPY": 3560.0,
+          "percent": 148.33333333333334
+        },
+        "placeROI": {
+          "races": 24,
+          "stakeJPY": 2400,
+          "returnJPY": 1040.0,
+          "percent": 43.333333333333336
+        }
+      },
+      "previousSpec": {
+        "races": 24,
+        "wins": 2,
+        "places": 6,
+        "winRate": 0.08333333333333333,
+        "placeRate": 0.25,
+        "winRateWilson95": [
+          0.023158815297043306,
+          0.25848802193210685
+        ],
+        "placeRateWilson95": [
+          0.11999366228595004,
+          0.44899444005154004
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 24,
+          "stakeJPY": 2400,
+          "returnJPY": 1040.0,
+          "percent": 43.333333333333336
+        },
+        "placeROI": {
+          "races": 24,
+          "stakeJPY": 2400,
+          "returnJPY": 960.0,
+          "percent": 40.0
+        }
+      },
+      "extended": {
+        "races": 24,
+        "wins": 4,
+        "places": 9,
+        "winRate": 0.16666666666666666,
+        "placeRate": 0.375,
+        "winRateWilson95": [
+          0.06678676328632951,
+          0.3585307064969906
+        ],
+        "placeRateWilson95": [
+          0.21159367559548778,
+          0.5729003755732572
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261128",
+          "20261129",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 24,
+          "stakeJPY": 2400,
+          "returnJPY": 2240.0,
+          "percent": 93.33333333333333
+        },
+        "placeROI": {
+          "races": 24,
+          "stakeJPY": 2400,
+          "returnJPY": 1580.0,
+          "percent": 65.83333333333333
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "distance_band"
+      ],
+      "condition": [
+        "芝",
+        "1401-1800"
+      ],
+      "testRaces": 15,
+      "initialTrainRaces": 7,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 15,
+        "wins": 0,
+        "places": 3,
+        "winRate": 0.0,
+        "placeRate": 0.2,
+        "winRateWilson95": [
+          0,
+          0.20388330103584862
+        ],
+        "placeRateWilson95": [
+          0.07047549346981563,
+          0.45185448715169363
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 15,
+          "stakeJPY": 1500,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 15,
+          "stakeJPY": 1500,
+          "returnJPY": 640.0,
+          "percent": 42.666666666666664
+        }
+      },
+      "previousSpec": {
+        "races": 15,
+        "wins": 0,
+        "places": 4,
+        "winRate": 0.0,
+        "placeRate": 0.26666666666666666,
+        "winRateWilson95": [
+          0,
+          0.20388330103584862
+        ],
+        "placeRateWilson95": [
+          0.10897453325692374,
+          0.5195043405598057
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 15,
+          "stakeJPY": 1500,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 15,
+          "stakeJPY": 1500,
+          "returnJPY": 840.0,
+          "percent": 56.0
+        }
+      },
+      "extended": {
+        "races": 15,
+        "wins": 1,
+        "places": 4,
+        "winRate": 0.06666666666666667,
+        "placeRate": 0.26666666666666666,
+        "winRateWilson95": [
+          0.011866895493268553,
+          0.2981652987378003
+        ],
+        "placeRateWilson95": [
+          0.10897453325692374,
+          0.5195043405598057
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261122",
+          "20261123",
+          "20261130",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 15,
+          "stakeJPY": 1500,
+          "returnJPY": 340.0,
+          "percent": 22.666666666666668
+        },
+        "placeROI": {
+          "races": 15,
+          "stakeJPY": 1500,
+          "returnJPY": 810.0,
+          "percent": 54.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "distance_band"
+      ],
+      "condition": [
+        "芝",
+        "1801-2200"
+      ],
+      "testRaces": 15,
+      "initialTrainRaces": 8,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 15,
+        "wins": 3,
+        "places": 6,
+        "winRate": 0.2,
+        "placeRate": 0.4,
+        "winRateWilson95": [
+          0.07047549346981563,
+          0.45185448715169363
+        ],
+        "placeRateWilson95": [
+          0.1982449614134158,
+          0.6425316987937539
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261123",
+          "20261129",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 15,
+          "stakeJPY": 1500,
+          "returnJPY": 1850.0,
+          "percent": 123.33333333333333
+        },
+        "placeROI": {
+          "races": 15,
+          "stakeJPY": 1500,
+          "returnJPY": 1220.0,
+          "percent": 81.33333333333333
+        }
+      },
+      "previousSpec": {
+        "races": 15,
+        "wins": 3,
+        "places": 7,
+        "winRate": 0.2,
+        "placeRate": 0.4666666666666667,
+        "winRateWilson95": [
+          0.07047549346981563,
+          0.45185448715169363
+        ],
+        "placeRateWilson95": [
+          0.24809535365737387,
+          0.698830199745016
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261123",
+          "20261129",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 15,
+          "stakeJPY": 1500,
+          "returnJPY": 1920.0,
+          "percent": 128.0
+        },
+        "placeROI": {
+          "races": 15,
+          "stakeJPY": 1500,
+          "returnJPY": 1620.0,
+          "percent": 108.0
+        }
+      },
+      "extended": {
+        "races": 15,
+        "wins": 2,
+        "places": 4,
+        "winRate": 0.13333333333333333,
+        "placeRate": 0.26666666666666666,
+        "winRateWilson95": [
+          0.03736125910306537,
+          0.37881982832322364
+        ],
+        "placeRateWilson95": [
+          0.10897453325692374,
+          0.5195043405598057
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261123",
+          "20261129",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 15,
+          "stakeJPY": 1500,
+          "returnJPY": 580.0,
+          "percent": 38.666666666666664
+        },
+        "placeROI": {
+          "races": 15,
+          "stakeJPY": 1500,
+          "returnJPY": 760.0,
+          "percent": 50.666666666666664
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "distance_band"
+      ],
+      "condition": [
+        "芝",
+        "<=1400"
+      ],
+      "testRaces": 11,
+      "initialTrainRaces": 3,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 11,
+        "wins": 0,
+        "places": 2,
+        "winRate": 0.0,
+        "placeRate": 0.18181818181818182,
+        "winRateWilson95": [
+          0,
+          0.2588329669680317
+        ],
+        "placeRateWilson95": [
+          0.05136768974608513,
+          0.4769805619608442
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261122",
+          "20261123",
+          "20261129",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 11,
+          "stakeJPY": 1100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 11,
+          "stakeJPY": 1100,
+          "returnJPY": 490.0,
+          "percent": 44.54545454545455
+        }
+      },
+      "previousSpec": {
+        "races": 11,
+        "wins": 2,
+        "places": 3,
+        "winRate": 0.18181818181818182,
+        "placeRate": 0.2727272727272727,
+        "winRateWilson95": [
+          0.05136768974608513,
+          0.4769805619608442
+        ],
+        "placeRateWilson95": [
+          0.09746059290024889,
+          0.5656453011761291
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261122",
+          "20261123",
+          "20261129",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 11,
+          "stakeJPY": 1100,
+          "returnJPY": 980.0,
+          "percent": 89.0909090909091
+        },
+        "placeROI": {
+          "races": 11,
+          "stakeJPY": 1100,
+          "returnJPY": 540.0,
+          "percent": 49.09090909090909
+        }
+      },
+      "extended": {
+        "races": 11,
+        "wins": 1,
+        "places": 1,
+        "winRate": 0.09090909090909091,
+        "placeRate": 0.09090909090909091,
+        "winRateWilson95": [
+          0.016232172885884855,
+          0.37735843645159567
+        ],
+        "placeRateWilson95": [
+          0.016232172885884855,
+          0.37735843645159567
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261122",
+          "20261123",
+          "20261129",
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 11,
+          "stakeJPY": 1100,
+          "returnJPY": 350.0,
+          "percent": 31.818181818181817
+        },
+        "placeROI": {
+          "races": 11,
+          "stakeJPY": 1100,
+          "returnJPY": 160.0,
+          "percent": 14.545454545454545
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "distance_band"
+      ],
+      "condition": [
+        "芝",
+        ">=2201"
+      ],
+      "testRaces": 4,
+      "initialTrainRaces": 5,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 4,
+        "wins": 0,
+        "places": 2,
+        "winRate": 0.0,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0,
+          0.4898908364545973
+        ],
+        "placeRateWilson95": [
+          0.15003898915214947,
+          0.8499610108478506
+        ],
+        "dates": [
+          "20261115",
+          "20261123",
+          "20261205"
+        ],
+        "winROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 620.0,
+          "percent": 155.0
+        }
+      },
+      "previousSpec": {
+        "races": 4,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.4898908364545973
+        ],
+        "placeRateWilson95": [
+          0,
+          0.4898908364545973
+        ],
+        "dates": [
+          "20261115",
+          "20261123",
+          "20261205"
+        ],
+        "winROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 4,
+        "wins": 1,
+        "places": 1,
+        "winRate": 0.25,
+        "placeRate": 0.25,
+        "winRateWilson95": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "placeRateWilson95": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "dates": [
+          "20261115",
+          "20261123",
+          "20261205"
+        ],
+        "winROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 550.0,
+          "percent": 137.5
+        },
+        "placeROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 220.0,
+          "percent": 55.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "中京",
+        "1200"
+      ],
+      "testRaces": 3,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 3,
+        "wins": 1,
+        "places": 1,
+        "winRate": 0.3333333333333333,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "placeRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "dates": [
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 410.0,
+          "percent": 136.66666666666666
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 160.0,
+          "percent": 53.333333333333336
+        }
+      },
+      "previousSpec": {
+        "races": 3,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "dates": [
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 3,
+        "wins": 1,
+        "places": 1,
+        "winRate": 0.3333333333333333,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "placeRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "dates": [
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 470.0,
+          "percent": 156.66666666666666
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 180.0,
+          "percent": 60.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "中京",
+        "1400"
+      ],
+      "testRaces": 4,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 4,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.4898908364545973
+        ],
+        "placeRateWilson95": [
+          0,
+          0.4898908364545973
+        ],
+        "dates": [
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 4,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.25,
+        "winRateWilson95": [
+          0,
+          0.4898908364545973
+        ],
+        "placeRateWilson95": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "dates": [
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 180.0,
+          "percent": 45.0
+        }
+      },
+      "extended": {
+        "races": 4,
+        "wins": 2,
+        "places": 2,
+        "winRate": 0.5,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0.15003898915214947,
+          0.8499610108478506
+        ],
+        "placeRateWilson95": [
+          0.15003898915214947,
+          0.8499610108478506
+        ],
+        "dates": [
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 1020.0,
+          "percent": 255.0
+        },
+        "placeROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 380.0,
+          "percent": 95.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "中京",
+        "1800"
+      ],
+      "testRaces": 5,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 5,
+        "wins": 0,
+        "places": 2,
+        "winRate": 0.0,
+        "placeRate": 0.4,
+        "winRateWilson95": [
+          0,
+          0.43448246478317476
+        ],
+        "placeRateWilson95": [
+          0.11762077423264783,
+          0.769275718723987
+        ],
+        "dates": [
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 370.0,
+          "percent": 74.0
+        }
+      },
+      "previousSpec": {
+        "races": 5,
+        "wins": 0,
+        "places": 2,
+        "winRate": 0.0,
+        "placeRate": 0.4,
+        "winRateWilson95": [
+          0,
+          0.43448246478317476
+        ],
+        "placeRateWilson95": [
+          0.11762077423264783,
+          0.769275718723987
+        ],
+        "dates": [
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 370.0,
+          "percent": 74.0
+        }
+      },
+      "extended": {
+        "races": 5,
+        "wins": 0,
+        "places": 2,
+        "winRate": 0.0,
+        "placeRate": 0.4,
+        "winRateWilson95": [
+          0,
+          0.43448246478317476
+        ],
+        "placeRateWilson95": [
+          0.11762077423264783,
+          0.769275718723987
+        ],
+        "dates": [
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 370.0,
+          "percent": 74.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "中京",
+        "1900"
+      ],
+      "testRaces": 2,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 2,
+        "wins": 1,
+        "places": 2,
+        "winRate": 0.5,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "placeRateWilson95": [
+          0.34238022750665303,
+          1
+        ],
+        "dates": [
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 300.0,
+          "percent": 150.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 280.0,
+          "percent": 140.0
+        }
+      },
+      "previousSpec": {
+        "races": 2,
+        "wins": 1,
+        "places": 1,
+        "winRate": 0.5,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "placeRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "dates": [
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 300.0,
+          "percent": 150.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 130.0,
+          "percent": 65.0
+        }
+      },
+      "extended": {
+        "races": 2,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "dates": [
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "中山",
+        "1200"
+      ],
+      "testRaces": 3,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 3,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "dates": [
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 3,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "dates": [
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 120.0,
+          "percent": 40.0
+        }
+      },
+      "extended": {
+        "races": 3,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "dates": [
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 120.0,
+          "percent": 40.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "中山",
+        "1800"
+      ],
+      "testRaces": 1,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 1,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "dates": [
+          "20261205"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 110.0,
+          "percent": 110.0
+        }
+      },
+      "previousSpec": {
+        "races": 1,
+        "wins": 1,
+        "places": 1,
+        "winRate": 1.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "placeRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "dates": [
+          "20261205"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 150.0,
+          "percent": 150.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 110.0,
+          "percent": 110.0
+        }
+      },
+      "extended": {
+        "races": 1,
+        "wins": 1,
+        "places": 1,
+        "winRate": 1.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "placeRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "dates": [
+          "20261205"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 150.0,
+          "percent": 150.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 110.0,
+          "percent": 110.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "京都",
+        "1200"
+      ],
+      "testRaces": 2,
+      "initialTrainRaces": 2,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 2,
+        "wins": 1,
+        "places": 1,
+        "winRate": 0.5,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "placeRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "dates": [
+          "20261115",
+          "20261128"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 830.0,
+          "percent": 415.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 250.0,
+          "percent": 125.0
+        }
+      },
+      "previousSpec": {
+        "races": 2,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "dates": [
+          "20261115",
+          "20261128"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 2,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "dates": [
+          "20261115",
+          "20261128"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "京都",
+        "1400"
+      ],
+      "testRaces": 2,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 2,
+        "wins": 1,
+        "places": 1,
+        "winRate": 0.5,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "placeRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "dates": [
+          "20261114",
+          "20261129"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 2010.0,
+          "percent": 1005.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 340.0,
+          "percent": 170.0
+        }
+      },
+      "previousSpec": {
+        "races": 2,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "dates": [
+          "20261114",
+          "20261129"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 2,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "dates": [
+          "20261114",
+          "20261129"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "京都",
+        "1800"
+      ],
+      "testRaces": 3,
+      "initialTrainRaces": 4,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 3,
+        "wins": 1,
+        "places": 1,
+        "winRate": 0.3333333333333333,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "placeRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "dates": [
+          "20261114",
+          "20261122",
+          "20261129"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 170.0,
+          "percent": 56.666666666666664
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 110.0,
+          "percent": 36.666666666666664
+        }
+      },
+      "previousSpec": {
+        "races": 3,
+        "wins": 1,
+        "places": 1,
+        "winRate": 0.3333333333333333,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "placeRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "dates": [
+          "20261114",
+          "20261122",
+          "20261129"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 170.0,
+          "percent": 56.666666666666664
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 110.0,
+          "percent": 36.666666666666664
+        }
+      },
+      "extended": {
+        "races": 3,
+        "wins": 1,
+        "places": 1,
+        "winRate": 0.3333333333333333,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "placeRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "dates": [
+          "20261114",
+          "20261122",
+          "20261129"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 170.0,
+          "percent": 56.666666666666664
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 110.0,
+          "percent": 36.666666666666664
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "東京",
+        "1400"
+      ],
+      "testRaces": 5,
+      "initialTrainRaces": 1,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 5,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.43448246478317476
+        ],
+        "placeRateWilson95": [
+          0,
+          0.43448246478317476
+        ],
+        "dates": [
+          "20261122",
+          "20261123",
+          "20261129",
+          "20261130"
+        ],
+        "winROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 5,
+        "wins": 1,
+        "places": 2,
+        "winRate": 0.2,
+        "placeRate": 0.4,
+        "winRateWilson95": [
+          0.03622410863243014,
+          0.6244653702374747
+        ],
+        "placeRateWilson95": [
+          0.11762077423264783,
+          0.769275718723987
+        ],
+        "dates": [
+          "20261122",
+          "20261123",
+          "20261129",
+          "20261130"
+        ],
+        "winROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 750.0,
+          "percent": 150.0
+        },
+        "placeROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 410.0,
+          "percent": 82.0
+        }
+      },
+      "extended": {
+        "races": 5,
+        "wins": 1,
+        "places": 3,
+        "winRate": 0.2,
+        "placeRate": 0.6,
+        "winRateWilson95": [
+          0.03622410863243014,
+          0.6244653702374747
+        ],
+        "placeRateWilson95": [
+          0.2307242812760128,
+          0.882379225767352
+        ],
+        "dates": [
+          "20261122",
+          "20261123",
+          "20261129",
+          "20261130"
+        ],
+        "winROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 750.0,
+          "percent": 150.0
+        },
+        "placeROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 520.0,
+          "percent": 104.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "東京",
+        "1600"
+      ],
+      "testRaces": 4,
+      "initialTrainRaces": 2,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 4,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.25,
+        "winRateWilson95": [
+          0,
+          0.4898908364545973
+        ],
+        "placeRateWilson95": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "dates": [
+          "20261129",
+          "20261130"
+        ],
+        "winROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 380.0,
+          "percent": 95.0
+        }
+      },
+      "previousSpec": {
+        "races": 4,
+        "wins": 1,
+        "places": 1,
+        "winRate": 0.25,
+        "placeRate": 0.25,
+        "winRateWilson95": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "placeRateWilson95": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "dates": [
+          "20261129",
+          "20261130"
+        ],
+        "winROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 540.0,
+          "percent": 135.0
+        },
+        "placeROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 340.0,
+          "percent": 85.0
+        }
+      },
+      "extended": {
+        "races": 4,
+        "wins": 1,
+        "places": 2,
+        "winRate": 0.25,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0.04558726080970055,
+          0.6993581574175981
+        ],
+        "placeRateWilson95": [
+          0.15003898915214947,
+          0.8499610108478506
+        ],
+        "dates": [
+          "20261129",
+          "20261130"
+        ],
+        "winROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 620.0,
+          "percent": 155.0
+        },
+        "placeROI": {
+          "races": 4,
+          "stakeJPY": 400,
+          "returnJPY": 1260.0,
+          "percent": 315.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "東京",
+        "2100"
+      ],
+      "testRaces": 2,
+      "initialTrainRaces": 2,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 2,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "dates": [
+          "20261122",
+          "20261128"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 2,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "dates": [
+          "20261122",
+          "20261128"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 250.0,
+          "percent": 125.0
+        }
+      },
+      "extended": {
+        "races": 2,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "dates": [
+          "20261122",
+          "20261128"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 250.0,
+          "percent": 125.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "福島",
+        "1150"
+      ],
+      "testRaces": 3,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 3,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 3,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 120.0,
+          "percent": 40.0
+        }
+      },
+      "extended": {
+        "races": 3,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 120.0,
+          "percent": 40.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "福島",
+        "1700"
+      ],
+      "testRaces": 5,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 5,
+        "wins": 1,
+        "places": 2,
+        "winRate": 0.2,
+        "placeRate": 0.4,
+        "winRateWilson95": [
+          0.03622410863243014,
+          0.6244653702374747
+        ],
+        "placeRateWilson95": [
+          0.11762077423264783,
+          0.769275718723987
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261123"
+        ],
+        "winROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 220.0,
+          "percent": 44.0
+        },
+        "placeROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 330.0,
+          "percent": 66.0
+        }
+      },
+      "previousSpec": {
+        "races": 5,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.2,
+        "winRateWilson95": [
+          0,
+          0.43448246478317476
+        ],
+        "placeRateWilson95": [
+          0.03622410863243014,
+          0.6244653702374747
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261123"
+        ],
+        "winROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 360.0,
+          "percent": 72.0
+        }
+      },
+      "extended": {
+        "races": 5,
+        "wins": 2,
+        "places": 2,
+        "winRate": 0.4,
+        "placeRate": 0.4,
+        "winRateWilson95": [
+          0.11762077423264783,
+          0.769275718723987
+        ],
+        "placeRateWilson95": [
+          0.11762077423264783,
+          0.769275718723987
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121",
+          "20261123"
+        ],
+        "winROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 440.0,
+          "percent": 88.0
+        },
+        "placeROI": {
+          "races": 5,
+          "stakeJPY": 500,
+          "returnJPY": 260.0,
+          "percent": 52.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "阪神",
+        "1200"
+      ],
+      "testRaces": 2,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 2,
+        "wins": 1,
+        "places": 2,
+        "winRate": 0.5,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "placeRateWilson95": [
+          0.34238022750665303,
+          1
+        ],
+        "dates": [
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 310.0,
+          "percent": 155.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 290.0,
+          "percent": 145.0
+        }
+      },
+      "previousSpec": {
+        "races": 2,
+        "wins": 1,
+        "places": 1,
+        "winRate": 0.5,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "placeRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "dates": [
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 290.0,
+          "percent": 145.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 130.0,
+          "percent": 65.0
+        }
+      },
+      "extended": {
+        "races": 2,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "dates": [
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 260.0,
+          "percent": 130.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "阪神",
+        "1800"
+      ],
+      "testRaces": 1,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 1,
+        "wins": 1,
+        "places": 1,
+        "winRate": 1.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "placeRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 320.0,
+          "percent": 320.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 170.0,
+          "percent": 170.0
+        }
+      },
+      "previousSpec": {
+        "races": 1,
+        "wins": 1,
+        "places": 1,
+        "winRate": 1.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "placeRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 320.0,
+          "percent": 320.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 170.0,
+          "percent": 170.0
+        }
+      },
+      "extended": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "ダート",
+        "阪神",
+        "2000"
+      ],
+      "testRaces": 1,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 1,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 150.0,
+          "percent": 150.0
+        }
+      },
+      "previousSpec": {
+        "races": 1,
+        "wins": 1,
+        "places": 1,
+        "winRate": 1.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "placeRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 590.0,
+          "percent": 590.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 180.0,
+          "percent": 180.0
+        }
+      },
+      "extended": {
+        "races": 1,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 260.0,
+          "percent": 260.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "中京",
+        "1200"
+      ],
+      "testRaces": 1,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "中京",
+        "1400"
+      ],
+      "testRaces": 2,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 2,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "dates": [
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 2,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "dates": [
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 2,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "dates": [
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "中京",
+        "1600"
+      ],
+      "testRaces": 1,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261205"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261205"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261205"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "中京",
+        "2000"
+      ],
+      "testRaces": 2,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 2,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "dates": [
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 2,
+        "wins": 2,
+        "places": 2,
+        "winRate": 1.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0.34238022750665303,
+          1
+        ],
+        "placeRateWilson95": [
+          0.34238022750665303,
+          1
+        ],
+        "dates": [
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 660.0,
+          "percent": 330.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 330.0,
+          "percent": 165.0
+        }
+      },
+      "extended": {
+        "races": 2,
+        "wins": 1,
+        "places": 1,
+        "winRate": 0.5,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "placeRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "dates": [
+          "20261205",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 240.0,
+          "percent": 120.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 130.0,
+          "percent": 65.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "中京",
+        "2200"
+      ],
+      "testRaces": 2,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 2,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "dates": [
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 170.0,
+          "percent": 85.0
+        }
+      },
+      "previousSpec": {
+        "races": 2,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "dates": [
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 170.0,
+          "percent": 85.0
+        }
+      },
+      "extended": {
+        "races": 2,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "dates": [
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "中山",
+        "1200"
+      ],
+      "testRaces": 1,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 1,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "dates": [
+          "20261206"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 270.0,
+          "percent": 270.0
+        }
+      },
+      "previousSpec": {
+        "races": 1,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "dates": [
+          "20261206"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 160.0,
+          "percent": 160.0
+        }
+      },
+      "extended": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261206"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "中山",
+        "3600"
+      ],
+      "testRaces": 1,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 1,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "dates": [
+          "20261205"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 470.0,
+          "percent": 470.0
+        }
+      },
+      "previousSpec": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261205"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 1,
+        "wins": 1,
+        "places": 1,
+        "winRate": 1.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "placeRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "dates": [
+          "20261205"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 550.0,
+          "percent": 550.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 220.0,
+          "percent": 220.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "京都",
+        "1200"
+      ],
+      "testRaces": 1,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261129"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261129"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261129"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "京都",
+        "1600"
+      ],
+      "testRaces": 3,
+      "initialTrainRaces": 2,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 3,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "dates": [
+          "20261115",
+          "20261122"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 120.0,
+          "percent": 40.0
+        }
+      },
+      "previousSpec": {
+        "races": 3,
+        "wins": 0,
+        "places": 2,
+        "winRate": 0.0,
+        "placeRate": 0.6666666666666666,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          0.2076596008020477,
+          0.9385080552796037
+        ],
+        "dates": [
+          "20261115",
+          "20261122"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 330.0,
+          "percent": 110.0
+        }
+      },
+      "extended": {
+        "races": 3,
+        "wins": 0,
+        "places": 2,
+        "winRate": 0.0,
+        "placeRate": 0.6666666666666666,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          0.2076596008020477,
+          0.9385080552796037
+        ],
+        "dates": [
+          "20261115",
+          "20261122"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 330.0,
+          "percent": 110.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "京都",
+        "1800"
+      ],
+      "testRaces": 1,
+      "initialTrainRaces": 1,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261115"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261115"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261115"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "京都",
+        "2000"
+      ],
+      "testRaces": 3,
+      "initialTrainRaces": 2,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 3,
+        "wins": 1,
+        "places": 1,
+        "winRate": 0.3333333333333333,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "placeRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 380.0,
+          "percent": 126.66666666666667
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 170.0,
+          "percent": 56.666666666666664
+        }
+      },
+      "previousSpec": {
+        "races": 3,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 330.0,
+          "percent": 110.0
+        }
+      },
+      "extended": {
+        "races": 3,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261121"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 330.0,
+          "percent": 110.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "京都",
+        "2200"
+      ],
+      "testRaces": 2,
+      "initialTrainRaces": 1,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 2,
+        "wins": 2,
+        "places": 2,
+        "winRate": 1.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0.34238022750665303,
+          1
+        ],
+        "placeRateWilson95": [
+          0.34238022750665303,
+          1
+        ],
+        "dates": [
+          "20261115",
+          "20261129"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 1470.0,
+          "percent": 735.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 520.0,
+          "percent": 260.0
+        }
+      },
+      "previousSpec": {
+        "races": 2,
+        "wins": 1,
+        "places": 2,
+        "winRate": 0.5,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "placeRateWilson95": [
+          0.34238022750665303,
+          1
+        ],
+        "dates": [
+          "20261115",
+          "20261129"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 1260.0,
+          "percent": 630.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 590.0,
+          "percent": 295.0
+        }
+      },
+      "extended": {
+        "races": 2,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "dates": [
+          "20261115",
+          "20261129"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 150.0,
+          "percent": 75.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "東京",
+        "1400"
+      ],
+      "testRaces": 3,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 3,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261122"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 220.0,
+          "percent": 73.33333333333333
+        }
+      },
+      "previousSpec": {
+        "races": 3,
+        "wins": 2,
+        "places": 2,
+        "winRate": 0.6666666666666666,
+        "placeRate": 0.6666666666666666,
+        "winRateWilson95": [
+          0.2076596008020477,
+          0.9385080552796037
+        ],
+        "placeRateWilson95": [
+          0.2076596008020477,
+          0.9385080552796037
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261122"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 980.0,
+          "percent": 326.6666666666667
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 380.0,
+          "percent": 126.66666666666667
+        }
+      },
+      "extended": {
+        "races": 3,
+        "wins": 1,
+        "places": 1,
+        "winRate": 0.3333333333333333,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "placeRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "dates": [
+          "20261114",
+          "20261115",
+          "20261122"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 350.0,
+          "percent": 116.66666666666667
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 160.0,
+          "percent": 53.333333333333336
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "東京",
+        "1600"
+      ],
+      "testRaces": 3,
+      "initialTrainRaces": 3,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 3,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "dates": [
+          "20261114",
+          "20261123",
+          "20261130"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 3,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "dates": [
+          "20261114",
+          "20261123",
+          "20261130"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 3,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "dates": [
+          "20261114",
+          "20261123",
+          "20261130"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "東京",
+        "1800"
+      ],
+      "testRaces": 1,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 1,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "dates": [
+          "20261115"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 380.0,
+          "percent": 380.0
+        }
+      },
+      "previousSpec": {
+        "races": 1,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "dates": [
+          "20261115"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 180.0,
+          "percent": 180.0
+        }
+      },
+      "extended": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261115"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "東京",
+        "2000"
+      ],
+      "testRaces": 2,
+      "initialTrainRaces": 3,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 2,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "dates": [
+          "20261129"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 190.0,
+          "percent": 95.0
+        }
+      },
+      "previousSpec": {
+        "races": 2,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "dates": [
+          "20261129"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 200.0,
+          "percent": 100.0
+        }
+      },
+      "extended": {
+        "races": 2,
+        "wins": 1,
+        "places": 1,
+        "winRate": 0.5,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "placeRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "dates": [
+          "20261129"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 340.0,
+          "percent": 170.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 150.0,
+          "percent": 75.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "東京",
+        "2400"
+      ],
+      "testRaces": 1,
+      "initialTrainRaces": 2,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 1,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "dates": [
+          "20261123"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 150.0,
+          "percent": 150.0
+        }
+      },
+      "previousSpec": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261123"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261123"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "福島",
+        "1200"
+      ],
+      "testRaces": 3,
+      "initialTrainRaces": 2,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 3,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "dates": [
+          "20261114",
+          "20261123"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 3,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "dates": [
+          "20261114",
+          "20261123"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 3,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "dates": [
+          "20261114",
+          "20261123"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "福島",
+        "1800"
+      ],
+      "testRaces": 2,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 2,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.5,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "dates": [
+          "20261114",
+          "20261121"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 140.0,
+          "percent": 70.0
+        }
+      },
+      "previousSpec": {
+        "races": 2,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "dates": [
+          "20261114",
+          "20261121"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 2,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "dates": [
+          "20261114",
+          "20261121"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "福島",
+        "2000"
+      ],
+      "testRaces": 3,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 3,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "dates": [
+          "20261121",
+          "20261123"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 3,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "dates": [
+          "20261121",
+          "20261123"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 3,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "dates": [
+          "20261121",
+          "20261123"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "福島",
+        "2600"
+      ],
+      "testRaces": 2,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 2,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "dates": [
+          "20261115",
+          "20261123"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 2,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "dates": [
+          "20261115",
+          "20261123"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 2,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "placeRateWilson95": [
+          0,
+          0.6576197724933469
+        ],
+        "dates": [
+          "20261115",
+          "20261123"
+        ],
+        "winROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 2,
+          "stakeJPY": 200,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "阪神",
+        "1600"
+      ],
+      "testRaces": 1,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "阪神",
+        "1800"
+      ],
+      "testRaces": 3,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 3,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "dates": [
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "previousSpec": {
+        "races": 3,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 0.3333333333333333,
+        "winRateWilson95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ],
+        "placeRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "dates": [
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 330.0,
+          "percent": 110.0
+        }
+      },
+      "extended": {
+        "races": 3,
+        "wins": 1,
+        "places": 2,
+        "winRate": 0.3333333333333333,
+        "placeRate": 0.6666666666666666,
+        "winRateWilson95": [
+          0.06149194472039621,
+          0.7923403991979522
+        ],
+        "placeRateWilson95": [
+          0.2076596008020477,
+          0.9385080552796037
+        ],
+        "dates": [
+          "20261205",
+          "20261206",
+          "20261212"
+        ],
+        "winROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 340.0,
+          "percent": 113.33333333333333
+        },
+        "placeROI": {
+          "races": 3,
+          "stakeJPY": 300,
+          "returnJPY": 480.0,
+          "percent": 160.0
+        }
+      }
+    },
+    {
+      "groupBy": [
+        "surface",
+        "venue",
+        "distance"
+      ],
+      "condition": [
+        "芝",
+        "阪神",
+        "2000"
+      ],
+      "testRaces": 1,
+      "initialTrainRaces": 0,
+      "enoughForRecommendation": false,
+      "baseline": {
+        "races": 1,
+        "wins": 0,
+        "places": 1,
+        "winRate": 0.0,
+        "placeRate": 1.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0.20654931437723745,
+          1
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 170.0,
+          "percent": 170.0
+        }
+      },
+      "previousSpec": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      },
+      "extended": {
+        "races": 1,
+        "wins": 0,
+        "places": 0,
+        "winRate": 0.0,
+        "placeRate": 0.0,
+        "winRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "placeRateWilson95": [
+          0,
+          0.7934506856227626
+        ],
+        "dates": [
+          "20261212"
+        ],
+        "winROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        },
+        "placeROI": {
+          "races": 1,
+          "stakeJPY": 100,
+          "returnJPY": 0.0,
+          "percent": 0.0
+        }
+      }
+    }
+  ],
+  "sampleCountAssociation": [
+    {
+      "factor": "overall_count",
+      "countBin": "1-2",
+      "races": 31,
+      "wins": 4,
+      "places": 6,
+      "placeRate": 0.1935483870967742,
+      "definition": "association among baseline-selected horses, not causal effect of collecting more data"
+    },
+    {
+      "factor": "overall_count",
+      "countBin": "3-5",
+      "races": 18,
+      "wins": 3,
+      "places": 9,
+      "placeRate": 0.5,
+      "definition": "association among baseline-selected horses, not causal effect of collecting more data"
+    },
+    {
+      "factor": "overall_count",
+      "countBin": "6+",
+      "races": 44,
+      "wins": 4,
+      "places": 14,
+      "placeRate": 0.3181818181818182,
+      "definition": "association among baseline-selected horses, not causal effect of collecting more data"
+    },
+    {
+      "factor": "lap_count",
+      "countBin": "0",
+      "races": 23,
+      "wins": 2,
+      "places": 5,
+      "placeRate": 0.21739130434782608,
+      "definition": "association among baseline-selected horses, not causal effect of collecting more data"
+    },
+    {
+      "factor": "lap_count",
+      "countBin": "1-2",
+      "races": 25,
+      "wins": 5,
+      "places": 9,
+      "placeRate": 0.36,
+      "definition": "association among baseline-selected horses, not causal effect of collecting more data"
+    },
+    {
+      "factor": "lap_count",
+      "countBin": "3+",
+      "races": 45,
+      "wins": 4,
+      "places": 15,
+      "placeRate": 0.3333333333333333,
+      "definition": "association among baseline-selected horses, not causal effect of collecting more data"
+    }
+  ],
+  "savedSnapshotMetrics": {
+    "all": {
+      "all": {
+        "races": 171,
+        "wins": 29,
+        "places": 62,
+        "winRate": 0.1695906432748538,
+        "placeRate": 0.36257309941520466,
+        "winROI": {
+          "races": 171,
+          "percent": 80.23391812865498
+        },
+        "placeROI": {
+          "races": 171,
+          "percent": 66.49122807017544
+        }
+      },
+      "prior-day": {
+        "races": 14,
+        "wins": 3,
+        "places": 7,
+        "winRate": 0.21428571428571427,
+        "placeRate": 0.5,
+        "winROI": {
+          "races": 14,
+          "percent": 45.0
+        },
+        "placeROI": {
+          "races": 14,
+          "percent": 96.42857142857143
+        }
+      },
+      "same-day-preoff-unverified": {
+        "races": 140,
+        "wins": 24,
+        "places": 51,
+        "winRate": 0.17142857142857143,
+        "placeRate": 0.36428571428571427,
+        "winROI": {
+          "races": 140,
+          "percent": 77.92857142857143
+        },
+        "placeROI": {
+          "races": 140,
+          "percent": 64.0
+        }
+      },
+      "later-day-retrospective": {
+        "races": 17,
+        "wins": 2,
+        "places": 4,
+        "winRate": 0.11764705882352941,
+        "placeRate": 0.23529411764705882,
+        "winROI": {
+          "races": 17,
+          "percent": 128.23529411764707
+        },
+        "placeROI": {
+          "races": 17,
+          "percent": 62.35294117647059
+        }
+      }
+    },
+    "weekend": {
+      "all": {
+        "races": 20,
+        "wins": 6,
+        "places": 9,
+        "winRate": 0.3,
+        "placeRate": 0.45,
+        "winROI": {
+          "races": 20,
+          "percent": 97.5
+        },
+        "placeROI": {
+          "races": 20,
+          "percent": 72.0
+        }
+      },
+      "prior-day": {
+        "races": 0,
+        "wins": 0,
+        "places": 0,
+        "winRate": null,
+        "placeRate": null,
+        "winROI": {
+          "races": 0,
+          "percent": null
+        },
+        "placeROI": {
+          "races": 0,
+          "percent": null
+        }
+      },
+      "same-day-preoff-unverified": {
+        "races": 20,
+        "wins": 6,
+        "places": 9,
+        "winRate": 0.3,
+        "placeRate": 0.45,
+        "winROI": {
+          "races": 20,
+          "percent": 97.5
+        },
+        "placeROI": {
+          "races": 20,
+          "percent": 72.0
+        }
+      },
+      "later-day-retrospective": {
+        "races": 0,
+        "wins": 0,
+        "places": 0,
+        "winRate": null,
+        "placeRate": null,
+        "winROI": {
+          "races": 0,
+          "percent": null
+        },
+        "placeROI": {
+          "races": 0,
+          "percent": null
+        }
+      }
+    }
+  },
+  "additionEffect": {
+    "score": {
+      "priorPopulationRaces": 76,
+      "addedWeekendRaces": 17,
+      "cumulativeRaces": 93,
+      "placeRateChangeFromAddingWeekendPP": 2.2354272778720983,
+      "interpretation": "addition effect on a changed population, not paired improvement or true week-on-week change"
+    },
+    "previous_spec_lr": {
+      "priorPopulationRaces": 76,
+      "addedWeekendRaces": 17,
+      "cumulativeRaces": 93,
+      "placeRateChangeFromAddingWeekendPP": 4.626485568760607,
+      "interpretation": "addition effect on a changed population, not paired improvement or true week-on-week change"
+    },
+    "full_counts_lr": {
+      "priorPopulationRaces": 76,
+      "addedWeekendRaces": 17,
+      "cumulativeRaces": 93,
+      "placeRateChangeFromAddingWeekendPP": 2.9569892473118253,
+      "interpretation": "addition effect on a changed population, not paired improvement or true week-on-week change"
+    },
+    "extended_lr": {
+      "priorPopulationRaces": 76,
+      "addedWeekendRaces": 17,
+      "cumulativeRaces": 93,
+      "placeRateChangeFromAddingWeekendPP": 0.9196378041878894,
+      "interpretation": "addition effect on a changed population, not paired improvement or true week-on-week change"
+    }
+  },
+  "actualWeekOnWeekComparison": null,
+  "actualPreviousFittedModelComparison": null,
+  "previousModelReason": "No previous weekly run or fitted estimator available; previous_spec_lr recreates C=.1 specification on current public data, not the old fitted model.157/121 counts remain historical references only.",
+  "frozenModelSerializationParity": true,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "productionChanges": 0
+}

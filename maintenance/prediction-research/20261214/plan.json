@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "startedAtUTC": "2026-12-14T06:49:04.923685+00:00",
+  "weekend": [
+    "20261212",
+    "20261213"
+  ],
+  "sources": "public tracked JSON/ZIP only; no Firestore, no external data retrieval",
+  "coverageThreshold": 0.8,
+  "eligibleGrades": [
+    "1s",
+    "2s",
+    "3s",
+    "op",
+    "l",
+    "g1",
+    "g2",
+    "g3"
+  ],
+  "historicalReviews": "current corrected grades, strictly dated before target day; F excluded from ability",
+  "fixedBaseline": "shared engine all six weights=3; surface filter off, auto lap class; engine version selected by race date",
+  "previousWeeklyRun": "not present; old study has no fitted estimator; reconstruct its logistic C=0.1 specification, never call this the original fitted model",
+  "temporalValidation": {
+    "minimumTrainRaces": 36,
+    "minimumTrainDates": 3,
+    "split": "expanding by whole date; no same-date train/test; Dec12-13 reserved for label-unseen weekend assessment"
+  },
+  "models": [
+    "standard",
+    "previous_spec_lr",
+    "full_counts_lr",
+    "extended_lr"
+  ],
+  "logisticC": 0.1,
+  "randomSeed": 17,
+  "preprocessing": "train-only median imputation + indicators + StandardScaler; no test-driven hyperparameter tuning",
+  "factorContribution": "standardized train coefficients + whole-pipeline leave-one-factor-out change in top1 place rate on same out-of-time races",
+  "factorGroups": [
+    "overall",
+    "venue_factor",
+    "distance_factor",
+    "going_factor",
+    "form",
+    "lap"
+  ],
+  "subgroups": {
+    "order": [
+      "surface",
+      "distanceBand",
+      "venueExactDistance"
+    ],
+    "minimumTestRaces": 20,
+    "minimumTrainRaces": 40
+  },
+  "newFactors": [
+    "verified true previous start from public complete official-history JSON",
+    "layoff calendar3/6 months",
+    "pre-target running style",
+    "style x predicted historical lap pattern",
+    "verified previous-start course change"
+  ],
+  "payoutPolicy": "confirmed payout tables, 100JPY win/place at one selected horse; report count with table coverage; not odds or EV",
+  "diagnosisPolicy": "only public diagnosisReview; postrace audit only, never features",
+  "approval": "all research candidates get PR-20261214-NNN IDs, pending user approval; no production changes",
+  "dbReads": 0,
+  "dbWrites": 0,
+  "weightTrials": [
+    {
+      "id": "standard",
+      "weights": {
+        "overall": 3,
+        "venue": 3,
+        "distance": 3,
+        "condition": 3,
+        "form": 3,
+        "lap": 3
+      },
+      "bonusScale": 1
+    },
+    {
+      "id": "venue6_distance1_going1",
+      "weights": {
+        "overall": 3,
+        "venue": 6,
+        "distance": 1,
+        "condition": 1,
+        "form": 3,
+        "lap": 3
+      },
+      "bonusScale": 1
+    },
+    {
+      "id": "venue4_distance2_going2",
+      "weights": {
+        "overall": 3,
+        "venue": 4,
+        "distance": 2,
+        "condition": 2,
+        "form": 3,
+        "lap": 3
+      },
+      "bonusScale": 1
+    },
+    {
+      "id": "form5_overall4",
+      "weights": {
+        "overall": 4,
+        "venue": 3,
+        "distance": 3,
+        "condition": 3,
+        "form": 5,
+        "lap": 3
+      },
+      "bonusScale": 1
+    },
+    {
+      "id": "lap6_venue4",
+      "weights": {
+        "overall": 3,
+        "venue": 4,
+        "distance": 1,
+        "condition": 1,
+        "form": 3,
+        "lap": 6
+      },
+      "bonusScale": 1
+    },
+    {
+      "id": "overall6_distance1_going1",
+      "weights": {
+        "overall": 6,
+        "venue": 3,
+        "distance": 1,
+        "condition": 1,
+        "form": 3,
+        "lap": 3
+      },
+      "bonusScale": 1
+    },
+    {
+      "id": "bonus_half",
+      "weights": {
+        "overall": 3,
+        "venue": 3,
+        "distance": 3,
+        "condition": 3,
+        "form": 3,
+        "lap": 3
+      },
+      "bonusScale": 0.5
+    },
+    {
+      "id": "bonus_none",
+      "weights": {
+        "overall": 3,
+        "venue": 3,
+        "distance": 3,
+        "condition": 3,
+        "form": 3,
+        "lap": 3
+      },
+      "bonusScale": 0
+    }
+  ],
+  "weightSelection": "choose only on earlier whole-date training validation; rank place wins then standard tie; all test results exploratory, no deployment",
+  "dateIdentityQualityRule": {
+    "minimumCompletePublicHistories": 3,
+    "exclude": "zero date/course/finish support among at least 3 eligible complete public profiles captured after target; keep unverified dates explicitly flagged",
+    "reason": "public master contains Monday Nov30 entries requiring identity validation; rule fixed before model fit or accuracy calculation"
+  }
+}

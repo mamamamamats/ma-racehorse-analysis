@@ -1,0 +1,1121 @@
+{
+  "gitCommit": "5cab1ffe702774dade3ea9cd5b849ae7aa761d7e",
+  "zipExportedAt": "2026-12-13T02:29:12.163Z",
+  "archiveExportedAt": "2026-12-12T14:59:46.239Z",
+  "archiveStartedAt": "2026-12-12T14:59:05.007Z",
+  "archiveCounts": {
+    "predictions": 331,
+    "raceResults": 425,
+    "raceReviews": 8941,
+    "raceDays": 327,
+    "positionRecords": 28954
+  },
+  "publicInputFiles": [
+    {
+      "path": "keiba-data.json.zip",
+      "sha256": "7e39672906ac368f4e9980d6fee18cf50d0f55ae7b56359b0220550211fe6472"
+    },
+    {
+      "path": "prediction-data/manifest.json",
+      "sha256": "9ca743d553576ece87bce67a5b6c475b464a086777255425dc00139aafd2fd6e"
+    },
+    {
+      "path": "verified-review-links.json",
+      "sha256": "0df7c0e84e63acdacdbbba07838d90b21e19b97b95456911811e07d48dd70a76"
+    },
+    {
+      "path": "prediction-data/predictions/2026-10-07f5b388b00b150b.json",
+      "sha256": "07f5b388b00b150b0b9b233887eaf62bac9d0272b4748c7e9065b4fe0df8863b"
+    },
+    {
+      "path": "prediction-data/predictions/2026-11-90f8488af7b56892.json",
+      "sha256": "90f8488af7b56892607a8603d660724d416b0b2ca704dd8355d19c06f5d6966e"
+    },
+    {
+      "path": "prediction-data/predictions/2026-12-033c2c8dbc51b12b.json",
+      "sha256": "033c2c8dbc51b12ba5e3286218375936fa5f8324faceb20ca4e4a1abda9c6606"
+    },
+    {
+      "path": "prediction-data/raceResults/2026-10-257540e56a28f828.json",
+      "sha256": "257540e56a28f828c760f916b7c8ae0814dedb28cbe6bc9b3acfa44a4ef42d90"
+    },
+    {
+      "path": "prediction-data/raceResults/2026-11-781e439621a7eeb9.json",
+      "sha256": "781e439621a7eeb9730964ee8527f94d8850ba273a3c745e1cf1440c2282c466"
+    },
+    {
+      "path": "prediction-data/raceResults/2026-12-1f426f813b2d6489.json",
+      "sha256": "1f426f813b2d6489be643770d7de4d8c9fb6a684f2bff1c589850b4b1b42dfac"
+    },
+    {
+      "path": "prediction-data/raceReviews/2023-12-4713ff5781d72b26.json",
+      "sha256": "4713ff5781d72b2620935c024c85f1795b94dbca0d1d5a589245cbdc7d47293a"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-01-f4ef567c643f27c3.json",
+      "sha256": "f4ef567c643f27c3cb76f59c4600767f2d5a582d3c788906722c03f782437f21"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-02-5ee11eff2d41633d.json",
+      "sha256": "5ee11eff2d41633df5edb9faf4de83160d202b6c1b5b8af59299539717f7b5c0"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-03-c8e0a6b35aeda613.json",
+      "sha256": "c8e0a6b35aeda6133807d1b1168b73e9a92754abcf87f3c2305a73d812fdafd7"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-04-2019d5621b48e05c.json",
+      "sha256": "2019d5621b48e05c2b1b0fade2115065d12b71ef7765accbb1330bb4a20a6be4"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-05-8cd505cd767b3843.json",
+      "sha256": "8cd505cd767b3843849659ec5abdda15ec0059a54030793c3b6359e7f06e24a6"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-06-878ebf5b47f70a2b.json",
+      "sha256": "878ebf5b47f70a2bdcb0078423c6356b4e0adfe32443165c2c16374e05b0b898"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-07-8aadc85d9bc8a2e8.json",
+      "sha256": "8aadc85d9bc8a2e8c601ba58380576a8df8dd1136d3c17cf89b432ccc7db5bff"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-08-374c6f8d93e51743.json",
+      "sha256": "374c6f8d93e51743d2aae3912660dedb8958837c8b1440fec007f29999331af9"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-09-837db21ed774c2de.json",
+      "sha256": "837db21ed774c2de4044cd760791504c3ba06f861a6ad64aed6c307cc0c5ed1d"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-10-eba559a0d79eeebb.json",
+      "sha256": "eba559a0d79eeebb5546869db10e2a915ca8046f280327bc407570bf7bc45cf3"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-11-3684121bad56b258.json",
+      "sha256": "3684121bad56b2580bb4971a2bbbfd2f111c0ce23ff238d31552bf30a42cc853"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-12-7335f6b6906fab57.json",
+      "sha256": "7335f6b6906fab57bf982f0f2a87407e92139dd54fd90401e8d356f4721b61ec"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-01-8fca285262e8daf0.json",
+      "sha256": "8fca285262e8daf0bb0e013396f320c024f716b30f4cd2e6f16eb6f26fdc388a"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-02-a730fcab569804ab.json",
+      "sha256": "a730fcab569804ab66457d981fd1aa88720d2852bf49f967a0fffd1d6123de51"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-03-adfbf77ebc3cf5c8.json",
+      "sha256": "adfbf77ebc3cf5c8f0988f09f6a5521aaa9a6e4886812814d1897643cd6d4e40"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-04-ed8d3e612418e947.json",
+      "sha256": "ed8d3e612418e947745f8d43dec9edbceedaf323db5b21a4ab130284d2489dc0"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-05-50e00769ff2bfaa0.json",
+      "sha256": "50e00769ff2bfaa073e18ae9063e4ab442f9dcad005b7c3593da48d82c948020"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-06-fefa26d0e1411579.json",
+      "sha256": "fefa26d0e14115798280df46cd92580c66c727d00de13e1174a3e333e41cc950"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-07-00e6cbbd1a641075.json",
+      "sha256": "00e6cbbd1a641075fb40f289eddd94a80609d51c8e191ec0fee2518a7c599a76"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-08-20ab58a983de5228.json",
+      "sha256": "20ab58a983de522891766f9a978ca0296259f4c558e945b955d7894b2f0ce378"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-09-fd89691141ffd75f.json",
+      "sha256": "fd89691141ffd75f2b2a8b45c628382446aea30845f3f50c17e9e363cd53a7c4"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-10-462d41c9c96b1947.json",
+      "sha256": "462d41c9c96b1947c3d2da27286e592c489038f233c657c6c71c518a76cd6f41"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-11-756b876b3f318940.json",
+      "sha256": "756b876b3f318940b5030a601e78d6079dec1f8c98d3e5cefbcb983ab1e8177f"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-12-e90c7cf78879c4aa.json",
+      "sha256": "e90c7cf78879c4aa736cf4a7beec9a7a79831fedc191f07436a9066e157bf91f"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-01-5c594402caf670ee.json",
+      "sha256": "5c594402caf670ee4daab848e3ff2e37c1ead18c40982b77957ba36219815cc1"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-02-d02d1f144f03f34c.json",
+      "sha256": "d02d1f144f03f34c6e8928c166d497df12d5394c3fb9308dff7cfa3014bedfb1"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-03-7f26a1c30e922202.json",
+      "sha256": "7f26a1c30e922202f9f913455249b037dad7511f0111b560960bd4f98649c416"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-04-11864c8f351032ef.json",
+      "sha256": "11864c8f351032ef42fa3309f01970ed2ff0c3b1068997bfcf05fb7da526db5f"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-05-ff2f3aeb416f142c.json",
+      "sha256": "ff2f3aeb416f142c0ea1c8ddd5cc40f588c3859c8098c3aaae3a5328285452af"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-06-d2fd45940db1e76d.json",
+      "sha256": "d2fd45940db1e76dc79551fc5f2121c0977bbc7af814176dc909c282f979113a"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-07-14c5bc7328faf369.json",
+      "sha256": "14c5bc7328faf369d0331332ef6888b6016bfcd026ad5c491ece04ef663492a1"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-08-07cedde0c6d98fff.json",
+      "sha256": "07cedde0c6d98fff369fd5f5a09463aecd1a2c221b78fa107b705c9a76e67912"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-09-5ebde4401a7974a1.json",
+      "sha256": "5ebde4401a7974a14661cf1f9a8294d44ab80481b7283bf8554fd993f7f3083b"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-10-8d20d62ad42b15ea.json",
+      "sha256": "8d20d62ad42b15eab581f27a3b6eb459d526d135df72e285b8a7b243b488ae83"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-11-44e649cb23e42356.json",
+      "sha256": "44e649cb23e42356336ff0c11e09ddf7df65665c86fa5911a4f64779dd748ea2"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-12-c9370d15413958f8.json",
+      "sha256": "c9370d15413958f897aec2aabed3ad4e89fdc33961b95fd9fcdb7748a6031bcb"
+    },
+    {
+      "path": "prediction-data/raceDays/2023-12-6dc6b7819aa0f054.json",
+      "sha256": "6dc6b7819aa0f0541239d5bcb47a9a7ee646edb106378909dec184d8c1ed813e"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-01-9ccd2de2c8271c9a.json",
+      "sha256": "9ccd2de2c8271c9af3ed965f00d759322da024590758104c2d1261902a59408d"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-02-cf4ebda596292df8.json",
+      "sha256": "cf4ebda596292df8f30135b3788136139df4445ba9da3b86a2364bedba8d47e5"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-03-bb204b08ec88f04a.json",
+      "sha256": "bb204b08ec88f04a2c37accd34c1de8c9307987895bf53d4bad993fa4409a6c8"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-04-52db4d8bac069521.json",
+      "sha256": "52db4d8bac069521cfa967f583446f3ebf9fc79eef8a1ff8d33364d3cdc9a193"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-05-01c29fc9c21e4e3b.json",
+      "sha256": "01c29fc9c21e4e3bd3611037eac5b661b3ec115766dc4ed5d10d7e3b028627e5"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-06-4686d6278f0f32eb.json",
+      "sha256": "4686d6278f0f32ebdf86c57c0676f0ad75f3b5a668bc6446cdc689de196e329c"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-07-4b96ae0a64d93b63.json",
+      "sha256": "4b96ae0a64d93b631162b951329a1feb213e616e1e11edf6dd39d992e02340a4"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-08-9d8b92d4c92196ca.json",
+      "sha256": "9d8b92d4c92196ca855f9ad08a5ed7eb86fedcf001a8471af941a3f794706a91"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-09-6257b55736986ee6.json",
+      "sha256": "6257b55736986ee622427c6739b7ed7181cf3c5881024e230819c0706bd361ad"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-10-5a732cb729c2fb83.json",
+      "sha256": "5a732cb729c2fb836e568d118a6ec5d3e792cd0f3fdcede3d3651a0bc29eaff8"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-11-1883f00d34a9ca8e.json",
+      "sha256": "1883f00d34a9ca8e3a067394f4427ae89a69a0fc22c3d46884e6293244eefb02"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-12-8fb9da8777d230ab.json",
+      "sha256": "8fb9da8777d230abc3468e3fe1a6a5d2295813c1e273d1bdf3e5b0d7cdffb38f"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-01-65acdbe7627b9b78.json",
+      "sha256": "65acdbe7627b9b78bf80da497825ea12ee96baeae99efa1f8d890fce0650e856"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-02-ef36845bf055eb27.json",
+      "sha256": "ef36845bf055eb2789df398997407f3c35449ea4b9cdb74fc3c040c858538b8b"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-03-21b68c3b1bd1f162.json",
+      "sha256": "21b68c3b1bd1f162168c38c9cb320cb74315dab8f556fbc351c2519a62beacd6"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-04-5ca3b4d109f10359.json",
+      "sha256": "5ca3b4d109f10359df651e23d8e6c302ff59df78b4a9af6fd78ed8d4eb9b1b11"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-05-d40e1399efc3c302.json",
+      "sha256": "d40e1399efc3c3022e898a4dce6ffc9212c12b64be1356745902716e2b2351fc"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-06-1551ea82e598f370.json",
+      "sha256": "1551ea82e598f370ff6df112828734d7132b201953a8d727d180d7606512752c"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-07-6e2285956207e347.json",
+      "sha256": "6e2285956207e347fd39adeeb940785b94a59c93abcefd24b5bbf3d56089e79c"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-08-63301658a7d4364c.json",
+      "sha256": "63301658a7d4364c4e065984d759728b11816b6d5dd8ad7dfd1e008bd633e2d0"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-09-22acd4c2c8f2671d.json",
+      "sha256": "22acd4c2c8f2671dfcec4e0d375adc206388747bfbe220f26aefa8a6fdc8f81a"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-10-52840508f85e00d9.json",
+      "sha256": "52840508f85e00d9690f66fb249e470102748d303a9702118a47e224fe5d8438"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-11-e6fe3f595ed5b39a.json",
+      "sha256": "e6fe3f595ed5b39a79f5662ff1c598234679a740bec386b9a107ea000309c1c1"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-12-84e16fd32d097406.json",
+      "sha256": "84e16fd32d097406996470352035c5c85f1d1dec9fe61e9faf41b52fba1815c4"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-01-e67f7d566e857d19.json",
+      "sha256": "e67f7d566e857d19926cef7ee44bb87e0afe3b5eaea76ef04b8377b30a00f0f7"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-02-b5aeeda628c1d685.json",
+      "sha256": "b5aeeda628c1d685c28f123d6176f458f753a9dd5fec6aad038121be932431a5"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-03-c2ea547f5e09e1ef.json",
+      "sha256": "c2ea547f5e09e1ef18a2511c1e14bae1d2a7f3f8408ea3be682a0af514a0a0c2"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-04-ffa9bde920148a96.json",
+      "sha256": "ffa9bde920148a960e83b824c3f4f3011987007b36a377fa4fba47ca98a5fdc7"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-05-3c7dcf1f1104d9c0.json",
+      "sha256": "3c7dcf1f1104d9c03cb2ef7edfb9ad8aff2606a681740f91f1ecc86690606091"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-06-b7f60cf6fab5493a.json",
+      "sha256": "b7f60cf6fab5493a95ef3e1ba2ae11779f772571194a2edd924880e4f49a74c9"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-07-2b25a4f48f38398d.json",
+      "sha256": "2b25a4f48f38398dc618e0a17b0b5a23b0f56778f633e662ee289f949d35a754"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-08-e93a46779f951102.json",
+      "sha256": "e93a46779f95110261f10a767d3aaa495f8403cfc9d2638e0b5543db4d3e4947"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-09-e256bd394dc0618b.json",
+      "sha256": "e256bd394dc0618bb6b65be9942a21b1cd441e5980b0512f21513c1ed9a79047"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-10-0aa70ccdeff26528.json",
+      "sha256": "0aa70ccdeff2652850add6e20072ea1ac10fcde199b5000793409fc033034145"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-11-dde0f2ab357b0a4a.json",
+      "sha256": "dde0f2ab357b0a4a3acffe4ae157d27f68a4dd0e0d83afe1a0e5fb557f904a3c"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-12-ec2df4a863d0ee68.json",
+      "sha256": "ec2df4a863d0ee6873c66b6327156a133fa14bf05be1cd8e0a230ba7de923bf1"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-002/official-histories.json",
+      "sha256": "9d803a2a84e3e017ae28163e1a72fe6e61a4d3ef6f86f9bd8875485bfcc3722c"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-003/official-histories.json",
+      "sha256": "8ae803018613532f5e2cd8c70ea80924a500f0ea8c43b7bf72a3a54fa2deb002"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-004/official-histories.json",
+      "sha256": "840ba844c847e55c90178bf85ae2dc1588aca532c379bbdc97ff553c126f6445"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-005/official-histories.json",
+      "sha256": "47d987fbb8315b121e04fa0a31fa5d81b28ee60932808a0beabd002b11a20de8"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-006/official-histories.json",
+      "sha256": "8ea2bc7a9c421f9f9ba9f72acd20086e3b1ff00eb6c8d089d1f39d4f68e7c9e7"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-007/official-histories.json",
+      "sha256": "33d9da7382e88b662c2b7522426eaab501fc0c9897c553c5cdf630d2fbcd7e53"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-008/official-histories.json",
+      "sha256": "c8a069ee6fac666b18e36c5bb3a2a03cdd436ef29b57ace12f68e407c08cf0d7"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-009/official-histories.json",
+      "sha256": "6a31386e1e8ab73d7417c243f2a3debb6fd88c813d2b9ac2397eda2a9fbc0f62"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-010/official-histories.json",
+      "sha256": "0b0bb85521e2cf9f8317cf6a27b64c51622a721198670f3bc465299842524a22"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-011/official-histories.json",
+      "sha256": "a651d84e12587b64a7ff865686fcb723c44ad8e5c902af553364215c116117f8"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-012/official-histories.json",
+      "sha256": "bbbd50a9c7dcce0fd3c33d5bfbcff9ff2248c4651505b8713a3ac661b68f9eb6"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-013/official-histories.json",
+      "sha256": "b2d75e3d666a6055a2e3fd691f4f1899c4a9c05c356b702168a7da157b9fa2d7"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-014/official-histories.json",
+      "sha256": "03b992b80d8f045de40d82a85c96749718bdb86a5b3b84b42cd295fde99770e2"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-015/official-histories.json",
+      "sha256": "3315e625e69de662cda91676792c99294479f9bf15cb4646f20dc813ae8409d9"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-016/official-histories.json",
+      "sha256": "4ba858ac97ab8e8ad9643b7ff4919101c82b401071c1bcac5e965cca920c65c4"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-017/official-histories.json",
+      "sha256": "de9731c05599847cfda6f507ea5984d09b201eee3db4aab14ffb7901567bcef6"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-018/official-histories.json",
+      "sha256": "c5b23a9d9c98e2b4b11dcb6c5b8c77761ac5a4786a96cf1904a5b7534a584f1c"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-019/official-histories.json",
+      "sha256": "6c181dc20a5f733b970ed4c875e768e19b6dc928ecc3066fccd514069250c4a9"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-020/official-histories.json",
+      "sha256": "a17886b9ebf659f21d98faa6c960ef0b2425b58d83f9f04b10a4320b26498d7f"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-021/official-histories.json",
+      "sha256": "9ef6ee3c271c713892a2f5b9c48a31455c5b8d694dc72db1b760d728724223b8"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-022/official-histories.json",
+      "sha256": "296ca40a941b2571856fc0c7fdb6cf7b84103bf141547ab150f24459fa52fe1d"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-023/official-histories.json",
+      "sha256": "e54561aaf02a34e593e64c92c53384a8f4bac8119209edf9ca67adc4090ee016"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-024/official-histories.json",
+      "sha256": "115b294bd06ea7a623917def039566d3147058239f1c109899459d66f06f5370"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-025/official-histories.json",
+      "sha256": "4b1076a5b07f4d4c97e84df215b523a0c3d673e5d88e059e963cf2f00f1a2a7f"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-026/official-histories.json",
+      "sha256": "3851da8ea9062642d4ab01323efa07c58e6fe7527513fa941a69335b3c32d74a"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-027/official-histories.json",
+      "sha256": "4de0261529ec6074c6d181b2a7a317b8cdc8d94fc527053dd89e7283ae2534c2"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-028/official-histories.json",
+      "sha256": "a64b3a0b610caf92fc152d0a5cc615833e4c9c7416426a692dfc8aea489d83c1"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-029/official-histories.json",
+      "sha256": "8cff2aa1b8b7089c0c0cd400ed500287677c44fe02ce85562abe5bd9748d6179"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-030/official-histories.json",
+      "sha256": "c45275da5f445901d3ace3b9e9b94d61bf3d7ca92aae553527f6ae2dbf008a8d"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-031/official-histories.json",
+      "sha256": "f4cbb25875482194051c36fdeb3fe7af0036cada25ecd1359ca17abc4a6762b9"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-032/official-histories.json",
+      "sha256": "81cd24a4b4d9261a8ac7be78f0b0bd75fe87c1479907fff315eafde37e7ff941"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-033/official-histories.json",
+      "sha256": "56636c5a69673f865425e0bc230c635ca293646458412cb043f3d59d039cf5d3"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-034/official-histories.json",
+      "sha256": "4b7b7256027381e2924bb6bc7913227bacdc323c2a638954354630b7aca8100c"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-035/official-histories.json",
+      "sha256": "f494cc6b71f337675e8c3ba64fbefcf0c4f8b991a66f765ffbbb4a76be9765d6"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-036/official-histories.json",
+      "sha256": "19a9994744625c85c749d83996123e945cd952a4f52ba0339f2671aacc07ce71"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-037/official-histories.json",
+      "sha256": "f0819cfd6374506cae0648d62ce131dc696c58c9695f7ff5a53d6ede891710b9"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-038/official-histories.json",
+      "sha256": "34ad7b7a7ffc6220894dc1ecf98b9c834fcb171c8ce1fee09fb068ce5ab81e37"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-039/official-histories.json",
+      "sha256": "44e2b918317b0a051fdc315b109acbb77f5b4876bcd4ea08683f0b3356636e87"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-040/official-histories.json",
+      "sha256": "7a08b6453bfef7683faca691f3c42bcf375d6bf0a41e5f3f63606c68111606b1"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-041/official-histories.json",
+      "sha256": "5f4c54105cafe337d0c318a3f11821e67cbfc3e8e4431932ac1a71c3115cb8fd"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-042/official-histories.json",
+      "sha256": "0fb641e5c8c6c573e7705db25b59229f50ea700a7989a501a58ab082d71ed59f"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-043/official-histories.json",
+      "sha256": "6dd577461c9eedb2c18cf87c5d107afa117552cd3bf490914fbbc644d0bea8a9"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-044/official-histories.json",
+      "sha256": "b54c13435aa26a86cc459591a69c101ece00b184c011b45ee2a39ccb42f08fdf"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-045/official-histories.json",
+      "sha256": "206b842059052800c4fb248ba0762b96521b9aadda2770f1328494f67c3059c0"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-046/official-histories.json",
+      "sha256": "76fe678ae2277832ddd4cdc92fd1f739d57a129be2c2efae95a47b3393b60868"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-047/official-histories.json",
+      "sha256": "5e4e908147b9c4458f2e5dcc235d50040c1dd8138a53406afb620d6c7092dcfe"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-048/official-histories.json",
+      "sha256": "88f47f81b91e0d3f1efcf5ed95dfb75fdebf9fc7235c80c85510c3c54dbec2a1"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-049/official-histories.json",
+      "sha256": "933b169f611e159693c2daa297e3d8a2ad8585cdc221252f621545c0f16d4ff8"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-050/official-histories.json",
+      "sha256": "01093f80fd738e2f1721d8a3120a1eba52634d38c47f2e62e737edc93ef106ee"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-051/official-histories.json",
+      "sha256": "95a9c4ce7491d51636ac4fa7fead1450515fc12ba36bcf784faa7b7f6cadca55"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-052/official-histories.json",
+      "sha256": "9c01b1a786579d0fb9cf6fc3058454c7943205b95f6d4c6a87800003de43c360"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-053/official-histories.json",
+      "sha256": "19000c9593214482b14acd24201c599102b4fbc00216bc6a0bbfb25f753c3f3b"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-054/official-histories.json",
+      "sha256": "8c9bd846661681564e2c52ab7e35c05847656279634b47b0c7474f57eae8aacb"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-055/official-histories.json",
+      "sha256": "80367caf5672f53cbc65b9f4326f96ef0207985ce267e2c34f7ea24724e7d331"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-056/official-histories.json",
+      "sha256": "0e5348b4d9d03614d34c8a9d5e52d6fb2d2f4401d1717b1db0bf754ebf5978c2"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-057/official-histories.json",
+      "sha256": "713635fca5b695b9b01d97ca672a79e42b7c985d4a1b559ba1145a46670f75bb"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-058/official-histories.json",
+      "sha256": "1f4300a4acdf6a84d2470dc200d0ac8d9912e76f9a17912007e68c3907c40e2a"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-059/official-histories.json",
+      "sha256": "fbf5f6e47ca58358ddf1a349ed89899ba95e7bfb1257332ed3620410265ec172"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-060/official-histories.json",
+      "sha256": "b331edda95b109858bf102eb910a6c25872565bb94cb587b9d8c180b40ab8ebb"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-061/official-histories.json",
+      "sha256": "0cddfd11805da5703fbfc4ea81b892acaeef37d1786ceadf2431f21305654791"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-062/official-histories.json",
+      "sha256": "4975579dd36c28ba93e820f95622a8f5c2ca827cd533a080e18748bee0b4323d"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-063/official-histories.json",
+      "sha256": "a752bdbdb326d446723a8685de05199a6927ce77d41b1123395ee1219b9b8202"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-064/official-histories.json",
+      "sha256": "09382677f5524fbb85523138086f14382ed2f01cd777e67fd381b7510625ccba"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-065/official-histories.json",
+      "sha256": "de531060dda894b1fa1f9c82355970cfcd619eb44ce6a80176d927d09a56bbca"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-066/official-histories.json",
+      "sha256": "6f3acce0152b73d7b931f07cd14dbd3ea6b8c6f923d0ac2e603221fbddd22547"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-067/official-histories.json",
+      "sha256": "f8eac91ed49f8df8c630ec44804a9009ead6047646caecc945485bcc7c3fc643"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-068/official-histories.json",
+      "sha256": "1fcf35c4fca8e769e9a1a1fc4a9d2c6db39756f851c300db42036824a60d1205"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-069/official-histories.json",
+      "sha256": "745ccebcd2600a3ca729e7f9048650c0d542520f0f4f93e799c0577d809a2596"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-070/official-histories.json",
+      "sha256": "edad7dc4b80f0aef1440e59c6a34c4e5b02482c5c8b68ae8c45f373e10ae52a2"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-071/official-histories.json",
+      "sha256": "46a90d2a3ac9dda4593ef37062690b2d7555cfa31fb5fb7862909d1d95a16cf0"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-072/official-histories.json",
+      "sha256": "f39bcb199e38bc66abfe0d538e0a058f7df87314bb9aacb2a102062cc9e57b55"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-073/official-histories.json",
+      "sha256": "784777c29473f8aff11fd5c5ec04b073ae0bdb2782899e8a67be74ad3b55ff6e"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-074/official-histories.json",
+      "sha256": "70b0c78e724ca2aaf1c47f5c7a487e9a45ded8aef272bdb6457c8657fa423d06"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-075/official-histories.json",
+      "sha256": "df931c3adaf066add281d7d4f089f64bc9537927692f738372420049d9c3436e"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-076/official-histories.json",
+      "sha256": "a9dc207d23025fd716fca614c54918fe563c09ce406537057c9fa2026866d645"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-077/official-histories.json",
+      "sha256": "e96a4a38e50219b4e9faffc6b2682bd67ae2d116b1a4a5fcd17f58b273a37a6f"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-078/official-histories.json",
+      "sha256": "c8a11d08c80c492489f6de1f22f7d7d799d92215fb23247977cdb9f9e30a2e86"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-079/official-histories.json",
+      "sha256": "d3af67d0fd3d0befd11cbfad5e368f236989fde4e4e3454073b1d75aa90ef977"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-080/official-histories.json",
+      "sha256": "14f567a766b0e85e44de29626bf16ff6dd493a8620742991496e35e4b0255128"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-081/official-histories.json",
+      "sha256": "eb9ad24826e545356cbac4c045524a5b44da6aa60c0e7d6bd38b0febd36deca1"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-082/official-histories.json",
+      "sha256": "9047e7d48a1303f91f15133b332a5b60cfb04c2c4a1202fef6c0295cbe1f23dc"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-083/official-histories.json",
+      "sha256": "ff2be813dc7b8456e58d62c8cfcb0e577693c2d62441b295324bc9ab3d677c05"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-084/official-histories.json",
+      "sha256": "d32bf7133a45b4812e320508e245e1a4497b5fec851a8d66329abbf383277cb2"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-085/official-histories.json",
+      "sha256": "789c82b9afc9f00baf67af52eb88a88a5641a8c62d57ecb0398c6cad6a489aa9"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-086/official-histories.json",
+      "sha256": "29d285d4df39a9850490b0fc9e0524199130ff40594c598195780c8df8b83fc7"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-087/official-histories.json",
+      "sha256": "895087fa78644e4dfc0a8decbb4f77ae320104e61d6a89f2389bea46c61502a1"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-088/official-histories.json",
+      "sha256": "86212b949735b6979d26470d37698b7b96798f6460f3f506683f42af1c6f563e"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-089/official-histories.json",
+      "sha256": "fb2dee07cdbe2cfbf8a5892ccdc32f9023af9069c9e90b8f832c2dc6dd8f90f6"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-090/official-histories.json",
+      "sha256": "00c2c4330dba01561847bc04408960763687d8a26a46fc3423ab67f44289475b"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-091/official-histories.json",
+      "sha256": "fd28682348fb25e323043ea814d774b786eb3a1acaad8d022e8e6e057662a854"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-092/official-histories.json",
+      "sha256": "f7a2d5c863858617b28c95848e5bf728391ce8990d857abdba8ad7f72d2d2f7d"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-093/official-histories.json",
+      "sha256": "f2672312a9d36b1375159a8244b172496e9dc2eb82fc5322c7eb80e53a534313"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-094/official-histories.json",
+      "sha256": "d7ee022436f7ebf9eb953f18175ceacc8bbbf7bbedf447885864aec420dcbc64"
+    },
+    {
+      "path": "maintenance/historical-review-links/daily-maintenance/20261207-1500/official-histories.json",
+      "sha256": "0b5b7d6224f71da2fb442b3c62500288f494ce2093827332b23e18deb02de825"
+    }
+  ],
+  "codeFiles": [
+    {
+      "path": "index.html",
+      "sha256": "fd328695b132360b70a361a29f1bb060f4842f566bd29320c4d1e1266c415165"
+    },
+    {
+      "path": "shared-prediction-engine.js",
+      "sha256": "301758f080d90dd794dd2fe433ec151c41e822c7d2e69479cc2d18f26ea9dbd2"
+    },
+    {
+      "path": "lap-metrics.js",
+      "sha256": "4bf74580b75623bb66e629bba045e79ed9e4959636787f4cd2ce6f07a24160fd"
+    },
+    {
+      "path": "horse-review-link.js",
+      "sha256": "0510907ca1c415870ebc25b9ee9f5cfaf04e7f727f5d0d5ae6c6fd57a03cffc8"
+    },
+    {
+      "path": "review-going-model.js",
+      "sha256": "9db9446971ed93a22b14f148cc596b3905c3b6761be934b68cc1fc45fc08ab61"
+    },
+    {
+      "path": "race-lap-ranking.js",
+      "sha256": "7f582aca985c1190896cf0add7174d70f115617810f00fac6d395926b97b204c"
+    },
+    {
+      "path": "pace-model.js",
+      "sha256": "3a913b6ef3667df534a55bd64059e9cbd5cda7295a0e592683006974aca07f8b"
+    },
+    {
+      "path": "running-style-model.js",
+      "sha256": "7b09bc27022afcb8c4deea29340deb630b93b3aa23d280f566255985f4a49fc2"
+    }
+  ],
+  "daySourcesDisagree": [
+    "day-2023-12-02",
+    "day-2023-12-03",
+    "day-2023-12-09",
+    "day-2023-12-10",
+    "day-2023-12-16",
+    "day-2023-12-17",
+    "day-2023-12-23",
+    "day-2023-12-24",
+    "day-2023-12-28",
+    "day-2024-01-06",
+    "day-2024-01-07",
+    "day-2024-01-08",
+    "day-2024-01-13",
+    "day-2024-01-14",
+    "day-2024-01-20",
+    "day-2024-01-21",
+    "day-2024-01-27",
+    "day-2024-01-28",
+    "day-2024-02-03",
+    "day-2024-02-04",
+    "day-2024-02-10",
+    "day-2024-02-11",
+    "day-2024-02-17",
+    "day-2024-02-18",
+    "day-2024-02-24",
+    "day-2024-02-25",
+    "day-2024-03-02",
+    "day-2024-03-03",
+    "day-2024-03-09",
+    "day-2024-03-10",
+    "day-2024-03-16",
+    "day-2024-03-17",
+    "day-2024-03-23",
+    "day-2024-03-24",
+    "day-2024-03-30",
+    "day-2024-03-31",
+    "day-2024-04-06",
+    "day-2024-04-07",
+    "day-2024-04-13",
+    "day-2024-04-14",
+    "day-2024-04-20",
+    "day-2024-04-21",
+    "day-2024-04-27",
+    "day-2024-04-28",
+    "day-2024-05-04",
+    "day-2024-05-05",
+    "day-2024-05-11",
+    "day-2024-05-12",
+    "day-2024-05-18",
+    "day-2024-05-19",
+    "day-2024-05-25",
+    "day-2024-05-26",
+    "day-2024-06-01",
+    "day-2024-06-02",
+    "day-2024-06-08",
+    "day-2024-06-09",
+    "day-2024-06-15",
+    "day-2024-06-16",
+    "day-2024-06-22",
+    "day-2024-06-23",
+    "day-2024-06-29",
+    "day-2024-06-30",
+    "day-2024-07-06",
+    "day-2024-07-07",
+    "day-2024-07-13",
+    "day-2024-07-14",
+    "day-2024-07-20",
+    "day-2024-07-21",
+    "day-2024-07-27",
+    "day-2024-07-28",
+    "day-2024-08-03",
+    "day-2024-08-04",
+    "day-2024-08-10",
+    "day-2024-08-11",
+    "day-2024-08-17",
+    "day-2024-08-18",
+    "day-2024-08-24",
+    "day-2024-08-25",
+    "day-2024-08-31",
+    "day-2024-09-01",
+    "day-2024-09-07",
+    "day-2024-09-08",
+    "day-2024-09-14",
+    "day-2024-09-15",
+    "day-2024-09-16",
+    "day-2024-09-21",
+    "day-2024-09-22",
+    "day-2024-09-28",
+    "day-2024-09-29",
+    "day-2024-10-05",
+    "day-2024-10-06",
+    "day-2024-10-12",
+    "day-2024-10-13",
+    "day-2024-10-14",
+    "day-2024-10-19",
+    "day-2024-10-20",
+    "day-2024-10-26",
+    "day-2024-10-27",
+    "day-2024-11-02",
+    "day-2024-11-03",
+    "day-2024-11-09",
+    "day-2024-11-10",
+    "day-2024-11-16",
+    "day-2024-11-17",
+    "day-2024-11-23",
+    "day-2024-11-24",
+    "day-2024-11-30",
+    "day-2024-12-01",
+    "day-2024-12-07",
+    "day-2024-12-08",
+    "day-2024-12-14",
+    "day-2024-12-15",
+    "day-2024-12-21",
+    "day-2024-12-22",
+    "day-2024-12-28",
+    "day-2025-01-05",
+    "day-2025-01-06",
+    "day-2025-01-11",
+    "day-2025-01-12",
+    "day-2025-01-13",
+    "day-2025-01-18",
+    "day-2025-01-19",
+    "day-2025-01-25",
+    "day-2025-01-26",
+    "day-2025-02-01",
+    "day-2025-02-02",
+    "day-2025-02-08",
+    "day-2025-02-09",
+    "day-2025-02-15",
+    "day-2025-02-16",
+    "day-2025-02-22",
+    "day-2025-02-23",
+    "day-2025-03-01",
+    "day-2025-03-02",
+    "day-2025-03-08",
+    "day-2025-03-09",
+    "day-2025-03-15",
+    "day-2025-03-16",
+    "day-2025-03-22",
+    "day-2025-03-23",
+    "day-2025-03-29",
+    "day-2025-03-30",
+    "day-2025-04-05",
+    "day-2025-04-06",
+    "day-2025-04-12",
+    "day-2025-04-13",
+    "day-2025-04-19",
+    "day-2025-04-20",
+    "day-2025-04-26",
+    "day-2025-04-27",
+    "day-2025-05-03",
+    "day-2025-05-04",
+    "day-2025-05-10",
+    "day-2025-05-11",
+    "day-2025-05-17",
+    "day-2025-05-18",
+    "day-2025-05-24",
+    "day-2025-05-25",
+    "day-2025-05-31",
+    "day-2025-06-01",
+    "day-2025-06-07",
+    "day-2025-06-08",
+    "day-2025-06-14",
+    "day-2025-06-15",
+    "day-2025-06-21",
+    "day-2025-06-22",
+    "day-2025-06-28",
+    "day-2025-06-29",
+    "day-2025-07-05",
+    "day-2025-07-06",
+    "day-2025-07-12",
+    "day-2025-07-13",
+    "day-2025-07-19",
+    "day-2025-07-20",
+    "day-2025-07-26",
+    "day-2025-07-27",
+    "day-2025-08-02",
+    "day-2025-08-03",
+    "day-2025-08-09",
+    "day-2025-08-10",
+    "day-2025-08-16",
+    "day-2025-08-17",
+    "day-2025-08-23",
+    "day-2025-08-24",
+    "day-2025-08-30",
+    "day-2025-08-31",
+    "day-2025-09-06",
+    "day-2025-09-07",
+    "day-2025-09-13",
+    "day-2025-09-14",
+    "day-2025-09-15",
+    "day-2025-09-20",
+    "day-2025-09-21",
+    "day-2025-09-27",
+    "day-2025-09-28",
+    "day-2025-10-04",
+    "day-2025-10-05",
+    "day-2025-10-11",
+    "day-2025-10-12",
+    "day-2025-10-13",
+    "day-2025-10-18",
+    "day-2025-10-19",
+    "day-2025-10-25",
+    "day-2025-10-26",
+    "day-2025-11-01",
+    "day-2025-11-02",
+    "day-2025-11-08",
+    "day-2025-11-09",
+    "day-2025-11-15",
+    "day-2025-11-16",
+    "day-2025-11-22",
+    "day-2025-11-23",
+    "day-2025-11-24",
+    "day-2025-11-29",
+    "day-2025-11-30",
+    "day-2025-12-06",
+    "day-2025-12-07",
+    "day-2025-12-13",
+    "day-2025-12-14",
+    "day-2025-12-20",
+    "day-2025-12-21",
+    "day-2025-12-27",
+    "day-2025-12-28",
+    "day-2026-01-04",
+    "day-2026-01-05",
+    "day-2026-01-10",
+    "day-2026-01-11",
+    "day-2026-01-17",
+    "day-2026-01-24",
+    "day-2026-01-25",
+    "day-2026-01-31",
+    "day-2026-02-01",
+    "day-2026-02-07",
+    "day-2026-02-08",
+    "day-2026-02-14",
+    "day-2026-02-15",
+    "day-2026-02-21",
+    "day-2026-02-22",
+    "day-2026-02-28",
+    "day-2026-03-01",
+    "day-2026-03-07",
+    "day-2026-03-08",
+    "day-2026-03-14",
+    "day-2026-03-15",
+    "day-2026-03-21",
+    "day-2026-03-22",
+    "day-2026-03-28",
+    "day-2026-03-29",
+    "day-2026-04-04",
+    "day-2026-04-05",
+    "day-2026-04-11",
+    "day-2026-04-12",
+    "day-2026-04-18",
+    "day-2026-04-19",
+    "day-2026-04-25",
+    "day-2026-04-26",
+    "day-2026-05-02",
+    "day-2026-05-03",
+    "day-2026-05-09",
+    "day-2026-05-10",
+    "day-2026-05-16",
+    "day-2026-05-23",
+    "day-2026-05-24",
+    "day-2026-05-30",
+    "day-2026-05-31",
+    "day-2026-06-06",
+    "day-2026-06-07",
+    "day-2026-06-13",
+    "day-2026-06-14",
+    "day-2026-06-20",
+    "day-2026-06-21",
+    "day-2026-06-27",
+    "day-2026-06-28",
+    "day-2026-07-04",
+    "day-2026-07-05",
+    "day-2026-07-11",
+    "day-2026-07-12",
+    "day-2026-07-18",
+    "day-2026-07-19",
+    "day-2026-07-26",
+    "day-2026-08-01",
+    "day-2026-08-02",
+    "day-2026-08-08",
+    "day-2026-08-09",
+    "day-2026-08-15",
+    "day-2026-08-16",
+    "day-2026-08-22",
+    "day-2026-08-23",
+    "day-2026-08-29",
+    "day-2026-08-30",
+    "day-2026-09-05",
+    "day-2026-09-06",
+    "day-2026-09-12",
+    "day-2026-09-13",
+    "day-2026-09-19",
+    "day-2026-09-20",
+    "day-2026-09-21",
+    "day-2026-09-22",
+    "day-2026-09-26",
+    "day-2026-09-27",
+    "day-2026-10-03",
+    "day-2026-10-04",
+    "day-2026-10-10",
+    "day-2026-10-11",
+    "day-2026-10-12",
+    "day-2026-10-17",
+    "day-2026-10-18",
+    "day-2026-10-24",
+    "day-2026-10-25",
+    "day-2026-10-31",
+    "day-2026-11-01",
+    "day-2026-11-07",
+    "day-2026-11-08",
+    "day-2026-11-14",
+    "day-2026-11-15",
+    "day-2026-11-21",
+    "day-2026-11-22",
+    "day-2026-11-23",
+    "day-2026-11-28",
+    "day-2026-11-29",
+    "day-2026-11-30",
+    "day-2026-12-05",
+    "day-2026-12-06",
+    "day-2026-12-12",
+    "day-2026-12-13"
+  ],
+  "cardDuplicates": [
+    {
+      "raceId": "race_day-2026-10-17_%E6%9D%B1%E4%BA%AC_12",
+      "identical": false,
+      "dayId": "day-2026-10-17"
+    }
+  ],
+  "cardIdentityConflicts": [
+    "race_day-2026-10-17_%E6%9D%B1%E4%BA%AC_12"
+  ],
+  "selectedDayPolicy": "newer public ZIP master, exact day ID; no untracked DB state",
+  "officialHistoryFiles": 94,
+  "officialHistoryHorses": 3990,
+  "reviewDateAudit": {
+    "dated": 37489,
+    "undated": 30699,
+    "conflict": 25,
+    "duplicate": 2
+  },
+  "weekend": {
+    "20261212": {
+      "cards": 35,
+      "predictionDocuments": 21,
+      "resultDocuments": 35,
+      "wholeReviews": 35,
+      "eligibleRetrospectiveRaces": 17
+    },
+    "20261213": {
+      "cards": 35,
+      "predictionDocuments": 0,
+      "resultDocuments": 0,
+      "wholeReviews": 0,
+      "eligibleRetrospectiveRaces": 0
+    }
+  },
+  "dbReads": 0,
+  "dbWrites": 0
+}

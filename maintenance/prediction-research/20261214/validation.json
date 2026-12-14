@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": [
+    "unique horse/race keys",
+    "strict before-target reviews and actual previous starts",
+    "strict earlier-date training",
+    "80% coverage",
+    "missing Sunday excluded",
+    "all source/code hashes",
+    "CSV metrics and payout denominators independently recomputed",
+    "serialized model parity checked during fitting"
+  ],
+  "horseRows": 1660,
+  "races": 131,
+  "testRaces": 93,
+  "dbReads": 0,
+  "dbWrites": 0
+}

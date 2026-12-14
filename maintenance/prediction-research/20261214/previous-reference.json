@@ -1,0 +1,206 @@
+{
+  "weeklyPreviousResultAvailable": false,
+  "fittedEstimatorAvailable": false,
+  "historicalStudyOnly": true,
+  "definition": {
+    "sampleRaces": 157,
+    "horseRows": 1901,
+    "predictionTarget": "finish within first 3",
+    "selection": "highest predicted probability per race among rated active starters",
+    "folds": [
+      {
+        "start": "20250419",
+        "end": "20250921"
+      },
+      {
+        "start": "20251012",
+        "end": "20260801"
+      },
+      {
+        "start": "20260802",
+        "end": "20261129"
+      }
+    ],
+    "hyperparameters": {
+      "logistic_C": 0.1,
+      "boosting_max_iter": 80,
+      "boosting_max_leaf_nodes": 7,
+      "boosting_min_samples_leaf": 25,
+      "boosting_l2": 5
+    },
+    "models": {
+      "score_lr": {
+        "numeric": [
+          "score"
+        ],
+        "categorical": []
+      },
+      "factor_lr": {
+        "numeric": [
+          "overall",
+          "venue_factor",
+          "distance_factor",
+          "going_factor",
+          "form",
+          "lap",
+          "bonus"
+        ],
+        "categorical": []
+      },
+      "full_lr": {
+        "numeric": [
+          "overall",
+          "venue_factor",
+          "distance_factor",
+          "going_factor",
+          "form",
+          "lap",
+          "bonus",
+          "overall_count",
+          "venue_count",
+          "distance_count",
+          "going_count",
+          "form_count",
+          "lap_count",
+          "distance",
+          "field",
+          "overall_dirt",
+          "venue_factor_dirt",
+          "distance_factor_dirt",
+          "going_factor_dirt",
+          "form_dirt",
+          "lap_dirt",
+          "bonus_dirt"
+        ],
+        "categorical": [
+          "venue",
+          "surface",
+          "going",
+          "grade"
+        ]
+      },
+      "boosting": {
+        "numeric": [
+          "overall",
+          "venue_factor",
+          "distance_factor",
+          "going_factor",
+          "form",
+          "lap",
+          "bonus",
+          "overall_count",
+          "venue_count",
+          "distance_count",
+          "going_count",
+          "form_count",
+          "lap_count",
+          "distance",
+          "field"
+        ],
+        "categorical": [
+          "venue",
+          "surface",
+          "going",
+          "grade"
+        ]
+      }
+    },
+    "noRandomRowSplit": true,
+    "noCurrentOrFutureReview": true,
+    "hyperparameterTuningOnTest": false,
+    "dbReads": 0,
+    "dbWrites": 0,
+    "applicationChanges": false
+  },
+  "pooled": {
+    "baseline": {
+      "races": 121,
+      "wins": 21,
+      "places": 42,
+      "top3Captured": 120
+    },
+    "score_lr": {
+      "races": 121,
+      "wins": 21,
+      "places": 42,
+      "top3Captured": 120,
+      "auc": 0.6191180763152863,
+      "logloss": 0.5239694079898376,
+      "brier": 0.17172309105753145,
+      "gain": 0,
+      "loss": 0,
+      "pairedP": 1.0,
+      "differenceCI95": [
+        0.0,
+        0.0
+      ]
+    },
+    "factor_lr": {
+      "races": 121,
+      "wins": 20,
+      "places": 43,
+      "top3Captured": 108,
+      "auc": 0.5863189600507293,
+      "logloss": 0.5361459421418999,
+      "brier": 0.17616578621430626,
+      "gain": 14,
+      "loss": 13,
+      "pairedP": 1.0,
+      "differenceCI95": [
+        -0.0743801652892562,
+        0.09917355371900827
+      ]
+    },
+    "full_lr": {
+      "races": 121,
+      "wins": 19,
+      "places": 39,
+      "top3Captured": 109,
+      "auc": 0.595992994534529,
+      "logloss": 0.5368080885745372,
+      "brier": 0.1742339364338885,
+      "gain": 11,
+      "loss": 14,
+      "pairedP": 0.6900379657745361,
+      "differenceCI95": [
+        -0.10743801652892562,
+        0.05785123966942149
+      ]
+    },
+    "boosting": {
+      "races": 121,
+      "wins": 17,
+      "places": 39,
+      "top3Captured": 112,
+      "auc": 0.5907577679137603,
+      "logloss": 0.5345500133829313,
+      "brier": 0.17487434498996268,
+      "gain": 16,
+      "loss": 19,
+      "pairedP": 0.735878800856881,
+      "differenceCI95": [
+        -0.12396694214876033,
+        0.0743801652892562
+      ]
+    }
+  },
+  "sourceFiles": [
+    {
+      "path": "/workspace/work/ml-score-study/report.md",
+      "sha256": "cfe940b8bae3f9750690ad24e61d349fd12aa53347c4ec220919f553f63ae86d"
+    },
+    {
+      "path": "/workspace/work/ml-score-study/plan.json",
+      "sha256": "dd8405509a11261810f3b08eec3883dda5a3fc8ab35a09196a29c696d2306e0f"
+    },
+    {
+      "path": "/workspace/work/ml-score-study/results.json",
+      "sha256": "a16c2cc88753a1b108b43d4f8ab0f247379864a6f9e1584740cc5ff1ed02c939"
+    },
+    {
+      "path": "/workspace/work/ml-score-study/source-check.json",
+      "sha256": "22e4267d93c97da2b5c92a3e5a5f46d646049962cf22faa5da62dc7f79d68886"
+    }
+  ],
+  "frozen157andTest121AreReferenceOnly": true
+}
