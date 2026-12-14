@@ -1,0 +1,88 @@
+[
+  {
+    "horse": "マグノリアロード",
+    "index": 0,
+    "run": {
+      "track": "東京芝1400稍重",
+      "name": "未勝利",
+      "comment": "後方まま。後ろすぎた。",
+      "eval": "C"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/5/10"
+    ],
+    "reason": "本人着順不足、または同じレース名・コースへの複数出走で特定不可。候補の数や配列順では確定しない。"
+  },
+  {
+    "horse": "マグノリアロード",
+    "index": 1,
+    "run": {
+      "name": "3歳未勝利",
+      "eval": "D",
+      "track": "東京ダ1400",
+      "comment": "中団から伸びきれず。前が止まらない展開もジリ足。"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/5/3"
+    ],
+    "reason": "本人着順不足、または同じレース名・コースへの複数出走で特定不可。候補の数や配列順では確定しない。"
+  },
+  {
+    "horse": "メイショウヒタカミ",
+    "index": 0,
+    "run": {
+      "track": "京都芝1800",
+      "comment": "位置取れず後方から伸びきれず。後ろすぎたが着差かなりつけられた。",
+      "eval": "B",
+      "name": "2歳未勝利"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2025/11/22",
+      "2025/11/1"
+    ],
+    "reason": "本人着順不足、または同じレース名・コースへの複数出走で特定不可。候補の数や配列順では確定しない。"
+  },
+  {
+    "horse": "リラカリス",
+    "index": 0,
+    "run": {
+      "eval": "D",
+      "name": "2歳未勝利",
+      "track": "札幌芝1500稍重",
+      "comment": "先行してズルズル後退。"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2026/8/29",
+      "2026/8/8"
+    ],
+    "reason": "本人着順不足、または同じレース名・コースへの複数出走で特定不可。候補の数や配列順では確定しない。"
+  },
+  {
+    "horse": "マグノリアロード",
+    "index": 2,
+    "run": {
+      "comment": "中団後ろから伸びず。伸びに欠ける。",
+      "name": "新馬2024/11/30",
+      "track": "京都ダ1200",
+      "eval": "C"
+    },
+    "status": "debut-without-own-finish",
+    "reason": "新馬の日付はあるが本人着順の記載がなく、新馬戦の明示オプション条件を満たさない。"
+  },
+  {
+    "horse": "モミスケ",
+    "index": 2,
+    "run": {
+      "track": "新潟ダ1200",
+      "eval": "F",
+      "comment": "後方まま。後ろすぎてノーチャンス",
+      "name": "新馬2026/7/25"
+    },
+    "status": "debut-without-own-finish",
+    "reason": "新馬の日付はあるが本人着順の記載がなく、新馬戦の明示オプション条件を満たさない。"
+  }
+]

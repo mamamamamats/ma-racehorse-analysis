@@ -1,3 +1,9 @@
+## 2026/12/14 13時 回顧準備
+
+- DB停止継続。明示的な再開許可まで読み書き・自動解除禁止。未適用60件・27頭と従来保留5件。
+- 評価未承認66件で追加なし。[原文付き候補・別途確認待ち](maintenance/historical-review-links/daily-maintenance/20261214/README.md)。
+- メイショウヒタカミの同条件2候補は紐付けも評価案も保留。[13時引継ぎ](maintenance/historical-review-links/daily-maintenance/20261214-1300/README.md)。
+
 ## 2026/12/14 11時 回顧準備
 
 - DB停止継続。明示的な再開許可まで読み書き・自動解除禁止。未適用52件・23頭と従来保留5件。

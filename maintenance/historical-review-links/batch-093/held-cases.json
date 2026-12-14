@@ -1,0 +1,60 @@
+[
+  {
+    "horse": "マグノリアロード",
+    "index": 0,
+    "run": {
+      "track": "東京芝1400稍重",
+      "name": "未勝利",
+      "comment": "後方まま。後ろすぎた。",
+      "eval": "C"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/5/10"
+    ]
+  },
+  {
+    "horse": "マグノリアロード",
+    "index": 1,
+    "run": {
+      "name": "3歳未勝利",
+      "eval": "D",
+      "track": "東京ダ1400",
+      "comment": "中団から伸びきれず。前が止まらない展開もジリ足。"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/5/3"
+    ]
+  },
+  {
+    "horse": "メイショウヒタカミ",
+    "index": 0,
+    "run": {
+      "track": "京都芝1800",
+      "comment": "位置取れず後方から伸びきれず。後ろすぎたが着差かなりつけられた。",
+      "eval": "B",
+      "name": "2歳未勝利"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2025/11/22",
+      "2025/11/1"
+    ]
+  },
+  {
+    "horse": "リラカリス",
+    "index": 0,
+    "run": {
+      "eval": "D",
+      "name": "2歳未勝利",
+      "track": "札幌芝1500稍重",
+      "comment": "先行してズルズル後退。"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2026/8/29",
+      "2026/8/8"
+    ]
+  }
+]

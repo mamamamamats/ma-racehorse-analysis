@@ -1,0 +1,49 @@
+{
+  "run": "20261214-1300",
+  "startedAtUTC": "2026-12-14T03:55:28Z",
+  "finishedAtUTC": "2026-12-14T03:59:38.391629+00:00",
+  "officialProfilesFetched": 5,
+  "officialHttpStatusCounts": {
+    "200": 5
+  },
+  "completeOfficialHistories": 5,
+  "officialHistoryRows": 23,
+  "newUnprocessedHorsesChecked": [
+    "マグノリアロード",
+    "メイショウヒタカミ",
+    "モミスケ",
+    "ユイノリュウギ",
+    "リラカリス"
+  ],
+  "reviewsChecked": 14,
+  "sdReviewsChecked": 5,
+  "newPreparedReviews": 8,
+  "newPreparedHorses": 4,
+  "heldReviews": 6,
+  "heldReasons": {
+    "generic-without-own-finish": 2,
+    "ambiguous-official-races": 2,
+    "debut-without-own-finish": 2
+  },
+  "newGradeCandidates": 0,
+  "gradeMetadataHolds": 1,
+  "pendingGradeCandidates": 66,
+  "todayPreparedReviews": 20,
+  "todayGradeCandidates": 3,
+  "completedLinks": 25463,
+  "confirmedPreparedLinksTotal": 25528,
+  "pendingPreparedLinks": 65,
+  "readyPreparedReviews": 60,
+  "readyPreparedHorses": 27,
+  "priorApplyHolds": 5,
+  "dbPaused": true,
+  "pauseFlagChanged": false,
+  "nextBatch": "batch-094",
+  "dbReads": 0,
+  "dbWrites": 0,
+  "dbErrors": 0,
+  "remainingUnprocessedHorses": 6957,
+  "horsesWithHeldReviews": 3511,
+  "offlineTestsPassed": 23,
+  "offlineValidation": "maintenance/historical-review-links/daily-maintenance/20261214-1300/offline-validation.json"
+}
