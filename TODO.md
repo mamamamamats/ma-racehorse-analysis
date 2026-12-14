@@ -1,3 +1,9 @@
+## 2026/12/14 9時 回顧準備
+
+- DB停止継続。明示的な再開許可まで読取・書込・自動解除禁止。
+- 第91に6件追加、確認済み未適用46件・20頭＋従来保留5件。
+- 評価未承認65件。[原文付き本日2候補](maintenance/historical-review-links/daily-maintenance/20261214/README.md) ／ [保留・16:30への引継ぎ](maintenance/historical-review-links/daily-maintenance/20261214-0900/README.md)。
+
 ## 2026/12/13 16:30 DB停止
 
 - 初回読取でHTTP429 Quota exceeded。成功読取0・書込0。停止フラグを勝手に解除せず、DB再試行禁止。

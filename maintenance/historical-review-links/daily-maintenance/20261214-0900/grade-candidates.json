@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-e7aec5c5b388",
+      "horseName": "サーブルディアマン",
+      "sourceIndex": 1,
+      "original": {
+        "comment": "後方から伸び切れず4着。後ろすぎた。足は使えているが上位とは着差ある。",
+        "eval": "A",
+        "track": "京都芝1800",
+        "name": "2歳未勝利"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "後方から脚を使った点は評価できる一方、上位とは着差があると記載。Aの強い根拠が十分か確認するB案。具体的な着差・上がりがなく、位置取りの不利を重く見たA据置も含め承認待ち。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-14"
+    },
+    {
+      "id": "RG-d93f29710237",
+      "horseName": "シエルルビー",
+      "sourceIndex": 2,
+      "original": {
+        "track": "京都芝1400",
+        "eval": "D",
+        "comment": "後方まま。後ろすぎて大外ぶんまわし",
+        "name": "新馬2024/11/16"
+      },
+      "proposedGrade": "F",
+      "confidence": "中",
+      "reason": "後方のまま、位置が後ろすぎて大外を回したと明記。能力不足を示すDより、能力を測りにくい参考外Fの見直し案。具体的な着順やロス量は未記載なので確信度は中。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-14"
+    }
+  ]
+}

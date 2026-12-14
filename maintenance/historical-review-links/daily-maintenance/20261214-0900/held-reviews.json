@@ -1,0 +1,113 @@
+[
+  {
+    "horse": "シエルルビー",
+    "index": 0,
+    "run": {
+      "comment": "出遅れて後方から伸びきれず。後ろすぎた。",
+      "name": "3歳未勝利",
+      "track": "京都芝1200",
+      "eval": "B"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/4/26"
+    ],
+    "reason": "本人着順の記載がない。完全公式履歴で候補が1件でも、それだけでは回顧を確定しない。"
+  },
+  {
+    "horse": "シエルルビー",
+    "index": 1,
+    "run": {
+      "comment": "中団後ろまま。",
+      "eval": "C",
+      "name": "3歳未勝利",
+      "track": "中京芝1600"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/1/11"
+    ],
+    "reason": "本人着順の記載がない。完全公式履歴で候補が1件でも、それだけでは回顧を確定しない。"
+  },
+  {
+    "horse": "ジーティーピカソ",
+    "index": 0,
+    "run": {
+      "name": "2歳未勝利",
+      "eval": "D",
+      "comment": "大敗",
+      "track": "阪神ダ1400稍重"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/12/14"
+    ],
+    "reason": "本人着順の記載がない。完全公式履歴で候補が1件でも、それだけでは回顧を確定しない。"
+  },
+  {
+    "horse": "スナークホクサイ",
+    "index": 0,
+    "run": {
+      "eval": "D",
+      "name": "2歳未勝利",
+      "track": "京都ダ1400稍重",
+      "comment": "大敗"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/10/18"
+    ],
+    "reason": "本人着順の記載がない。完全公式履歴で候補が1件でも、それだけでは回顧を確定しない。"
+  },
+  {
+    "horse": "スナークホクサイ",
+    "index": 1,
+    "run": {
+      "name": "2歳未勝利",
+      "comment": "大敗",
+      "track": "京都ダ1800",
+      "eval": "D"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/10/11"
+    ],
+    "reason": "本人着順の記載がない。完全公式履歴で候補が1件でも、それだけでは回顧を確定しない。"
+  },
+  {
+    "horse": "サーブルディアマン",
+    "index": 2,
+    "run": {
+      "eval": "D",
+      "track": "福島芝1800",
+      "name": "新馬2025/6/29",
+      "comment": "後方まま。"
+    },
+    "status": "debut-without-own-finish",
+    "reason": "新馬の日付はあるが本人着順がなく、明示オプションの照合条件を満たさない。"
+  },
+  {
+    "horse": "シエルルビー",
+    "index": 2,
+    "run": {
+      "track": "京都芝1400",
+      "eval": "D",
+      "comment": "後方まま。後ろすぎて大外ぶんまわし",
+      "name": "新馬2024/11/16"
+    },
+    "status": "debut-without-own-finish",
+    "reason": "新馬の日付はあるが本人着順がなく、明示オプションの照合条件を満たさない。"
+  },
+  {
+    "horse": "スナークホクサイ",
+    "index": 2,
+    "run": {
+      "name": "新馬2025/8/3",
+      "eval": "D",
+      "track": "中京ダ1800",
+      "comment": "大敗"
+    },
+    "status": "debut-without-own-finish",
+    "reason": "新馬の日付はあるが本人着順がなく、明示オプションの照合条件を満たさない。"
+  }
+]

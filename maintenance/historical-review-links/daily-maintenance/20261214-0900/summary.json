@@ -1,0 +1,47 @@
+{
+  "run": "20261214-0900",
+  "startedAtUTC": "2026-12-14T00:01:38Z",
+  "finishedAtUTC": "2026-12-14T00:06:08.225416+00:00",
+  "officialProfilesFetched": 5,
+  "officialHttpStatusCounts": {
+    "200": 5
+  },
+  "completeOfficialHistories": 5,
+  "officialHistoryRows": 31,
+  "newUnprocessedHorsesChecked": [
+    "サーブルディアマン",
+    "シエルルビー",
+    "ショパンコンクール",
+    "ジーティーピカソ",
+    "スナークホクサイ"
+  ],
+  "reviewsChecked": 14,
+  "sdReviewsChecked": 10,
+  "newPreparedReviews": 6,
+  "newPreparedHorses": 3,
+  "heldReviews": 8,
+  "heldReasons": {
+    "generic-without-own-finish": 5,
+    "debut-without-own-finish": 3
+  },
+  "newGradeCandidates": 2,
+  "pendingGradeCandidates": 65,
+  "todayPreparedReviews": 6,
+  "todayGradeCandidates": 2,
+  "completedLinks": 25463,
+  "confirmedPreparedLinksTotal": 25514,
+  "pendingPreparedLinks": 51,
+  "readyPreparedReviews": 46,
+  "readyPreparedHorses": 20,
+  "priorApplyHolds": 5,
+  "dbPaused": true,
+  "pauseFlagChanged": false,
+  "nextBatch": "batch-092",
+  "dbReads": 0,
+  "dbWrites": 0,
+  "dbErrors": 0,
+  "remainingUnprocessedHorses": 6967,
+  "horsesWithHeldReviews": 3504,
+  "offlineTestsPassed": 23,
+  "offlineValidation": "maintenance/historical-review-links/daily-maintenance/20261214-0900/offline-validation.json"
+}
