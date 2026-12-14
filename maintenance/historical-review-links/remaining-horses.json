@@ -18548,15 +18548,7 @@
       "n": 2
     },
     {
-      "name": "リーチツモドライチ",
-      "n": 2
-    },
-    {
       "name": "リープサンバウンズ",
-      "n": 2
-    },
-    {
-      "name": "ルギッドドランジュ",
       "n": 2
     },
     {
@@ -19032,10 +19024,6 @@
       "n": 2
     },
     {
-      "name": "ヴァロアーク",
-      "n": 2
-    },
-    {
       "name": "ヴァンケドミンゴ",
       "n": 2
     },
@@ -19300,10 +19288,6 @@
       "n": 1
     },
     {
-      "name": "アズライトティアラ",
-      "n": 1
-    },
-    {
       "name": "アセンディア",
       "n": 1
     },
@@ -19433,10 +19417,6 @@
     },
     {
       "name": "アルティオーラ",
-      "n": 1
-    },
-    {
-      "name": "アルテクィーン",
       "n": 1
     },
     {
@@ -42665,6 +42645,16 @@
       "name": "リラカリス",
       "heldReviews": 1,
       "report": "maintenance/historical-review-links/daily-maintenance/20261214-1300/README.md"
+    },
+    {
+      "name": "ルギッドドランジュ",
+      "heldReviews": 2,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261214-1500/README.md"
+    },
+    {
+      "name": "アズライトティアラ",
+      "heldReviews": 1,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261214-1500/README.md"
     }
   ],
   "recentProfileLookupPending": [
@@ -43701,7 +43691,7 @@
       "n": 5
     }
   ],
-  "lastUpdatedAt": "2026-12-14T03:58:45.041906+00:00",
+  "lastUpdatedAt": "2026-12-14T06:07:28.951330+00:00",
   "priorityUpdate": {
     "report": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/README.md",
     "runners": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/runners-status.json",
@@ -43735,11 +43725,11 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261214-1300",
-    "report": "maintenance/historical-review-links/daily-maintenance/20261214-1300/README.md",
-    "batch": "batch-093",
+    "run": "20261214-1500",
+    "report": "maintenance/historical-review-links/daily-maintenance/20261214-1500/README.md",
+    "batch": "batch-094",
     "newPreparedReviews": 8,
-    "heldReviews": 6,
+    "heldReviews": 3,
     "dbReads": 0,
     "dbWrites": 0,
     "dbPaused": true
@@ -44014,13 +44004,13 @@
   ],
   "officialAccessState": {
     "status": "HTTP200-full-profile-body",
-    "lastCheckedAt": "2026-12-14T03:58:45.041906+00:00",
+    "lastCheckedAt": "2026-12-14T06:07:28.951330+00:00",
     "nextHorseCandidates": [
-      "リーチツモドライチ",
-      "ルギッドドランジュ",
-      "ヴァロアーク",
-      "アズライトティアラ",
-      "アルテクィーン"
+      "アルデシンザン",
+      "アンデルストープ",
+      "アヴレディール",
+      "イニシャルポイント",
+      "エイユーサクラ"
     ],
     "policy": "Resume acquisition slowly on new horses; use cached full histories and stop new requests for the run after a renewed 403. Keep Metropolitan deferred. DB0 during preparation.",
     "lastManualAttempt": "maintenance/historical-review-links/daily-maintenance/20261209-manual/README.md",
@@ -44370,6 +44360,20 @@
       "newCandidates": 0,
       "metadataHolds": 1,
       "report": "maintenance/historical-review-links/daily-maintenance/20261214-1300/README.md"
+    },
+    {
+      "run": "20261214-1500",
+      "horses": [
+        "リーチツモドライチ",
+        "ルギッドドランジュ",
+        "ヴァロアーク",
+        "アズライトティアラ",
+        "アルテクィーン"
+      ],
+      "reviewsChecked": 11,
+      "sdReviewsChecked": 2,
+      "newCandidates": 0,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261214-1500/README.md"
     }
   ],
   "lastGradeApproval": {
@@ -45535,6 +45539,20 @@
       ],
       "complete": 5,
       "reviewsChecked": 14,
+      "newPreparedReviews": 8
+    },
+    {
+      "run": "20261214-1500",
+      "histories": "maintenance/historical-review-links/batch-094/official-histories.json",
+      "horses": [
+        "リーチツモドライチ",
+        "ルギッドドランジュ",
+        "ヴァロアーク",
+        "アズライトティアラ",
+        "アルテクィーン"
+      ],
+      "complete": 5,
+      "reviewsChecked": 11,
       "newPreparedReviews": 8
     }
   ],

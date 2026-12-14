@@ -1,3 +1,9 @@
+## 2026/12/14 15時 回顧準備
+
+- DB停止継続。明示的な再開許可まで読み書き・自動解除禁止。未適用68件・31頭と従来保留5件。
+- 評価候補追加なし、未承認66件を維持。[原文付き一覧](maintenance/historical-review-links/daily-maintenance/20261214/README.md)。
+- ルギッドドランジュ2回顧は同条件3着の複数候補。順番では紐付けない。[15時引継ぎ](maintenance/historical-review-links/daily-maintenance/20261214-1500/README.md)。
+
 ## 2026/12/14 13時 回顧準備
 
 - DB停止継続。明示的な再開許可まで読み書き・自動解除禁止。未適用60件・27頭と従来保留5件。

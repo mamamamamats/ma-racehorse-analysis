@@ -1,0 +1,47 @@
+{
+  "run": "20261214-1500",
+  "startedAtUTC": "2026-12-14T06:04:33Z",
+  "finishedAtUTC": "2026-12-14T06:08:22.944146+00:00",
+  "officialProfilesFetched": 5,
+  "officialHttpStatusCounts": {
+    "200": 5
+  },
+  "completeOfficialHistories": 5,
+  "officialHistoryRows": 22,
+  "newUnprocessedHorsesChecked": [
+    "リーチツモドライチ",
+    "ルギッドドランジュ",
+    "ヴァロアーク",
+    "アズライトティアラ",
+    "アルテクィーン"
+  ],
+  "reviewsChecked": 11,
+  "sdReviewsChecked": 2,
+  "newPreparedReviews": 8,
+  "newPreparedHorses": 4,
+  "heldReviews": 3,
+  "heldReasons": {
+    "ambiguous-official-races": 2,
+    "generic-without-own-finish": 1
+  },
+  "newGradeCandidates": 0,
+  "pendingGradeCandidates": 66,
+  "todayPreparedReviews": 28,
+  "todayGradeCandidates": 3,
+  "completedLinks": 25463,
+  "confirmedPreparedLinksTotal": 25536,
+  "pendingPreparedLinks": 73,
+  "readyPreparedReviews": 68,
+  "readyPreparedHorses": 31,
+  "priorApplyHolds": 5,
+  "dbPaused": true,
+  "pauseFlagChanged": false,
+  "nextBatch": "batch-095",
+  "dbReads": 0,
+  "dbWrites": 0,
+  "dbErrors": 0,
+  "remainingUnprocessedHorses": 6952,
+  "horsesWithHeldReviews": 3513,
+  "offlineTestsPassed": 23,
+  "offlineValidation": "maintenance/historical-review-links/daily-maintenance/20261214-1500/offline-validation.json"
+}
