@@ -1,0 +1,199 @@
+[
+  {
+    "horseName": "タイキルッジェーロ",
+    "sourceIndex": 0,
+    "original": {
+      "comment": "9着。4角13番手から上がり37.7秒。勝ち馬から0.6秒差。4角から着順を上げた。後ろすぎた。止まってはいないが休み明け。",
+      "track": "福島芝1800稍重",
+      "name": "高湯温泉特別",
+      "raceId": "race_day-2026-11-21_%E7%A6%8F%E5%B3%B6_9",
+      "eval": "F"
+    },
+    "decision": "hold-metadata-conflict",
+    "candidateId": null,
+    "reason": "新馬戦の距離矛盾のため新たな評価案は保留。既存の高湯温泉特別Fも変更しない。"
+  },
+  {
+    "horseName": "タイキルッジェーロ",
+    "sourceIndex": 1,
+    "original": {
+      "name": "3歳以上1勝クラス",
+      "eval": "D",
+      "track": "札幌ダ1700",
+      "comment": "中団後ろまま。直線時点で位置悪かったがジリ足。"
+    },
+    "decision": "hold-metadata-conflict",
+    "candidateId": null,
+    "reason": "新馬戦の距離矛盾のため新たな評価案は保留。既存の高湯温泉特別Fも変更しない。"
+  },
+  {
+    "horseName": "タイキルッジェーロ",
+    "sourceIndex": 2,
+    "original": {
+      "track": "函館芝1800",
+      "comment": "後方まま。スローペースで後ろすぎたがコーナーですでに手応え悪かった。",
+      "eval": "D",
+      "name": "恵山特別"
+    },
+    "decision": "hold-metadata-conflict",
+    "candidateId": null,
+    "reason": "新馬戦の距離矛盾のため新たな評価案は保留。既存の高湯温泉特別Fも変更しない。"
+  },
+  {
+    "horseName": "タイキルッジェーロ",
+    "sourceIndex": 3,
+    "original": {
+      "comment": "先行して押し切って1着。どスローペースで前残りの展開が向いた。加速ラップもペース遅すぎ。",
+      "name": "新馬2026/1/4",
+      "track": "京都芝1600",
+      "eval": "S"
+    },
+    "decision": "hold-metadata-conflict",
+    "candidateId": null,
+    "reason": "新馬戦の距離矛盾のため新たな評価案は保留。既存の高湯温泉特別Fも変更しない。"
+  },
+  {
+    "horseName": "ダイシンドラゴン",
+    "sourceIndex": 0,
+    "original": {
+      "name": "福島2歳ステークス",
+      "eval": "C",
+      "comment": "3着。4角2番手から上がり37.5秒。通過順位は2→2。勝ち馬と0.4秒差。前残りの展開が向いた。逃げ馬とは離されて差は詰めれず。",
+      "track": "福島芝1200稍重",
+      "raceId": "race_day-2026-11-15_%E7%A6%8F%E5%B3%B6_9"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "明確な変更根拠不足。着順やクラスだけで評価を変更しない。"
+  },
+  {
+    "horseName": "ダイシンドラゴン",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "先行して粘って3着。ロスなく走れてスムーズな競馬。勝ち馬とは差を詰めれず",
+      "eval": "B",
+      "track": "中山芝1200",
+      "name": "カンナS"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "明確な変更根拠不足。着順やクラスだけで評価を変更しない。"
+  },
+  {
+    "horseName": "ダイシンドラゴン",
+    "sourceIndex": 2,
+    "original": {
+      "comment": "中団から伸びて3着。内でためれて外にスムーズにだせた。想像以上に走れており馬場得意だった？力出しきれた。",
+      "track": "函館芝1200重",
+      "eval": "B",
+      "name": "函館2歳S"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "明確な変更根拠不足。着順やクラスだけで評価を変更しない。"
+  },
+  {
+    "horseName": "ニシノベニトアイト",
+    "sourceIndex": 0,
+    "original": {
+      "track": "東京ダ1600稍重",
+      "name": "未勝利",
+      "eval": "D",
+      "comment": "中団から伸びきれず10着。4コーナー大外ぶん回し。流石に外回しすぎ。"
+    },
+    "decision": "new-proposal",
+    "candidateId": "RG-58a3ff9985f0",
+    "reason": "4コーナーで大外を回しすぎたと具体的に記載。10着を能力不足Dとして扱うより、ロスで能力を測りにくい参考外Fの見直し案。時計やロス量は未記載で、据置も含め承認待ち。"
+  },
+  {
+    "horseName": "ニシノベニトアイト",
+    "sourceIndex": 1,
+    "original": {
+      "track": "東京ダ1600",
+      "eval": "D",
+      "comment": "後方まま。砂かぶったが伸びに欠ける。先行したいか。",
+      "name": "3歳未勝利"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "明確な変更根拠不足。着順やクラスだけで評価を変更しない。"
+  },
+  {
+    "horseName": "ニシノベニトアイト",
+    "sourceIndex": 2,
+    "original": {
+      "eval": "D",
+      "name": "新馬2025/2/2",
+      "comment": "中団前目から伸びきれず5着。止まってはいないがじり足。ロスなく走れた。",
+      "track": "東京ダ1600"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "新馬5着だがロスなく走ってジリ足と記載。5着という理由だけでDを上げない。"
+  },
+  {
+    "horseName": "ニホンピロデルマー",
+    "sourceIndex": 0,
+    "original": {
+      "track": "中京ダ1400",
+      "eval": "D",
+      "comment": "大敗",
+      "name": "1勝クラス"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "明確な変更根拠不足。着順やクラスだけで評価を変更しない。"
+  },
+  {
+    "horseName": "ニホンピロデルマー",
+    "sourceIndex": 1,
+    "original": {
+      "track": "京都ダ1800",
+      "name": "未勝利",
+      "comment": "大敗",
+      "eval": "D"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "明確な変更根拠不足。着順やクラスだけで評価を変更しない。"
+  },
+  {
+    "horseName": "ニホンピロデルマー",
+    "sourceIndex": 2,
+    "original": {
+      "track": "",
+      "comment": "中団やや後ろ内からのびきれず。若干前が邪魔になっていたようにも見えたがのびきれておらず高評価はできない。",
+      "eval": "C",
+      "name": "新馬2024/1/27京都ダ1400"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "明確な変更根拠不足。着順やクラスだけで評価を変更しない。"
+  },
+  {
+    "horseName": "マイコンプリート",
+    "sourceIndex": 0,
+    "original": {
+      "comment": "行き足ついて先行して向正面でまくって逃げて粘って2着。折り合い全くついておらずまくったのも抑え効かなかったからの印象。よく粘って自力は見せたが次走おそらく折り合いつかない。",
+      "name": "3歳以上1勝クラス",
+      "eval": "A",
+      "track": "京都芝2200"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "折り合いがつかず抑えが利かない運びでも2着に粘った根拠があるためAを保持。"
+  },
+  {
+    "horseName": "マイコンプリート",
+    "sourceIndex": 1,
+    "original": {
+      "name": "3歳未勝利",
+      "eval": "S",
+      "track": "中京芝2200",
+      "comment": "行き足ついて先行して伸びて1着。スムーズな競馬も着差つけて圧勝。優秀な時計もかなりの高速馬場のため別の競馬場でどうか。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "着差をつけた圧勝・優秀な時計という強さの根拠がある。高速馬場や未勝利勝ちだけでSを下げない。"
+  }
+]

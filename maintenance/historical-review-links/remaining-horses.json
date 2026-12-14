@@ -15268,10 +15268,6 @@
       "n": 2
     },
     {
-      "name": "タイキルッジェーロ",
-      "n": 2
-    },
-    {
       "name": "タイショウロマン",
       "n": 2
     },
@@ -15445,10 +15441,6 @@
     },
     {
       "name": "ダイウン",
-      "n": 2
-    },
-    {
-      "name": "ダイシンドラゴン",
       "n": 2
     },
     {
@@ -16220,10 +16212,6 @@
       "n": 2
     },
     {
-      "name": "ニシノベニトアイト",
-      "n": 2
-    },
-    {
       "name": "ニシノライオネス",
       "n": 2
     },
@@ -16241,10 +16229,6 @@
     },
     {
       "name": "ニホンピロエール",
-      "n": 2
-    },
-    {
-      "name": "ニホンピロデルマー",
       "n": 2
     },
     {
@@ -17537,10 +17521,6 @@
     },
     {
       "name": "マイキオラ",
-      "n": 2
-    },
-    {
-      "name": "マイコンプリート",
       "n": 2
     },
     {
@@ -42670,6 +42650,21 @@
       "name": "スナークホクサイ",
       "heldReviews": 3,
       "report": "maintenance/historical-review-links/daily-maintenance/20261214-0900/README.md"
+    },
+    {
+      "name": "タイキルッジェーロ",
+      "heldReviews": 3,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261214-1100/README.md"
+    },
+    {
+      "name": "ニシノベニトアイト",
+      "heldReviews": 1,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261214-1100/README.md"
+    },
+    {
+      "name": "ニホンピロデルマー",
+      "heldReviews": 3,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261214-1100/README.md"
     }
   ],
   "recentProfileLookupPending": [
@@ -43706,7 +43701,7 @@
       "n": 5
     }
   ],
-  "lastUpdatedAt": "2026-12-14T00:05:18.806284+00:00",
+  "lastUpdatedAt": "2026-12-14T02:04:01.120555+00:00",
   "priorityUpdate": {
     "report": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/README.md",
     "runners": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/runners-status.json",
@@ -43740,11 +43735,11 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261214-0900",
-    "report": "maintenance/historical-review-links/daily-maintenance/20261214-0900/README.md",
-    "batch": "batch-091",
+    "run": "20261214-1100",
+    "report": "maintenance/historical-review-links/daily-maintenance/20261214-1100/README.md",
+    "batch": "batch-092",
     "newPreparedReviews": 6,
-    "heldReviews": 8,
+    "heldReviews": 7,
     "dbReads": 0,
     "dbWrites": 0,
     "dbPaused": true
@@ -44019,13 +44014,13 @@
   ],
   "officialAccessState": {
     "status": "HTTP200-full-profile-body",
-    "lastCheckedAt": "2026-12-14T00:05:18.806284+00:00",
+    "lastCheckedAt": "2026-12-14T02:04:01.120555+00:00",
     "nextHorseCandidates": [
-      "タイキルッジェーロ",
-      "ダイシンドラゴン",
-      "ニシノベニトアイト",
-      "ニホンピロデルマー",
-      "マイコンプリート"
+      "マグノリアロード",
+      "メイショウヒタカミ",
+      "モミスケ",
+      "ユイノリュウギ",
+      "リラカリス"
     ],
     "policy": "Resume acquisition slowly on new horses; use cached full histories and stop new requests for the run after a renewed 403. Keep Metropolitan deferred. DB0 during preparation.",
     "lastManualAttempt": "maintenance/historical-review-links/daily-maintenance/20261209-manual/README.md",
@@ -44345,6 +44340,21 @@
       "sdReviewsChecked": 10,
       "newCandidates": 2,
       "report": "maintenance/historical-review-links/daily-maintenance/20261214-0900/README.md"
+    },
+    {
+      "run": "20261214-1100",
+      "horses": [
+        "タイキルッジェーロ",
+        "ダイシンドラゴン",
+        "ニシノベニトアイト",
+        "ニホンピロデルマー",
+        "マイコンプリート"
+      ],
+      "reviewsChecked": 15,
+      "sdReviewsChecked": 8,
+      "newCandidates": 1,
+      "metadataHolds": 1,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261214-1100/README.md"
     }
   ],
   "lastGradeApproval": {
@@ -45483,6 +45493,20 @@
       "complete": 5,
       "reviewsChecked": 14,
       "newPreparedReviews": 6
+    },
+    {
+      "run": "20261214-1100",
+      "histories": "maintenance/historical-review-links/batch-092/official-histories.json",
+      "horses": [
+        "タイキルッジェーロ",
+        "ダイシンドラゴン",
+        "ニシノベニトアイト",
+        "ニホンピロデルマー",
+        "マイコンプリート"
+      ],
+      "complete": 5,
+      "reviewsChecked": 15,
+      "newPreparedReviews": 6
     }
   ],
   "lastApplyCheck": {
@@ -45502,5 +45526,13 @@
     "verifiedGrades": 34,
     "materializedSavedLinks": 146,
     "extraDbReads": 0
-  }
+  },
+  "reviewMetadataHolds": [
+    {
+      "horseName": "タイキルッジェーロ",
+      "review": "新馬2026/1/4",
+      "reason": "app京都芝1600 vs official京都芝1800",
+      "report": "maintenance/historical-review-links/daily-maintenance/20261214-1100/README.md"
+    }
+  ]
 }

@@ -1,0 +1,18 @@
+{
+  "id": "batch-092",
+  "preparedAt": "2026-12-14T02:01:31.644Z",
+  "officialHistories": 5,
+  "completeOfficialHistories": 5,
+  "confirmedHorses": 3,
+  "confirmedReviews": 6,
+  "heldReviews": 6,
+  "heldReasons": {
+    "horse-identity-anchor-mismatch": 3,
+    "ambiguous-official-races": 1,
+    "generic-without-own-finish": 2
+  },
+  "dbReads": 0,
+  "dbWrites": 0,
+  "planSha256": "6ee22a4171367eb2081148c80954275fc7aefbc4c2e14c9f7a62a2e20ad970d1",
+  "fullDatabaseMatchingComplete": false
+}
