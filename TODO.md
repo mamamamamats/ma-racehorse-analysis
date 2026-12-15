@@ -1,3 +1,8 @@
+## 2026/12/16 ユーザー承認による未勝利S修正
+
+- 有利条件が明記されたS→Bを227件保存。[原文付き結果](maintenance/review-grade-audit/20261216-favorable-s-approved/README.md)。
+- 保留1093件、承認計画未適用0件。保存済みを再提案・再適用しない。従来の具体的候補2件は未承認のまま。
+
 ## 2026/12/15 ユーザー方針：未勝利S見直し
 
 - 未勝利Sは原則なし、全体でもSは例外。 [最新方針](maintenance/review-grade-audit/POLICY.md)。
