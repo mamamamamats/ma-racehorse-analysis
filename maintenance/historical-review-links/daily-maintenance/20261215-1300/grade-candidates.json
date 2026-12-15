@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-de739cf0eaad",
+      "horseName": "コスモブラック",
+      "sourceIndex": 0,
+      "original": {
+        "track": "京都芝2000",
+        "comment": "先行して伸びきれず6着。スムーズな競馬も伸び負け。ややペース早かったか。時計的には悪くない。",
+        "eval": "D",
+        "name": "2歳未勝利"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "スムーズに先行して伸び負けた点は考慮する一方、6着でも「ややペース早かったか」「時計的には悪くない」と記載。能力を最低点DとするよりCで保留評価する案。A/Bへは上げず、時計・着差の数値がないためD据置も含め最終承認待ち。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-15"
+    }
+  ]
+}

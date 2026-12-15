@@ -1,0 +1,160 @@
+[
+  {
+    "horseName": "コイゾラ",
+    "sourceIndex": 0,
+    "original": {
+      "track": "札幌芝1500稍重",
+      "name": "2歳未勝利",
+      "comment": "中団後ろまま。位置悪かったがジリ足",
+      "eval": "D"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "ジリ足・展開が向いて伸び負けという本文。10着でも4着まで大きく離されていないCを、着順だけでDに下げない。本人着順のない未勝利Dは紐付け保留。"
+  },
+  {
+    "horseName": "コイゾラ",
+    "sourceIndex": 1,
+    "original": {
+      "name": "新馬2026/8/2",
+      "eval": "C",
+      "track": "新潟芝1600",
+      "comment": "先行して伸びきれず10着。スローペースの展開が向いて伸び負け。4着まで大きく離されているわけではないが評価はできない。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "ジリ足・展開が向いて伸び負けという本文。10着でも4着まで大きく離されていないCを、着順だけでDに下げない。本人着順のない未勝利Dは紐付け保留。"
+  },
+  {
+    "horseName": "コサージュ",
+    "sourceIndex": 0,
+    "original": {
+      "track": "京都ダ1400",
+      "eval": "D",
+      "comment": "二の足で中団につけて伸びきれず9着。直線時点で前の馬が上位も着差ある。",
+      "name": "2歳未勝利"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "位置取り不向きの記載はあるが着差あり・9着。能力判定困難な決定的不利と断定できず、D→Fを急がない。"
+  },
+  {
+    "horseName": "コサージュ",
+    "sourceIndex": 1,
+    "original": {
+      "eval": "D",
+      "comment": "中団後方から伸びきれず9着。位置悪く前有利の展開が向かず。着差ある。",
+      "name": "新馬2025/11/15",
+      "track": "京都ダ1200"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "位置取り不向きの記載はあるが着差あり・9着。能力判定困難な決定的不利と断定できず、D→Fを急がない。"
+  },
+  {
+    "horseName": "コスモアルペジオ",
+    "sourceIndex": 0,
+    "original": {
+      "eval": "D",
+      "comment": "10着。4角12番手から上がり36.7秒。後方から前を捕らえきれず。勝ち馬から1.6秒差。後ろすぎて外走っていたが差を詰めれずジリ足",
+      "name": "3歳以上1勝クラス",
+      "track": "新潟芝2000重",
+      "raceId": "race_day-2026-10-25_%E6%96%B0%E6%BD%9F_7"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "後方/外を走ったロスはあるが、差を詰められずジリ足・先行して展開向きでも10着という本文。Dを保持し、位置取りだけでFにしない。"
+  },
+  {
+    "horseName": "コスモアルペジオ",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "行き足ついて先行して伸びきれず10着。外枠から先行できてスローペースの展開が向いたがジリ足。",
+      "eval": "D",
+      "track": "東京芝2000",
+      "name": "3歳以上1勝クラス"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "後方/外を走ったロスはあるが、差を詰められずジリ足・先行して展開向きでも10着という本文。Dを保持し、位置取りだけでFにしない。"
+  },
+  {
+    "horseName": "コスモアルペジオ",
+    "sourceIndex": 2,
+    "original": {
+      "comment": "中団後ろから伸びきれず10着。ジリ足。",
+      "eval": "D",
+      "track": "中山芝2000",
+      "name": "新馬2025/12/28"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "後方/外を走ったロスはあるが、差を詰められずジリ足・先行して展開向きでも10着という本文。Dを保持し、位置取りだけでFにしない。"
+  },
+  {
+    "horseName": "コスモブラック",
+    "sourceIndex": 0,
+    "original": {
+      "track": "京都芝2000",
+      "comment": "先行して伸びきれず6着。スムーズな競馬も伸び負け。ややペース早かったか。時計的には悪くない。",
+      "eval": "D",
+      "name": "2歳未勝利"
+    },
+    "decision": "new-proposal",
+    "candidateId": "RG-de739cf0eaad",
+    "reason": "スムーズに先行して伸び負けた点は考慮する一方、6着でも「ややペース早かったか」「時計的には悪くない」と記載。能力を最低点DとするよりCで保留評価する案。A/Bへは上げず、時計・着差の数値がないためD据置も含め最終承認待ち。"
+  },
+  {
+    "horseName": "コスモブラック",
+    "sourceIndex": 1,
+    "original": {
+      "eval": "D",
+      "track": "京都芝2000重",
+      "name": "新馬2025/10/4",
+      "comment": "中団前目につけて伸びきれず6着。直線時点で前の馬が上位。とまってはいない。ロスなく走れた。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "ロスなく6着、止まってはいないという本文にCの余地はあるが、時計や着差の根拠がなく追加変更案は出さずD保持。"
+  },
+  {
+    "horseName": "サザンキンレンカ",
+    "sourceIndex": 0,
+    "original": {
+      "name": "2歳未勝利",
+      "eval": "B",
+      "track": "東京ダ1300",
+      "comment": "1着。4角6番手から上がり36.7秒。勝ち時計1:19.9。2着にハナ差。通過順位は6→6。進路空いてスムーズな競馬でなんとか差しきれた",
+      "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_1"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "スムーズに僅差で勝ったB、4着でも止まっていないB、上位に完敗のCは本文と大きな矛盾なし。"
+  },
+  {
+    "horseName": "サザンキンレンカ",
+    "sourceIndex": 1,
+    "original": {
+      "name": "2歳未勝利",
+      "track": "新潟芝1000",
+      "eval": "B",
+      "comment": "中団から伸びきれず4着。止まっていないが他馬と足色同じ。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "スムーズに僅差で勝ったB、4着でも止まっていないB、上位に完敗のCは本文と大きな矛盾なし。"
+  },
+  {
+    "horseName": "サザンキンレンカ",
+    "sourceIndex": 2,
+    "original": {
+      "comment": "先行して伸びきれず7着。ロスなく立ち回れて上位には完敗。",
+      "eval": "C",
+      "track": "新潟ダ1200稍重",
+      "name": "新馬2026/7/25"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "スムーズに僅差で勝ったB、4着でも止まっていないB、上位に完敗のCは本文と大きな矛盾なし。"
+  }
+]

@@ -21428,10 +21428,6 @@
       "n": 1
     },
     {
-      "name": "コイゾラ",
-      "n": 1
-    },
-    {
       "name": "コイバナ",
       "n": 1
     },
@@ -21464,15 +21460,7 @@
       "n": 1
     },
     {
-      "name": "コサージュ",
-      "n": 1
-    },
-    {
       "name": "コスモへリアンサス",
-      "n": 1
-    },
-    {
-      "name": "コスモアルペジオ",
       "n": 1
     },
     {
@@ -21493,10 +21481,6 @@
     },
     {
       "name": "コスモバルムンク",
-      "n": 1
-    },
-    {
-      "name": "コスモブラック",
       "n": 1
     },
     {
@@ -21741,10 +21725,6 @@
     },
     {
       "name": "サクラトップワード",
-      "n": 1
-    },
-    {
-      "name": "サザンキンレンカ",
       "n": 1
     },
     {
@@ -42630,6 +42610,11 @@
       "name": "キャスケード",
       "heldReviews": 2,
       "report": "maintenance/historical-review-links/daily-maintenance/20261215-1100/README.md"
+    },
+    {
+      "name": "コイゾラ",
+      "heldReviews": 1,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261215-1300/README.md"
     }
   ],
   "recentProfileLookupPending": [
@@ -43666,7 +43651,7 @@
       "n": 5
     }
   ],
-  "lastUpdatedAt": "2026-12-15T02:05:34.326970+00:00",
+  "lastUpdatedAt": "2026-12-15T04:01:00.129744+00:00",
   "priorityUpdate": {
     "report": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/README.md",
     "runners": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/runners-status.json",
@@ -43700,11 +43685,11 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261215-1100",
-    "report": "maintenance/historical-review-links/daily-maintenance/20261215-1100/README.md",
-    "batch": "batch-096",
-    "newPreparedReviews": 6,
-    "heldReviews": 4,
+    "run": "20261215-1300",
+    "report": "maintenance/historical-review-links/daily-maintenance/20261215-1300/README.md",
+    "batch": "batch-097",
+    "newPreparedReviews": 9,
+    "heldReviews": 1,
     "dbReads": 0,
     "dbWrites": 0
   },
@@ -43978,13 +43963,13 @@
   ],
   "officialAccessState": {
     "status": "HTTP200-full-profile-body",
-    "lastCheckedAt": "2026-12-15T02:05:34.326970+00:00",
+    "lastCheckedAt": "2026-12-15T04:01:00.129744+00:00",
     "nextHorseCandidates": [
-      "コイゾラ",
-      "コサージュ",
-      "コスモアルペジオ",
-      "コスモブラック",
-      "サザンキンレンカ"
+      "サンシルヴァリー",
+      "シャイニーヒーロー",
+      "シャンドラテ",
+      "シュプレヒコール",
+      "スカット"
     ],
     "policy": "Resume acquisition slowly on new horses; use cached full histories and stop new requests for the run after a renewed 403. Keep Metropolitan deferred. DB0 during preparation.",
     "lastManualAttempt": "maintenance/historical-review-links/daily-maintenance/20261209-manual/README.md",
@@ -44374,6 +44359,19 @@
       "reviewsChecked": 11,
       "newCandidates": 1,
       "report": "maintenance/historical-review-links/daily-maintenance/20261215-1100/README.md"
+    },
+    {
+      "run": "20261215-1300",
+      "horses": [
+        "コイゾラ",
+        "コサージュ",
+        "コスモアルペジオ",
+        "コスモブラック",
+        "サザンキンレンカ"
+      ],
+      "reviewsChecked": 12,
+      "newCandidates": 1,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261215-1300/README.md"
     }
   ],
   "lastGradeApproval": {
@@ -45579,6 +45577,20 @@
       "complete": 5,
       "reviewsChecked": 11,
       "newPreparedReviews": 6
+    },
+    {
+      "run": "20261215-1300",
+      "histories": "maintenance/historical-review-links/batch-097/official-histories.json",
+      "horses": [
+        "コイゾラ",
+        "コサージュ",
+        "コスモアルペジオ",
+        "コスモブラック",
+        "サザンキンレンカ"
+      ],
+      "complete": 5,
+      "reviewsChecked": 12,
+      "newPreparedReviews": 9
     }
   ],
   "lastApplyCheck": {
