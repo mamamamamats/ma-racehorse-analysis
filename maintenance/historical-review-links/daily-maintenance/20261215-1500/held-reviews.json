@@ -1,0 +1,59 @@
+[
+  {
+    "horse": "シャイニーヒーロー",
+    "index": 0,
+    "run": {
+      "comment": "中団後ろからズルズル後退。直線時点で後ろすぎた。",
+      "track": "札幌芝1800稍重",
+      "name": "2歳未勝利",
+      "eval": "D"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2026/8/29"
+    ],
+    "reason": "本人着順が本文にないため、公式候補が1件でも対象回顧を確定しない。"
+  },
+  {
+    "horse": "シャンドラテ",
+    "index": 0,
+    "run": {
+      "track": "中京ダ1800",
+      "eval": "D",
+      "comment": "逃げて粘れず。マイペースでどスローペースで負けすぎ。50キロ",
+      "name": "3歳以上1勝クラス"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2026/8/2"
+    ],
+    "reason": "本人着順が本文にないため、公式候補が1件でも対象回顧を確定しない。"
+  },
+  {
+    "horse": "スカット",
+    "index": 1,
+    "run": {
+      "name": "新馬2026/1/12",
+      "comment": "中団から伸びて3着。外回したが砂を被らず走れた。上位とは着差あり時計早くない",
+      "eval": "B",
+      "track": "中山ダ1200"
+    },
+    "status": "missing-app-race",
+    "candidateDates": [
+      "2026/1/12"
+    ],
+    "reason": "公式の対象日・本人着順は確認できるが、対象馬が存在する対応アプリ出馬表が見つからず保留。"
+  },
+  {
+    "horse": "シャンドラテ",
+    "index": 1,
+    "run": {
+      "comment": "中団前目から伸びきれず。伸びに欠ける。",
+      "eval": "C",
+      "track": "京都ダ1400稍重",
+      "name": "新馬2025/11/9"
+    },
+    "status": "debut-without-own-finish",
+    "reason": "新馬日付はあるが本文に本人着順がなく、候補1件や配列順だけでは確定しない。"
+  }
+]

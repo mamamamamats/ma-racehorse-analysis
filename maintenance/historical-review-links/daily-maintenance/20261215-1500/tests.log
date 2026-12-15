@@ -1,0 +1,115 @@
+✔ rechecks latest review by content, keeps latest order and raw Firestore types, updates only races with precondition (6.269954ms)
+✔ rerun after commit or interrupted checkpoint does not produce a second write (0.501321ms)
+✔ changed reviews, duplicate text, other saved IDs, and an occupied target are held without writes (0.546868ms)
+✔ prepared default preview works from another directory without Firestore reads or writes (130.03621ms)
+apply: read 1, saved 1 horses / 1 reviews
+{
+  "mode": "apply",
+  "planSha256": "f1505be5cafc507bc76a492c322f1040f5594224dbac6f16341d780a55129bbd",
+  "plannedReviews": 2,
+  "knownCompletedReviews": 0,
+  "pendingHorses": 2,
+  "pendingReviews": 2,
+  "selectedHorses": 2,
+  "readHorses": 1,
+  "savedHorses": 1,
+  "linkedReviews": 1,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": {
+    "name": "B",
+    "error": "Firestore HTTP 429 RESOURCE_EXHAUSTED"
+  },
+  "backupDirectory": "/tmp/historical-links-test-HUMZtt/backups/run-k3LX0p"
+}
+check-live: read 1, saved 0 horses / 0 reviews
+{
+  "mode": "check-live",
+  "planSha256": "f1505be5cafc507bc76a492c322f1040f5594224dbac6f16341d780a55129bbd",
+  "plannedReviews": 2,
+  "knownCompletedReviews": 1,
+  "pendingHorses": 1,
+  "pendingReviews": 1,
+  "selectedHorses": 1,
+  "readHorses": 1,
+  "savedHorses": 0,
+  "linkedReviews": 0,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null,
+  "backupDirectory": "/tmp/historical-links-test-HUMZtt/backups/run-9azjLt",
+  "readyReviews": 1
+}
+apply: read 1, saved 1 horses / 1 reviews
+{
+  "mode": "apply",
+  "planSha256": "f1505be5cafc507bc76a492c322f1040f5594224dbac6f16341d780a55129bbd",
+  "plannedReviews": 2,
+  "knownCompletedReviews": 1,
+  "pendingHorses": 1,
+  "pendingReviews": 1,
+  "selectedHorses": 1,
+  "readHorses": 1,
+  "savedHorses": 1,
+  "linkedReviews": 1,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null,
+  "backupDirectory": "/tmp/historical-links-test-HUMZtt/backups/run-dAvs4F"
+}
+{
+  "mode": "offline-preview",
+  "planSha256": "f1505be5cafc507bc76a492c322f1040f5594224dbac6f16341d780a55129bbd",
+  "plannedReviews": 2,
+  "knownCompletedReviews": 2,
+  "pendingHorses": 0,
+  "pendingReviews": 0,
+  "selectedHorses": 0,
+  "readHorses": 0,
+  "savedHorses": 0,
+  "linkedReviews": 0,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null
+}
+✔ quota stops immediately; successful checkpoint survives retry and read-only check never commits (37.132611ms)
+✔ a later date/course correction cannot be overwritten by a prepared match with identical prose (0.464916ms)
+✔ compatible live raceRef annotations and their original Firestore types survive linking (0.47214ms)
+{
+  "mode": "offline-preview",
+  "planSha256": "75ec172337b912f5b8181a61a5434de2c54920451e7920da5e60371eef83b23d",
+  "plannedReviews": 1,
+  "knownCompletedReviews": 1,
+  "pendingHorses": 0,
+  "pendingReviews": 0,
+  "selectedHorses": 0,
+  "readHorses": 0,
+  "savedHorses": 0,
+  "linkedReviews": 0,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null
+}
+✔ persisted non-default completion records survive a fresh workspace without live reads (5.80894ms)
+✔ dated debut opt-in requires exact date, own finish and course and preserves default exclusion (338.277716ms)
+✔ missing reviews do not shift alignment: each review matches its own official facts (3.586386ms)
+✔ two official starts remain ambiguous even if only one appears in app starting lists (0.349939ms)
+✔ same course alone or vague generic text does not authorize a link (0.249075ms)
+✔ incomplete official history, different horse identity, missing app cards and duplicate targets are held (0.500264ms)
+✔ first-sentence own placing supports kanji and ignores another horse and position numbers (0.379274ms)
+✔ course, explicit going, age restriction and obstacle type must agree (0.226183ms)
+✔ date-and-venue in a debut title can validate identity without assuming review chronology (0.975759ms)
+✔ official headings with spaces resolve names and a complete start table (49.124552ms)
+✔ missing rows or mismatched page layouts cannot be treated as full official history (91.380931ms)
+✔ linked image badges in headings never become horse names (46.100923ms)
+✔ conflicting cached table rows are held and footer help is not a table boundary (81.81384ms)
+✔ all named official URL variants resolve before unnamed table fragments (44.50882ms)
+✔ two explicit horse names for the same official URL never authorize a history (37.779798ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1231.418466
