@@ -1,0 +1,120 @@
+[
+  {
+    "horseName": "アルデシンザン",
+    "sourceIndex": 0,
+    "original": {
+      "comment": "スタート悪くなく中団前目から伸びきれず4着。折り合いイマイチで届かずも伸び負けてはいない。",
+      "eval": "B",
+      "name": "2歳未勝利",
+      "track": "札幌芝1500稍重"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "折り合い課題があり4着、伸び負けてはいない本文のBに明確な不整合なし。"
+  },
+  {
+    "horseName": "アンデルストープ",
+    "sourceIndex": 0,
+    "original": {
+      "comment": "中団前目につけたが位置取れず直線時点で後方まま。位置ズルズル下げてしまった。プラス12キロ。",
+      "track": "福島芝1800",
+      "eval": "D",
+      "name": "2歳未勝利"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "位置を下げたDは参考外の余地もあるが、不利の原因や本人着順が不明。対象日も未確定のためFへの変更案は出さず、原文を保留として残す。"
+  },
+  {
+    "horseName": "アンデルストープ",
+    "sourceIndex": 1,
+    "original": {
+      "track": "札幌芝1500稍重",
+      "name": "新馬2025/8/23",
+      "comment": "スタート良かったが早めにまくられて伸びきれず。着差つけられた。",
+      "eval": "B"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "現在の本文に明確な評価不整合は見つからず。クラス・着順だけで変更しない。"
+  },
+  {
+    "horseName": "アヴレディール",
+    "sourceIndex": 0,
+    "original": {
+      "eval": "B",
+      "raceId": "race_day-2026-11-14_%E4%BA%AC%E9%83%BD_1",
+      "comment": "1着。最終角2番手から上がり37.5秒。通過順位は2→2。",
+      "name": "2歳未勝利",
+      "track": "京都ダ1400"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "現在の本文に明確な評価不整合は見つからず。クラス・着順だけで変更しない。"
+  },
+  {
+    "horseName": "アヴレディール",
+    "sourceIndex": 1,
+    "original": {
+      "track": "札幌芝1500稍重",
+      "name": "2歳未勝利",
+      "eval": "F",
+      "comment": "二の足で中団前目につけて伸びきれず5着。外回して動くロスあり内走った馬が上位。評価下げず。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "外を回して動いたロスがあり内を走った馬が上位と明記されたFを保持。"
+  },
+  {
+    "horseName": "イニシャルポイント",
+    "sourceIndex": 0,
+    "original": {
+      "eval": "B",
+      "track": "東京芝1800",
+      "name": "2歳未勝利",
+      "comment": "番手から伸びて1着。スムーズな競馬で前残りの展開が向いた。小頭数で力上位だったか。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "スムーズな競馬で前有利の条件が向いたという本文にBは整合。勝った・未勝利という理由では上下させない。"
+  },
+  {
+    "horseName": "イニシャルポイント",
+    "sourceIndex": 1,
+    "original": {
+      "track": "新潟ダ1200稍重",
+      "comment": "先行して伸びて2着。スムーズな競馬で前有利の展開と馬場が向いた。力出しきれて勝ち馬には完敗。",
+      "name": "新馬2026/7/25",
+      "eval": "B"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "スムーズな競馬で前有利の条件が向いたという本文にBは整合。勝った・未勝利という理由では上下させない。"
+  },
+  {
+    "horseName": "エイユーサクラ",
+    "sourceIndex": 0,
+    "original": {
+      "name": "3歳以上1勝クラス",
+      "eval": "B",
+      "comment": "逃げて粘って3着。マイペースで走れてスローペースの展開が向いた。完璧な競馬で上位には伸び負け。",
+      "track": "阪神ダ1200"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "現在の本文に明確な評価不整合は見つからず。クラス・着順だけで変更しない。"
+  },
+  {
+    "horseName": "エイユーサクラ",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "逃げて粘りきれず7着。スムーズな競馬で内前有利の展開が向いた。",
+      "name": "新馬2025/12/21",
+      "eval": "D",
+      "track": "中京ダ1400稍重"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "内前有利の展開・馬場が向いてスムーズに逃げたが7着。展開不向きとは読めず、Dを単純に引き上げない。"
+  }
+]
