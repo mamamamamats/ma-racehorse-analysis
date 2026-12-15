@@ -105,5 +105,15 @@
   "lastApplyDbReadAttempts": 15,
   "dbPaused": false,
   "pendingPreparedReviews": 5,
-  "cumulativeSavedReviews": 25558
+  "cumulativeSavedReviews": 25558,
+  "latestGradePolicy": "maintenance/review-grade-audit/POLICY.md",
+  "ungradedMaidenSAudit": {
+    "report": "maintenance/review-grade-audit/20261215-maiden-s/README.md",
+    "candidates": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+    "extractedReviews": 1320,
+    "priorityTextFlagged": 603,
+    "proposedGradesAssigned": 0,
+    "status": "extracted-awaiting-individual-review",
+    "dbChanges": 0
+  }
 }

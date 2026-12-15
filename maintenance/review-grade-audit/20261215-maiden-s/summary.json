@@ -1,0 +1,22 @@
+{
+  "source": "public-keiba-data.json.zip",
+  "sourceZipSha256": "19771aee0e20771674b87ce73489b329aa1bd3d3a5613d3c0e2fea05971905c7",
+  "sourceExportedAt": "2026-12-13T02:29:12.163Z",
+  "sourceSnapshots": "includes successful public per-horse patches through Dec15",
+  "physicalReviews": 1320,
+  "uniqueCandidateIds": 1320,
+  "horses": 1226,
+  "groups": {
+    "有利条件・時計の記述あり": 603,
+    "有利条件と強さの記述が混在": 21,
+    "原文の個別確認": 614,
+    "不利・時計・ラップ等の記述あり": 81,
+    "分類確認": 1
+  },
+  "ambiguousDuplicateGroups": 0,
+  "candidatesWithPreviousDecision": 0,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "gradeChanges": 0,
+  "automaticGradeProposals": false
+}
