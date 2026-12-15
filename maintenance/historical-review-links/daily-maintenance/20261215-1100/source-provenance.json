@@ -1,0 +1,65 @@
+{
+  "source": "local-public-ZIP-no-DB",
+  "sourceZipSha256": "fc7b0f7ac1ac90084d962a1ed4b0985438617fad5c4880171d825430642e7a47",
+  "sourceExportedAt": "2026-12-13T02:29:12.163Z",
+  "masterHorses": 13365,
+  "masterRaceDays": 328,
+  "replayMaster": "maintenance/historical-review-links/batch-096/matching-master.json.gz",
+  "replayMasterSha256": "12f3e4f4219b0b436a0f2ecae5494fc76b828361e5ca13f08e5ee38815cae934",
+  "officialHistories": "maintenance/historical-review-links/batch-096/official-histories.json",
+  "officialHistoriesSha256": "a83f6ece27f9bf16bb9d45d3c75096c161f7945f2fdaf747583458fe06b9af84",
+  "sourcesManifest": "maintenance/historical-review-links/batch-096/sources-manifest.json",
+  "rawFiles": [
+    {
+      "path": "maintenance/historical-review-links/batch-096/matching-master.json.gz",
+      "sha256": "12f3e4f4219b0b436a0f2ecae5494fc76b828361e5ca13f08e5ee38815cae934"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-096/profile-01.headers.gz",
+      "sha256": "f799bce0640d2b2fa6c8ebfc02263ab1127552908dd7316ce388fc29f5e14f33"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-096/profile-01.html.gz",
+      "sha256": "4208da5ca5fc21bcbf3103517821dbc4c1db8d595ecaf063991f0389ebb33ae8"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-096/profile-02.headers.gz",
+      "sha256": "56b23ad0d298787f25ce9e2a77b8b47914222426834b61aa1c8e534b59e9d107"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-096/profile-02.html.gz",
+      "sha256": "5b0977d17df68ecc1f1b19806558e8df2c66e717465b52a26dd52cdfec683c68"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-096/profile-03.headers.gz",
+      "sha256": "b9abbb3c6d5c5aa4fc27e9f7fee88235a61d0e5bb169090204dd6473d8ef97c8"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-096/profile-03.html.gz",
+      "sha256": "9aa61946b150e89efd2779751afd8e53bbc29fce894ca7a7cd88830822ca1ec6"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-096/profile-04.headers.gz",
+      "sha256": "2ddf63a4495fdd4bed34ae0798a9887c6198a741730de2d8a401ccf3ad201836"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-096/profile-04.html.gz",
+      "sha256": "b05f4655c56eb99dfff20bfc3ebf4e1a8fc44c093ebcb42cc5b73eb74e5533e7"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-096/profile-05.headers.gz",
+      "sha256": "e248678710d5a4a01b8a070d9224c1e3159b50cdd4a3ad4ed8511e40bca88b20"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-096/profile-05.html.gz",
+      "sha256": "4e278928dd3ad86e5aedca97b3d35d0e47631ee8d3bfaf3fb3bae7a0d7b273ac"
+    },
+    {
+      "path": "maintenance/historical-review-links/batch-096/source-responses.json.gz",
+      "sha256": "f907cbc06ac617f594950a921a8ae4e5eac7a37b6104790be018759a157521ab"
+    }
+  ],
+  "upcomingRegisteredDays": [],
+  "priorityPolicy": "公開JSONの今後の出走予定を確認。未登録のため全体の未確認馬を進めた。次回候補は回顧件数降順・完全公式履歴未取得の馬。",
+  "sourceCodeCommit": "5f42183b3b6b4aab3fb0695cd0dc6e7cce406df6"
+}

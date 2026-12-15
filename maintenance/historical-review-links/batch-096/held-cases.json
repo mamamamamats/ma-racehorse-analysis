@@ -1,0 +1,27 @@
+[
+  {
+    "horse": "エルモサカスターノ",
+    "index": 0,
+    "run": {
+      "track": "京都ダ1400",
+      "eval": "D",
+      "name": "3歳1勝クラス",
+      "comment": "中団から伸びきれず。ジリ足"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2026/5/31"
+    ]
+  },
+  {
+    "horse": "キャスケード",
+    "index": 0,
+    "run": {
+      "name": "2歳未勝利",
+      "comment": "スタートイマイチで後方から伸びきれず8着。内が空いていたが位置悪かった。スタート課題",
+      "eval": "D",
+      "track": "阪神ダ1400"
+    },
+    "status": "horse-identity-anchor-mismatch"
+  }
+]

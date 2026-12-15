@@ -20248,10 +20248,6 @@
       "n": 1
     },
     {
-      "name": "エルモサカスターノ",
-      "n": 1
-    },
-    {
       "name": "エルル",
       "n": 1
     },
@@ -20457,10 +20453,6 @@
     },
     {
       "name": "オンテンバール",
-      "n": 1
-    },
-    {
-      "name": "オーケーエース",
       "n": 1
     },
     {
@@ -20700,10 +20692,6 @@
       "n": 1
     },
     {
-      "name": "カローナ",
-      "n": 1
-    },
-    {
       "name": "カワキタスズリノ",
       "n": 1
     },
@@ -20849,10 +20837,6 @@
     },
     {
       "name": "キムタックフェイス",
-      "n": 1
-    },
-    {
-      "name": "キャスケード",
       "n": 1
     },
     {
@@ -21409,10 +21393,6 @@
     },
     {
       "name": "ケンシロウワールド",
-      "n": 1
-    },
-    {
-      "name": "ケンブリッジグレイ",
       "n": 1
     },
     {
@@ -42640,6 +42620,16 @@
       "name": "アンデルストープ",
       "heldReviews": 2,
       "report": "maintenance/historical-review-links/daily-maintenance/20261215-0900/README.md"
+    },
+    {
+      "name": "エルモサカスターノ",
+      "heldReviews": 2,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261215-1100/README.md"
+    },
+    {
+      "name": "キャスケード",
+      "heldReviews": 2,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261215-1100/README.md"
     }
   ],
   "recentProfileLookupPending": [
@@ -43676,7 +43666,7 @@
       "n": 5
     }
   ],
-  "lastUpdatedAt": "2026-12-15T00:05:04.421680+00:00",
+  "lastUpdatedAt": "2026-12-15T02:05:34.326970+00:00",
   "priorityUpdate": {
     "report": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/README.md",
     "runners": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/runners-status.json",
@@ -43710,11 +43700,11 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261215-0900",
-    "report": "maintenance/historical-review-links/daily-maintenance/20261215-0900/README.md",
-    "batch": "batch-095",
+    "run": "20261215-1100",
+    "report": "maintenance/historical-review-links/daily-maintenance/20261215-1100/README.md",
+    "batch": "batch-096",
     "newPreparedReviews": 6,
-    "heldReviews": 2,
+    "heldReviews": 4,
     "dbReads": 0,
     "dbWrites": 0
   },
@@ -43988,13 +43978,13 @@
   ],
   "officialAccessState": {
     "status": "HTTP200-full-profile-body",
-    "lastCheckedAt": "2026-12-15T00:05:04.421680+00:00",
+    "lastCheckedAt": "2026-12-15T02:05:34.326970+00:00",
     "nextHorseCandidates": [
-      "エルモサカスターノ",
-      "オーケーエース",
-      "カローナ",
-      "キャスケード",
-      "ケンブリッジグレイ"
+      "コイゾラ",
+      "コサージュ",
+      "コスモアルペジオ",
+      "コスモブラック",
+      "サザンキンレンカ"
     ],
     "policy": "Resume acquisition slowly on new horses; use cached full histories and stop new requests for the run after a renewed 403. Keep Metropolitan deferred. DB0 during preparation.",
     "lastManualAttempt": "maintenance/historical-review-links/daily-maintenance/20261209-manual/README.md",
@@ -44371,6 +44361,19 @@
       "reviewsChecked": 9,
       "newCandidates": 0,
       "report": "maintenance/historical-review-links/daily-maintenance/20261215-0900/README.md"
+    },
+    {
+      "run": "20261215-1100",
+      "horses": [
+        "エルモサカスターノ",
+        "オーケーエース",
+        "カローナ",
+        "キャスケード",
+        "ケンブリッジグレイ"
+      ],
+      "reviewsChecked": 11,
+      "newCandidates": 1,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261215-1100/README.md"
     }
   ],
   "lastGradeApproval": {
@@ -45562,6 +45565,20 @@
       "complete": 5,
       "reviewsChecked": 9,
       "newPreparedReviews": 6
+    },
+    {
+      "run": "20261215-1100",
+      "histories": "maintenance/historical-review-links/batch-096/official-histories.json",
+      "horses": [
+        "エルモサカスターノ",
+        "オーケーエース",
+        "カローナ",
+        "キャスケード",
+        "ケンブリッジグレイ"
+      ],
+      "complete": 5,
+      "reviewsChecked": 11,
+      "newPreparedReviews": 6
     }
   ],
   "lastApplyCheck": {
@@ -45617,6 +45634,13 @@
       "confirmedDate": "2025/11/22",
       "confirmationReport": "maintenance/review-grade-audit/20261214-user-approved/README.md",
       "resolvedReport": "maintenance/historical-review-links/daily-maintenance/20261214-manual-resume/README.md"
+    },
+    {
+      "horseName": "キャスケード",
+      "review": "新馬2025/6/13",
+      "reason": "App2025/6/13 vs official2025/7/13; no own finish",
+      "status": "awaiting-user-confirmation",
+      "report": "maintenance/historical-review-links/daily-maintenance/20261215-1100/README.md"
     }
   ],
   "userConfirmedSupplementalLinks": {
