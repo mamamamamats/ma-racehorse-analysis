@@ -407,11 +407,37 @@
   renderPublicHistory=()=>{originalHistory();const el=document.getElementById('publicHistoryMain');if(el)el.insertAdjacentHTML('afterbegin',resultTabs('history')+'<div class="pa">'+(publicHistorySelected>=0?'<p class="pa-muted">採点版：'+E(publicHistoryItems[publicHistorySelected]?.engineVersion||'旧版')+'／入力識別：'+E(publicHistoryItems[publicHistorySelected]?.inputFingerprint||'旧版に記録なし')+'</p>':'')+note('ここは保存時点の予想スコア・順位・5項目を表示しています。現在の馬評価では再計算しません。表示する着順は後から保存された結果です。')+'</div>');};
   const originalHorseDetail=renderHorseDetail;
   renderHorseDetail=()=>{
-    originalHorseDetail();if(!selectedHorse)return;
-    const root=document.getElementById('horseDetailEl');if(!root)return;
-    const runs=selectedHorse.races||[],linked=runs.filter(r=>r.raceId),labels=['S','A','B','C','D','F'];
-    const groups=labels.map(label=>({label:`${label}評価`,hit:runs.filter(r=>aiNormEval(r.eval)===label).length,n:runs.length}));
-    root.insertAdjacentHTML('afterbegin',`<div class="pa">${panel('能力の根拠と、これまでの経験',`<div class="pa-stats">${stat('保存された過去走',runs.length,'走')}${stat('レースIDで照合できる',linked.length,'走')}${stat('評価は記録を確認','回顧','から')}</div><details><summary>過去走の評価内訳を見る</summary>${bars(groups)}</details>${note('過去走とレースの照合はレースIDがある記録から行います。同名レースだけでは自動で紐づけず、負荷別の好走率は表示していません。レース全体の傾向は「レース研究」で比較できます。')}${btn('レース研究を見る',"switchView('publicResearch')",true)}`)}</div>`);
+    originalHorseDetail();
+    const detail=document.querySelector('#horseDetailEl .horse-detail');
+    if(!detail || !selectedHorse || selectedHorse.deleted)return;
+    const memo=detail.querySelector('.memo-box');
+    const results=detail.querySelector('.results-list');
+    if(!memo || !results)return;
+    const heading=memo.nextElementSibling;
+    const runs=selectedHorse.races || [];
+    if(runs.length && heading?.textContent.trim()==='分析'){
+      heading.textContent='過去走の評価';
+      const summary=heading.nextElementSibling;
+      summary.classList.add('pa-summary');
+      const linked=document.createElement('div');
+      linked.className='pa-linked';
+      linked.textContent='ID照合済み '+runs.filter(r=>r.raceId).length+'走';
+      summary.lastElementChild.append(linked);
+      for(const table of detail.querySelectorAll(':scope > div > table')){
+        table.parentElement.classList.add('pa-breakdown');
+      }
+    }
+    const research=document.createElement('button');
+    research.type='button';
+    research.className='pa-research';
+    research.textContent='レース研究を見る →';
+    research.onclick=()=>switchView('publicResearch');
+    const recent=Array.from(detail.querySelectorAll(':scope > .section-lbl'))
+      .find(label=>label.textContent.trim()==='近走評価');
+    (recent || results).before(research);
+    const memoTitle=memo.previousElementSibling;
+    if(memoTitle?.textContent.trim()==='MEMO')memoTitle.remove();
+    results.after(memo);
   };
   const nav=document.querySelector('.nav-tabs'),content=document.querySelector('.content');
   const research=document.createElement('div');research.className='view';research.id='view-publicResearch';research.innerHTML='<div class="public-dashboard" id="publicResearchMain"></div>';content.appendChild(research);
@@ -428,11 +454,31 @@
   };
   const oldBreadcrumb=updateBreadcrumb;
   updateBreadcrumb=()=>{oldBreadcrumb();if(currentView==='publicResearch'){const el=document.getElementById('breadcrumb');el.innerHTML='<span class="crumb" onclick="switchView(\'home\')">ホーム</span><span class="sep">/</span><span class="current">レース研究</span>';}else{const crumb=document.querySelector('#breadcrumb .current');if(crumb&&names[currentView])crumb.textContent=names[currentView];}};
-  for(const card of document.querySelectorAll('.home-card[data-public-only]')){
-    const onclick=card.getAttribute('onclick')||'';
-    if(onclick.includes('publicPredict')){card.querySelector('.card-title').textContent='予想アシスト';card.querySelector('.card-desc').innerHTML='6つの評価と条件傾向から<br>今回の候補を比較。';}
-    if(onclick.includes('publicResults')){card.querySelector('.card-title').textContent='予想精度・実績';card.querySelector('.card-desc').innerHTML='予想の成績と好走馬の特徴を<br>モデル・条件別に確認。';}
-    if(onclick.includes('publicHistory')){card.setAttribute('onclick',"switchView('publicResearch')");card.querySelector('.card-title').textContent='レース研究';card.querySelector('.card-desc').innerHTML='展開と区間ラップから<br>レースの中身を比較。';}
+  const home=document.querySelector('.home-cards');
+  if(home){
+    const links=[
+      ['publicPredict','予想アシスト','6つの評価と条件傾向から候補を比較。'],
+      ['horses','全頭診断','馬ごとの近走評価とメモを確認。','M4 20V4h13v16H4M7 8h7M7 12h5M20 6v12'],
+      ['publicResearch','レース研究','展開と区間ラップを比較。','M2 16l6-8 5 6 8-10M2 20h20'],
+      ['publicResults','予想精度・実績','条件別の成績と過去の予想を確認。','M4 20v-6h3v6zM11 20V4h3v16zM18 20V9h3v11z']
+    ];
+    const menu=document.createElement('div');
+    menu.className='pa-menu';
+    for(const [view,title,description,path] of links){
+      const card=document.createElement('button');
+      card.type='button';
+      card.className=path?'pa-link':'pa-link pa-start';
+      card.onclick=()=>switchView(view);
+      card.innerHTML=(path
+        ? '<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="'+path+'"/></svg>'
+        : '<span class="pa-week">今週のレース</span>')+
+        '<strong>'+title+'</strong><span>'+description+'</span>'+
+        (path?'<span class="pa-arrow" aria-hidden="true">→</span>':'<b>予想を始める　→</b>');
+      if(view==='horses')card.append(document.getElementById('statHorses'));
+      menu.append(card);
+    }
+    // Keep the admin counters mounted for updateHomeStats.
+    home.before(menu);
+    home.hidden=true;
   }
-  const home=document.querySelector('.home-cards');if(home){const wrap=document.createElement('div');wrap.className='pa pa-home';wrap.innerHTML=hero('RACE NOTE / ASSISTANT','その予想に、もうひとつの根拠を。','条件を読む。能力を比べる。結果で確かめる。')+`<div class="pa-toolbar">${btn('今週の予想を始める',"switchView('publicPredict')")}${btn('レースの中身を研究',"switchView('publicResearch')",true)}</div>`;home.before(wrap);}
 })();

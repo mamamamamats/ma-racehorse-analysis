@@ -83,3 +83,59 @@ html[data-keiba-mode="public"] .public-panel{border-radius:18px;border-color:var
 #paHorseList .pa-run-comment{margin:7px 0 3px;padding:8px 10px;border-left:2px solid var(--pa-line);white-space:pre-wrap;overflow-wrap:anywhere}
 
 .pa-level-highlights-title{font-weight:600}
+
+/* Public home and horse profile */
+html[data-keiba-mode="public"] {
+  --pa-radius:16px;
+  --pa-inset:clamp(16px,3vw,20px);
+}
+html[data-keiba-mode="public"] .home-page {
+  justify-content:flex-start; gap:24px; padding:32px 16px;
+}
+html[data-keiba-mode="public"] .home-hero {padding:0; width:min(100%,860px);text-align:left}
+html[data-keiba-mode="public"] .home-hero h1 {color:var(--text);font-size:clamp(22px,4vw,30px)}
+html[data-keiba-mode="public"] .home-hero p {display:none}
+html[data-keiba-mode="public"] .home-cards[hidden] {display:none!important}
+.pa-menu {width:min(860px,100%);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pa-link {
+  position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:10px;
+  text-align:left;padding:var(--pa-inset);border:1px solid var(--pa-line);border-radius:var(--pa-radius);
+  background:var(--card);color:var(--muted2);font:inherit;font-size:14px;line-height:1.6;cursor:pointer;
+}
+.pa-link strong {color:var(--text);font-size:19px}
+.pa-link svg,.pa-week,.pa-linked {color:var(--pa-mint)}
+.pa-arrow {position:absolute;right:20px;top:16px;font-size:20px}
+.pa-link:hover,.pa-link:focus-visible {border-color:var(--pa-mint)}
+.pa-start {grid-column:1/-1;padding:clamp(20px,4vw,36px);background:
+ repeating-radial-gradient(ellipse 42% 150% at 105% 100%,transparent 0 16px,#79edc91a 17px 18px,transparent 19px 28px) right/50% 100% no-repeat,
+ linear-gradient(115deg,#182d31,#18202e)}
+.pa-start strong {font-size:clamp(24px,4vw,32px)}
+.pa-start b {background:var(--pa-mint);color:#102523;padding:11px 20px;border-radius:10px;margin-top:8px}
+.pa-menu #statHorses {color:var(--pa-mint)!important;font-size:12px!important}
+html[data-keiba-mode="public"] :is(.pa-panel,.public-panel,.horse-detail .result-card,.horse-detail .memo-box) {
+  border-color:var(--pa-line);border-radius:var(--pa-radius);
+}
+html[data-keiba-mode="public"] .horse-detail {--muted:#a4adc0}
+html[data-keiba-mode="public"] .horse-detail :is(.section-lbl,.memo-box-label) {
+  color:var(--pa-mint);font-size:14px;letter-spacing:1px;font-weight:700
+}
+html[data-keiba-mode="public"] .horse-detail-title h2 {color:var(--text);overflow-wrap:anywhere}
+html[data-keiba-mode="public"] .horse-detail :is(.pa-summary > div,.pa-breakdown) {
+  border-radius:var(--pa-radius)!important;border-color:var(--pa-line)!important;overflow:auto
+}
+.pa-linked {font-size:12px;margin-top:6px}
+.pa-research {color:var(--pa-mint);font:inherit;font-size:14px;background:none;border:1px solid var(--pa-line);border-radius:10px;padding:10px 16px;margin-bottom:20px;cursor:pointer}
+@media(max-width:700px){
+  .pa-menu {grid-template-columns:minmax(0,1fr);gap:12px}
+  .pa-link:not(.pa-start) {padding-left:54px;gap:4px}
+  .pa-link svg {position:absolute;left:16px;top:19px}
+  .pa-link strong {padding-right:24px}
+  html[data-keiba-mode="public"] .home-page {padding:20px 14px;gap:16px}
+}
+
+html[data-keiba-mode="public"] .nav-tab.active {color:var(--pa-mint);border-bottom-color:var(--pa-mint)}
+html[data-keiba-mode="public"] .logo {color:var(--text)}
+html[data-keiba-mode="public"] .horse-detail-title {display:flex;align-items:center;gap:8px}
+html[data-keiba-mode="public"] .horse-detail-title button {min-width:40px;min-height:40px;color:var(--pa-mint)!important}
+html[data-keiba-mode="public"] .pa-summary > div {min-width:min(100%,120px)!important}
+html[data-keiba-mode="public"] .pa-summary > div:first-child {min-width:min(100%,174px)!important}
