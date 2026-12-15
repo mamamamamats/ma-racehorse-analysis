@@ -1,3 +1,8 @@
+## 2026/12/16 追加評価基準
+
+- S→A/Bを1256件保存（A=1056、B=200）。[原文付き結果](maintenance/review-grade-audit/20261216-grade-rules-approved/README.md)。保存済みを再適用しない。
+- 非勝利S原則禁止、着差以上評価不可B、悲観不要A/スムーズB。アウダーシア未勝利は指定例S維持。
+
 ## 2026/12/16 ユーザー承認による未勝利S修正
 
 - 有利条件が明記されたS→Bを227件保存。[原文付き結果](maintenance/review-grade-audit/20261216-favorable-s-approved/README.md)。

@@ -1,0 +1,30 @@
+{
+  "run": "20261216-grade-rules-approved",
+  "scope": "all current S reviews across classes",
+  "plannedReviews": 1256,
+  "savedReviews": 1256,
+  "savedHorses": 1062,
+  "savedGrades": {
+    "A": 1056,
+    "B": 200
+  },
+  "savedRules": {
+    "nonwinner-cap-A": 999,
+    "nonwinner-favorable": 166,
+    "nonwinner-neutral-smooth": 8,
+    "nonwinner-neutral": 57,
+    "margin-not-evaluation": 26
+  },
+  "approvedUnapplied": 0,
+  "heldReviews": 2184,
+  "keptExplicitExamples": 1,
+  "dbReads": 1062,
+  "dbReadAttempts": 1062,
+  "dbWrites": 1062,
+  "dbWriteAttempts": 1062,
+  "dbErrors": 0,
+  "stopped": null,
+  "finishedAtUTC": "2026-12-15T15:38:21.708Z",
+  "publicJsonVerified": 1256,
+  "extraDbReadsForPublicExport": 0
+}
