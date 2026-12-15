@@ -1,0 +1,158 @@
+apply: read 1, saved 1 horses / 1 reviews
+apply: read 2, saved 2 horses / 2 reviews
+apply: read 3, saved 3 horses / 4 reviews
+apply: read 4, saved 4 horses / 6 reviews
+{
+  "mode": "apply",
+  "planSha256": "b44d17c5bbca185bd69b7fa631ac3cf35f7bd73dfad5eeb9d7a82bc8a85be4c0",
+  "plannedReviews": 6,
+  "knownCompletedReviews": 0,
+  "pendingHorses": 4,
+  "pendingReviews": 6,
+  "selectedHorses": 4,
+  "readHorses": 4,
+  "savedHorses": 4,
+  "linkedReviews": 6,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null,
+  "backupDirectory": "/workspace/work/ma-racehorse-analysis/.local/historical-review-links/batch-095/run-8u3WcG"
+}
+apply: read 1, saved 1 horses / 2 reviews
+apply: read 2, saved 2 horses / 4 reviews
+apply: read 3, saved 3 horses / 6 reviews
+{
+  "mode": "apply",
+  "planSha256": "5e68949f6232262ce9bb250b2fd01209529fb1c0f64afd2edda9cbae856a1a81",
+  "plannedReviews": 6,
+  "knownCompletedReviews": 0,
+  "pendingHorses": 3,
+  "pendingReviews": 6,
+  "selectedHorses": 3,
+  "readHorses": 3,
+  "savedHorses": 3,
+  "linkedReviews": 6,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null,
+  "backupDirectory": "/workspace/work/ma-racehorse-analysis/.local/historical-review-links/batch-096/run-x2CIan"
+}
+apply: read 1, saved 1 horses / 1 reviews
+apply: read 2, saved 2 horses / 3 reviews
+apply: read 3, saved 3 horses / 5 reviews
+apply: read 4, saved 4 horses / 7 reviews
+apply: read 5, saved 5 horses / 9 reviews
+{
+  "mode": "apply",
+  "planSha256": "97272f5fbbe8cd45fd87772e851009c606aba321ccb386ee11cfe906078b36e8",
+  "plannedReviews": 9,
+  "knownCompletedReviews": 0,
+  "pendingHorses": 5,
+  "pendingReviews": 9,
+  "selectedHorses": 5,
+  "readHorses": 5,
+  "savedHorses": 5,
+  "linkedReviews": 9,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null,
+  "backupDirectory": "/workspace/work/ma-racehorse-analysis/.local/historical-review-links/batch-097/run-Ql5zAK"
+}
+apply: read 1, saved 1 horses / 1 reviews
+apply: read 2, saved 2 horses / 3 reviews
+apply: read 3, saved 3 horses / 4 reviews
+{
+  "mode": "apply",
+  "planSha256": "6a657fbd8e207fc86469381dabdcc74015f8a2d46310dcd707013b7e6d07e20e",
+  "plannedReviews": 4,
+  "knownCompletedReviews": 0,
+  "pendingHorses": 3,
+  "pendingReviews": 4,
+  "selectedHorses": 3,
+  "readHorses": 3,
+  "savedHorses": 3,
+  "linkedReviews": 4,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null,
+  "backupDirectory": "/workspace/work/ma-racehorse-analysis/.local/historical-review-links/batch-098/run-IKyKmv"
+}
+{
+  "startedAt": "2026-12-15T07:30:22.738Z",
+  "batches": [
+    {
+      "id": "batch-095",
+      "mode": "apply",
+      "planSha256": "b44d17c5bbca185bd69b7fa631ac3cf35f7bd73dfad5eeb9d7a82bc8a85be4c0",
+      "plannedReviews": 6,
+      "knownCompletedReviews": 0,
+      "pendingHorses": 4,
+      "pendingReviews": 6,
+      "selectedHorses": 4,
+      "readHorses": 4,
+      "savedHorses": 4,
+      "linkedReviews": 6,
+      "alreadyLinkedReviews": 0,
+      "skipped": [],
+      "stopped": null,
+      "backupDirectory": "/workspace/work/ma-racehorse-analysis/.local/historical-review-links/batch-095/run-8u3WcG"
+    },
+    {
+      "id": "batch-096",
+      "mode": "apply",
+      "planSha256": "5e68949f6232262ce9bb250b2fd01209529fb1c0f64afd2edda9cbae856a1a81",
+      "plannedReviews": 6,
+      "knownCompletedReviews": 0,
+      "pendingHorses": 3,
+      "pendingReviews": 6,
+      "selectedHorses": 3,
+      "readHorses": 3,
+      "savedHorses": 3,
+      "linkedReviews": 6,
+      "alreadyLinkedReviews": 0,
+      "skipped": [],
+      "stopped": null,
+      "backupDirectory": "/workspace/work/ma-racehorse-analysis/.local/historical-review-links/batch-096/run-x2CIan"
+    },
+    {
+      "id": "batch-097",
+      "mode": "apply",
+      "planSha256": "97272f5fbbe8cd45fd87772e851009c606aba321ccb386ee11cfe906078b36e8",
+      "plannedReviews": 9,
+      "knownCompletedReviews": 0,
+      "pendingHorses": 5,
+      "pendingReviews": 9,
+      "selectedHorses": 5,
+      "readHorses": 5,
+      "savedHorses": 5,
+      "linkedReviews": 9,
+      "alreadyLinkedReviews": 0,
+      "skipped": [],
+      "stopped": null,
+      "backupDirectory": "/workspace/work/ma-racehorse-analysis/.local/historical-review-links/batch-097/run-Ql5zAK"
+    },
+    {
+      "id": "batch-098",
+      "mode": "apply",
+      "planSha256": "6a657fbd8e207fc86469381dabdcc74015f8a2d46310dcd707013b7e6d07e20e",
+      "plannedReviews": 4,
+      "knownCompletedReviews": 0,
+      "pendingHorses": 3,
+      "pendingReviews": 4,
+      "selectedHorses": 3,
+      "readHorses": 3,
+      "savedHorses": 3,
+      "linkedReviews": 4,
+      "alreadyLinkedReviews": 0,
+      "skipped": [],
+      "stopped": null,
+      "backupDirectory": "/workspace/work/ma-racehorse-analysis/.local/historical-review-links/batch-098/run-IKyKmv"
+    }
+  ],
+  "dbReadAttempts": 15,
+  "dbReads": 15,
+  "dbWriteAttempts": 15,
+  "dbWrites": 15,
+  "stopped": null,
+  "finishedAt": "2026-12-15T07:30:41.162Z"
+}
