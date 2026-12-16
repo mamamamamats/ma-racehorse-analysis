@@ -1,0 +1,119 @@
+[
+  {
+    "horseName": "ホウオウファラオ",
+    "sourceIndex": 0,
+    "original": {
+      "name": "3歳以上1勝クラス",
+      "eval": "F",
+      "comment": "中団やや後ろから伸びきれず7着。4コーナーで大外回すロス。内前の馬が上位でロス多すぎた。評価下げず",
+      "track": "札幌ダ1700"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "外を回し内前有利でロスが多いFは参考外として保持。新馬Dは本人着順なし・芝/ダート矛盾のため評価案より対象確認を優先。"
+  },
+  {
+    "horseName": "ホウオウファラオ",
+    "sourceIndex": 1,
+    "original": {
+      "track": "中山芝1800",
+      "name": "新馬2025/12/13",
+      "comment": "後方まま。",
+      "eval": "D"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "外を回し内前有利でロスが多いFは参考外として保持。新馬Dは本人着順なし・芝/ダート矛盾のため評価案より対象確認を優先。"
+  },
+  {
+    "horseName": "ホテルストリート",
+    "sourceIndex": 0,
+    "original": {
+      "track": "東京ダ1400重",
+      "name": "2歳未勝利",
+      "comment": "後方から伸びきれず。流石に後ろすぎ。足は使えている。",
+      "eval": "B"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "後ろすぎたが脚は使えている未勝利Bは保持。新馬Bのみロスなく11着でC案。"
+  },
+  {
+    "horseName": "ホテルストリート",
+    "sourceIndex": 1,
+    "original": {
+      "track": "東京芝1400",
+      "eval": "B",
+      "comment": "中団から伸びきれず11着。内をロスなく走れて伸び負け。",
+      "name": "新馬2025/10/18"
+    },
+    "decision": "new-proposal",
+    "candidateId": "RG-8086bbaf6708",
+    "reason": "内をロスなく走れて11着、伸び負けと明記。標準BよりCを検討する案。具体的な着差・時計が不明のためDまで断定せず、B据置も含めユーザー確認。"
+  },
+  {
+    "horseName": "マイベスティー",
+    "sourceIndex": 0,
+    "original": {
+      "eval": "D",
+      "name": "2歳未勝利",
+      "comment": "先行して伸びきれず13着。前有利の展開が向いてジリ足。",
+      "track": "中京芝1400稍重"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "展開向きで先行して13着・ジリ足のDは本文と整合。新馬は大敗のみで本人着順・内容不足、Dを変更しない。"
+  },
+  {
+    "horseName": "マイベスティー",
+    "sourceIndex": 1,
+    "original": {
+      "eval": "D",
+      "name": "新馬2025/8/17",
+      "comment": "大敗",
+      "track": "中京ダ1400"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "展開向きで先行して13着・ジリ足のDは本文と整合。新馬は大敗のみで本人着順・内容不足、Dを変更しない。"
+  },
+  {
+    "horseName": "マクシーン",
+    "sourceIndex": 0,
+    "original": {
+      "eval": "D",
+      "name": "2歳未勝利",
+      "comment": "番手から伸びず。ジリ足。",
+      "track": "中山ダ1800"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "番手から伸びずジリ足のDと、展開向きでも上位に大きく離された4着Cは保持。着順だけでBへ上げない。"
+  },
+  {
+    "horseName": "マクシーン",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "5,6番手から伸びきれず4着。前有利の展開が向いたが上位とは大きく離されている。",
+      "track": "福島ダ1700",
+      "eval": "C",
+      "name": "新馬2025/11/16"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "番手から伸びずジリ足のDと、展開向きでも上位に大きく離された4着Cは保持。着順だけでBへ上げない。"
+  },
+  {
+    "horseName": "ユイノヘラクレス",
+    "sourceIndex": 0,
+    "original": {
+      "name": "プラタナス賞",
+      "eval": "D",
+      "comment": "3番手から伸びず。伸びにかける",
+      "track": "東京ダ1600"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "伸びに欠けるDだが本人着順が不明。公式候補の単独性だけで本文の不足を補って評価を変えない。"
+  }
+]

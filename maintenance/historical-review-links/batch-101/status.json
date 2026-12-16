@@ -1,0 +1,18 @@
+{
+  "id": "batch-101",
+  "preparedAt": "2026-12-16T03:59:53.379Z",
+  "officialHistories": 5,
+  "completeOfficialHistories": 5,
+  "confirmedHorses": 3,
+  "confirmedReviews": 3,
+  "heldReviews": 4,
+  "heldReasons": {
+    "horse-identity-anchor-mismatch": 1,
+    "generic-without-own-finish": 2,
+    "named-without-own-finish": 1
+  },
+  "dbReads": 0,
+  "dbWrites": 0,
+  "planSha256": "2642d4be16a5bee2588c2f8427d433d454b71e98bb3046d154987fada1f779bb",
+  "fullDatabaseMatchingComplete": false
+}

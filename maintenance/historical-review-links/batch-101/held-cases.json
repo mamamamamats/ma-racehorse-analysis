@@ -1,0 +1,52 @@
+[
+  {
+    "horse": "ホウオウファラオ",
+    "index": 0,
+    "run": {
+      "name": "3歳以上1勝クラス",
+      "eval": "F",
+      "comment": "中団やや後ろから伸びきれず7着。4コーナーで大外回すロス。内前の馬が上位でロス多すぎた。評価下げず",
+      "track": "札幌ダ1700"
+    },
+    "status": "horse-identity-anchor-mismatch"
+  },
+  {
+    "horse": "ホテルストリート",
+    "index": 0,
+    "run": {
+      "track": "東京ダ1400重",
+      "name": "2歳未勝利",
+      "comment": "後方から伸びきれず。流石に後ろすぎ。足は使えている。",
+      "eval": "B"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/11/2"
+    ]
+  },
+  {
+    "horse": "マクシーン",
+    "index": 0,
+    "run": {
+      "eval": "D",
+      "name": "2歳未勝利",
+      "comment": "番手から伸びず。ジリ足。",
+      "track": "中山ダ1800"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/12/13"
+    ]
+  },
+  {
+    "horse": "ユイノヘラクレス",
+    "run": {
+      "name": "プラタナス賞",
+      "eval": "D",
+      "comment": "3番手から伸びず。伸びにかける",
+      "track": "東京ダ1600"
+    },
+    "status": "named-without-own-finish",
+    "reason": "Named race matches but own finish is missing; do not infer it from uniqueness."
+  }
+]

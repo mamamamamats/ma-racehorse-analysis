@@ -25468,10 +25468,6 @@
       "n": 1
     },
     {
-      "name": "ホウオウファラオ",
-      "n": 1
-    },
-    {
       "name": "ホウオウブライツ",
       "n": 1
     },
@@ -25509,10 +25505,6 @@
     },
     {
       "name": "ホットロッドハート",
-      "n": 1
-    },
-    {
-      "name": "ホテルストリート",
       "n": 1
     },
     {
@@ -25664,10 +25656,6 @@
       "n": 1
     },
     {
-      "name": "マイベスティー",
-      "n": 1
-    },
-    {
       "name": "マイホームパパ",
       "n": 1
     },
@@ -25685,10 +25673,6 @@
     },
     {
       "name": "マカロンブルー",
-      "n": 1
-    },
-    {
-      "name": "マクシーン",
       "n": 1
     },
     {
@@ -26401,10 +26385,6 @@
     },
     {
       "name": "ユイノピカゴロウ",
-      "n": 1
-    },
-    {
-      "name": "ユイノヘラクレス",
       "n": 1
     },
     {
@@ -42575,6 +42555,31 @@
       "name": "セールデュクール",
       "heldReviews": 1,
       "report": "maintenance/historical-review-links/daily-maintenance/20261216-0900/README.md"
+    },
+    {
+      "name": "ホウオウファラオ",
+      "heldReviews": 2,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261216-1300/README.md"
+    },
+    {
+      "name": "ホテルストリート",
+      "heldReviews": 1,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261216-1300/README.md"
+    },
+    {
+      "name": "マイベスティー",
+      "heldReviews": 1,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261216-1300/README.md"
+    },
+    {
+      "name": "マクシーン",
+      "heldReviews": 1,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261216-1300/README.md"
+    },
+    {
+      "name": "ユイノヘラクレス",
+      "heldReviews": 1,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261216-1300/README.md"
     }
   ],
   "recentProfileLookupPending": [
@@ -43611,7 +43616,7 @@
       "n": 5
     }
   ],
-  "lastUpdatedAt": "2026-12-16T02:02:42.060775+00:00",
+  "lastUpdatedAt": "2026-12-16T04:02:44.585404+00:00",
   "priorityUpdate": {
     "report": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/README.md",
     "runners": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/runners-status.json",
@@ -43645,11 +43650,11 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261216-1100",
-    "report": "maintenance/historical-review-links/daily-maintenance/20261216-1100/README.md",
-    "batch": "batch-100",
-    "newPreparedReviews": 9,
-    "heldReviews": 0,
+    "run": "20261216-1300",
+    "report": "maintenance/historical-review-links/daily-maintenance/20261216-1300/README.md",
+    "batch": "batch-101",
+    "newPreparedReviews": 3,
+    "heldReviews": 6,
     "dbReads": 0,
     "dbWrites": 0
   },
@@ -43923,13 +43928,11 @@
   ],
   "officialAccessState": {
     "status": "HTTP200-full-profile-body",
-    "lastCheckedAt": "2026-12-16T02:02:42.060775+00:00",
+    "lastCheckedAt": "2026-12-16T04:02:44.585404+00:00",
     "nextHorseCandidates": [
-      "ホウオウファラオ",
-      "ホテルストリート",
-      "マイベスティー",
-      "マクシーン",
-      "ユイノヘラクレス"
+      "ルイスイメル",
+      "ルージュリヴィエラ",
+      "ヴェントリナ"
     ],
     "policy": "Resume acquisition slowly on new horses; use cached full histories and stop new requests for the run after a renewed 403. Keep Metropolitan deferred. DB0 during preparation.",
     "lastManualAttempt": "maintenance/historical-review-links/daily-maintenance/20261209-manual/README.md",
@@ -44371,6 +44374,19 @@
       "reviewsChecked": 10,
       "newCandidates": 1,
       "report": "maintenance/historical-review-links/daily-maintenance/20261216-1100/README.md"
+    },
+    {
+      "run": "20261216-1300",
+      "horses": [
+        "ホウオウファラオ",
+        "ホテルストリート",
+        "マイベスティー",
+        "マクシーン",
+        "ユイノヘラクレス"
+      ],
+      "reviewsChecked": 9,
+      "newCandidates": 1,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261216-1300/README.md"
     }
   ],
   "lastGradeApproval": {
@@ -45632,6 +45648,20 @@
       "complete": 5,
       "reviewsChecked": 10,
       "newPreparedReviews": 9
+    },
+    {
+      "run": "20261216-1300",
+      "histories": "maintenance/historical-review-links/batch-101/official-histories.json",
+      "horses": [
+        "ホウオウファラオ",
+        "ホテルストリート",
+        "マイベスティー",
+        "マクシーン",
+        "ユイノヘラクレス"
+      ],
+      "complete": 5,
+      "reviewsChecked": 9,
+      "newPreparedReviews": 3
     }
   ],
   "lastApplyCheck": {
@@ -45695,6 +45725,14 @@
       "reason": "App2025/6/13 vs official2025/7/13; no own finish",
       "status": "awaiting-user-confirmation",
       "report": "maintenance/historical-review-links/daily-maintenance/20261215-1100/README.md"
+    },
+    {
+      "id": "RH-6d21a7c416ff",
+      "horseName": "ホウオウファラオ",
+      "review": "新馬2025/12/13",
+      "reason": "app中山芝1800 vs official中山ダ1800",
+      "status": "awaiting-user-confirmation",
+      "report": "maintenance/historical-review-links/daily-maintenance/20261216-1300/README.md"
     }
   ],
   "userConfirmedSupplementalLinks": {

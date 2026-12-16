@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-8086bbaf6708",
+      "horseName": "ホテルストリート",
+      "sourceIndex": 1,
+      "original": {
+        "track": "東京芝1400",
+        "eval": "B",
+        "comment": "中団から伸びきれず11着。内をロスなく走れて伸び負け。",
+        "name": "新馬2025/10/18"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "内をロスなく走れて11着、伸び負けと明記。標準BよりCを検討する案。具体的な着差・時計が不明のためDまで断定せず、B据置も含めユーザー確認。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-16"
+    }
+  ]
+}

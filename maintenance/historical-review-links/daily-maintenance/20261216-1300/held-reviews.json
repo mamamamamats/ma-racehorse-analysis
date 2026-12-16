@@ -1,0 +1,79 @@
+[
+  {
+    "horse": "ホウオウファラオ",
+    "index": 0,
+    "run": {
+      "name": "3歳以上1勝クラス",
+      "eval": "F",
+      "comment": "中団やや後ろから伸びきれず7着。4コーナーで大外回すロス。内前の馬が上位でロス多すぎた。評価下げず",
+      "track": "札幌ダ1700"
+    },
+    "status": "horse-identity-anchor-mismatch",
+    "reason": "新馬のアプリ芝1800と公式ダート1800が矛盾し、馬の同一性・対象を確認するまで全回顧の紐付けを保留。"
+  },
+  {
+    "horse": "ホテルストリート",
+    "index": 0,
+    "run": {
+      "track": "東京ダ1400重",
+      "name": "2歳未勝利",
+      "comment": "後方から伸びきれず。流石に後ろすぎ。足は使えている。",
+      "eval": "B"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/11/2"
+    ],
+    "reason": "本人着順が本文にない。公式候補・名前付きレースが1件でも着順を推測して紐付けない。"
+  },
+  {
+    "horse": "マクシーン",
+    "index": 0,
+    "run": {
+      "eval": "D",
+      "name": "2歳未勝利",
+      "comment": "番手から伸びず。ジリ足。",
+      "track": "中山ダ1800"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/12/13"
+    ],
+    "reason": "本人着順が本文にない。公式候補・名前付きレースが1件でも着順を推測して紐付けない。"
+  },
+  {
+    "horse": "ユイノヘラクレス",
+    "run": {
+      "name": "プラタナス賞",
+      "eval": "D",
+      "comment": "3番手から伸びず。伸びにかける",
+      "track": "東京ダ1600"
+    },
+    "status": "named-without-own-finish",
+    "reason": "本人着順が本文にない。公式候補・名前付きレースが1件でも着順を推測して紐付けない。"
+  },
+  {
+    "horse": "ホウオウファラオ",
+    "index": 1,
+    "run": {
+      "track": "中山芝1800",
+      "name": "新馬2025/12/13",
+      "comment": "後方まま。",
+      "eval": "D"
+    },
+    "status": "debut-without-own-finish",
+    "reason": "本人着順がなく保留。ホウオウファラオは新馬の芝/ダート矛盾もあり自動補正しない。"
+  },
+  {
+    "horse": "マイベスティー",
+    "index": 1,
+    "run": {
+      "eval": "D",
+      "name": "新馬2025/8/17",
+      "comment": "大敗",
+      "track": "中京ダ1400"
+    },
+    "status": "debut-without-own-finish",
+    "reason": "新馬日付があっても大敗という本文だけでは本人着順を確認できず保留。"
+  }
+]
