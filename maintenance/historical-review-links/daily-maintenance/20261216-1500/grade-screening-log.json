@@ -1,0 +1,106 @@
+[
+  {
+    "horseName": "ルイスイメル",
+    "sourceIndex": 0,
+    "original": {
+      "comment": "後方まま。",
+      "eval": "D",
+      "track": "札幌芝1500稍重",
+      "name": "2歳未勝利"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "後方ままのみで本人着順・原因不明。DをF等へ変える根拠不足、紐付けも保留。"
+  },
+  {
+    "horseName": "ルージュリヴィエラ",
+    "sourceIndex": 0,
+    "original": {
+      "name": "3歳以上1勝クラス",
+      "track": "札幌ダ1700稍重",
+      "comment": "先行して伸びきれず4着。前残りの展開が向いたが上位とは着差ある。50キロ",
+      "eval": "C"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "前残りで展開向きでも上位に着差のある4着Cを保持。新馬Aは昨夜S→Aで承認保存済み（RG-f3da94e46840）。同じ原文から再提案しない。"
+  },
+  {
+    "horseName": "ルージュリヴィエラ",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "スタートイマイチで中団後ろから伸びて2着。勝ち馬とは大きく離されているが足は使えている。",
+      "track": "東京ダ1400",
+      "name": "新馬2025/11/29",
+      "eval": "A"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "前残りで展開向きでも上位に着差のある4着Cを保持。新馬Aは昨夜S→Aで承認保存済み（RG-f3da94e46840）。同じ原文から再提案しない。"
+  },
+  {
+    "horseName": "ヴェントリナ",
+    "sourceIndex": 0,
+    "original": {
+      "name": "2歳未勝利",
+      "eval": "B",
+      "comment": "逃げて粘って2着。マイペースで走れて展開向いた。力出しきれて勝ち馬にはキレ負け。",
+      "track": "新潟芝1600"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "展開向きで力を出し切り、勝ち馬にキレ負けした2着Bは現基準と整合。"
+  },
+  {
+    "horseName": "クロシオカレント",
+    "sourceIndex": 0,
+    "original": {
+      "name": "未勝利",
+      "eval": "D",
+      "track": "新潟ダ1800稍重",
+      "comment": "後方まま"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "後方まま・新馬出遅れ後方ままだけで本人着順不明。DをFへ変更する十分な根拠なし。"
+  },
+  {
+    "horseName": "クロシオカレント",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "出遅れて後方まま。",
+      "track": "小倉芝2000",
+      "eval": "D",
+      "name": "新馬2025/1/25"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "後方まま・新馬出遅れ後方ままだけで本人着順不明。DをFへ変更する十分な根拠なし。"
+  },
+  {
+    "horseName": "ファーストドラゴン",
+    "sourceIndex": 0,
+    "original": {
+      "name": "未勝利",
+      "eval": "B",
+      "comment": "出遅れて後方から伸び切れず5着。後ろすぎた。",
+      "track": "阪神ダ1800"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "出遅れて後ろすぎた5着のBを保持。新馬Dのみ最後追わなかった記述からF案。"
+  },
+  {
+    "horseName": "ファーストドラゴン",
+    "sourceIndex": 1,
+    "original": {
+      "name": "新馬2025/2/23",
+      "comment": "中団から伸びきれず8着。前の馬がラチにぶつかっており最後追わなかった。",
+      "track": "京都ダ1800",
+      "eval": "D"
+    },
+    "decision": "new-proposal",
+    "candidateId": "RG-1af83a14f552",
+    "reason": "前の馬がラチにぶつかり、最後は追わなかったと記載。全力の走りから能力不足Dと断定しにくく、参考外Fを検討。本人が接触したとは断定せず、追わなかった理由・影響量は不明なので確信度は中。"
+  }
+]

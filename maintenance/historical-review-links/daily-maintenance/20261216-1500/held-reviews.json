@@ -1,0 +1,44 @@
+[
+  {
+    "horse": "ルイスイメル",
+    "index": 0,
+    "run": {
+      "comment": "後方まま。",
+      "eval": "D",
+      "track": "札幌芝1500稍重",
+      "name": "2歳未勝利"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2026/8/29"
+    ],
+    "reason": "本人着順が本文にないため、公式候補が1件でも対象回顧を確定しない。"
+  },
+  {
+    "horse": "クロシオカレント",
+    "index": 0,
+    "run": {
+      "name": "未勝利",
+      "eval": "D",
+      "track": "新潟ダ1800稍重",
+      "comment": "後方まま"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/5/4"
+    ],
+    "reason": "本人着順が本文にないため、公式候補が1件でも対象回顧を確定しない。"
+  },
+  {
+    "horse": "クロシオカレント",
+    "index": 1,
+    "run": {
+      "comment": "出遅れて後方まま。",
+      "track": "小倉芝2000",
+      "eval": "D",
+      "name": "新馬2025/1/25"
+    },
+    "status": "debut-without-own-finish",
+    "reason": "新馬日付はあるが本文に本人着順がなく、出遅れ後方ままの記述から着順を推定しない。"
+  }
+]
