@@ -175552,7 +175552,7 @@ function buildHorseGrid(race, day, venue) {
           <div class="edit-row" style="gap:6px;margin-bottom:6px">
             <input type="text" class="rhc-add-name search-input" placeholder="レース名（例: 有馬記念）" value="${prefillRaceNameSafe}" style="flex:2">
             <input type="text" class="rhc-add-track search-input" placeholder="コース（例: 中山芝2500）" value="${prefillTrackSafe}" style="flex:1.4">
-            <select class="rhc-add-eval search-input" style="max-width:64px">
+            <select onchange="this.dataset.gradeEdited='true'" class="rhc-add-eval search-input" style="max-width:64px">
               <option value="S">S</option><option value="A">A</option><option value="B" selected>B</option><option value="C">C</option><option value="D">D</option><option value="F">F</option>
             </select>
           </div>
@@ -175583,7 +175583,7 @@ function buildHorseGrid(race, day, venue) {
           <div class="edit-row" style="gap:6px;margin-bottom:6px">
             <input type="text" class="rhc-new-rname search-input" placeholder="近走レース名（任意）" value="${prefillRaceNameSafe}" style="flex:2">
             <input type="text" class="rhc-new-rtrack search-input" placeholder="コース（任意）" value="${prefillTrackSafe}" style="flex:1.4">
-            <select class="rhc-new-reval search-input" style="max-width:64px">
+            <select onchange="this.dataset.gradeEdited='true'" class="rhc-new-reval search-input" style="max-width:64px">
               <option value="S">S</option><option value="A">A</option><option value="B" selected>B</option><option value="C">C</option><option value="D">D</option><option value="F">F</option>
             </select>
           </div>
@@ -180164,7 +180164,7 @@ function refreshActiveRaceGrid() {
       const key = el.className.split(/\s+/).find(c => c.startsWith('rhc-')) || el.tagName;
       values[key] = el.value;
     });
-    drafts.push({ name: form.dataset.horseName, values, open: form.style.display !== 'none' });
+    drafts.push({ name: form.dataset.horseName, values, gradeEdited: form.querySelector('.rhc-add-eval,.rhc-new-reval')?.dataset.gradeEdited === 'true', open: form.style.display !== 'none' });
   });
   const wholeReviewDrafts=[...document.querySelectorAll('.whole-review-panel')].map(p=>({
     id:p.dataset.wholeReviewId,
@@ -180186,7 +180186,10 @@ function refreshActiveRaceGrid() {
     if (!form) return;
     Object.entries(draft.values).forEach(([cls, value]) => {
       const el = form.querySelector('.' + cls);
-      if (el && !el.value) el.value = value;
+      if (el && (!el.value || el.matches('.rhc-add-eval,.rhc-new-reval'))) {
+        el.value = value;
+        if (el.matches('.rhc-add-eval,.rhc-new-reval') && draft.gradeEdited) el.dataset.gradeEdited = 'true';
+      }
     });
     if (draft.open) {
       form.style.display = 'block';
@@ -180207,7 +180210,7 @@ function refreshActiveRaceGrid() {
 }
 
 // AI基本回顧JSONを、既存の各馬インライン入力欄へ反映する。
-// 既存入力は上書きせず、空欄のみ補完する。JSON読込時点ではDB保存しない。
+// 既存入力は保持し、空欄と未編集の初期評価Bのみ補完する。回顧はここではDB保存しない。
 async function applyRhcReviewJson(btn) {
   const box = document.getElementById('rhcReviewJsonInput');
   const msg = document.getElementById('rhcReviewJsonMsg');
@@ -180282,7 +180285,16 @@ async function applyRhcReviewJson(btn) {
     Object.entries(fields).forEach(([selector, value]) => {
       if (!value) return;
       const el = form.querySelector(selector);
-      if (el && !String(el.value || '').trim()) { el.value = value; changed = true; }
+      if (!el) return;
+      const isGrade = el.matches('.rhc-add-eval,.rhc-new-reval');
+      if (isGrade) {
+        const grade = value.normalize('NFKC').toUpperCase();
+        if (!['S','A','B','C','D','F'].includes(grade)) return;
+        if (el.dataset.gradeEdited === 'true' || (el.value && el.value !== 'B')) return;
+        el.value = grade;
+        el.dataset.gradeEdited = 'true';
+        changed = true;
+      } else if (!String(el.value || '').trim()) { el.value = value; changed = true; }
     });
     if (changed) applied++; else skipped++;
   });
@@ -180417,6 +180429,7 @@ async function registerAllRhcDrafts(btn) {
         if (comment) addCommentHistory(comment);
         commentEl.value = '';
         form.querySelector('.rhc-add-eval').value = 'B';
+  delete form.querySelector('.rhc-add-eval').dataset.gradeEdited;
         success++;
       }
     }
@@ -180463,6 +180476,7 @@ async function saveRhcInlineRace(btn) {
   // 登録済みの入力だけ空にしてから再描画し、他馬の下書きはrefresh側で復元する。
   form.querySelector('.rhc-add-comment').value = '';
   form.querySelector('.rhc-add-eval').value = 'B';
+  delete form.querySelector('.rhc-add-eval').dataset.gradeEdited;
   invalidateHorseCache();
   updateHomeStats();
   showToast(`✓「${name}」に近走を追加しました`);
