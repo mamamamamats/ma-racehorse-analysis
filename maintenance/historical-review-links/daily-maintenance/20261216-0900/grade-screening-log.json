@@ -1,0 +1,133 @@
+[
+  {
+    "horseName": "スクワミッシュ",
+    "sourceIndex": 0,
+    "original": {
+      "eval": "B",
+      "raceId": "race_day-2026-12-06_%E9%98%AA%E7%A5%9E_7",
+      "track": "阪神ダ1200重",
+      "name": "2歳1勝クラス",
+      "comment": "2着。4角4〜6番手の集団から上がり35.6秒（最速）。勝ち馬から0.7秒差。通過順位は5-(4〜6)。4角から少なくとも2つ順位を上げた。同じダートの好走例は9/20の1200m（13頭立て、1着）で4角2番手。位置悪く勝ち馬逃げ馬。着差はあるが評価は下げず"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "スムーズ・時計が速くない未勝利Bと、位置取りで逃げた勝ち馬を捕らえられなかった2着Bは矛盾なし。勝利/最速上がりだけでSへ戻さない。"
+  },
+  {
+    "horseName": "スクワミッシュ",
+    "sourceIndex": 1,
+    "original": {
+      "name": "2歳未勝利",
+      "comment": "先行して伸びて1着。外回していたが揉まれず走れてスムーズな競馬。後ろと差はなく時計早くない。",
+      "track": "阪神ダ1200",
+      "eval": "B"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "スムーズ・時計が速くない未勝利Bと、位置取りで逃げた勝ち馬を捕らえられなかった2着Bは矛盾なし。勝利/最速上がりだけでSへ戻さない。"
+  },
+  {
+    "horseName": "スクワミッシュ",
+    "sourceIndex": 2,
+    "original": {
+      "name": "新馬2026/7/25",
+      "eval": "B",
+      "track": "新潟ダ1200稍重",
+      "comment": "中団から伸びきれず4着。揉まれず走れたが直線時点で前の馬が上位。止まっていないが差を詰めきれず。力は出しきれた。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "スムーズ・時計が速くない未勝利Bと、位置取りで逃げた勝ち馬を捕らえられなかった2着Bは矛盾なし。勝利/最速上がりだけでSへ戻さない。"
+  },
+  {
+    "horseName": "スノーガーネット",
+    "sourceIndex": 0,
+    "original": {
+      "track": "京都ダ1200",
+      "name": "2歳未勝利",
+      "comment": "5,6番手から伸びきれず7着。前の馬が上位も差を詰めれず。評価はできないか。",
+      "eval": "D"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "7着で差を詰められずというDは、着順だけで引き上げず保持。"
+  },
+  {
+    "horseName": "スノーガーネット",
+    "sourceIndex": 1,
+    "original": {
+      "name": "新馬2025/10/25",
+      "track": "京都ダ1400",
+      "comment": "逃げて粘りきれず11着。前有利の展開が向いて伸び負け。",
+      "eval": "B"
+    },
+    "decision": "new-proposal",
+    "candidateId": "RG-584d5fd70fa5",
+    "reason": "逃げて前有利の展開が向いたが11着で伸び負けという記述。現評価BよりCを検討。着差や時計の具体値がなく、Dまで断定せず据置も含め確認。"
+  },
+  {
+    "horseName": "セールデュクール",
+    "sourceIndex": 0,
+    "original": {
+      "track": "札幌芝1500稍重",
+      "comment": "中団から伸びきれず6着。内をロスなく立ち回れたが上位とは着差ある。",
+      "eval": "C",
+      "name": "2歳未勝利"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "ロスなく走れて上位に着差があるCと、先行して後退したDを保持。新馬の本人着順不明は紐付け保留。"
+  },
+  {
+    "horseName": "セールデュクール",
+    "sourceIndex": 1,
+    "original": {
+      "eval": "D",
+      "name": "新馬2026/8/1",
+      "comment": "先行してズルズル後退",
+      "track": "札幌芝1500稍重"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "ロスなく走れて上位に着差があるCと、先行して後退したDを保持。新馬の本人着順不明は紐付け保留。"
+  },
+  {
+    "horseName": "ニシノツムジカゼ",
+    "sourceIndex": 0,
+    "original": {
+      "name": "2歳未勝利",
+      "track": "新潟ダ1800",
+      "comment": "中団から伸びて3着。1,2着とは大敗で評価できず時計かなりかかっている",
+      "eval": "C"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "3着でも上位に大敗・時計がかかっているというCを保持。好走着順だけでA/Bへ上げない。"
+  },
+  {
+    "horseName": "ハピネスサンライズ",
+    "sourceIndex": 0,
+    "original": {
+      "name": "2歳未勝利",
+      "eval": "C",
+      "track": "京都芝1600",
+      "comment": "スタートイマイチで後方から早めに仕掛けて伸びきれず4着。前有利の展開が向かず大外回すロス。上位と力の差はない。スタート課題。"
+    },
+    "decision": "new-proposal",
+    "candidateId": "RG-cc01b5cbe136",
+    "reason": "前有利が向かない位置から大外を回すロスがあり4着、上位と力差はないと明記。能力を下げるCよりBを検討。スタート課題は残す。非勝利なのでSは提案しない。"
+  },
+  {
+    "horseName": "ハピネスサンライズ",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "出遅れて後方から早めに仕掛けて伸びて3着。ロス最小限で伸びてこれた。スタートはかなり課題。",
+      "eval": "B",
+      "name": "新馬2025/11/8",
+      "track": "京都芝1400"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "出遅れたがロスを抑えて3着のBに明確な不整合なし。非勝利Sは提案しない。"
+  }
+]

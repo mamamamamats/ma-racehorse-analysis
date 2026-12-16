@@ -1,3 +1,9 @@
+## 2026/12/16 9時 回顧準備
+
+- 第99の8件・5頭を16:30へ。DB読み書き0、従来保留5件は変更なし。
+- 評価新規2＋持越2の4件は承認待ち。[原文一覧](maintenance/historical-review-links/daily-maintenance/20261216/README.md)。
+- 昨夜のS修正227件・1,256件は保存済みで再適用しない。
+
 ## 2026/12/16 追加評価基準
 
 - S→A/Bを1256件保存（A=1056、B=200）。[原文付き結果](maintenance/review-grade-audit/20261216-grade-rules-approved/README.md)。保存済みを再適用しない。
