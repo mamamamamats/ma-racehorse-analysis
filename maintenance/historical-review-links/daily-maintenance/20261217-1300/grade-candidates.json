@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-b9b81cb6f952",
+      "horseName": "マテンロウアレス",
+      "sourceIndex": 3,
+      "original": {
+        "eval": "D",
+        "raceRef": {
+          "date": "2024/7/20",
+          "surface": "芝",
+          "distance": 2000,
+          "grade": "op",
+          "trackCondition": "稍重",
+          "name": "テレQ杯",
+          "track": "芝2000",
+          "raceName": "テレQ杯",
+          "raceNumber": 11,
+          "dayId": "day-2024-07-20",
+          "r": 11,
+          "venue": "小倉"
+        },
+        "name": "テレQ杯",
+        "raceId": "race_day-2024-07-20_%E5%B0%8F%E5%80%89_11",
+        "linkVerification": {
+          "officialFinish": 4,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialGoing": "稍重",
+          "officialFieldSize": 12,
+          "source": "jra-official-history",
+          "officialDate": "2024/7/20",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102018103927/65",
+          "verifiedAt": "2026-12-02T14:02:54Z"
+        },
+        "comment": "スタートよく逃げて粘りきれず4着。マイペースでの逃げのため素直に好評価はできない。少し早かったか？前残りなら",
+        "track": "小倉芝2000稍重"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "4着でマイペースの逃げ。高評価できないが4着に残っておりDは厳しい可能性。素直な高評価とはせず標準B案。時計・着差と同条件比較が未確認のため承認待ち。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    },
+    {
+      "id": "RG-05577a5a0bb2",
+      "horseName": "テリオスソラ",
+      "sourceIndex": 5,
+      "original": {
+        "eval": "A",
+        "name": "未勝利",
+        "comment": "スタート悪くなく中団前目内から伸びて3着。内をロスなく立ち回れて完璧な競馬であったため素直に高評価はできないが芝走れた。",
+        "track": "函館芝1200"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "3着で内をロスなく立ち回れた完璧な競馬、素直に高評価できないと明記。芝適性の発見と今回の走りの高評価は分け、Aから標準Bへ見直す案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    },
+    {
+      "id": "RG-639e81e5e1c4",
+      "horseName": "テーオーエルビス",
+      "sourceIndex": 6,
+      "original": {
+        "comment": "スタートよく先行して早めに抜け出して圧勝。ダート適正あり。着差は大きいが後続の馬のメンバーレベルに疑問あり。時計はまずまず。",
+        "eval": "S",
+        "name": "2歳未勝利",
+        "track": "京都ダ1200稍重"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "先行して早めに抜け出す圧勝とダート適性はプラス。一方で後続メンバーに疑問、時計はまずまずで、例外的Sを裏付ける独立3点の強い根拠は不足。未勝利だけを理由にBとせずA案。以前の本人着順数値不明の保留IDを再利用し、公式照合は未確認のまま。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "protectedFilesSha256": {
+    "index.html": "548a42c402b97ab8eda14459cdd0da632e4f4a564ddf4372c6a6c7637b19578b",
+    "keiba-data.json.zip": "4f56a7a4bbd5728373c3cacffd1b6688a369f1677d5492475a3edba15a60d9b6",
+    "verified-review-links.json": "700b8b53ac031b3d2904e13dbd58fc3de2f721e91d9ea9f702e89019d2a24b01",
+    "maintenance/historical-review-links/batches.json": "adc4b8465a3318e9ddd5fa73c8b80aaee069c6dcbd5f9812e5dd0db276e23560",
+    "maintenance/historical-review-links/db-write-pause.json": "3b38ac585c1893e47758ef6667ef31cf19861d87ad8e0fd57bb8bcaa04e928e5"
+  },
+  "carriedCandidatesUnchanged": 10,
+  "candidateIdsUnique": 13,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "newBatchCreated": false
+}
