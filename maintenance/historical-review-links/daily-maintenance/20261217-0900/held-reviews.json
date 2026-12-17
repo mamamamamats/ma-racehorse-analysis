@@ -1,0 +1,142 @@
+[
+  {
+    "horse": "グランツローゼ",
+    "index": 4,
+    "run": {
+      "eval": "D",
+      "comment": "先行してズルズル後退。",
+      "name": "3歳以上1勝クラス",
+      "track": "札幌芝2000"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2026/8/9"
+    ]
+  },
+  {
+    "horse": "グランツローゼ",
+    "index": 7,
+    "run": {
+      "eval": "D",
+      "comment": "後方まま",
+      "name": "1勝クラス",
+      "track": "中山芝2000"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2026/1/12"
+    ]
+  },
+  {
+    "horse": "グランツローゼ",
+    "index": 8,
+    "run": {
+      "name": "未勝利",
+      "comment": "中団後ろまま。",
+      "track": "東京芝2400",
+      "eval": "C"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/4/27"
+    ]
+  },
+  {
+    "horse": "グランツローゼ",
+    "index": 9,
+    "run": {
+      "eval": "D",
+      "comment": "後方まま。",
+      "name": "未勝利",
+      "track": "福島芝2000"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2025/7/19",
+      "2025/4/12"
+    ]
+  },
+  {
+    "horse": "グランツローゼ",
+    "index": 10,
+    "run": {
+      "eval": "F",
+      "track": "中山芝2000",
+      "comment": "後方まま。直線不利を受けており度外視可能。",
+      "name": "2歳未勝利"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2024/12/15",
+      "2024/11/30"
+    ]
+  },
+  {
+    "horse": "ウィウィルウィン",
+    "index": 0,
+    "run": {
+      "track": "新潟ダ1200",
+      "eval": "D",
+      "name": "1勝クラス",
+      "comment": "後方まま。"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/8/17"
+    ]
+  },
+  {
+    "horse": "ウィウィルウィン",
+    "index": 4,
+    "run": {
+      "eval": "F",
+      "comment": "競走中止",
+      "track": "中京ダ1400",
+      "name": "1勝クラス"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/12/14"
+    ]
+  },
+  {
+    "horse": "ウィウィルウィン",
+    "index": 5,
+    "run": {
+      "name": "未勝利",
+      "comment": "スタートよく逃げたが失速。ペースはやや早かったが負けすぎ。",
+      "track": "東京ダ1600",
+      "eval": "D"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/5/26"
+    ]
+  },
+  {
+    "horse": "ウィウィルウィン",
+    "index": 6,
+    "run": {
+      "comment": "大敗、ペースはやかった？",
+      "name": "未勝利",
+      "track": "福島ダ1700",
+      "eval": "D"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/4/21"
+    ]
+  },
+  {
+    "horse": "ウィウィルウィン",
+    "index": 10,
+    "run": {
+      "eval": "B",
+      "name": "新馬2023/11/18",
+      "track": "東京5R",
+      "comment": "先行できたが11着。評価できない。距離が長いか。"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  }
+]

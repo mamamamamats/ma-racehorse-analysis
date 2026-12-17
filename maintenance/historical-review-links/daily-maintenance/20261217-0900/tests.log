@@ -1,0 +1,22 @@
+✔ dated debut opt-in requires exact date, own finish and course and preserves default exclusion (280.721978ms)
+✔ missing reviews do not shift alignment: each review matches its own official facts (3.95695ms)
+✔ two official starts remain ambiguous even if only one appears in app starting lists (0.383814ms)
+✔ same course alone or vague generic text does not authorize a link (0.452214ms)
+✔ incomplete official history, different horse identity, missing app cards and duplicate targets are held (0.46373ms)
+✔ first-sentence own placing supports kanji and ignores another horse and position numbers (0.199385ms)
+✔ course, explicit going, age restriction and obstacle type must agree (0.191985ms)
+✔ date-and-venue in a debut title can validate identity without assuming review chronology (0.840295ms)
+✔ official headings with spaces resolve names and a complete start table (47.837644ms)
+✔ missing rows or mismatched page layouts cannot be treated as full official history (91.544498ms)
+✔ linked image badges in headings never become horse names (44.810011ms)
+✔ conflicting cached table rows are held and footer help is not a table boundary (95.206754ms)
+✔ all named official URL variants resolve before unnamed table fragments (41.223956ms)
+✔ two explicit horse names for the same official URL never authorize a history (48.011745ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 907.92042

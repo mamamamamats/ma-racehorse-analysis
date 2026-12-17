@@ -1,0 +1,18 @@
+{
+  "id": "batch-103",
+  "preparedAt": "2026-12-17T00:04:17.101Z",
+  "officialHistories": 2,
+  "completeOfficialHistories": 2,
+  "confirmedHorses": 1,
+  "confirmedReviews": 1,
+  "heldReviews": 10,
+  "heldReasons": {
+    "generic-without-own-finish": 7,
+    "ambiguous-official-races": 2,
+    "no-official-match": 1
+  },
+  "dbReads": 0,
+  "dbWrites": 0,
+  "planSha256": "bf1becf47da48a397bf77eb51f1378f3d3b28a132d58bcaea97fb3624cb691f4",
+  "fullDatabaseMatchingComplete": false
+}

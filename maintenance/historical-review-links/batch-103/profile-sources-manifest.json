@@ -1,0 +1,112 @@
+[
+  {
+    "key": "wewillwin",
+    "horseName": "ウィウィルウィン",
+    "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021102347/07",
+    "capturedAt": "2026-12-10T00:05:38+00:00",
+    "httpStatus": 200,
+    "original403Evidence": {
+      "horseName": "ウィウィルウィン",
+      "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021102347/07",
+      "reason": "HTTP403",
+      "attemptedAt": "2026-12-08T04:04:21.366998+00:00",
+      "retryPolicy": "advance to other horses next run"
+    },
+    "encoding": "cp932",
+    "htmlSha256": "73040530664e0158c41de0ed87cd5020c3e1b5b22dcc3362bdb82d2325a3f884",
+    "historyRows": 17,
+    "officialAppearanceCount": 17,
+    "nonStartingRows": 0,
+    "nonRaceEvents": [
+      [
+        "2024年11月14日",
+        "",
+        "JRAへ転入",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "2024年5月29日",
+        "",
+        "JRAより転出",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "completeTableValidated": true,
+    "horseHeading": "競走馬情報 ウィウィルウィン We Will Win（JPN） 抹消年月日 2025年8月20日"
+  },
+  {
+    "key": "grand",
+    "horseName": "グランツローゼ",
+    "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022106824/CB",
+    "capturedAt": "2026-12-10T00:06:14+00:00",
+    "httpStatus": 200,
+    "original403Evidence": {
+      "horseName": "グランツローゼ",
+      "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022106824/CB",
+      "reason": "HTTP403",
+      "attemptedAt": "2026-12-08T04:04:21.863479+00:00",
+      "retryPolicy": "advance to other horses next run"
+    },
+    "encoding": "cp932",
+    "htmlSha256": "6168bbad3316574e73eb30c694c152bb0169987c9ba5e47bfb8656fec0ab2a50",
+    "historyRows": 23,
+    "officialAppearanceCount": 23,
+    "nonStartingRows": 0,
+    "nonRaceEvents": [
+      [
+        "2025年12月20日",
+        "",
+        "JRAへ転入",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "2025年8月6日",
+        "",
+        "JRAより転出",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "completeTableValidated": true,
+    "horseHeading": "競走馬情報 グランツローゼ Glanz Rose（JPN）"
+  }
+]
