@@ -1,13 +1,13 @@
 {
-  "run": "20261217-0900",
-  "report": "maintenance/historical-review-links/daily-maintenance/20261217-0900/README.md",
-  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261217-0900/grade-candidates.json",
-  "pendingGradeCandidates": 7,
-  "newPreparedReviews": 1,
+  "run": "20261217-1100",
+  "report": "maintenance/historical-review-links/daily-maintenance/20261217-1100/README.md",
+  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261217-1100/grade-candidates.json",
+  "pendingGradeCandidates": 10,
+  "newPreparedReviews": 0,
   "nextBatch": "batch-104",
   "dbReads": 0,
   "dbWrites": 0,
-  "updatedAt": "2026-12-17T00:06:09.292758+00:00",
+  "updatedAt": "2026-12-17T01:58:48.901677+00:00",
   "lastGradeApprovalReport": "maintenance/review-grade-audit/20261216-grade-rules-approved/README.md",
   "lastApplyRun": "20261216-1630",
   "applyReport": "maintenance/historical-review-links/daily-maintenance/20261216-1630/README.md",
@@ -50,15 +50,16 @@
     "maintenance/historical-review-links/daily-maintenance/20261216-0900/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261216-1100/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261216-1300/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261216-1500/grade-candidates.json"
+    "maintenance/historical-review-links/daily-maintenance/20261216-1500/grade-candidates.json",
+    "maintenance/historical-review-links/daily-maintenance/20261217-1100/grade-candidates.json"
   ],
-  "newGradeCandidates": 0,
-  "applyHandoff": "Batch103:1 confirmed link ready. Batches099–102 saved. Prior5 DB holds unchanged.7 grade proposals unchanged. Next:resolve3 spelling identity candidates using cached official histories before further URL discovery. Daytime DB0.",
+  "newGradeCandidates": 3,
+  "applyHandoff": "Batch103:1 prepared link remains. Old5 apply holds unchanged.10 grade proposals await approval, do not apply grades.3 name identity holds not linkage candidates.403 stopped additional HTTP this run. Next:advance to other horses, preserve evidence. DB0 daytime.",
   "lastApplyResult": "completed",
   "lastApplyDbReads": 16,
   "lastApplyDbWrites": 16,
   "lastApplyCheckedAt": "2026-12-16T07:31:20.772Z",
-  "pendingGradeCandidatesToday": 0,
+  "pendingGradeCandidatesToday": 3,
   "pendingGradeCandidatesCarried": 7,
   "lastGradeApprovalAt": "2026-12-15T15:38:21.708Z",
   "lastGradeApprovalSavedReviews": 1256,
@@ -69,11 +70,11 @@
   "lastAccessDiagnosisReport": "maintenance/historical-review-links/daily-maintenance/20261209-access-diagnosis/README.md",
   "lastAccessDiagnosisAt": "2026-12-09T14:09:15.006360+00:00",
   "userDeferredHorse": "メトロポリターナ",
-  "officialAccessStatus": "HTTP200-full-profile-body",
+  "officialAccessStatus": "HTTP403-this-run-additional-fetches-stopped",
   "cachedOfficialHistories": "maintenance/historical-review-links/batch-102/official-histories.json",
   "officialAcquisitionResumed": true,
   "officialAcquisitionAutomationUpdatedAt": "2026-12-09T15:37:17.018345+00:00",
-  "nextPreparationScheduledAt": "2026-12-17T11:00:00+09:00",
+  "nextPreparationScheduledAt": "2026-12-17T13:00:00+09:00",
   "lastApplyDbErrors": 0,
   "lastApplySavedReviews": 25,
   "lastManualApplyReport": "maintenance/historical-review-links/daily-maintenance/20261214-manual-resume/README.md",
@@ -100,7 +101,8 @@
     "maintenance/historical-review-links/daily-maintenance/20261216-0900/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261216-1100/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261216-1300/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261216-1500/grade-candidates.json"
+    "maintenance/historical-review-links/daily-maintenance/20261216-1500/grade-candidates.json",
+    "maintenance/historical-review-links/daily-maintenance/20261217-1100/grade-candidates.json"
   ],
   "lastPublicScheduleRefresh": {
     "date": "2026/12/13",
@@ -139,6 +141,6 @@
     "held": 2184,
     "unapplied": 0
   },
-  "nextOfficialUrlLookup": "maintenance/historical-review-links/daily-maintenance/20261217-0900/next-url-lookups.json",
+  "nextOfficialUrlLookup": "maintenance/historical-review-links/daily-maintenance/20261217-1100/next-url-lookups.json",
   "nextCachedHistoryReuse": "maintenance/historical-review-links/daily-maintenance/20261217-0900/next-candidates.json"
 }

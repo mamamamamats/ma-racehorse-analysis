@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-ce215bf5bfcb",
+      "horseName": "ブルーヴンウィナー",
+      "sourceIndex": 9,
+      "original": {
+        "eval": "S",
+        "comment": "スタート早くなく中断後ろから向正面でまくって押し切って1着。うまく捲れて先行馬が崩れる展開にできたため素直に高評価はできない。完璧な競馬。ダート走れた。",
+        "track": "函館ダ1700",
+        "name": "未勝利"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "まくって勝った点はあるが、原文は「うまく捲れて」「素直に高評価はできない」「完璧な競馬」。不利を克服した独立3点の根拠はなく、SからBを提案。以前は「まく」の混在判定で保留されており、その原文を今回手動再確認。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17",
+      "previousStatus": "held-without-proposed-grade",
+      "identityStatus": "unresolved-name-variant; no race linkage authorized"
+    },
+    {
+      "id": "RG-5163a3eb877c",
+      "horseName": "レイべリング",
+      "sourceIndex": 4,
+      "original": {
+        "eval": "S",
+        "comment": "大逃げして押し切って1着。前有利の馬場とペース楽にも関わらず後ろを離して走れた",
+        "name": "睦月S",
+        "track": "京都芝1600"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "前有利の馬場・楽なペースで大逃げ勝ち。後続を離した事実はあるが、それだけで例外的Sを裏付けずB案。以前の1着S保留を再確認した候補で自動適用しない。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17",
+      "previousStatus": "held-without-proposed-grade",
+      "identityStatus": "unresolved-name-variant; no race linkage authorized"
+    },
+    {
+      "id": "RG-2fa1c95fdf84",
+      "horseName": "ダディーズビビット",
+      "sourceIndex": 11,
+      "original": {
+        "track": "中山芝1200",
+        "eval": "S",
+        "comment": "スタートやや行き足つかず中団後方外から伸びきれず。後ろすぎたかつ外を回されるロスがあったため大きく評価を落とす必要はない。やはりスタートで前にいける1400が良い。",
+        "name": "オーシャンS"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "「伸びきれず」「後ろすぎた」「外を回されるロス」「大きく評価を落とす必要はない」。Sの根拠に乏しくA案。本人の数値着順・公式馬名との同一性が未確定のため承認前に要確認。以前の本人着順不明保留を維持しつつ評価案だけ提示。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17",
+      "previousStatus": "held-without-proposed-grade",
+      "identityStatus": "unresolved-name-variant; no race linkage authorized"
+    }
+  ]
+}

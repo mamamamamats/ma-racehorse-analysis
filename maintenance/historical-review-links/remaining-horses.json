@@ -4,18 +4,6 @@
   "order": "unlinkedReviewCountDescending",
   "unprocessed": [
     {
-      "name": "レイべリング",
-      "n": 22
-    },
-    {
-      "name": "ダディーズビビット",
-      "n": 13
-    },
-    {
-      "name": "ブルーヴンウィナー",
-      "n": 13
-    },
-    {
       "name": "ユウトザユウト",
       "n": 12
     },
@@ -43610,7 +43598,7 @@
       "n": 5
     }
   ],
-  "lastUpdatedAt": "2026-12-17T00:06:09.292758+00:00",
+  "lastUpdatedAt": "2026-12-17T01:58:48.901677+00:00",
   "priorityUpdate": {
     "report": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/README.md",
     "runners": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/runners-status.json",
@@ -43641,13 +43629,35 @@
       "officialName": "ダディーズビビッド",
       "officialUrl": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002018105610/94",
       "reason": "末尾「ト」と「ド」が異なる。公式の完全履歴は取得したがアプリ名と異なるため紐付けしない。"
+    },
+    {
+      "name": "レイべリング",
+      "canonicalCandidate": "レイベリング",
+      "latestCheckedRun": "20261217-1100",
+      "reason": "表記差だけで同一馬としない。正規名の別馬ページもある場合は重複馬レコードの統合方針・本人確認が必要。公式履歴の名前は変更しない。",
+      "report": "maintenance/historical-review-links/daily-maintenance/20261217-1100/README.md"
+    },
+    {
+      "name": "ダディーズビビット",
+      "canonicalCandidate": "ダディーズビビッド",
+      "latestCheckedRun": "20261217-1100",
+      "reason": "表記差だけで同一馬としない。正規名の別馬ページもある場合は重複馬レコードの統合方針・本人確認が必要。公式履歴の名前は変更しない。",
+      "report": "maintenance/historical-review-links/daily-maintenance/20261217-1100/README.md"
+    },
+    {
+      "name": "ブルーヴンウィナー",
+      "canonicalCandidate": "プルーヴンウィナー",
+      "latestCheckedRun": "20261217-1100",
+      "reason": "表記差だけで同一馬としない。正規名の別馬ページもある場合は重複馬レコードの統合方針・本人確認が必要。公式履歴の名前は変更しない。",
+      "report": "maintenance/historical-review-links/daily-maintenance/20261217-1100/README.md"
     }
   ],
   "latestPreparation": {
-    "run": "20261217-0900",
-    "report": "maintenance/historical-review-links/daily-maintenance/20261217-0900/README.md",
-    "newPreparedReviews": 1,
-    "newGradeCandidates": 0
+    "run": "20261217-1100",
+    "newPreparedReviews": 0,
+    "newGradeCandidates": 3,
+    "identityHolds": 3,
+    "report": "maintenance/historical-review-links/daily-maintenance/20261217-1100/README.md"
   },
   "recordCollisionHolds": [
     {
@@ -43918,18 +43928,10 @@
     }
   ],
   "officialAccessState": {
-    "status": "HTTP200-full-profile-body",
-    "lastCheckedAt": "2026-12-16T06:06:02.342364+00:00",
-    "nextHorseCandidates": [
-      "グランツローゼ",
-      "ウィウィルウィン"
-    ],
-    "policy": "Resume acquisition slowly on new horses; use cached full histories and stop new requests for the run after a renewed 403. Keep Metropolitan deferred. DB0 during preparation.",
-    "lastManualAttempt": "maintenance/historical-review-links/daily-maintenance/20261209-manual/README.md",
-    "diagnosisReport": "maintenance/historical-review-links/daily-maintenance/20261209-access-diagnosis/README.md",
-    "lastRecoveryReport": "maintenance/historical-review-links/daily-maintenance/20261211-1500/README.md",
-    "nextAction": "reuse-complete-cache-offline-then-discover-verified-profile-urls",
-    "knownPublicProfileUrlMapsExhausted": true
+    "status": "HTTP403-stop-additional-fetches-this-run",
+    "run": "20261217-1100",
+    "record": "maintenance/historical-review-links/daily-maintenance/20261217-1100/official-request.json",
+    "nextRun": "Assess saved evidence and latest access state; no permanent stop or retries this run."
   },
   "gradeTextScreeningRuns": [
     {
