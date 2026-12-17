@@ -719,7 +719,8 @@
       "id": "batch-103",
       "plan": "maintenance/historical-review-links/batch-103/plan.json",
       "sha256": "bf1becf47da48a397bf77eb51f1378f3d3b28a132d58bcaea97fb3624cb691f4",
-      "checkpoint": ".local/historical-review-links/batch-103/checkpoint.json"
+      "checkpoint": ".local/historical-review-links/batch-103/checkpoint.json",
+      "completed": "maintenance/historical-review-links/batch-103/completed.json"
     }
   ]
 }
