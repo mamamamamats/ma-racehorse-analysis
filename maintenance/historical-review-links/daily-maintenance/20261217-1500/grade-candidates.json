@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-db9b595e7714",
+      "horseName": "デュアル",
+      "sourceIndex": 4,
+      "original": {
+        "comment": "スタートやや寄れたが五分で中団前目につけて伸びたが４着。直線やや進路が狭かった分上位の馬と差ができた。大きく評価を下げる必要はないがやや前と差はある。",
+        "eval": "D",
+        "track": "福島ダ1150",
+        "name": "未勝利"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "4着で直線の進路が狭く、上位との差はその分と記載し「大きく評価を下げる必要はない」。現状Dは厳しい可能性がありB案。ただし前との差も認める本文なので強い評価にはしない。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    },
+    {
+      "id": "RG-127316f604c8",
+      "horseName": "トーケンサワー",
+      "sourceIndex": 6,
+      "original": {
+        "track": "東京芝1400",
+        "name": "2歳未勝利",
+        "eval": "A",
+        "comment": "逃げて粘って2着。スローペースでこの馬の展開であったため素直に高評価はできない。"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着だがスローペースでこの馬の展開、素直に高評価できないと明記。展開に恵まれた走りへのAは高めで、標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    },
+    {
+      "id": "RG-bf3f2f314fb0",
+      "horseName": "ナルキッソス",
+      "sourceIndex": 4,
+      "original": {
+        "eval": "D",
+        "name": "1勝クラス",
+        "comment": "行き足ついて先行して伸びきれず6着。位置取れてスムーズな競馬で伸び負け。大きく負けているわけではないが力は出しきれた。上がりかかれば",
+        "track": "東京芝1600"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "6着でスムーズに位置を取れて伸び負けたが、大きく負けていない・力は出し切ったとも記載。能力否定のDより標準B案。着差・時計比較は未確認なので承認待ち。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    }
+  ]
+}
