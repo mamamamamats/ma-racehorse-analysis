@@ -1,0 +1,19 @@
+{
+  "commit": "93f2935919b0b59625f4603cfd06ab46c52cc0b2",
+  "checkedAt": "2026-12-18T13:39:43.907800+00:00",
+  "files": [
+    {
+      "file": "verified-review-links.json",
+      "expectedSha256": "6a9a429d1b98ca8960c68ccf82f02cc6539bfb8426e10830be6bd7fa8c1cd2a6",
+      "publicSha256": "6a9a429d1b98ca8960c68ccf82f02cc6539bfb8426e10830be6bd7fa8c1cd2a6",
+      "matches": true
+    },
+    {
+      "file": "keiba-data.json.zip",
+      "expectedSha256": "a2db02d4841f155463b6e5b3228f5d1db5753208205e7e85f03907627ee53a23",
+      "publicSha256": "a2db02d4841f155463b6e5b3228f5d1db5753208205e7e85f03907627ee53a23",
+      "matches": true
+    }
+  ],
+  "passed": true
+}
