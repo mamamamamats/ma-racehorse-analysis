@@ -1,0 +1,77 @@
+[
+  {
+    "horseName": "ティニア",
+    "index": 0,
+    "original": {
+      "track": "阪神芝1200",
+      "name": "セントウルS",
+      "eval": "B",
+      "comment": "中団後ろ内から伸びきれず5着。内をロスなく立ち回れたが前止まらず。足は使えており上位は力のある馬。展開待ちもハマれば末脚はある。"
+    },
+    "recommendation": "B",
+    "decision": "retain-current-grade-no-write",
+    "candidateId": null,
+    "reason": "B据え置き案。内をロスなく走れたが前が止まらず5着、末脚は使えている。強い上方評価/能力否定をする記述ではない。",
+    "linkStatus": "official-full-history-unavailable; no guessed linkage"
+  },
+  {
+    "horseName": "ティニア",
+    "index": 1,
+    "original": {
+      "track": "京都芝1200",
+      "name": "鞍馬S",
+      "eval": "F",
+      "comment": "中団後ろから伸びきれず7着。内前が止まらない高速馬場。すぐ内で落馬しておりやや避ける不利。展開待ち。"
+    },
+    "recommendation": "F",
+    "decision": "retain-current-grade-no-write",
+    "candidateId": null,
+    "reason": "F据え置き案。内での落馬を避けた不利と内前有利の高速馬場が記載され能力比較しにくい。",
+    "linkStatus": "official-full-history-unavailable; no guessed linkage"
+  },
+  {
+    "horseName": "ティニア",
+    "index": 2,
+    "original": {
+      "track": "中山芝1200",
+      "name": "カーバンクルS",
+      "eval": "C",
+      "comment": "出遅れて後方から伸びきれず13着。前有利の展開が向かず致命的な出遅れ。足は使っているが後ろすぎ。スタート"
+    },
+    "recommendation": "F",
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-7d4cd8c798a7",
+    "reason": "C→Fの承認候補。致命的出遅れと展開不向き。",
+    "linkStatus": "official-full-history-unavailable; no guessed linkage"
+  },
+  {
+    "horseName": "ティニア",
+    "index": 3,
+    "original": {
+      "name": "ラピスラズリS",
+      "eval": "C",
+      "track": "中山芝1200",
+      "comment": "スタートイマイチで中団後方から伸びきれず7着。内前有利の展開が向かず後ろすぎた。最後足使っているため枠展開が向くところで。スタート"
+    },
+    "recommendation": "C",
+    "decision": "retain-current-grade-no-write",
+    "candidateId": null,
+    "reason": "C据え置き・再確認。7着で位置が後ろすぎた一方、明確な大きい不利の記載がなくB/Fへの変更根拠はまだ弱い。",
+    "linkStatus": "official-full-history-unavailable; no guessed linkage"
+  },
+  {
+    "horseName": "ティニア",
+    "index": 4,
+    "original": {
+      "comment": "後方から伸びきれず8着。後ろすぎた。足は使えているためスタート改善必須。",
+      "name": "セントウルS",
+      "eval": "B",
+      "track": "阪神芝1200"
+    },
+    "recommendation": "B",
+    "decision": "retain-current-grade-no-write",
+    "candidateId": null,
+    "reason": "B据え置き案。8着でも足を使っているが、スタート課題があり上方修正を断定しない。",
+    "linkStatus": "official-full-history-unavailable; no guessed linkage"
+  }
+]

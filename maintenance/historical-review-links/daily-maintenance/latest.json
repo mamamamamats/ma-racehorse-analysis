@@ -2,9 +2,9 @@
   "run": "20261218-1500",
   "report": "maintenance/historical-review-links/daily-maintenance/20261218-1500/README.md",
   "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261218-1500/grade-candidates.json",
-  "pendingGradeCandidates": 28,
+  "pendingGradeCandidates": 60,
   "newPreparedReviews": 0,
-  "nextBatch": "batch-104",
+  "nextBatch": "batch-105",
   "dbReads": 0,
   "dbWrites": 0,
   "updatedAt": "2026-12-18T06:01:33.315510+00:00",
@@ -57,10 +57,11 @@
     "maintenance/historical-review-links/daily-maintenance/20261218-0900/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261218-1100/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261218-1300/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261218-1500/grade-candidates.json"
+    "maintenance/historical-review-links/daily-maintenance/20261218-1500/grade-candidates.json",
+    "maintenance/historical-review-links/weekly-preparation/20261219-priority/grade-candidates.json"
   ],
   "newGradeCandidates": 2,
-  "applyHandoff": "No applicable new links. Prior5 holds/2 horses rechecked offline, unresolved; do not reread DB without new evidence.28 grade proposals await approval. Next Dec19 09:00 screening queue. No public archive change and no DB access this run.",
+  "applyHandoff": "Batch104:41 verified links/41 horses prepared only. Prior5 holds unchanged. All new grades await approval; ティニア not linked because official complete history unavailable. No DB operation authorized by this preparation request.",
   "lastApplyResult": "no-applicable-confirmed-links",
   "lastApplyDbReads": 0,
   "lastApplyDbWrites": 0,
@@ -114,7 +115,8 @@
     "maintenance/historical-review-links/daily-maintenance/20261218-0900/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261218-1100/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261218-1300/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261218-1500/grade-candidates.json"
+    "maintenance/historical-review-links/daily-maintenance/20261218-1500/grade-candidates.json",
+    "maintenance/historical-review-links/weekly-preparation/20261219-priority/grade-candidates.json"
   ],
   "lastPublicScheduleRefresh": {
     "date": "2026/12/13",
@@ -126,7 +128,7 @@
   },
   "lastApplyDbReadAttempts": 0,
   "dbPaused": false,
-  "pendingPreparedReviews": 5,
+  "pendingPreparedReviews": 46,
   "cumulativeSavedReviews": 25584,
   "latestGradePolicy": "maintenance/review-grade-audit/POLICY.md",
   "ungradedMaidenSAudit": {
@@ -156,5 +158,7 @@
   "nextOfficialUrlLookup": "maintenance/historical-review-links/daily-maintenance/20261217-1100/next-url-lookups.json",
   "nextCachedHistoryReuse": "maintenance/historical-review-links/daily-maintenance/20261217-0900/next-candidates.json",
   "nextGradeScreeningCandidates": "maintenance/historical-review-links/daily-maintenance/20261218-1500/next-screening-candidates.json",
-  "latestMetadataHold": "maintenance/historical-review-links/daily-maintenance/20261218-1100/metadata-holds.json"
+  "latestMetadataHold": "maintenance/historical-review-links/daily-maintenance/20261218-1100/metadata-holds.json",
+  "lastManualPriorityPreparation": "maintenance/historical-review-links/weekly-preparation/20261219-priority/README.md",
+  "priorityDate": "2026/12/19"
 }
