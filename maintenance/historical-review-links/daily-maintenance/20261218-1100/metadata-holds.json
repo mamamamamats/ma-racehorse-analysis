@@ -1,0 +1,17 @@
+[
+  {
+    "id": "RH-0fa9620017b4",
+    "horseName": "ベンメリア",
+    "sourceIndex": 7,
+    "original": {
+      "track": "東京ダ1600",
+      "name": "2歳未勝利",
+      "comment": "スタート五分で中団から伸びきれず10着。大外ぶんまわし。先行して伸びきれず5着。スムーズな競馬でジリ足。上位と着差ある。小回りで。",
+      "eval": "D"
+    },
+    "status": "conflicting-own-finishes-in-single-review",
+    "reason": "同じ回顧本文に10着と5着、および中団から外回しと先行して伸び負けの2記述。どちらのレースか、本文が混在しているか確認できず紐付け禁止。配列順・消去法で割り当てない。",
+    "userActionNeeded": "元回顧を確認し、正しい着順・対象レースまたは本文分割の要否を判断。",
+    "reviewGradeChanged": false
+  }
+]
