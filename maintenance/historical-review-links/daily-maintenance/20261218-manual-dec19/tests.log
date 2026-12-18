@@ -1,0 +1,13 @@
+✔ checkpoint refuses an active queue before touching completion records or receipts (80.817014ms)
+✔ only grade changes; latest links, comments, order and update precondition are retained (4.17807ms)
+✔ changed, ambiguous or conflicting records are skipped and pending decisions rejected (0.51628ms)
+✔ F requires explicit approval; approved F excludes the run without changing its text (0.419127ms)
+✔ D corrections require explicit approval and retain all other review fields (0.442218ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 370.716929

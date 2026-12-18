@@ -1,0 +1,85 @@
+apply: read 1, saved 1 horses / 1 reviews
+apply: read 2, saved 2 horses / 2 reviews
+apply: read 3, saved 3 horses / 3 reviews
+apply: read 4, saved 4 horses / 4 reviews
+apply: read 5, saved 5 horses / 5 reviews
+apply: read 6, saved 6 horses / 6 reviews
+apply: read 7, saved 7 horses / 7 reviews
+apply: read 8, saved 8 horses / 8 reviews
+apply: read 9, saved 9 horses / 9 reviews
+apply: read 10, saved 10 horses / 10 reviews
+apply: read 11, saved 11 horses / 11 reviews
+apply: read 12, saved 12 horses / 12 reviews
+apply: read 13, saved 13 horses / 13 reviews
+apply: read 14, saved 14 horses / 14 reviews
+apply: read 15, saved 15 horses / 15 reviews
+apply: read 16, saved 16 horses / 16 reviews
+apply: read 17, saved 17 horses / 17 reviews
+apply: read 18, saved 18 horses / 18 reviews
+apply: read 19, saved 19 horses / 19 reviews
+apply: read 20, saved 20 horses / 20 reviews
+apply: read 21, saved 21 horses / 21 reviews
+apply: read 22, saved 22 horses / 22 reviews
+apply: read 23, saved 23 horses / 23 reviews
+apply: read 24, saved 24 horses / 24 reviews
+apply: read 25, saved 25 horses / 25 reviews
+apply: read 26, saved 26 horses / 26 reviews
+apply: read 27, saved 27 horses / 27 reviews
+apply: read 28, saved 28 horses / 28 reviews
+apply: read 29, saved 29 horses / 29 reviews
+apply: read 30, saved 30 horses / 30 reviews
+apply: read 31, saved 31 horses / 31 reviews
+apply: read 32, saved 32 horses / 32 reviews
+apply: read 33, saved 33 horses / 33 reviews
+apply: read 34, saved 34 horses / 34 reviews
+apply: read 35, saved 35 horses / 35 reviews
+apply: read 36, saved 36 horses / 36 reviews
+apply: read 37, saved 37 horses / 37 reviews
+apply: read 38, saved 38 horses / 38 reviews
+apply: read 39, saved 39 horses / 39 reviews
+apply: read 40, saved 40 horses / 40 reviews
+apply: read 41, saved 41 horses / 41 reviews
+{
+  "mode": "apply",
+  "planSha256": "a1e289407811c1bc6b4b82e4585a69052c91e24c6e1f4ca4ee2c8d01bc9d9dab",
+  "plannedReviews": 41,
+  "knownCompletedReviews": 0,
+  "pendingHorses": 41,
+  "pendingReviews": 41,
+  "selectedHorses": 41,
+  "readHorses": 41,
+  "savedHorses": 41,
+  "linkedReviews": 41,
+  "alreadyLinkedReviews": 0,
+  "skipped": [],
+  "stopped": null,
+  "backupDirectory": "/workspace/work/ma-racehorse-analysis/.local/historical-review-links/batch-104/run-RNvl4U"
+}
+{
+  "startedAt": "2026-12-18T13:33:57.913Z",
+  "batches": [
+    {
+      "id": "batch-104",
+      "mode": "apply",
+      "planSha256": "a1e289407811c1bc6b4b82e4585a69052c91e24c6e1f4ca4ee2c8d01bc9d9dab",
+      "plannedReviews": 41,
+      "knownCompletedReviews": 0,
+      "pendingHorses": 41,
+      "pendingReviews": 41,
+      "selectedHorses": 41,
+      "readHorses": 41,
+      "savedHorses": 41,
+      "linkedReviews": 41,
+      "alreadyLinkedReviews": 0,
+      "skipped": [],
+      "stopped": null,
+      "backupDirectory": "/workspace/work/ma-racehorse-analysis/.local/historical-review-links/batch-104/run-RNvl4U"
+    }
+  ],
+  "dbReadAttempts": 41,
+  "dbReads": 41,
+  "dbWriteAttempts": 41,
+  "dbWrites": 41,
+  "stopped": null,
+  "finishedAt": "2026-12-18T13:34:36.580Z"
+}

@@ -1,0 +1,28 @@
+{
+  "startedAt": "2026-12-18T13:33:57.913Z",
+  "batches": [
+    {
+      "id": "batch-104",
+      "mode": "apply",
+      "planSha256": "a1e289407811c1bc6b4b82e4585a69052c91e24c6e1f4ca4ee2c8d01bc9d9dab",
+      "plannedReviews": 41,
+      "knownCompletedReviews": 0,
+      "pendingHorses": 41,
+      "pendingReviews": 41,
+      "selectedHorses": 41,
+      "readHorses": 41,
+      "savedHorses": 41,
+      "linkedReviews": 41,
+      "alreadyLinkedReviews": 0,
+      "skipped": [],
+      "stopped": null,
+      "backupDirectory": "/workspace/work/ma-racehorse-analysis/.local/historical-review-links/batch-104/run-RNvl4U"
+    }
+  ],
+  "dbReadAttempts": 41,
+  "dbReads": 41,
+  "dbWriteAttempts": 41,
+  "dbWrites": 41,
+  "stopped": null,
+  "finishedAt": "2026-12-18T13:34:36.580Z"
+}
