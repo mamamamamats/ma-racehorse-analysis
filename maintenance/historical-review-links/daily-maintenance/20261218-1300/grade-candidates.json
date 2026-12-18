@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-c424d86ee950",
+      "horseName": "マジックローズ",
+      "sourceIndex": 5,
+      "original": {
+        "comment": "逃げて押し切って1着。マイペースで走れて内前有利の展開がむいた。控えてどうか",
+        "eval": "S",
+        "track": "中京ダ1400",
+        "name": "1勝クラス"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "逃げ切り勝ちだがマイペース・内前有利の展開が向いたと明記し、控えた場合の課題も残る。例外的Sを支える強い時計/ラップ等の追加根拠がなくB案。以前のS維持根拠未確認の保留を原文から再点検。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    },
+    {
+      "id": "RG-19ba776239f6",
+      "horseName": "マックアルイーン",
+      "sourceIndex": 3,
+      "original": {
+        "track": "福島芝1200",
+        "eval": "S",
+        "comment": "スタートイマイチも二の足で先行して伸びて1着。内をロスなく走ってスムーズに外出せた。完璧。スタート不安",
+        "name": "郡山特別"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "勝利したが内をロスなく走りスムーズに外へ出せた完璧な競馬と明記。スタート不安も残り、恵まれた走りへのSよりB案。以前の保留IDを再利用。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    },
+    {
+      "id": "RG-63d76ea510fb",
+      "horseName": "マックアルイーン",
+      "sourceIndex": 7,
+      "original": {
+        "name": "新馬2024/9/1",
+        "eval": "S",
+        "track": "新潟芝1400",
+        "comment": "スタートよく逃げて押し切って1着。スムーズな競馬だったが馬也で完勝。時計やラップ的にはそこまで高評価はできないため他馬の次走に注目。"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "スムーズに逃げ馬也で完勝した一方、時計やラップではそこまで高評価できないと明記。着差・楽勝印象より否定的評価を優先しSからB案。以前の保留IDを再利用。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    },
+    {
+      "id": "RG-8d20657fb359",
+      "horseName": "マジックローズ",
+      "sourceIndex": 3,
+      "original": {
+        "name": "2勝クラス",
+        "eval": "A",
+        "comment": "スタートよく逃げて粘って2着。マイペースで走れて前有利の馬場と展開が向いた。マイペースなら",
+        "track": "東京ダ1600稍重"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着でマイペース・前有利の馬場と展開が向いた走り。恵まれた走りをAとする根拠が本文に乏しく、標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    },
+    {
+      "id": "RG-24b65f24ae91",
+      "horseName": "ライラ",
+      "sourceIndex": 4,
+      "original": {
+        "name": "万両賞",
+        "eval": "A",
+        "track": "京都芝1400",
+        "comment": "逃げて押し切って1着。スムーズな競馬で展開向いた。マイペース。"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "逃げ切り勝ちだがスムーズで展開が向き、マイペースと明記。本文に強い時計等の追加評価理由がないため、Aから標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    },
+    {
+      "id": "RG-bafbf2a622c5",
+      "horseName": "ライラ",
+      "sourceIndex": 5,
+      "original": {
+        "eval": "A",
+        "name": "2歳未勝利",
+        "track": "中山芝1600",
+        "comment": "逃げて1着。スムーズな競馬でマイペースの競馬。楽なペース。"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "1着だがスムーズ・マイペース・楽なペースと明記。勝ったことだけで高評価にせず、Aから標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    }
+  ]
+}

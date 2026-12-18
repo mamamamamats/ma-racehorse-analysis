@@ -1,13 +1,13 @@
 {
-  "run": "20261218-1100",
-  "report": "maintenance/historical-review-links/daily-maintenance/20261218-1100/README.md",
-  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261218-1100/grade-candidates.json",
-  "pendingGradeCandidates": 20,
+  "run": "20261218-1300",
+  "report": "maintenance/historical-review-links/daily-maintenance/20261218-1300/README.md",
+  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261218-1300/grade-candidates.json",
+  "pendingGradeCandidates": 26,
   "newPreparedReviews": 0,
   "nextBatch": "batch-104",
   "dbReads": 0,
   "dbWrites": 0,
-  "updatedAt": "2026-12-18T02:00:06.323419+00:00",
+  "updatedAt": "2026-12-18T04:04:34.470995+00:00",
   "lastGradeApprovalReport": "maintenance/review-grade-audit/20261216-grade-rules-approved/README.md",
   "lastApplyRun": "20261217-1630",
   "applyReport": "maintenance/historical-review-links/daily-maintenance/20261217-1630/README.md",
@@ -55,15 +55,16 @@
     "maintenance/historical-review-links/daily-maintenance/20261217-1300/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261217-1500/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261218-0900/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261218-1100/grade-candidates.json"
+    "maintenance/historical-review-links/daily-maintenance/20261218-1100/grade-candidates.json",
+    "maintenance/historical-review-links/daily-maintenance/20261218-1300/grade-candidates.json"
   ],
-  "newGradeCandidates": 1,
-  "applyHandoff": "Batch103 saved yesterday; no ready new links. Prior5 DB holds unchanged.20 grade proposals await approval, no grades to apply. Latest5 horses grade-screened only; official full histories remain unconfirmed.403 this run, no retries. Next:advance other unscreened horses and assess URL discovery. DB0 daytime.",
+  "newGradeCandidates": 6,
+  "applyHandoff": "Batch103 saved yesterday; no ready new links. Prior5 DB holds unchanged.26 grade proposals await approval, no grades to apply. Latest5 horses grade-screened only; official full histories remain unconfirmed.403 this run, no retries. Next:advance other unscreened horses and assess URL discovery. DB0 daytime.",
   "lastApplyResult": "completed",
   "lastApplyDbReads": 1,
   "lastApplyDbWrites": 1,
   "lastApplyCheckedAt": "2026-12-17T07:30:06.066Z",
-  "pendingGradeCandidatesToday": 4,
+  "pendingGradeCandidatesToday": 10,
   "pendingGradeCandidatesCarried": 16,
   "lastGradeApprovalAt": "2026-12-15T15:38:21.708Z",
   "lastGradeApprovalSavedReviews": 1256,
@@ -78,7 +79,7 @@
   "cachedOfficialHistories": "maintenance/historical-review-links/batch-102/official-histories.json",
   "officialAcquisitionResumed": true,
   "officialAcquisitionAutomationUpdatedAt": "2026-12-09T15:37:17.018345+00:00",
-  "nextPreparationScheduledAt": "2026-12-18T13:00:00+09:00",
+  "nextPreparationScheduledAt": "2026-12-18T15:00:00+09:00",
   "lastApplyDbErrors": 0,
   "lastApplySavedReviews": 1,
   "lastManualApplyReport": "maintenance/historical-review-links/daily-maintenance/20261214-manual-resume/README.md",
@@ -110,7 +111,8 @@
     "maintenance/historical-review-links/daily-maintenance/20261217-1300/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261217-1500/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261218-0900/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261218-1100/grade-candidates.json"
+    "maintenance/historical-review-links/daily-maintenance/20261218-1100/grade-candidates.json",
+    "maintenance/historical-review-links/daily-maintenance/20261218-1300/grade-candidates.json"
   ],
   "lastPublicScheduleRefresh": {
     "date": "2026/12/13",
@@ -151,6 +153,6 @@
   },
   "nextOfficialUrlLookup": "maintenance/historical-review-links/daily-maintenance/20261217-1100/next-url-lookups.json",
   "nextCachedHistoryReuse": "maintenance/historical-review-links/daily-maintenance/20261217-0900/next-candidates.json",
-  "nextGradeScreeningCandidates": "maintenance/historical-review-links/daily-maintenance/20261218-1100/next-screening-candidates.json",
+  "nextGradeScreeningCandidates": "maintenance/historical-review-links/daily-maintenance/20261218-1300/next-screening-candidates.json",
   "latestMetadataHold": "maintenance/historical-review-links/daily-maintenance/20261218-1100/metadata-holds.json"
 }
