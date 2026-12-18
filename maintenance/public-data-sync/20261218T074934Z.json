@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-12-18T07:49:39.499Z",
+  "status": "success",
+  "firestoreWrites": 0,
+  "measurement": "Observed returned documents and requests; not billed reads. Empty queries/missing docs may cost a minimum read; index reads and other clients are excluded.",
+  "mode": "delta",
+  "reason": "checkpoint valid",
+  "attemptedRequests": 9,
+  "collections": {
+    "horses": {
+      "before": 13411,
+      "after": 13411,
+      "received": 0
+    },
+    "raceDays": {
+      "before": 327,
+      "after": 328,
+      "received": 1
+    },
+    "predictions": {
+      "before": 352,
+      "after": 352,
+      "received": 0
+    },
+    "raceResults": {
+      "before": 460,
+      "after": 460,
+      "received": 0
+    },
+    "raceReviews": {
+      "before": 8976,
+      "after": 8976,
+      "received": 0
+    }
+  },
+  "masterChanged": true,
+  "archiveChanged": true,
+  "previousFullExportDocuments": 23858,
+  "reductionDocuments": 23854,
+  "reductionPercent": 99.98323413530053,
+  "minimumDocumentReadEstimate": 9,
+  "archiveSummary": {
+    "unchanged": false,
+    "generation": "901baf01a55badafcf860047f2e3e9eb7ef30dbbf5ec50b325acb272a9e81f55",
+    "counts": {
+      "predictions": 352,
+      "raceResults": 460,
+      "raceReviews": 8976,
+      "raceDays": 328,
+      "positionRecords": 29430
+    },
+    "files": 119,
+    "bytes": 51955487
+  },
+  "finishedAt": "2026-12-18T07:49:56.857Z",
+  "reads": {
+    "requests": 9,
+    "returnedDocuments": 4,
+    "emptyQueries": 4,
+    "missingDocuments": 1,
+    "byCollection": {
+      "meta": {
+        "requests": 4,
+        "returnedDocuments": 3,
+        "emptyQueries": 0
+      },
+      "horses": {
+        "requests": 1,
+        "returnedDocuments": 0,
+        "emptyQueries": 1
+      },
+      "raceDays": {
+        "requests": 1,
+        "returnedDocuments": 1,
+        "emptyQueries": 0
+      },
+      "predictions": {
+        "requests": 1,
+        "returnedDocuments": 0,
+        "emptyQueries": 1
+      },
+      "raceResults": {
+        "requests": 1,
+        "returnedDocuments": 0,
+        "emptyQueries": 1
+      },
+      "raceReviews": {
+        "requests": 1,
+        "returnedDocuments": 0,
+        "emptyQueries": 1
+      }
+    }
+  },
+  "validation": {
+    "diff": {
+      "horses": {
+        "added": 0,
+        "updated": 0,
+        "removed": 0
+      },
+      "raceDays": {
+        "added": 1,
+        "updated": 0,
+        "removed": 0
+      }
+    },
+    "zipCRC": "passed",
+    "manifestFiles": 119,
+    "previousGenerationRetained": true
+  }
+}
