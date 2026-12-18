@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-dedc4df99c8b",
+      "horseName": "バダジェフスカ",
+      "sourceIndex": 5,
+      "original": {
+        "name": "2歳未勝利",
+        "track": "新潟芝1600",
+        "comment": "スタート五分で中団から伸び切れず4着。内前有利の展開で内前の馬が止まらなかっただけのため悲観する必要はない。最後まで止まっていない。人気落ちれば",
+        "eval": "C"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "4着でも内前の馬が止まらない展開で「悲観する必要はない」「最後まで止まっていない」と記載。本人がスムーズだった記載はなく、ユーザー基準に沿ってCからA案。公式着差・時計の照合前なので承認待ち。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    },
+    {
+      "id": "RG-86eda6daf7ec",
+      "horseName": "フェヴリエ",
+      "sourceIndex": 4,
+      "original": {
+        "comment": "行き足ついて先行して2着。スムーズな競馬で素直に高評価はできないがタフな展開で粘っていた。時計は早くないが休み明けプラス14キロのため次走どこまで",
+        "track": "中京ダ1900",
+        "name": "未勝利",
+        "eval": "A"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "2着でスムーズな競馬、素直に高評価できない・時計は早くないと明記。タフな展開を粘ったプラスはあるが、休み明け/馬体増は将来の期待であり当走の高評価とは分け、標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    },
+    {
+      "id": "RG-782f25c8cd5a",
+      "horseName": "フォルトレス",
+      "sourceIndex": 4,
+      "original": {
+        "comment": "出遅れて後方から伸びて1着。致命的な出遅れもよく勝ち切れた。休み明けプラス18キロ。スタート",
+        "eval": "S",
+        "name": "3歳未勝利",
+        "track": "福島芝1200"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "致命的な出遅れを克服して1着は評価できる。一方、休み明け・馬体増だけで独立した強さの根拠3点とせず、時計/ラップ等の追加根拠が未確認なため例外的SよりA案。未勝利というクラスだけで下げない。以前のS維持根拠未確認の保留を原文から再検討。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    }
+  ]
+}

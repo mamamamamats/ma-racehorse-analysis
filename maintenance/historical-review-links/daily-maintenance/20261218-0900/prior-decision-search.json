@@ -1,0 +1,26 @@
+{
+  "matches": [
+    {
+      "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+      "id": "RG-782f25c8cd5a",
+      "status": null,
+      "proposedGrade": null,
+      "reason": "1着。今回の直接変更条件なし。S維持の例外根拠は追加確認対象。"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+      "id": "RG-782f25c8cd5a",
+      "status": "extracted-awaiting-review-not-approved",
+      "proposedGrade": null,
+      "reason": null
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+      "id": "RG-782f25c8cd5a",
+      "status": "extracted-awaiting-review-not-approved",
+      "proposedGrade": null,
+      "reason": null
+    }
+  ],
+  "note": "Existing held Fortres candidate ID reused; no approved decisions reapplied."
+}
