@@ -1,0 +1,29 @@
+{
+  "matches": [
+    {
+      "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+      "id": "RG-0492d23d79e7",
+      "status": null,
+      "proposedGrade": null
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+      "id": "RG-040675fd07bf",
+      "status": null,
+      "proposedGrade": null
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+      "id": "RG-040675fd07bf",
+      "status": "extracted-awaiting-review-not-approved",
+      "proposedGrade": null
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+      "id": "RG-040675fd07bf",
+      "status": "extracted-awaiting-review-not-approved",
+      "proposedGrade": null
+    }
+  ],
+  "note": "Two existing held S IDs reused; no approved grades reapplied."
+}

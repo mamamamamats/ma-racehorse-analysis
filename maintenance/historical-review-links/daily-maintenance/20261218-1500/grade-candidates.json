@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-0492d23d79e7",
+      "horseName": "ロッシニアーナ",
+      "sourceIndex": 2,
+      "original": {
+        "comment": "先行して伸びて1着。スムーズな競馬で内前有利の展開と馬場が向いた。ペースかなり楽で後ろと差はない。",
+        "track": "東京ダ1600重",
+        "name": "清里特別",
+        "eval": "S"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "先行して1着だがスムーズ・内前有利の展開と馬場・かなり楽なペースが向き、後ろと差がないと明記。例外的Sを支える走りではなく標準B案。以前のS維持根拠未確認の保留IDを引き継ぎ。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    },
+    {
+      "id": "RG-040675fd07bf",
+      "horseName": "ロッシニアーナ",
+      "sourceIndex": 6,
+      "original": {
+        "name": "3歳未勝利",
+        "comment": "逃げて押し切って1着。完勝。マイペースでスムーズな競馬。",
+        "eval": "S",
+        "track": "中山ダ1800"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "逃げ切り完勝だがマイペースでスムーズな競馬と明記。勝利だけでSとせず、時計/ラップ等の強い追加根拠がないため標準B案。未勝利のクラスだけで一律変更するものではない。以前の保留IDを引き継ぎ。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-17"
+    }
+  ]
+}
