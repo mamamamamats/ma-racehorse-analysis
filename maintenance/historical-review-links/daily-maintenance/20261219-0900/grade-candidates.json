@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-a818edc832c9",
+      "horseName": "エンマ",
+      "sourceIndex": 9,
+      "original": {
+        "eval": "S",
+        "track": "京都ダ1900",
+        "name": "1勝クラス",
+        "comment": "後方からまくって押し切って1着。うまく捲れた。"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "まくって勝利した点はプラスだが「うまく捲れた」のみで、時計・ラップ・不利克服等の例外Sの裏付けは未確認。Bと断定せずSからA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-a818edc832c9",
+          "status": null,
+          "approval": null,
+          "proposedGrade": null
+        }
+      ]
+    },
+    {
+      "id": "RG-a8ddf8edfa21",
+      "horseName": "エンマ",
+      "sourceIndex": 12,
+      "original": {
+        "track": "中京ダ1900",
+        "comment": "まくって粘って2着。うまく捲れてハマった。",
+        "eval": "A",
+        "linkVerification": {
+          "officialFinish": 2,
+          "officialDate": "2025/12/13",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022102956/56",
+          "officialFieldSize": 12,
+          "verifiedAt": "2026-11-26T09:41:32.704Z"
+        },
+        "raceId": "race_day-2025-12-13_%E4%B8%AD%E4%BA%AC_3",
+        "raceRef": {
+          "track": "ダート1900",
+          "surface": "ダート",
+          "dayId": "day-2025-12-13",
+          "raceNumber": 3,
+          "name": "3歳以上1勝クラス",
+          "grade": "1s",
+          "distance": 1900,
+          "date": "2025/12/13",
+          "r": 3,
+          "venue": "中京",
+          "raceName": "3歳以上1勝クラス",
+          "trackCondition": "良"
+        },
+        "name": "1勝クラス"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着だがうまく捲れてハマったと明記。恵まれた競馬へのAは高めで標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-7532d7917733",
+      "horseName": "リラボニート",
+      "sourceIndex": 13,
+      "original": {
+        "raceId": "race_day-2024-10-13_%E4%BA%AC%E9%83%BD_7",
+        "comment": "スタートよく先行して直線伸びて2着。スローペースで内前有利の展開と馬場が見ていたため素直に高評価はできない。勝ち馬には完敗。",
+        "raceRef": {
+          "r": 7,
+          "raceName": "3歳以上2勝クラス",
+          "name": "3歳以上2勝クラス",
+          "date": "2024/10/13",
+          "track": "芝1800",
+          "distance": 1800,
+          "raceNumber": 7,
+          "venue": "京都",
+          "trackCondition": "良",
+          "surface": "芝",
+          "grade": "2s",
+          "dayId": "day-2024-10-13"
+        },
+        "linkVerification": {
+          "officialFinish": 2,
+          "officialFieldSize": 8,
+          "officialDate": "2024/10/13",
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-26T09:41:32.700Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021103519/27"
+        },
+        "eval": "A",
+        "name": "2勝クラス",
+        "track": "京都芝1800"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着でもスロー・内前有利が向いて高評価できず勝ち馬には完敗と記載。AよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-5d25756670fd",
+      "horseName": "リラボニート",
+      "sourceIndex": 18,
+      "original": {
+        "eval": "A",
+        "name": "1勝クラス",
+        "comment": "スタート良かったが控えて5番手内から伸びきれず4着。やや直線追い出しが遅れるロスがあったが内をロスなく立ち回れており高評価はできない。ずっとマイナス体重で大丈夫か？",
+        "track": "阪神芝1600",
+        "raceId": "race_day-2024-03-31_%E9%98%AA%E7%A5%9E_5",
+        "raceRef": {
+          "dayId": "day-2024-03-31",
+          "grade": "1s",
+          "raceNumber": 5,
+          "trackCondition": "良",
+          "venue": "阪神",
+          "r": 5,
+          "track": "芝1600",
+          "raceName": "3歳1勝クラス",
+          "surface": "芝",
+          "date": "2024/3/31",
+          "name": "3歳1勝クラス",
+          "distance": 1600
+        },
+        "linkVerification": {
+          "source": "jra-official-history",
+          "officialDate": "2024/3/31",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021103519/27",
+          "officialFinish": 4,
+          "verifiedAt": "2026-11-26T09:41:32.700Z",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFieldSize": 9
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "4着で追い出し遅れはあるが内をロスなく走れ、高評価できないとも記載。プラスマイナス混在でAではなくB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-55529adaa6fa",
+      "horseName": "リラボニート",
+      "sourceIndex": 15,
+      "original": {
+        "track": "札幌芝1800稍重",
+        "raceId": "race_day-2024-07-28_%E6%9C%AD%E5%B9%8C_7",
+        "eval": "S",
+        "name": "1勝クラス",
+        "linkVerification": {
+          "verifiedAt": "2026-11-26T09:41:32.700Z",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialDate": "2024/7/28",
+          "officialFieldSize": 10,
+          "officialFinish": 1,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021103519/27",
+          "source": "jra-official-history"
+        },
+        "comment": "スタートよく先行して直線伸びて1着。休み明けプラス12キロで成長したか。中距離で持続力活かす方が良いかも。",
+        "raceRef": {
+          "raceName": "3歳以上1勝クラス",
+          "date": "2024/7/28",
+          "venue": "札幌",
+          "name": "3歳以上1勝クラス",
+          "distance": 1800,
+          "track": "芝1800",
+          "r": 7,
+          "raceNumber": 7,
+          "surface": "芝",
+          "dayId": "day-2024-07-28",
+          "trackCondition": "稍重",
+          "grade": "1s"
+        }
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "勝利と成長の可能性はあるが休み明け・馬体増だけでSの強い根拠としない。時計/ラップ等の裏付け未確認でA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-55529adaa6fa",
+          "status": null,
+          "approval": null,
+          "proposedGrade": null
+        }
+      ]
+    },
+    {
+      "id": "RG-c836fe97f7bc",
+      "horseName": "ベイビーキッス",
+      "sourceIndex": 14,
+      "original": {
+        "track": "小倉芝1200重",
+        "eval": "A",
+        "name": "あざみ賞",
+        "raceRef": {
+          "date": "2025/3/2",
+          "raceNumber": 9,
+          "r": 9,
+          "trackCondition": "重",
+          "grade": "g3",
+          "surface": "芝",
+          "venue": "小倉",
+          "distance": 1200,
+          "name": "あざみ賞",
+          "raceName": "あざみ賞",
+          "track": "芝1200",
+          "dayId": "day-2025-03-02"
+        },
+        "raceId": "race_day-2025-03-02_%E5%B0%8F%E5%80%89_9",
+        "comment": "先行して伸びて1着。スムーズな競馬で展開向いた。2,3着と差はない。",
+        "linkVerification": {
+          "verifiedAt": "2026-11-25T23:44:13.205Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022102514/85",
+          "source": "jra-official-history",
+          "officialFieldSize": 18,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialFinish": 1,
+          "officialDate": "2025/3/2"
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "スムーズに展開が向いて1着、2・3着と差がないと明記。着順だけでAとせず標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": []
+    }
+  ]
+}

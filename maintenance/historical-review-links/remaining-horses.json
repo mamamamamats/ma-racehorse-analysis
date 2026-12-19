@@ -43598,7 +43598,7 @@
       "n": 5
     }
   ],
-  "lastUpdatedAt": "2026-12-18T06:01:33.315510+00:00",
+  "lastUpdatedAt": "2026-12-19T00:07:15.368294+00:00",
   "priorityUpdate": {
     "targetDate": "2026/12/19",
     "report": "maintenance/historical-review-links/weekly-preparation/20261219-priority/README.md",
@@ -43652,11 +43652,10 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261218-1500",
+    "run": "20261219-0900",
     "newPreparedReviews": 0,
-    "newGradeCandidates": 2,
-    "officialHistoryConfirmed": 0,
-    "report": "maintenance/historical-review-links/daily-maintenance/20261218-1500/README.md"
+    "newGradeCandidates": 6,
+    "report": "maintenance/historical-review-links/daily-maintenance/20261219-0900/README.md"
   },
   "recordCollisionHolds": [
     {
@@ -44470,6 +44469,19 @@
       ],
       "totalReviewsInSource": 40,
       "report": "maintenance/historical-review-links/daily-maintenance/20261218-1500/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261219-0900",
+      "horseNames": [
+        "エンマ",
+        "ダイシンリンク",
+        "ピエナオルフェ",
+        "ベイビーキッス",
+        "リラボニート"
+      ],
+      "totalReviewsInSource": 116,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261219-0900/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
@@ -45773,6 +45785,21 @@
       "newPreparedReviews": 1,
       "heldReviews": 10,
       "httpRequests": 0
+    },
+    {
+      "run": "20261219-0900",
+      "histories": "maintenance/historical-review-links/daily-maintenance/20261219-0900/histories.json",
+      "horses": [
+        "エンマ",
+        "ダイシンリンク",
+        "ピエナオルフェ",
+        "ベイビーキッス",
+        "リラボニート"
+      ],
+      "complete": 5,
+      "newPreparedReviews": 0,
+      "heldReviews": 49,
+      "holdReason": "official-history-not-current"
     }
   ],
   "lastApplyCheck": {
