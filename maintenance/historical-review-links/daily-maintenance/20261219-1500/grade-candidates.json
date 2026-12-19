@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-7d6be5650d47",
+      "horseName": "アルベリック",
+      "sourceIndex": 13,
+      "original": {
+        "eval": "A",
+        "name": "1勝クラス",
+        "comment": "スタート悪くなく3番手につけて直線伸びて1着。道中まくった馬がおり少し控えていたのが良かった印象。素直に高評価はできない。頭数増えてどうか。",
+        "raceId": "race_day-2024-09-29_%E4%B8%AD%E4%BA%AC_4",
+        "track": "中京ダ1900重",
+        "raceRef": {
+          "raceNumber": 4,
+          "grade": "1s",
+          "track": "ダート1900",
+          "surface": "ダート",
+          "distance": 1900,
+          "trackCondition": "重",
+          "venue": "中京",
+          "dayId": "day-2024-09-29",
+          "date": "2024/9/29",
+          "r": 4,
+          "name": "3歳以上1勝クラス",
+          "raceName": "3歳以上1勝クラス"
+        },
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021101554/4A",
+          "source": "jra-official-history",
+          "officialFieldSize": 9,
+          "officialFinish": 1,
+          "verifiedAt": "2026-11-26T10:01:23.630Z",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialDate": "2024/9/29"
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "1着だが道中に他馬がまくって少し控えたことがよく、素直に高評価できないと明記。展開がうまく向いた走りへのAより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-34a0b4b6cc82",
+      "horseName": "ニシノクードクール",
+      "sourceIndex": 8,
+      "original": {
+        "name": "1勝クラス",
+        "linkVerification": {
+          "officialFieldSize": 10,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-26T10:56:48.064Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106999/C4",
+          "officialDate": "2025/3/22",
+          "officialFinish": 2
+        },
+        "track": "中山芝1600",
+        "raceRef": {
+          "grade": "1s",
+          "r": 5,
+          "trackCondition": "良",
+          "venue": "中山",
+          "raceNumber": 5,
+          "track": "芝1600",
+          "surface": "芝",
+          "raceName": "3歳1勝クラス",
+          "name": "3歳1勝クラス",
+          "dayId": "day-2025-03-22",
+          "distance": 1600,
+          "date": "2025/3/22"
+        },
+        "comment": "スタート良かったが控えて中断内から伸びて2着。ロスなく立ち回れてスムーズな競馬。時計早くなくメンバーレベルは疑問。",
+        "raceId": "race_day-2025-03-22_%E4%B8%AD%E5%B1%B1_5",
+        "eval": "A"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着だが内をロスなくスムーズに走れ、時計は早くなくメンバーレベルも疑問と記載。高評価Aより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-7ebbce01edef",
+      "horseName": "ニシノクードクール",
+      "sourceIndex": 13,
+      "original": {
+        "eval": "A",
+        "track": "中山芝1200",
+        "comment": "スタート悪くなく4,5番手から伸びて1着。スムーズな競馬だったため素直に高評価はできない。ノーステッキだった。",
+        "linkVerification": {
+          "officialDate": "2024/9/22",
+          "officialFieldSize": 10,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106999/C4",
+          "officialFinish": 1,
+          "verifiedAt": "2026-11-26T10:56:48.064Z",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "source": "jra-official-history"
+        },
+        "name": "2歳未勝利",
+        "raceId": "race_day-2024-09-22_%E4%B8%AD%E5%B1%B1_2",
+        "raceRef": {
+          "distance": 1200,
+          "dayId": "day-2024-09-22",
+          "surface": "芝",
+          "raceName": "2歳未勝利",
+          "grade": "un",
+          "name": "2歳未勝利",
+          "trackCondition": "良",
+          "venue": "中山",
+          "r": 2,
+          "date": "2024/9/22",
+          "track": "芝1200",
+          "raceNumber": 2
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "1着でノーステッキの余力はプラスだが、本文はスムーズな競馬で素直に高評価できないと明記。余力だけでAとせずB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-d838ce23fbff",
+      "horseName": "メイショウソラフネ",
+      "sourceIndex": 4,
+      "original": {
+        "raceId": "race_day-2025-10-04_%E4%BA%AC%E9%83%BD_11",
+        "raceRef": {
+          "venue": "京都",
+          "date": "2025/10/4",
+          "r": 11,
+          "dayId": "day-2025-10-04",
+          "track": "芝1200",
+          "raceNumber": 11,
+          "trackCondition": "重",
+          "surface": "芝",
+          "distance": 1200,
+          "name": "オパールS",
+          "grade": "g3",
+          "raceName": "オパールS"
+        },
+        "name": "オパールS",
+        "eval": "A",
+        "track": "京都芝1200重",
+        "comment": "5,6番手から伸びて1着。内をロスなく走れて内前有利の展開が向いた。得意の京都も良かった。",
+        "linkVerification": {
+          "verifiedAt": "2026-11-26T10:27:08.722Z",
+          "officialFieldSize": 18,
+          "source": "jra-official-history",
+          "officialFinish": 1,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102019103714/26",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialDate": "2025/10/4"
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "1着だが内をロスなく走れ、内前有利の展開と得意な京都が向いたと記載。恵まれた走りへのAより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-c1c6e6fa4e3b",
+      "horseName": "アラレタバシル",
+      "sourceIndex": 12,
+      "original": {
+        "linkVerification": {
+          "officialDate": "2025/1/25",
+          "officialFieldSize": 13,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 5,
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021107192/7A",
+          "verifiedAt": "2026-11-26T10:27:08.728Z"
+        },
+        "raceId": "race_day-2025-01-25_%E4%B8%AD%E5%B1%B1_10",
+        "name": "初霞賞",
+        "eval": "D",
+        "track": "中山ダ1800 次走小注目",
+        "comment": "中団後ろから伸びきれず5着。ペース早くなく前残りの展開が向いていないため見直し可能。ペース流れそうなところで。持ち時計縮めたい",
+        "raceRef": {
+          "grade": "g3",
+          "surface": "ダート",
+          "r": 10,
+          "dayId": "day-2025-01-25",
+          "name": "初霞賞",
+          "raceName": "初霞賞",
+          "date": "2025/1/25",
+          "track": "ダート1800",
+          "trackCondition": "良",
+          "distance": 1800,
+          "venue": "中山",
+          "raceNumber": 10
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "5着でも前残りのペースが向かず見直し可能と記載。時計の改善余地はあるため強い評価にせず、能力否定Dより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": []
+    }
+  ]
+}

@@ -43598,7 +43598,7 @@
       "n": 5
     }
   ],
-  "lastUpdatedAt": "2026-12-19T03:59:55.937330+00:00",
+  "lastUpdatedAt": "2026-12-19T05:58:57.051772+00:00",
   "priorityUpdate": {
     "targetDate": "2026/12/19",
     "report": "maintenance/historical-review-links/weekly-preparation/20261219-priority/README.md",
@@ -43652,10 +43652,10 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261219-1300",
+    "run": "20261219-1500",
     "newPreparedReviews": 0,
-    "newGradeCandidates": 3,
-    "report": "maintenance/historical-review-links/daily-maintenance/20261219-1300/README.md"
+    "newGradeCandidates": 5,
+    "report": "maintenance/historical-review-links/daily-maintenance/20261219-1500/README.md"
   },
   "recordCollisionHolds": [
     {
@@ -44508,6 +44508,19 @@
       ],
       "totalReviewsInSource": 94,
       "report": "maintenance/historical-review-links/daily-maintenance/20261219-1300/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261219-1500",
+      "horseNames": [
+        "アラレタバシル",
+        "アルベリック",
+        "ニシノクードクール",
+        "ミスタージーティー",
+        "メイショウソラフネ"
+      ],
+      "totalReviewsInSource": 87,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261219-1500/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
@@ -45855,6 +45868,21 @@
       "complete": 5,
       "newPreparedReviews": 0,
       "heldReviews": 23,
+      "holdReason": "official-history-not-current"
+    },
+    {
+      "run": "20261219-1500",
+      "histories": "maintenance/historical-review-links/daily-maintenance/20261219-1500/histories.json",
+      "horses": [
+        "アラレタバシル",
+        "アルベリック",
+        "ニシノクードクール",
+        "ミスタージーティー",
+        "メイショウソラフネ"
+      ],
+      "complete": 5,
+      "newPreparedReviews": 0,
+      "heldReviews": 26,
       "holdReason": "official-history-not-current"
     }
   ],
