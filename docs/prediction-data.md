@@ -60,3 +60,13 @@ node scripts/fill-missing-race-classifications.mjs --apply --input /tmp/classifi
 ```
 
 回顧のみを新しく公開する場合、再取得したライブスナップショットを `scripts/publish-review-archive.mjs` に渡します。manifestのcollectionStartedAt.raceReviewsだけを進め、馬・予想・結果など他のコレクションの差分取得開始点は維持します。古い馬マスターを新しい取得時刻として扱いません。
+
+## 回顧画面内の予想・敗因分析
+
+編集モードの今週・過去開催のレース詳細に、本命と結果1着馬の比較を表示します。順位・点数・印は選択した保存予想のみから読み、現在の採点で補完しません。個別回顧の評価は同じraceIdに一意に紐付いた馬の回顧を優先し、同名レースへの推測紐付けや重複回顧の先頭採用はしません。結果未入力・保存予想なし・同着も区別します。
+
+保存先は従来と同じ `predictions/{predictionId}.diagnosisReview` です。追加コレクションやレース単位の二重保存はありません。version2で `primaryCause`（incident/risk/pace/overrated/underrated/holdの単一値）と `successReason`（expected/unexpected/favored/holdまたはnull）を追加します。以前のcategories配列・status・hypothesis・nextは保持し、旧複数分類を新分類へ自動変換しません。通常の分析画面からも同じメモを編集でき、旧分類の集計に加えて新しい主分類の件数を表示します。
+
+表示は既存DataArchiveの対象月の予想・結果キャッシュを共用します。各馬の回顧表示のために全馬コレクションを再取得しません。全体考察・全体回顧は初期状態で閉じ、開いた場合のみ従来の読み込みを開始します。保存時は対象予想1件のトランザクションで既存メモとの一致を確認して部分更新します。別画面での変更は上書きせず、編集中の下書きを保持して知らせます。スコア・順位・回顧・馬券集計設定は変更しません。キーワードからの原因候補は確認の手掛かりとして表示するだけで、分類を自動選択しません。
+
+動作確認：`node --test tests/race-diagnosis-model.test.mjs tests/prediction-diagnosis-model.test.mjs`。Python PlaywrightとChromiumがある環境では `python tests/browser/race-diagnosis-check.py` でスマホ/PCの単一選択・下書き保持・保存競合・回顧評価更新・旧分析画面との共通保存を模擬DBで確認できます。外部通信を遮断し、実DBには接続しません。確認画像は `.local/race-diagnosis-check/` に出力します。

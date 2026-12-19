@@ -1862,6 +1862,7 @@ html[data-keiba-mode="admin"] #navAnalysisTab { display: flex !important; }
 <style>
 .analysis-suggestion-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}.analysis-suggestion{padding:18px;margin:12px 0;border:1px solid var(--border);border-radius:12px;background:var(--surface,rgba(128,128,128,.06))}.analysis-suggestion p{line-height:1.7}.analysis-suggestion h4{margin:10px 0}.analysis-maintenance,.analysis-filters{margin:12px 0;padding:10px;border:1px solid var(--border);border-radius:8px}.analysis-maintenance summary,.analysis-filters summary{cursor:pointer;font-weight:600}.analysis-recommendations{margin:20px 0}
 </style>
+<link rel="stylesheet" href="race-diagnosis.css?v=20261220-1">
 </head>
 <body>
 <div class="app">
@@ -175214,6 +175215,7 @@ function renderWeekContent(day) {
             </div>
           </div>
 
+          ${window.RaceDiagnosisPanel?.html(day,venue,race)||''}
           ${raceConditionAnalysisPanel(day,venue,race)}
           ${raceWholeReviewPanel(day,venue,race)}
           ${horseGridHTML}
@@ -175294,29 +175296,38 @@ function raceWholeReviewPanel(day,venue,race) {
   window._wholeReviewRefs=window._wholeReviewRefs||{};
   window._wholeReviewRefs[raceId]=buildRaceRef(day,venue,race);
   const entry=raceWholeReviewCache.get(raceId);
-  if(!entry && !raceWholeReviewLoading.has(raceId)) {
+  return `<section class="whole-review-panel" data-whole-review-id="${escHtml(raceId)}" style="margin:12px 0;padding:12px;border:1px solid var(--border);border-radius:8px;background:var(--card2)">
+    <details class="race-review-fold" ontoggle="if(this.open)loadRaceWholeReview(this.closest('.whole-review-panel').dataset.wholeReviewId)"><summary>📋 レース全体回顧</summary>
+    <div class="whole-review-body fold-content">${renderWholeReviewBody(raceId)}</div></details>
+  </section>`;
+}
+function loadRaceWholeReview(raceId) {
+  const entry=raceWholeReviewCache.get(raceId);
+  if(!raceWholeReviewCache.has(raceId) && !raceWholeReviewLoading.has(raceId)) {
     raceWholeReviewLoading.add(raceId);
     Promise.resolve().then(async()=>{
       try {
         if(!(await waitForFirebase(5000))) return;
         const {doc,getDoc}=window._fbFns;
         const snap=await getDoc(doc(window._fbDb,'raceReviews',raceId));
-        if(snap.exists()) raceWholeReviewCache.set(raceId,window.ReviewGoingModel.normalize(snap.data()));
+        raceWholeReviewCache.set(raceId,snap.exists()?window.ReviewGoingModel.normalize(snap.data()):null);
       } catch(e) {console.warn('レース全体回顧の取得に失敗',e);}
       finally {
         raceWholeReviewLoading.delete(raceId);
         const node=document.querySelector('[data-whole-review-id="'+raceId+'"]');
         if(node) {
           const body=node.querySelector('.whole-review-body');
-          if(body) body.innerHTML=renderWholeReviewBody(raceId);
+          if(body) {
+            const changed=[...body.querySelectorAll('textarea')].filter(el=>el.value!==el.defaultValue).map(el=>({cls:[...el.classList].find(c=>c.startsWith('whole-review-')),value:el.value}));
+            const editorOpen=!!body.querySelector('.whole-review-editor')?.open;
+            body.innerHTML=renderWholeReviewBody(raceId);
+            changed.forEach(d=>{const el=body.querySelector('.'+d.cls);if(el)el.value=d.value;});
+            const editor=body.querySelector('.whole-review-editor');if(editor)editor.open=editorOpen;
+          }
         }
       }
     });
   }
-  return `<section class="whole-review-panel" data-whole-review-id="${escHtml(raceId)}" style="margin:12px 0;padding:12px;border:1px solid var(--border);border-radius:8px;background:var(--card2)">
-    <div style="font-size:13px;font-weight:700;margin-bottom:6px">📋 レース全体回顧</div>
-    <div class="whole-review-body">${renderWholeReviewBody(raceId)}</div>
-  </section>`;
 }
 function renderWholeReviewBody(raceId) {
   const entry=raceWholeReviewCache.get(raceId);
@@ -175325,9 +175336,9 @@ function renderWholeReviewBody(raceId) {
   const escape=v=>escHtml(String(v||''));
   const display=review||analysis
     ? `<div style="white-space:pre-wrap;font-size:12px;line-height:1.8">${escape(review)}</div>${analysis?`<div style="font-size:11px;color:var(--muted);margin-top:8px">考察・仮説</div><div style="white-space:pre-wrap;font-size:12px;line-height:1.8">${escape(analysis)}</div>`:''}`
-    : `<div style="font-size:12px;color:var(--muted)">レース全体の回顧は未登録です。</div>`;
+    : `<div style="font-size:12px;color:var(--muted)">${raceWholeReviewCache.has(raceId)?'レース全体の回顧は未登録です。':'開くと保存済みの全体回顧を読み込みます。'}</div>`;
   if(!isEditMode) return display;
-  return `${display}<div style="font-size:11px;color:var(--muted);margin-top:5px">分析用事象：${entry?.events && !Array.isArray(entry.events)?'4分類':(Array.isArray(entry?.events)?entry.events.length+'件':'未登録')}</div><details style="margin-top:10px"><summary style="cursor:pointer;font-size:12px;color:var(--accent2)">回顧を入力・JSONから読み込み</summary>
+  return `${display}<div style="font-size:11px;color:var(--muted);margin-top:5px">分析用事象：${entry?.events && !Array.isArray(entry.events)?'4分類':(Array.isArray(entry?.events)?entry.events.length+'件':'未登録')}</div><details class="whole-review-editor" style="margin-top:10px"><summary style="cursor:pointer;font-size:12px;color:var(--accent2)">回顧を入力・JSONから読み込み</summary>
     <div style="margin-top:8px;font-size:11px;color:var(--muted)">JSON形式：{"raceReview":{"summary":"展開・ラップ・馬場・不利等","analysis":"考察・仮説"}}。読み込みだけでは保存されません。</div>
     <textarea class="whole-review-json search-input" style="width:100%;box-sizing:border-box;min-height:65px;margin-top:6px" placeholder="レース全体回顧JSON（任意）"></textarea>
     <button type="button" class="edit-btn-save" style="margin:6px 0;font-size:11px" onclick="loadWholeReviewJson(this)">JSONを入力欄へ反映</button>
@@ -175459,13 +175470,10 @@ function raceConditionAnalysisPanel(day,venue,race){
   const ref=buildRaceRef(day,venue,race);
   const raceId=ensureRaceId(day,venue,race);
   const venueName=String(ref.venue||''),surface=String(ref.surface||''),distance=Number(ref.distance)||0;
-  if(raceConditionReviewRecords===null&&!raceConditionReviewPromise){
-    Promise.resolve().then(()=>raceConditionLoadReviews());
-  }
   return `<section style="margin:10px 0 12px;padding:10px 12px;border:1px solid var(--border);border-radius:8px">
-    <div style="font-size:13px;font-weight:700">🔎 全体考察 <span style="font-size:10px;color:var(--muted);font-weight:400">過去レースの4分類傾向</span></div>
+    <details class="race-review-fold" ontoggle="if(this.open)raceConditionLoadReviews()"><summary>🔎 全体考察 <span style="font-size:10px;color:var(--muted);font-weight:400">過去レースの4分類傾向</span></summary>
     <div style="font-size:11px;color:var(--muted);margin-top:3px">${escHtml(venueName+' '+(ref.track||''))}</div>
-    <div class="race-condition-auto-panel" data-race-id="${escHtml(raceId)}" data-venue="${escHtml(venueName)}" data-surface="${escHtml(surface)}" data-distance="${distance}" data-condition="${escHtml(ref.trackCondition||'')}">${raceConditionAnalysisBody(raceId,venueName,surface,distance,ref.trackCondition||'')}</div>
+    <div class="race-condition-auto-panel" data-race-id="${escHtml(raceId)}" data-venue="${escHtml(venueName)}" data-surface="${escHtml(surface)}" data-distance="${distance}" data-condition="${escHtml(ref.trackCondition||'')}">${raceConditionAnalysisBody(raceId,venueName,surface,distance,ref.trackCondition||'')}</div></details>
   </section>`;
 }
 
@@ -177518,6 +177526,7 @@ function renderHistoryMain() {
               <button type="button" class="ai-predict-btn" onclick="event.stopPropagation(); openAIPredictor('${day.id}','${escHtml(venue.name)}',${rNum})">🧠 AIアシスタント予想</button>
             </div>
           </div>
+          ${window.RaceDiagnosisPanel?.html(day,venue,race)||''}
           ${raceConditionAnalysisPanel(day,venue,race)}
           ${raceWholeReviewPanel(day,venue,race)}
           ${horseGridHTML}
@@ -180169,6 +180178,7 @@ function refreshActiveRaceGrid() {
   const wholeReviewDrafts=[...document.querySelectorAll('.whole-review-panel')].map(p=>({
     id:p.dataset.wholeReviewId,
     open:!!p.querySelector('details')?.open,
+    editorOpen:!!p.querySelector('.whole-review-editor')?.open,
     json:p.querySelector('.whole-review-json')?.value||'',
     review:p.querySelector('.whole-review-text')?.value||'',
     analysis:p.querySelector('.whole-review-analysis')?.value||''
@@ -180201,6 +180211,7 @@ function refreshActiveRaceGrid() {
     const p=[...document.querySelectorAll('.whole-review-panel')].find(x=>x.dataset.wholeReviewId===d.id);
     if(!p)return;
     const details=p.querySelector('details');if(details)details.open=d.open;
+    const editor=p.querySelector('.whole-review-editor');if(editor)editor.open=d.editorOpen;
     for(const [cls,val] of [['.whole-review-json',d.json],['.whole-review-text',d.review],['.whole-review-analysis',d.analysis]]){
       const el=p.querySelector(cls);if(el)el.value=val;
     }
@@ -180240,6 +180251,7 @@ async function applyRhcReviewJson(btn) {
       wholeNote='全体回顧・4分類事象を反映。';
       const detail=panel.querySelector('details');
       if(detail)detail.open=true;
+      const editor=panel.querySelector('.whole-review-editor');if(editor)editor.open=true;
     } else {
       wholeNote='全体回顧欄が見つかりません。';
     }
@@ -180363,7 +180375,7 @@ async function saveRhcJsonRaceFinishes(box, rows) {
       const complete=starters.every(h=>all.some(x=>String(x.num)===String(h.num)&&(Number.isInteger(x.finish)&&x.finish>0||['取消','中止'].includes(x.status))));
       tx.set(ref,{raceId,dayId:day.id,venueName:venue.name,raceNumber:Number(race.r),raceName:race.name||'',result:updated,resultStatus:complete?'complete':'partial',updatedAt:updated.recordedAt,source:'json-import'},{merge:true});
     });
-    if(updated)raceResultsCache.set(raceId,updated);
+    if(updated){raceResultsCache.set(raceId,updated);window.RaceDiagnosisPanel?.refresh();}
     if(inserted)await bumpSyncVersion();
     return {message:`結果入力へ着順${inserted}頭を自動保存${kept?`（既存${kept}頭は保持）`:''}。`};
   } catch(e) {
@@ -181079,6 +181091,7 @@ async function saveRaceResult(dayId,venueName,rNum){
     // 既存の新形式結果を誤って消さないよう、専用ドキュメントをraceId単位で保存。
     await runTransaction(window._fbDb,async tx=>{const snap=await tx.get(resultRef),previous=snap.exists()?snap.data():{};if(previous.result?.payouts)result.payouts=previous.result.payouts;const existingHorses=new Map((previous.result?.horses||[]).map(h=>[Number(h.num),h]));result.horses=result.horses.map(h=>({...existingHorses.get(Number(h.num)),...h,status:h.status||''}));tx.set(resultRef,{...previous,raceId,dayId,venueName,raceNumber:Number(rNum),raceName:race.name||'',result,resultStatus,updatedAt:result.recordedAt,source:'manual'});});
     raceResultsCache.set(raceId,result);
+    window.RaceDiagnosisPanel?.refresh();
     await bumpSyncVersion();
     closeRaceResultModal();
     if(selectedDate===dayId) renderWeekContent(day);
@@ -182419,8 +182432,9 @@ async function publicHistoryMore(){
 <script src="day-going-model.js?v=20261115-4"></script>
 
 <script src="analysis-archive-model.js?v=20261117-1"></script>
-<script src="prediction-diagnosis-model.js?v=20261124-1"></script>
-<script src="prediction-diagnosis-ui.js?v=20261209-diagnosis-summary"></script>
+<script src="race-diagnosis-model.js?v=20261220-1"></script>
+<script src="prediction-diagnosis-model.js?v=20261220-1"></script>
+<script src="prediction-diagnosis-ui.js?v=20261220-1"></script>
 <script src="verified-review-links.js?v=20261126-1"></script>
 <script src="horse-review-link-ui.js?v=20261208-race-level1"></script>
 <script src="race-review-tools.js?v=20261213-review-going1"></script>
@@ -182435,5 +182449,6 @@ async function publicHistoryMore(){
 <script src="review-chronology.js?v=20261116-1"></script>
 <script src="review-chronology-ui.js?v=20261116-1"></script>
 <script src="public-refresh.js?v=20261213-review-going1"></script>
+<script src="race-diagnosis-ui.js?v=20261220-1"></script>
 </body>
 </html>

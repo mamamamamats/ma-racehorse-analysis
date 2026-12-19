@@ -35,6 +35,6 @@
   return {flags,lapKnown:lap,entries:all.length,podiumKnown:good.filter(known).length,podium:good.length};
  }
  function aggregate(rows){const counts=Object.fromEntries(Object.keys(categories).map(k=>[k,0]));for(const row of rows)for(const key of new Set(diagnose(row).flags.map(f=>f.key)))counts[key]++;return counts;}
- function review(input={},updatedAt=''){return {version:1,status:Object.hasOwn(statuses,input.status)?input.status:'unreviewed',categories:[...new Set((Array.isArray(input.categories)?input.categories:[]).filter(k=>Object.hasOwn(categories,k)))],hypothesis:String(input.hypothesis||'').slice(0,3000),next:String(input.next||'').slice(0,3000),updatedAt};}
+ function review(input={},updatedAt=''){return {version:Object.hasOwn(input,'primaryCause')?2:1,status:Object.hasOwn(statuses,input.status)?input.status:'unreviewed',categories:[...new Set((Array.isArray(input.categories)?input.categories:[]).filter(k=>Object.hasOwn(categories,k)))],hypothesis:String(input.hypothesis||'').slice(0,3000),next:String(input.next||'').slice(0,3000),updatedAt,...(Object.hasOwn(input,'primaryCause')?{primaryCause:['incident','risk','pace','overrated','underrated','hold'].includes(input.primaryCause)?input.primaryCause:null,successReason:['expected','unexpected','favored','hold'].includes(input.successReason)?input.successReason:null}:{} )};}
  return {categories,statuses,diagnose,aggregate,review};
 });
