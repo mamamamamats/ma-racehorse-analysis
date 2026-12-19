@@ -43598,7 +43598,7 @@
       "n": 5
     }
   ],
-  "lastUpdatedAt": "2026-12-19T00:07:15.368294+00:00",
+  "lastUpdatedAt": "2026-12-19T02:02:17.039197+00:00",
   "priorityUpdate": {
     "targetDate": "2026/12/19",
     "report": "maintenance/historical-review-links/weekly-preparation/20261219-priority/README.md",
@@ -43652,10 +43652,10 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261219-0900",
+    "run": "20261219-1100",
     "newPreparedReviews": 0,
-    "newGradeCandidates": 6,
-    "report": "maintenance/historical-review-links/daily-maintenance/20261219-0900/README.md"
+    "newGradeCandidates": 4,
+    "report": "maintenance/historical-review-links/daily-maintenance/20261219-1100/README.md"
   },
   "recordCollisionHolds": [
     {
@@ -44482,6 +44482,19 @@
       ],
       "totalReviewsInSource": 116,
       "report": "maintenance/historical-review-links/daily-maintenance/20261219-0900/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261219-1100",
+      "horseNames": [
+        "ウイングレイテスト",
+        "ケイツールピア",
+        "シュタールヴィント",
+        "スネーフリンガ",
+        "メッエフアパラ"
+      ],
+      "totalReviewsInSource": 104,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261219-1100/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
@@ -45799,6 +45812,21 @@
       "complete": 5,
       "newPreparedReviews": 0,
       "heldReviews": 49,
+      "holdReason": "official-history-not-current"
+    },
+    {
+      "run": "20261219-1100",
+      "histories": "maintenance/historical-review-links/daily-maintenance/20261219-1100/histories.json",
+      "horses": [
+        "ウイングレイテスト",
+        "ケイツールピア",
+        "シュタールヴィント",
+        "スネーフリンガ",
+        "メッエフアパラ"
+      ],
+      "complete": 5,
+      "newPreparedReviews": 0,
+      "heldReviews": 31,
       "holdReason": "official-history-not-current"
     }
   ],

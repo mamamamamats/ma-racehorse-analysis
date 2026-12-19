@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-cc4df0bd7bdc",
+      "horseName": "シュタールヴィント",
+      "sourceIndex": 9,
+      "original": {
+        "eval": "A",
+        "name": "錦S",
+        "linkVerification": {
+          "officialDate": "2025/5/18",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "verifiedAt": "2026-11-25T23:44:13.209Z",
+          "officialFieldSize": 12,
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002020103061/5E",
+          "officialFinish": 4
+        },
+        "track": "京都芝1600稍重",
+        "comment": "スタート五分も控えて後方から伸びきれず4着。後ろすぎたが外のびばばは向いた。足は使えているが先行する競馬はやめた？",
+        "raceRef": {
+          "grade": "g3",
+          "raceNumber": 10,
+          "dayId": "day-2025-05-18",
+          "trackCondition": "稍重",
+          "surface": "芝",
+          "track": "芝1600",
+          "date": "2025/5/18",
+          "name": "錦S",
+          "r": 10,
+          "venue": "京都",
+          "distance": 1600,
+          "raceName": "錦S"
+        },
+        "raceId": "race_day-2025-05-18_%E4%BA%AC%E9%83%BD_10"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "4着で後方位置は不利だが外伸び馬場は向き、足は使えているという混在した内容。Aの強い評価を裏付ける記載は弱く、標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-f843546dbbc4",
+      "horseName": "スネーフリンガ",
+      "sourceIndex": 18,
+      "original": {
+        "comment": "先行して伸びきれず5着。スムーズな競馬で好評価はできない。大きな差はない。",
+        "raceRef": {
+          "dayId": "day-2024-10-14",
+          "date": "2024/10/14",
+          "track": "芝1200",
+          "r": 3,
+          "name": "2歳未勝利",
+          "raceName": "2歳未勝利",
+          "surface": "芝",
+          "trackCondition": "良",
+          "raceNumber": 3,
+          "distance": 1200,
+          "venue": "新潟",
+          "grade": "un"
+        },
+        "track": "新潟芝1200",
+        "raceId": "race_day-2024-10-14_%E6%96%B0%E6%BD%9F_3",
+        "eval": "D",
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022103039/DE",
+          "officialDate": "2024/10/14",
+          "officialFieldSize": 15,
+          "verifiedAt": "2026-11-26T10:01:23.633Z",
+          "source": "jra-official-history",
+          "officialFinish": 5,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        },
+        "name": "2歳未勝利"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "5着でスムーズに走り好評価できない一方、大きな差はないと明記。能力否定のDは厳しい可能性があり標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-06c0aa8e49e6",
+      "horseName": "メッエフアパラ",
+      "sourceIndex": 6,
+      "original": {
+        "track": "中山ダ1200",
+        "raceRef": {
+          "raceNumber": 6,
+          "distance": 1200,
+          "r": 6,
+          "name": "4歳以上1勝クラス",
+          "raceName": "4歳以上1勝クラス",
+          "date": "2026/1/17",
+          "trackCondition": "良",
+          "surface": "ダート",
+          "grade": "1s",
+          "dayId": "day-2026-01-17",
+          "track": "ダート1200",
+          "venue": "中山"
+        },
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021106066/DD",
+          "verifiedAt": "2026-11-26T09:41:32.707Z",
+          "officialFinish": 1,
+          "officialDate": "2026/1/17",
+          "source": "jra-official-history",
+          "officialFieldSize": 16,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        },
+        "raceId": "race_day-2026-01-17_%E4%B8%AD%E5%B1%B1_6",
+        "eval": "A",
+        "name": "1勝クラス",
+        "comment": "スタート五分で中団から伸びて1着。スムーズな競馬で外走れた。一歩目やはり早くない。最後ラップ落ちている"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "1着だがスムーズに外を走れて最後のラップは落ちたと記載。強い時計や不利克服の根拠がないため、Aより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-7a5efe9c3291",
+      "horseName": "メッエフアパラ",
+      "sourceIndex": 11,
+      "original": {
+        "raceRef": {
+          "name": "3歳以上1勝クラス",
+          "raceName": "3歳以上1勝クラス",
+          "grade": "1s",
+          "date": "2025/6/7",
+          "distance": 1600,
+          "track": "ダート1600",
+          "venue": "東京",
+          "dayId": "day-2025-06-07",
+          "trackCondition": "良",
+          "raceNumber": 12,
+          "surface": "ダート",
+          "r": 12
+        },
+        "raceId": "race_day-2025-06-07_%E6%9D%B1%E4%BA%AC_12",
+        "linkVerification": {
+          "officialFieldSize": 15,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021106066/DD",
+          "officialDate": "2025/6/7",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-26T09:41:32.707Z",
+          "officialFinish": 5
+        },
+        "track": "東京ダ1600",
+        "eval": "D",
+        "comment": "行き足ついて中団前目から伸びきれず5着。スムーズな競馬で最後まで止まってはいないがジリジリ。徐々に走れるようになっている。スタート若干不安",
+        "name": "1勝クラス"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "5着でスムーズな競馬、ジリジリだが最後まで止まらず徐々に走れるようになったと記載。Dより標準Bとして能力評価を保留する案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": []
+    }
+  ]
+}

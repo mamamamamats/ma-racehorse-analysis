@@ -1,13 +1,13 @@
 {
-  "run": "20261219-0900",
-  "report": "maintenance/historical-review-links/daily-maintenance/20261219-0900/README.md",
-  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261219-0900/grade-candidates.json",
-  "pendingGradeCandidates": 34,
+  "run": "20261219-1100",
+  "report": "maintenance/historical-review-links/daily-maintenance/20261219-1100/README.md",
+  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261219-1100/grade-candidates.json",
+  "pendingGradeCandidates": 38,
   "newPreparedReviews": 0,
   "nextBatch": "batch-105",
   "dbReads": 0,
   "dbWrites": 0,
-  "updatedAt": "2026-12-19T00:07:15.368294+00:00",
+  "updatedAt": "2026-12-19T02:02:17.039197+00:00",
   "lastGradeApprovalReport": "maintenance/review-grade-audit/20261219-runners-approved/README.md",
   "lastApplyRun": "20261218-1630",
   "applyReport": "maintenance/historical-review-links/daily-maintenance/20261218-1630/README.md",
@@ -59,15 +59,16 @@
     "maintenance/historical-review-links/daily-maintenance/20261218-1300/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261218-1500/grade-candidates.json",
     "maintenance/historical-review-links/weekly-preparation/20261219-priority/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261219-0900/grade-candidates.json"
+    "maintenance/historical-review-links/daily-maintenance/20261219-0900/grade-candidates.json",
+    "maintenance/historical-review-links/daily-maintenance/20261219-1100/grade-candidates.json"
   ],
-  "newGradeCandidates": 6,
-  "applyHandoff": "No new link ready.5 cached profiles stale for49 cases;5 old DB holds remain. 34 grades await approval. Previous32 approved grades and41 links are saved; do not reapply. Tinia F confirmed in public JSON. Daytime DB0.",
+  "newGradeCandidates": 4,
+  "applyHandoff": "No new link ready.5 cached profiles stale for49 cases;5 old DB holds remain. 38 grades await approval. Previous32 approved grades and41 links are saved; do not reapply. Tinia F confirmed in public JSON. Daytime DB0.",
   "lastApplyResult": "no-applicable-confirmed-links",
   "lastApplyDbReads": 0,
   "lastApplyDbWrites": 0,
   "lastApplyCheckedAt": "2026-12-18T07:27:18.161715+00:00",
-  "pendingGradeCandidatesToday": 6,
+  "pendingGradeCandidatesToday": 10,
   "pendingGradeCandidatesCarried": 28,
   "lastGradeApprovalAt": "2026-12-18T13:36:26.916557+00:00",
   "lastGradeApprovalSavedReviews": 32,
@@ -82,7 +83,7 @@
   "cachedOfficialHistories": "maintenance/historical-review-links/batch-102/official-histories.json",
   "officialAcquisitionResumed": true,
   "officialAcquisitionAutomationUpdatedAt": "2026-12-09T15:37:17.018345+00:00",
-  "nextPreparationScheduledAt": "2026-12-19T11:00:00+09:00",
+  "nextPreparationScheduledAt": "2026-12-19T13:00:00+09:00",
   "lastApplyDbErrors": 0,
   "lastApplySavedReviews": 0,
   "lastManualApplyReport": "maintenance/historical-review-links/daily-maintenance/20261218-manual-dec19/README.md",
@@ -118,7 +119,8 @@
     "maintenance/historical-review-links/daily-maintenance/20261218-1100/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261218-1300/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261218-1500/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261219-0900/grade-candidates.json"
+    "maintenance/historical-review-links/daily-maintenance/20261219-0900/grade-candidates.json",
+    "maintenance/historical-review-links/daily-maintenance/20261219-1100/grade-candidates.json"
   ],
   "lastPublicScheduleRefresh": {
     "date": "2026/12/13",
@@ -159,8 +161,10 @@
   },
   "nextOfficialUrlLookup": "maintenance/historical-review-links/daily-maintenance/20261217-1100/next-url-lookups.json",
   "nextCachedHistoryReuse": "maintenance/historical-review-links/daily-maintenance/20261217-0900/next-candidates.json",
-  "nextGradeScreeningCandidates": "maintenance/historical-review-links/daily-maintenance/20261219-0900/next-screening-candidates.json",
+  "nextGradeScreeningCandidates": "maintenance/historical-review-links/daily-maintenance/20261219-1100/next-screening-candidates.json",
   "latestMetadataHold": "maintenance/historical-review-links/daily-maintenance/20261218-1100/metadata-holds.json",
   "lastManualPriorityPreparation": "maintenance/historical-review-links/weekly-preparation/20261219-priority/README.md",
-  "priorityDate": "2026/12/19"
+  "priorityDate": "2026/12/19",
+  "officialNextRoutineCheckNotBefore": "2026-12-19T06:05:32Z",
+  "officialAccessDecision": "maintenance/historical-review-links/daily-maintenance/20261219-1100/access-decision.json"
 }
