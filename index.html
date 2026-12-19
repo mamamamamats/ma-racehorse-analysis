@@ -175285,6 +175285,8 @@ async function saveRaceSection(key, section) {
 // レース全体回顧：raceIdでFirestore raceReviewsに独立保存。
 // 既存のraceDays・各馬評価・結果データは変更しない。
 const raceWholeReviewCache = new Map();
+const raceWholeReviewMissing = new Set();
+window.addEventListener('prediction-data-changed',e=>{if(e.detail?.collection==='raceReviews')raceWholeReviewMissing.clear();});
 const raceWholeReviewLoading = new Set();
 const raceConditionAnalysisCache = new Map();
 
@@ -175303,14 +175305,15 @@ function raceWholeReviewPanel(day,venue,race) {
 }
 function loadRaceWholeReview(raceId) {
   const entry=raceWholeReviewCache.get(raceId);
-  if(!raceWholeReviewCache.has(raceId) && !raceWholeReviewLoading.has(raceId)) {
+  if(!raceWholeReviewCache.has(raceId) && !raceWholeReviewMissing.has(raceId) && !raceWholeReviewLoading.has(raceId)) {
     raceWholeReviewLoading.add(raceId);
     Promise.resolve().then(async()=>{
       try {
         if(!(await waitForFirebase(5000))) return;
         const {doc,getDoc}=window._fbFns;
         const snap=await getDoc(doc(window._fbDb,'raceReviews',raceId));
-        raceWholeReviewCache.set(raceId,snap.exists()?window.ReviewGoingModel.normalize(snap.data()):null);
+        if(snap.exists())raceWholeReviewCache.set(raceId,window.ReviewGoingModel.normalize(snap.data()));
+        else raceWholeReviewMissing.add(raceId);
       } catch(e) {console.warn('レース全体回顧の取得に失敗',e);}
       finally {
         raceWholeReviewLoading.delete(raceId);
@@ -175336,7 +175339,7 @@ function renderWholeReviewBody(raceId) {
   const escape=v=>escHtml(String(v||''));
   const display=review||analysis
     ? `<div style="white-space:pre-wrap;font-size:12px;line-height:1.8">${escape(review)}</div>${analysis?`<div style="font-size:11px;color:var(--muted);margin-top:8px">考察・仮説</div><div style="white-space:pre-wrap;font-size:12px;line-height:1.8">${escape(analysis)}</div>`:''}`
-    : `<div style="font-size:12px;color:var(--muted)">${raceWholeReviewCache.has(raceId)?'レース全体の回顧は未登録です。':'開くと保存済みの全体回顧を読み込みます。'}</div>`;
+    : `<div style="font-size:12px;color:var(--muted)">${raceWholeReviewCache.has(raceId)||raceWholeReviewMissing.has(raceId)?'レース全体の回顧は未登録です。':'開くと保存済みの全体回顧を読み込みます。'}</div>`;
   if(!isEditMode) return display;
   return `${display}<div style="font-size:11px;color:var(--muted);margin-top:5px">分析用事象：${entry?.events && !Array.isArray(entry.events)?'4分類':(Array.isArray(entry?.events)?entry.events.length+'件':'未登録')}</div><details class="whole-review-editor" style="margin-top:10px"><summary style="cursor:pointer;font-size:12px;color:var(--accent2)">回顧を入力・JSONから読み込み</summary>
     <div style="margin-top:8px;font-size:11px;color:var(--muted)">JSON形式：{"raceReview":{"summary":"展開・ラップ・馬場・不利等","analysis":"考察・仮説"}}。読み込みだけでは保存されません。</div>
