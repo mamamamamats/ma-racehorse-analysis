@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generation": "ffa1341a092cf40b8c75fa5cd36dbb3d6c220cb4473004f515edf594b16bfdc7",
-  "startedAt": "2026-12-18T15:02:28.695Z",
-  "exportedAt": "2026-12-18T15:02:30.452Z",
+  "generation": "f19dcd71e2f62400f58b1b2bfc070d1479716fe7b118b92581bd4f9bdc88d157",
+  "startedAt": "2026-12-19T14:56:06.005Z",
+  "exportedAt": "2026-12-19T14:56:06.938Z",
   "files": [
     {
       "collection": "predictions",
@@ -23,10 +23,10 @@
     {
       "collection": "predictions",
       "month": "2026-12",
-      "path": "predictions/2026-12-3fd945f459972fb8.json",
-      "sha256": "3fd945f459972fb864fea01f63ef0e6d5a4b57f62c4d4dd5e34c01d9a91e4b74",
-      "count": 88,
-      "bytes": 4172597
+      "path": "predictions/2026-12-eef7116323fa36b9.json",
+      "sha256": "eef7116323fa36b97f11838a9a7c1f883b4aeb884ecb761ebf91e20c567cb12d",
+      "count": 106,
+      "bytes": 5078937
     },
     {
       "collection": "raceResults",
@@ -47,10 +47,10 @@
     {
       "collection": "raceResults",
       "month": "2026-12",
-      "path": "raceResults/2026-12-7468acc26ab62000.json",
-      "sha256": "7468acc26ab62000edf079f29b52edf977a3edb963f3dd05771af636aae7e324",
-      "count": 140,
-      "bytes": 241685
+      "path": "raceResults/2026-12-18b63c1a35b94a79.json",
+      "sha256": "18b63c1a35b94a79abbb8287a19324509938f6b977f4e3910768c00be4e7651e",
+      "count": 175,
+      "bytes": 311070
     },
     {
       "collection": "raceReviews",
@@ -343,10 +343,10 @@
     {
       "collection": "raceReviews",
       "month": "2026-12",
-      "path": "raceReviews/2026-12-9a4f30ba0c437e4d.json",
-      "sha256": "9a4f30ba0c437e4d25a5d7b7fded9882d09401653878329f1da1030c2f3f0463",
-      "count": 140,
-      "bytes": 336368
+      "path": "raceReviews/2026-12-eb43d3dae5b14918.json",
+      "sha256": "eb43d3dae5b14918f7f2d219094d4477fc96afebfd8ac2dc9ffa0604b72afd0a",
+      "count": 175,
+      "bytes": 414438
     },
     {
       "collection": "raceDays",
@@ -639,10 +639,10 @@
     {
       "collection": "raceDays",
       "month": "2026-12",
-      "path": "raceDays/2026-12-43b7d392c3a76ce6.json",
-      "sha256": "43b7d392c3a76ce65b798eb2fa1d7e835ec8dfe00aa38a07301993d1f174df2f",
-      "count": 5,
-      "bytes": 152798
+      "path": "raceDays/2026-12-c932a5952d2d8c90.json",
+      "sha256": "c932a5952d2d8c90d2cae668f9f1ee7b4ba144315b422004b7cb42dee65ef6e2",
+      "count": 6,
+      "bytes": 186778
     },
     {
       "collection": "positionRecords",
@@ -951,17 +951,17 @@
     {
       "collection": "meta",
       "month": "all",
-      "path": "meta/public-a35d2dd385689abf.json",
-      "sha256": "a35d2dd385689abf2914f773741838311e763663edbb44ba4b6799126aa52a7b",
+      "path": "meta/public-1d0a6550d8006379.json",
+      "sha256": "1d0a6550d80063798362f37178fb06051b145ab9d8a36752fdf4fd955e67aa7f",
       "count": 3,
       "bytes": 24597
     }
   ],
   "counts": {
-    "predictions": 352,
-    "raceResults": 460,
-    "raceReviews": 8976,
-    "raceDays": 328,
+    "predictions": 370,
+    "raceResults": 495,
+    "raceReviews": 9011,
+    "raceDays": 329,
     "positionRecords": 29476
   }
 }
