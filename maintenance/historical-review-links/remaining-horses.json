@@ -43598,7 +43598,7 @@
       "n": 5
     }
   ],
-  "lastUpdatedAt": "2026-12-19T02:02:17.039197+00:00",
+  "lastUpdatedAt": "2026-12-19T03:59:55.937330+00:00",
   "priorityUpdate": {
     "targetDate": "2026/12/19",
     "report": "maintenance/historical-review-links/weekly-preparation/20261219-priority/README.md",
@@ -43652,10 +43652,10 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261219-1100",
+    "run": "20261219-1300",
     "newPreparedReviews": 0,
-    "newGradeCandidates": 4,
-    "report": "maintenance/historical-review-links/daily-maintenance/20261219-1100/README.md"
+    "newGradeCandidates": 3,
+    "report": "maintenance/historical-review-links/daily-maintenance/20261219-1300/README.md"
   },
   "recordCollisionHolds": [
     {
@@ -44495,6 +44495,19 @@
       ],
       "totalReviewsInSource": 104,
       "report": "maintenance/historical-review-links/daily-maintenance/20261219-1100/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261219-1300",
+      "horseNames": [
+        "アスゴッド",
+        "エーデル",
+        "タイセイブロウ",
+        "タマモキャリコ",
+        "ワンウェイトゥヘル"
+      ],
+      "totalReviewsInSource": 94,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261219-1300/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
@@ -45827,6 +45840,21 @@
       "complete": 5,
       "newPreparedReviews": 0,
       "heldReviews": 31,
+      "holdReason": "official-history-not-current"
+    },
+    {
+      "run": "20261219-1300",
+      "histories": "maintenance/historical-review-links/daily-maintenance/20261219-1300/histories.json",
+      "horses": [
+        "アスゴッド",
+        "エーデル",
+        "タイセイブロウ",
+        "タマモキャリコ",
+        "ワンウェイトゥヘル"
+      ],
+      "complete": 5,
+      "newPreparedReviews": 0,
+      "heldReviews": 23,
       "holdReason": "official-history-not-current"
     }
   ],

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-35e7a0adea73",
+      "horseName": "タイセイブロウ",
+      "sourceIndex": 12,
+      "original": {
+        "comment": "出遅れて後方から伸びきれず11着。後ろすぎたかつ直線前の馬がおりスムーズに追えていないように見えた。スタート",
+        "eval": "A",
+        "name": "1勝クラス",
+        "track": "京都ダ1200"
+      },
+      "proposedGrade": "F",
+      "confidence": "中",
+      "reason": "11着でも出遅れて位置が後ろすぎ、直線も前の馬がいてスムーズに追えなかったと記載。強い能力評価Aに用いるより参考外F案。ただし見えたという推測表現もあるため中程度の確信で承認待ち。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-de4e82ff0dea",
+      "horseName": "タマモキャリコ",
+      "sourceIndex": 9,
+      "original": {
+        "raceId": "race_day-2025-03-30_%E9%98%AA%E7%A5%9E_8",
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021103197/FD",
+          "officialFieldSize": 9,
+          "source": "jra-official-history",
+          "officialDate": "2025/3/30",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-26T10:27:08.737Z",
+          "officialFinish": 1
+        },
+        "raceRef": {
+          "trackCondition": "良",
+          "raceName": "4歳以上1勝クラス",
+          "venue": "阪神",
+          "r": 8,
+          "raceNumber": 8,
+          "dayId": "day-2025-03-30",
+          "track": "ダート1800",
+          "date": "2025/3/30",
+          "distance": 1800,
+          "grade": "1s",
+          "name": "4歳以上1勝クラス",
+          "surface": "ダート"
+        },
+        "name": "1勝クラス",
+        "eval": "A",
+        "comment": "番手から早めに仕掛けて粘って1着。ペース早くなく前有利の展開がむいた。メンバーレベル疑問",
+        "track": "阪神ダ1800"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "勝利したが遅いペースで前有利の展開が向き、メンバーレベルにも疑問と明記。着順だけでAとせず標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-ec48598c3f0b",
+      "horseName": "タマモキャリコ",
+      "sourceIndex": 10,
+      "original": {
+        "track": "阪神ダ1800",
+        "raceId": "race_day-2025-03-09_%E9%98%AA%E7%A5%9E_6",
+        "comment": "逃げて粘って2着。ペース遅く勝ち馬に完敗",
+        "name": "1勝クラス",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "officialFinish": 2,
+          "verifiedAt": "2026-11-26T10:27:08.737Z",
+          "officialDate": "2025/3/9",
+          "officialFieldSize": 11,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021103197/FD"
+        },
+        "eval": "A",
+        "raceRef": {
+          "date": "2025/3/9",
+          "trackCondition": "良",
+          "name": "4歳以上1勝クラス",
+          "raceNumber": 6,
+          "grade": "1s",
+          "distance": 1800,
+          "track": "ダート1800",
+          "dayId": "day-2025-03-09",
+          "raceName": "4歳以上1勝クラス",
+          "r": 6,
+          "venue": "阪神",
+          "surface": "ダート"
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着でも遅いペースで勝ち馬に完敗と記載。高評価Aより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": []
+    }
+  ]
+}
