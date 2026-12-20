@@ -1,0 +1,55 @@
+[
+  {
+    "horseName": "ホウオウシンデレラ",
+    "original": {
+      "raceId": "race_day-2024-06-16_%E6%9D%B1%E4%BA%AC_4",
+      "linkVerification": {
+        "officialFieldSize": 16,
+        "verifiedAt": "2026-11-26T10:27:08.677Z",
+        "officialDate": "2024/6/16",
+        "officialFinish": 4,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021103533/95"
+      },
+      "track": "東京芝1600",
+      "raceRef": {
+        "track": "芝1600",
+        "r": 4,
+        "grade": "un",
+        "venue": "東京",
+        "distance": 1600,
+        "dayId": "day-2024-06-16",
+        "raceNumber": 4,
+        "surface": "芝",
+        "name": "3歳未勝利",
+        "trackCondition": "良",
+        "date": "2024/6/16",
+        "raceName": "3歳未勝利"
+      },
+      "comment": "行き足ついて先行して直線伸びきれず4着。内をロスなく立ち回れてほぼ完璧なレース。もう少し開幕初めの週であれば？？",
+      "name": "未勝利",
+      "eval": "A"
+    },
+    "decision": "retain-prior-approval-no-reproposal",
+    "prior": [
+      {
+        "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/plan.json",
+        "id": "RG-096381bf1de1",
+        "status": "apply",
+        "approval": {
+          "type": "user-explicit",
+          "dateJST": "2026-12-16",
+          "scope": "着差以上に評価できないはB。非勝利で悲観不要はA、スムーズ記載ならB。非勝利Sは原則禁止。"
+        },
+        "proposedGrade": "A"
+      }
+    ]
+  }
+]

@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-2123e0517382",
+      "horseName": "マイネルオーシャン",
+      "sourceIndex": 1,
+      "original": {
+        "name": "常総S",
+        "track": "中山芝1800",
+        "raceRef": {
+          "raceName": "常総S",
+          "venue": "中山",
+          "dayId": "day-2025-12-13",
+          "distance": 1800,
+          "trackCondition": "良",
+          "surface": "芝",
+          "name": "常総S",
+          "track": "芝1800",
+          "r": 11,
+          "raceNumber": 11,
+          "date": "2025/12/13",
+          "grade": "g3"
+        },
+        "comment": "先行して伸びて1着。スムーズな競馬でスローペースの展開が向いた。中山合う。",
+        "eval": "A",
+        "raceId": "race_day-2025-12-13_%E4%B8%AD%E5%B1%B1_11",
+        "linkVerification": {
+          "officialDate": "2025/12/13",
+          "verifiedAt": "2026-11-26T09:41:32.705Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021106766/4D",
+          "officialFinish": 1,
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFieldSize": 16
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "1着だがスムーズな競馬でスローペースが向いたと明記。中山適性は認めるが、本文にAを裏付ける強い内容は乏しくB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-c864e6d7e065",
+      "horseName": "マイネルオーシャン",
+      "sourceIndex": 9,
+      "original": {
+        "track": "中山芝2200",
+        "eval": "D",
+        "name": "初咲賞",
+        "raceId": "race_day-2025-01-12_%E4%B8%AD%E5%B1%B1_9",
+        "linkVerification": {
+          "officialDate": "2025/1/12",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-26T09:41:32.705Z",
+          "officialFinish": 6,
+          "officialFieldSize": 14,
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021106766/4D"
+        },
+        "raceRef": {
+          "name": "初咲賞",
+          "r": 9,
+          "date": "2025/1/12",
+          "surface": "芝",
+          "venue": "中山",
+          "dayId": "day-2025-01-12",
+          "trackCondition": "良",
+          "grade": "g3",
+          "distance": 2200,
+          "raceName": "初咲賞",
+          "track": "芝2200",
+          "raceNumber": 9
+        },
+        "comment": "先行して伸びきれず6着。スローペースだったが道中でまくってくる馬がおり早じかけの展開で上位は差し、追い込み馬。評価下げる必要はない。展開むけば。"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "6着でも早仕掛けとなり上位が差し追い込みの展開で、評価を下げる必要はないと明記。Dより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-337f6d6d73d3",
+      "horseName": "マイネルオーシャン",
+      "sourceIndex": 11,
+      "original": {
+        "eval": "S",
+        "track": "新潟芝2000",
+        "name": "1勝クラス",
+        "comment": "スタートよく逃げて押し切って1着。マイペースで単騎逃げだったため素直に高評価はできないがまずまずの時計で勝利。早めに仕掛けるのが良い。"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "単騎のマイペース逃げで素直に高評価できないと明記。まずまずの時計よりも高評価を否定する記述を優先しSからB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-337f6d6d73d3",
+          "status": null,
+          "approval": null,
+          "proposedGrade": null
+        }
+      ]
+    },
+    {
+      "id": "RG-1f9f3f9856d7",
+      "horseName": "マイネルオーシャン",
+      "sourceIndex": 13,
+      "original": {
+        "track": "札幌芝2000",
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021106766/4D",
+          "officialFinish": 2,
+          "officialFieldSize": 12,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-26T09:41:32.705Z",
+          "officialDate": "2024/8/17",
+          "source": "jra-official-history"
+        },
+        "eval": "A",
+        "raceRef": {
+          "track": "芝2000",
+          "distance": 2000,
+          "raceNumber": 10,
+          "trackCondition": "良",
+          "r": 10,
+          "raceName": "富良野特別",
+          "grade": "op",
+          "name": "富良野特別",
+          "surface": "芝",
+          "date": "2024/8/17",
+          "venue": "札幌",
+          "dayId": "day-2024-08-17"
+        },
+        "raceId": "race_day-2024-08-17_%E6%9C%AD%E5%B9%8C_10",
+        "comment": "スタートよく逃げて粘って2着。マイペースの逃げで内前有利の展開が向いていた為素直に高評価はできない。時計まだ縮めれていない。",
+        "name": "富良野特別"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着でマイペース逃げと内前有利の展開が向き、高評価できないと明記。時計も短縮しておらずB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-d0854dff43fe",
+      "horseName": "マイネルオーシャン",
+      "sourceIndex": 14,
+      "original": {
+        "comment": "スタートよく逃げて圧勝。スローペースで前有利の展開が向いてはいたがここでは力が違った。",
+        "name": "未勝利",
+        "eval": "S",
+        "track": "新潟芝2000"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "未勝利を圧勝もスローペースで前有利の展開が向いたと明記。着差と相手比較だけで例外的SにはせずB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-d0854dff43fe",
+          "status": null,
+          "approval": null,
+          "proposedGrade": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+          "id": "RG-d0854dff43fe",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null,
+          "proposedGrade": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+          "id": "RG-d0854dff43fe",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null,
+          "proposedGrade": null
+        }
+      ]
+    },
+    {
+      "id": "RG-d3206a9bbf1a",
+      "horseName": "マイネルオーシャン",
+      "sourceIndex": 15,
+      "original": {
+        "eval": "A",
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021106766/4D",
+          "verifiedAt": "2026-11-26T09:41:32.705Z",
+          "officialFinish": 2,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialDate": "2024/4/6",
+          "officialFieldSize": 18,
+          "source": "jra-official-history"
+        },
+        "name": "未勝利",
+        "track": "中山芝2000稍重",
+        "comment": "スタートよく先行して直線伸びていたが2着。スローペースの前有利の展開が向いていたため素直に高評価はできない。間違いなく力はあるが毎回目標にされてしまう。",
+        "raceRef": {
+          "track": "芝2000",
+          "r": 5,
+          "grade": "un",
+          "trackCondition": "稍重",
+          "raceNumber": 5,
+          "dayId": "day-2024-04-06",
+          "venue": "中山",
+          "distance": 2000,
+          "date": "2024/4/6",
+          "raceName": "3歳未勝利",
+          "surface": "芝",
+          "name": "3歳未勝利"
+        },
+        "raceId": "race_day-2024-04-06_%E4%B8%AD%E5%B1%B1_5"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着で前有利の展開が向き素直に高評価できないと明記。将来の期待と今回評価を分けB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-e657c9c6fd2f",
+      "horseName": "マイノワール",
+      "sourceIndex": 2,
+      "original": {
+        "track": "京都ダ1800稍重",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021104411/4D",
+          "officialFieldSize": 11,
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialDate": "2026/4/25",
+          "verifiedAt": "2026-11-26T10:27:08.680Z"
+        },
+        "raceId": "race_day-2026-04-25_%E4%BA%AC%E9%83%BD_10",
+        "eval": "S",
+        "raceRef": {
+          "date": "2026/4/25",
+          "name": "観月橋S",
+          "surface": "ダート",
+          "dayId": "day-2026-04-25",
+          "venue": "京都",
+          "raceName": "観月橋S",
+          "grade": "g3",
+          "raceNumber": 10,
+          "track": "ダート1800",
+          "distance": 1800,
+          "r": 10,
+          "trackCondition": "稍重"
+        },
+        "name": "観月橋S",
+        "comment": "スタート五分も控えて後ろから伸びて1着。ややタフな展開が向いてスムーズに外出せた。時計は優秀も高速馬場。小頭数でスタート課題"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "タフな展開が向きスムーズに外へ出せ、小頭数と高速馬場も記載。優秀な時計は認めつつ例外的Sの根拠が混在しておりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-e657c9c6fd2f",
+          "status": null,
+          "approval": null,
+          "proposedGrade": null
+        }
+      ]
+    },
+    {
+      "id": "RG-5ee0429c3d8e",
+      "horseName": "マイノワール",
+      "sourceIndex": 5,
+      "original": {
+        "comment": "出遅れて後方内から伸びて1着。馬群が詰まって前を捉えられる位置にいた。内を捌けて距離最小限に走れtあ。時計悪くないがスタート課題。",
+        "raceRef": {
+          "raceNumber": 10,
+          "distance": 1800,
+          "name": "鳥取特別",
+          "r": 10,
+          "date": "2025/9/13",
+          "surface": "ダート",
+          "raceName": "鳥取特別",
+          "venue": "阪神",
+          "dayId": "day-2025-09-13",
+          "trackCondition": "良",
+          "grade": "op",
+          "track": "ダート1800"
+        },
+        "raceId": "race_day-2025-09-13_%E9%98%AA%E7%A5%9E_10",
+        "linkVerification": {
+          "officialDate": "2025/9/13",
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021104411/4D",
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-26T10:27:08.680Z",
+          "officialFieldSize": 9
+        },
+        "eval": "S",
+        "name": "鳥取特別",
+        "track": "阪神ダ1800"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "出遅れから勝利し時計も悪くないが、内を捌き最短距離を走れた恩恵がある。勝利は評価しつつSを支える独立した強い根拠は不足しA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-5ee0429c3d8e",
+          "status": null,
+          "approval": null,
+          "proposedGrade": null
+        }
+      ]
+    },
+    {
+      "id": "RG-796c4076027c",
+      "horseName": "マイノワール",
+      "sourceIndex": 10,
+      "original": {
+        "raceId": "race_day-2025-01-05_%E4%B8%AD%E4%BA%AC_9",
+        "track": "中京芝2200",
+        "comment": "後方から伸びて2着。頭数少なくスムーズに外に出すことができた。ややタフなペース、展開が向いていた。勝ち馬には完敗。タフな展開得意。",
+        "eval": "A",
+        "raceRef": {
+          "r": 9,
+          "trackCondition": "良",
+          "venue": "中京",
+          "surface": "芝",
+          "dayId": "day-2025-01-05",
+          "raceNumber": 9,
+          "raceName": "鶴舞特別",
+          "track": "芝2200",
+          "name": "鶴舞特別",
+          "date": "2025/1/5",
+          "distance": 2200,
+          "grade": "op"
+        },
+        "linkVerification": {
+          "officialDate": "2025/1/5",
+          "officialFieldSize": 11,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021104411/4D",
+          "verifiedAt": "2026-11-26T10:27:08.680Z",
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 2
+        },
+        "name": "鶴舞特別"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着だが小頭数でスムーズに外へ出し展開も向いたうえ勝ち馬には完敗。AよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-4e03f9e8fe32",
+      "horseName": "マイノワール",
+      "sourceIndex": 17,
+      "original": {
+        "name": "未勝利",
+        "eval": "A",
+        "comment": "スタートよく先行して内からのびたが2着。内でロスなく足をためることができたため素直に高評価はできないが勝ち馬とは鼻差で次走も先行できれば。",
+        "track": "小倉芝2000"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着で内でロスなく脚をため、高評価できないと明記。鼻差に惑わされずB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-e2eaf3125e0c",
+      "horseName": "メイショウピリカ",
+      "sourceIndex": 11,
+      "original": {
+        "track": "中京芝2000稍重",
+        "raceRef": {
+          "date": "2025/12/14",
+          "r": 6,
+          "dayId": "day-2025-12-14",
+          "track": "芝2000",
+          "venue": "中京",
+          "trackCondition": "稍重",
+          "grade": "1s",
+          "name": "3歳以上1勝クラス",
+          "distance": 2000,
+          "raceNumber": 6,
+          "surface": "芝",
+          "raceName": "3歳以上1勝クラス"
+        },
+        "comment": "スタート早くなく中団後方から伸びきれず4着。スローペースの展開で位置悪く進路探しながらの競馬。上位は前の馬で大きく伸び負けているわけではない。スタート課題",
+        "eval": "D",
+        "name": "1勝クラス",
+        "linkVerification": {
+          "verifiedAt": "2026-11-26T10:27:08.691Z",
+          "officialFieldSize": 18,
+          "officialDate": "2025/12/14",
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialFinish": 4,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022102550/F9"
+        },
+        "raceId": "race_day-2025-12-14_%E4%B8%AD%E4%BA%AC_6"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "4着でスローの位置取りと進路探しの不利があり、上位に大きく伸び負けていないと記載。DよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-f4b714b27558",
+      "horseName": "メイショウピリカ",
+      "sourceIndex": 17,
+      "original": {
+        "eval": "S",
+        "raceId": "race_day-2025-03-01_%E5%B0%8F%E5%80%89_1",
+        "name": "未勝利",
+        "comment": "後方からまくっていって伸びて1着。後ろすぎた。",
+        "raceRef": {
+          "distance": 1800,
+          "date": "2025/3/1",
+          "surface": "芝",
+          "name": "3歳未勝利",
+          "raceName": "3歳未勝利",
+          "trackCondition": "良",
+          "r": 1,
+          "raceNumber": 1,
+          "venue": "小倉",
+          "track": "芝1800",
+          "dayId": "day-2025-03-01",
+          "grade": "un"
+        },
+        "linkVerification": {
+          "verifiedAt": "2026-11-26T10:27:08.691Z",
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "source": "jra-official-history",
+          "officialDate": "2025/3/1",
+          "officialFieldSize": 16,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022102550/F9"
+        },
+        "track": "小倉芝1800"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "後方からまくって勝った内容は評価するが、時計やラップ等のSを裏付ける根拠が不足。未勝利という理由だけでBにせずA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-f4b714b27558",
+          "status": null,
+          "approval": null,
+          "proposedGrade": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+          "id": "RG-f4b714b27558",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null,
+          "proposedGrade": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+          "id": "RG-f4b714b27558",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null,
+          "proposedGrade": null
+        }
+      ]
+    }
+  ]
+}

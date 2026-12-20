@@ -43598,7 +43598,7 @@
       "n": 5
     }
   ],
-  "lastUpdatedAt": "2026-12-20T02:06:10.074892+00:00",
+  "lastUpdatedAt": "2026-12-20T04:06:39.137106+00:00",
   "priorityUpdate": {
     "targetDate": "2026/12/19",
     "report": "maintenance/historical-review-links/weekly-preparation/20261219-priority/README.md",
@@ -43652,10 +43652,10 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261220-1100",
+    "run": "20261220-1300",
     "newPreparedReviews": 0,
-    "newGradeCandidates": 5,
-    "report": "maintenance/historical-review-links/daily-maintenance/20261220-1100/README.md"
+    "newGradeCandidates": 12,
+    "report": "maintenance/historical-review-links/daily-maintenance/20261220-1300/README.md"
   },
   "recordCollisionHolds": [
     {
@@ -44547,6 +44547,19 @@
       ],
       "totalReviewsInSource": 106,
       "report": "maintenance/historical-review-links/daily-maintenance/20261220-1100/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261220-1300",
+      "horseNames": [
+        "カルネヴァーレ",
+        "ホウオウシンデレラ",
+        "マイネルオーシャン",
+        "マイノワール",
+        "メイショウピリカ"
+      ],
+      "totalReviewsInSource": 100,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261220-1300/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
@@ -46116,6 +46129,21 @@
       "complete": 5,
       "newPreparedReviews": 0,
       "heldReviews": 19,
+      "holdReason": "official-history-not-current"
+    },
+    {
+      "run": "20261220-1300",
+      "histories": "maintenance/historical-review-links/daily-maintenance/20261220-1300/histories.json",
+      "horses": [
+        "カルネヴァーレ",
+        "ホウオウシンデレラ",
+        "マイネルオーシャン",
+        "マイノワール",
+        "メイショウピリカ"
+      ],
+      "complete": 5,
+      "newPreparedReviews": 0,
+      "heldReviews": 29,
       "holdReason": "official-history-not-current"
     }
   ],
