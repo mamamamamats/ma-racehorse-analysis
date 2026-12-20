@@ -179,5 +179,10 @@
   "priorityDate": "2026/12/19",
   "officialNextRoutineCheckNotBefore": "2026-12-20T14:30:27Z",
   "officialAccessDecision": "maintenance/historical-review-links/daily-maintenance/20261220-1100/access-decision.json",
-  "latestSourceInvestigation": "maintenance/historical-review-links/daily-maintenance/20261220-source-investigation/README.md"
+  "latestSourceInvestigation": "maintenance/historical-review-links/daily-maintenance/20261220-source-investigation/README.md",
+  "preferredHistorySource": "sportsnavi",
+  "sourcePolicy": "スポーツナビ優先。取得可能な馬から準備し、取得元を区別。拒否時は同一サイトを反復しない。",
+  "sportsnaviPreparationReport": "maintenance/historical-review-links/daily-maintenance/20261220-sportsnavi-start/README.md",
+  "nextSportsnaviHorseQueue": "maintenance/historical-review-links/daily-maintenance/20261220-sportsnavi-start/next-horses.json",
+  "preparationAutomationSourcePolicyUpdated": true
 }

@@ -1,0 +1,30 @@
+[
+  {
+    "source": "sportsnavi",
+    "horseName": "ワイドラトゥール",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021104434/",
+    "discoveredFrom": "../20261220-source-investigation/yahoo-result.body.gz",
+    "httpStatus": 200,
+    "retrievedAt": "2026-12-20T12:17:19.151324+00:00",
+    "bodySha256": "04e98ad1f6739dd840f85ddc8edb555391a15fdb72cc4fdc68b27f8cadf9bb02",
+    "bytes": 167983,
+    "dbReads": 0,
+    "dbWrites": 0
+  },
+  {
+    "source": "sportsnavi",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2608040511",
+    "httpStatus": 200,
+    "retrievedAt": "2026-12-20T12:18:00.867750+00:00",
+    "bodySha256": "e98c73b3188288584941c35e25d2a45cf16aa00ef7889f1943a8a28bbecb038e",
+    "bytes": 165944
+  },
+  {
+    "source": "sportsnavi",
+    "url": "https://sports.yahoo.co.jp/keiba/race/result/2608040511",
+    "httpStatus": 200,
+    "retrievedAt": "2026-12-20T12:18:01.986638+00:00",
+    "bodySha256": "e98c73b3188288584941c35e25d2a45cf16aa00ef7889f1943a8a28bbecb038e",
+    "bytes": 165944
+  }
+]
