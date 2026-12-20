@@ -1,0 +1,98 @@
+[
+  {
+    "key": "jra",
+    "url": "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0109202605051120261219/78",
+    "status": 403,
+    "bytes": 402,
+    "sha256": "d68a3a63f2d40a7c9348808fcb1af247f78455ecc2679e3da256a70537b29bf5",
+    "capturedAt": "2026-12-20T08:30:26.673159+00:00"
+  },
+  {
+    "key": "jbis-robots",
+    "url": "https://www.jbis.or.jp/robots.txt",
+    "status": 403,
+    "bytes": 7100,
+    "sha256": "17445bac457c0d67781f7bd62a4a5173aeb7bbb3247526cf1d47f9bc7b288ee0",
+    "capturedAt": "2026-12-20T08:30:27.686891+00:00"
+  },
+  {
+    "key": "jbis-home",
+    "url": "https://www.jbis.or.jp/",
+    "status": 403,
+    "bytes": 7100,
+    "sha256": "17445bac457c0d67781f7bd62a4a5173aeb7bbb3247526cf1d47f9bc7b288ee0",
+    "capturedAt": "2026-12-20T08:30:28.805026+00:00"
+  },
+  {
+    "key": "keibalab-robots",
+    "url": "https://www.keibalab.jp/robots.txt",
+    "status": 403,
+    "bytes": 199,
+    "sha256": "5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10",
+    "capturedAt": "2026-12-20T08:30:30.035309+00:00"
+  },
+  {
+    "key": "keibalab-home",
+    "url": "https://www.keibalab.jp/",
+    "status": 403,
+    "bytes": 199,
+    "sha256": "5b13fb5957b84ef7bb9d0b6cd509c947ff6a37d67efdac2b896ddd3b908aad10",
+    "capturedAt": "2026-12-20T08:30:31.117369+00:00"
+  },
+  {
+    "key": "netkeiba-robots",
+    "url": "https://db.netkeiba.com/robots.txt",
+    "status": 404,
+    "bytes": 196,
+    "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+    "capturedAt": "2026-12-20T08:30:31.395136+00:00"
+  },
+  {
+    "key": "netkeiba-home",
+    "url": "https://db.netkeiba.com/",
+    "status": 400,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "capturedAt": "2026-12-20T08:30:46.507172+00:00"
+  },
+  {
+    "key": "yahoo-keiba",
+    "url": "https://sports.yahoo.co.jp/keiba/",
+    "status": 200,
+    "bytes": 169535,
+    "sha256": "187313a5a5ef0721781a9685f92d32923e09f41bf71af5ae884ba0b9818876c1",
+    "capturedAt": "2026-12-20T08:31:01.570203+00:00"
+  },
+  {
+    "key": "jravan-datalab",
+    "url": "https://jra-van.jp/dlb/",
+    "status": 200,
+    "bytes": 462801,
+    "sha256": "596ad9707712a84e34de7a642d97f42a2c936a03dbb9cd522de94d050da3d845",
+    "capturedAt": "2026-12-20T08:31:03.358044+00:00"
+  },
+  {
+    "key": "yahoo-robots",
+    "url": "https://sports.yahoo.co.jp/robots.txt",
+    "status": 404,
+    "sha256": "f4bc0b8769c2dbcd649403e973a2c99eb30865369c017980ea4d41bd9e0f25e9",
+    "bytes": 8593,
+    "capturedAt": "2026-12-20T08:31:22.608753+00:00"
+  },
+  {
+    "key": "yahoo-result",
+    "url": "https://sports.yahoo.co.jp/keiba/race/result/2606050511",
+    "status": 200,
+    "bytes": 164022,
+    "sha256": "6f8f9a25e2242bc8dad2f90b9d94e012b618abfe4410a1e22be1474f1742a784",
+    "capturedAt": "2026-12-20T08:31:34.669146+00:00"
+  },
+  {
+    "key": "yahoo-horse",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022105369/",
+    "status": 200,
+    "bytes": 156980,
+    "sha256": "5956299d221a79198d96fcd4d0b6afc761984e5204ff0fd4fc2788bd48b03107",
+    "capturedAt": "2026-12-20T08:31:35.762923+00:00"
+  }
+]
