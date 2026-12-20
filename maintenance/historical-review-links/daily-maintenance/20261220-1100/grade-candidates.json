@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-7956b33db3e0",
+      "horseName": "ウォーターパラディ",
+      "sourceIndex": 16,
+      "original": {
+        "name": "未勝利",
+        "comment": "先行して圧勝。前残りの展開とペースが向いた。時計はそこまで早くない。",
+        "track": "京都ダ1200",
+        "eval": "S"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "先行して圧勝したが前残りの展開とペースが向き、時計もそこまで早くないと明記。着差より内容を優先し、例外的Sではなく標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-7956b33db3e0",
+          "status": null,
+          "approval": null,
+          "proposedGrade": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+          "id": "RG-7956b33db3e0",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null,
+          "proposedGrade": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+          "id": "RG-7956b33db3e0",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null,
+          "proposedGrade": null
+        }
+      ]
+    },
+    {
+      "id": "RG-01f9b9a94e1b",
+      "horseName": "デファイ",
+      "sourceIndex": 17,
+      "original": {
+        "eval": "D",
+        "track": "東京芝1600",
+        "comment": "スタート五分で中団から伸びきれず4着。勝ち馬は強かったが前の馬が止まらない展開であったたため大きく評価を下げる必要はない。位置取りの差。プラス12キロも影響したか。",
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialDate": "2024/5/26",
+          "verifiedAt": "2026-11-25T23:44:13.208Z",
+          "source": "jra-official-history",
+          "officialFieldSize": 18,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021104421/5D",
+          "officialFinish": 4
+        },
+        "name": "未勝利",
+        "raceId": "race_day-2024-05-26_%E6%9D%B1%E4%BA%AC_4",
+        "raceRef": {
+          "distance": 1600,
+          "dayId": "day-2024-05-26",
+          "surface": "芝",
+          "trackCondition": "良",
+          "raceName": "3歳未勝利",
+          "name": "3歳未勝利",
+          "grade": "un",
+          "r": 4,
+          "venue": "東京",
+          "date": "2024/5/26",
+          "track": "芝1600",
+          "raceNumber": 4
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "4着でも前の馬が止まらない展開と位置取りの差があり、大きく評価を下げる必要はないと記載。勝ち馬には完敗のため強い評価にはせず、Dより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-1f5213c7d31e",
+      "horseName": "オニャンコポン",
+      "sourceIndex": 17,
+      "original": {
+        "comment": "スタート五分も外枠のため控えて中断後ろからまくっていって直線伸びきれず4着。内前有利の展開g魔浮いておらず大外を回していたため評価を下げる必要はない。斤量も1キロ重かった。真ん中枠あたりの方がよく、2000あった方が良い気もする。",
+        "eval": "D",
+        "raceRef": {
+          "track": "芝1800",
+          "distance": 1800,
+          "surface": "芝",
+          "r": 11,
+          "dayId": "day-2024-06-30",
+          "name": "巴賞",
+          "grade": "g3",
+          "raceName": "巴賞",
+          "trackCondition": "良",
+          "raceNumber": 11,
+          "date": "2024/6/30",
+          "venue": "函館"
+        },
+        "linkVerification": {
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-26T09:41:32.685Z",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002019104756/54",
+          "officialFinish": 4,
+          "officialDate": "2024/6/30",
+          "officialFieldSize": 16
+        },
+        "track": "函館芝1800 次走注目",
+        "name": "巴賞",
+        "raceId": "race_day-2024-06-30_%E5%87%BD%E9%A4%A8_11"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "4着で外枠から後方に控えて大外を回すロスと重い斤量が記載され、評価を下げる必要はないとある。展開部分に誤字があるため断定しないが、Dより標準B案。原文は変更しない。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-4804e6f9512d",
+      "horseName": "ホウオウシェリー",
+      "sourceIndex": 16,
+      "original": {
+        "track": "新潟芝1600",
+        "eval": "A",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-26T10:01:23.629Z",
+          "officialDate": "2024/8/31",
+          "officialFieldSize": 17,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021103486/0D",
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        },
+        "raceRef": {
+          "venue": "新潟",
+          "dayId": "day-2024-08-31",
+          "raceNumber": 12,
+          "distance": 1600,
+          "name": "3歳以上1勝クラス",
+          "track": "芝1600",
+          "surface": "芝",
+          "date": "2024/8/31",
+          "trackCondition": "稍重",
+          "r": 12,
+          "raceName": "3歳以上1勝クラス",
+          "grade": "1s"
+        },
+        "name": "1勝クラス",
+        "comment": "スタートよく先行して直線伸びて1着。スローペースでスムーズな競馬だったため素直に高評価はできない。マイナス14キロであったため馬体戻したい。",
+        "raceId": "race_day-2024-08-31_%E6%96%B0%E6%BD%9F_12"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "1着だがスローでスムーズな競馬、素直に高評価できないと明記。馬体減の次走不安も今回の高評価根拠とはせず標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-dd9987de7806",
+      "horseName": "レイククレセント",
+      "sourceIndex": 9,
+      "original": {
+        "name": "1勝クラス",
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021105077/8A",
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-26T09:41:32.713Z",
+          "officialFinish": 2,
+          "officialDate": "2025/9/14",
+          "officialFieldSize": 16
+        },
+        "comment": "行き足ついて先行して粘って2着。うまく位置取れて流れにのれた。前残りの展開が向いた。マイルでも持続力要する展開が良かったか。",
+        "raceRef": {
+          "surface": "芝",
+          "track": "芝1600",
+          "dayId": "day-2025-09-14",
+          "raceNumber": 12,
+          "trackCondition": "良",
+          "venue": "中山",
+          "grade": "1s",
+          "raceName": "3歳以上1勝クラス",
+          "name": "3歳以上1勝クラス",
+          "date": "2025/9/14",
+          "r": 12,
+          "distance": 1600
+        },
+        "raceId": "race_day-2025-09-14_%E4%B8%AD%E5%B1%B1_12",
+        "eval": "A",
+        "track": "中山芝1600"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "2着で位置が取れて流れに乗れ、前残りの展開が向いたと明記。持続力の適性は認めつつ、恵まれた走りへのAより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": []
+    }
+  ]
+}
