@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-11406077dce9",
+      "horseName": "レッセパッセ",
+      "sourceIndex": 18,
+      "original": {
+        "raceRef": {
+          "name": "3歳以上1勝クラス",
+          "date": "2024/11/10",
+          "grade": "1s",
+          "r": 8,
+          "track": "芝1800",
+          "dayId": "day-2024-11-10",
+          "venue": "福島",
+          "distance": 1800,
+          "surface": "芝",
+          "trackCondition": "良",
+          "raceName": "3歳以上1勝クラス",
+          "raceNumber": 8
+        },
+        "raceId": "race_day-2024-11-10_%E7%A6%8F%E5%B3%B6_8",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021106826/3E",
+          "officialDate": "2024/11/10",
+          "verifiedAt": "2026-11-25T23:44:13.196Z",
+          "officialFinish": 1,
+          "officialFieldSize": 16
+        },
+        "eval": "A",
+        "track": "福島芝1800",
+        "name": "1勝クラス",
+        "comment": "スタートよく先行して伸びて1着。ロスなく立ち回れてスムーズな競馬だったため素直に高評価はできない。最後まで伸びている。スタート改善してきた？"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "1着だがロスなくスムーズに立ち回れ、素直に高評価できないと明記。最後まで伸びた点は認めつつ、恵まれた走りへのAより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-7065fee9064b",
+      "horseName": "キョウエイフロイデ",
+      "sourceIndex": 3,
+      "original": {
+        "name": "2勝クラス",
+        "track": "東京ダ1600稍重",
+        "comment": "スタートイマイチで後方から伸びて1着。スムーズに外に出せたがいい足で差しきれた。末脚いいがスタート不安定で外出せないと不安も",
+        "eval": "S",
+        "linkVerification": {
+          "officialFieldSize": 16,
+          "source": "jra-official-history",
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "verifiedAt": "2026-11-25T23:44:13.202Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021101053/E2",
+          "officialDate": "2026/5/23"
+        },
+        "raceId": "race_day-2026-05-23_%E6%9D%B1%E4%BA%AC_12",
+        "raceRef": {
+          "date": "2026/5/23",
+          "grade": "2s",
+          "dayId": "day-2026-05-23",
+          "name": "4歳以上2勝クラス",
+          "venue": "東京",
+          "r": 12,
+          "trackCondition": "稍重",
+          "raceNumber": 12,
+          "distance": 1600,
+          "track": "ダート1600",
+          "raceName": "4歳以上2勝クラス",
+          "surface": "ダート"
+        }
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "後方から差し切った末脚は評価できるが、スムーズに外へ出せた条件があり、スタートや進路依存の不安も記載。時計/ラップ等のSの強い裏付け未確認でA案。単に外がスムーズという理由だけでBに下げない。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-20",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-7065fee9064b",
+          "status": null,
+          "approval": null,
+          "proposedGrade": null
+        }
+      ]
+    }
+  ]
+}
