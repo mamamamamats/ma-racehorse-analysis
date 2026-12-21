@@ -1,0 +1,19 @@
+{
+  "runs": [
+    "maintenance/historical-review-links/daily-maintenance/20261221-0900",
+    "maintenance/historical-review-links/daily-maintenance/20261221-1100",
+    "maintenance/historical-review-links/daily-maintenance/20261221-1300",
+    "maintenance/historical-review-links/daily-maintenance/20261221-1500"
+  ],
+  "fetchedProfiles": 12,
+  "historyRows": 197,
+  "screenedReviews": 151,
+  "corroboratedResultCases": 6,
+  "stagedUnlinkedReviews": 46,
+  "applyReady": 0,
+  "source": "sportsnavi",
+  "notAnOfficialBatch": true,
+  "reason": "complete history coverage, explicit name mappings and source-aware immutable apply support remain unverified; never force into JRA-only queue",
+  "dbReads": 0,
+  "dbWrites": 0
+}
