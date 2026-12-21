@@ -1,0 +1,48 @@
+[
+  {
+    "horseName": "マスターソアラ",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023106810/",
+    "unlinkedReviews": 4,
+    "status": 200,
+    "discoveredFrom": "../20261220-source-investigation/yahoo-result.body.gz",
+    "retrievedAt": "2026-12-21T03:59:12.579443+00:00",
+    "file": "horse-1.html.gz",
+    "sha256": "930c1613f561f5ebe377d4fa0b48cd5cfe518c5c80dd865d99fc5ecad73133fe"
+  },
+  {
+    "horseName": "セフィロ",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2020102836/",
+    "unlinkedReviews": 3,
+    "status": 200,
+    "discoveredFrom": "../20261220-source-investigation/yahoo-result.body.gz",
+    "retrievedAt": "2026-12-21T03:59:13.765939+00:00",
+    "file": "horse-2.html.gz",
+    "sha256": "f6bdc76ae90c7f0a51758327a54b52e249eed2d80565b78a5b4b3ef74b6eb748"
+  },
+  {
+    "horseName": "ドロップオブライト",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2019105806/",
+    "unlinkedReviews": 3,
+    "status": 200,
+    "discoveredFrom": "../20261220-source-investigation/yahoo-result.body.gz",
+    "retrievedAt": "2026-12-21T03:59:14.864859+00:00",
+    "file": "horse-3.html.gz",
+    "sha256": "8d9f4d90b37869fa0cbeec592736392a65d7ba9293b238a2a16397d3ed43947c"
+  },
+  {
+    "source": "sportsnavi",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2605010511",
+    "status": 200,
+    "file": "queen-index.html.gz",
+    "retrievedAt": "2026-12-21T03:59:41.785054+00:00",
+    "sha256": "b1fbd954ce3c862d356572f273c50176f897fb25614a7e3992cc1aa3003e8bfe"
+  },
+  {
+    "source": "sportsnavi",
+    "url": "https://sports.yahoo.co.jp/keiba/race/result/2605010511",
+    "status": 200,
+    "file": "queen-result.html.gz",
+    "retrievedAt": "2026-12-21T03:59:42.973620+00:00",
+    "sha256": "b1fbd954ce3c862d356572f273c50176f897fb25614a7e3992cc1aa3003e8bfe"
+  }
+]

@@ -1,0 +1,197 @@
+{
+  "source": "sportsnavi",
+  "horseName": "マスターソアラ",
+  "original": {
+    "name": "クイーンC",
+    "track": "東京芝1600",
+    "eval": "C",
+    "comment": "スタート五分で中団から伸びきれず4着。折り合いギリギリで4コーナーで内の馬が膨れて？かなり大外回されるロス。内前の馬が上位で止まってはいない。もう少し向けば。"
+  },
+  "historyRow": [
+    {
+      "text": "2026/02/14",
+      "links": []
+    },
+    {
+      "text": "クイC GIII 東京 芝1600m 16頭",
+      "links": [
+        "/keiba/race/index/2605010511"
+      ]
+    },
+    {
+      "text": "4",
+      "links": []
+    },
+    {
+      "text": "15",
+      "links": []
+    },
+    {
+      "text": "横山 武史(55.0)",
+      "links": [
+        "/keiba/directory/jockey/01170/"
+      ]
+    },
+    {
+      "text": "4(10.2)",
+      "links": []
+    },
+    {
+      "text": "482(+4)",
+      "links": []
+    },
+    {
+      "text": "1:33.2(+0.6)",
+      "links": []
+    },
+    {
+      "text": "06-0634.1",
+      "links": []
+    }
+  ],
+  "resultRow": [
+    {
+      "text": "4",
+      "links": []
+    },
+    {
+      "text": "8",
+      "links": []
+    },
+    {
+      "text": "15",
+      "links": []
+    },
+    {
+      "text": "マスターソアラ牝3/482(+4)",
+      "links": [
+        "/keiba/directory/horse/2023106810/"
+      ]
+    },
+    {
+      "text": "1:33.21/2馬身",
+      "links": []
+    },
+    {
+      "text": "06-0634.1",
+      "links": []
+    },
+    {
+      "text": "横山 武史55.0",
+      "links": [
+        "/keiba/directory/jockey/01170/"
+      ]
+    },
+    {
+      "text": "4(10.2)",
+      "links": []
+    },
+    {
+      "text": "蛯名 正義",
+      "links": [
+        "/keiba/directory/trainer/01191/"
+      ]
+    }
+  ],
+  "resultTitle": "競馬 - 2026年デイリー杯クイーンカップ 結果 - スポーツナビ",
+  "appCard": {
+    "dayId": "day-2026-02-14",
+    "date": "2026/2/14",
+    "venue": "東京",
+    "race": {
+      "name": "クイーンC",
+      "horses": [
+        {
+          "name": "ドリームコア",
+          "frame": 1,
+          "num": 1
+        },
+        {
+          "frame": 1,
+          "num": 2,
+          "name": "ジッピーチューン"
+        },
+        {
+          "frame": 2,
+          "name": "マルガ",
+          "num": 3
+        },
+        {
+          "num": 4,
+          "name": "モートンアイランド",
+          "frame": 2
+        },
+        {
+          "name": "ヒズマスターピース",
+          "frame": 3,
+          "num": 5
+        },
+        {
+          "name": "ニシノサリーナ",
+          "num": 6,
+          "frame": 3
+        },
+        {
+          "frame": 4,
+          "name": "フェーダーローター",
+          "num": 7
+        },
+        {
+          "num": 8,
+          "frame": 4,
+          "name": "ラヴノー"
+        },
+        {
+          "frame": 5,
+          "num": 9,
+          "name": "ギャラボーグ"
+        },
+        {
+          "name": "ミツカネベネラ",
+          "frame": 5,
+          "num": 10
+        },
+        {
+          "name": "レディーゴール",
+          "num": 11,
+          "frame": 6
+        },
+        {
+          "num": 12,
+          "name": "ザバルガド",
+          "frame": 6
+        },
+        {
+          "frame": 7,
+          "name": "ゴバド",
+          "num": 13
+        },
+        {
+          "num": 14,
+          "name": "モルニケ",
+          "frame": 7
+        },
+        {
+          "num": 15,
+          "name": "マスターソアラ",
+          "frame": 7
+        },
+        {
+          "name": "タイムレスキス",
+          "frame": 8,
+          "num": 16
+        }
+      ],
+      "notionId": "306814ebf369809b8e91dfb16d05cca0",
+      "r": 11,
+      "track": "芝1600",
+      "grade": "op"
+    }
+  },
+  "status": "staged-not-apply-ready",
+  "remaining": [
+    "complete-history validation",
+    "explicit formal-name mapping",
+    "source-aware immutable plan/apply support"
+  ]
+}
