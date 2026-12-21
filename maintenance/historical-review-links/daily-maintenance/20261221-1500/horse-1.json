@@ -1,0 +1,678 @@
+{
+  "source": "sportsnavi",
+  "horseName": "マピュース",
+  "title": "競馬 - マピュース データベース - スポーツナビ",
+  "complete": false,
+  "status": "raw-extracted-requires-coverage-and-result-check",
+  "headers": [
+    {
+      "text": "日付",
+      "links": []
+    },
+    {
+      "text": "レース",
+      "links": []
+    },
+    {
+      "text": "着順",
+      "links": []
+    },
+    {
+      "text": "馬番",
+      "links": []
+    },
+    {
+      "text": "騎手(斤量)",
+      "links": []
+    },
+    {
+      "text": "人気(オッズ)",
+      "links": []
+    },
+    {
+      "text": "馬体重",
+      "links": []
+    },
+    {
+      "text": "タイム差",
+      "links": []
+    },
+    {
+      "text": "通過順位上3F",
+      "links": []
+    }
+  ],
+  "rows": [
+    [
+      {
+        "text": "2026/12/19",
+        "links": []
+      },
+      {
+        "text": "ターコ GIII 中山 芝1600m 16頭",
+        "links": [
+          "/keiba/race/index/2606050511"
+        ]
+      },
+      {
+        "text": "15",
+        "links": []
+      },
+      {
+        "text": "10",
+        "links": []
+      },
+      {
+        "text": "戸崎 圭太(55.0)",
+        "links": [
+          "/keiba/directory/jockey/05386/"
+        ]
+      },
+      {
+        "text": "8(31.1)",
+        "links": []
+      },
+      {
+        "text": "498(0)",
+        "links": []
+      },
+      {
+        "text": "1:34.1(+1.8)",
+        "links": []
+      },
+      {
+        "text": "13-14-1535.0",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/11/22",
+        "links": []
+      },
+      {
+        "text": "霜月S 東京 ダ1400m 16頭",
+        "links": [
+          "/keiba/race/index/2605050511"
+        ]
+      },
+      {
+        "text": "10",
+        "links": []
+      },
+      {
+        "text": "10",
+        "links": []
+      },
+      {
+        "text": "横山 和生(56.0)",
+        "links": [
+          "/keiba/directory/jockey/01140/"
+        ]
+      },
+      {
+        "text": "11(30.4)",
+        "links": []
+      },
+      {
+        "text": "498(0)",
+        "links": []
+      },
+      {
+        "text": "1:24.6(+0.9)",
+        "links": []
+      },
+      {
+        "text": "03-0535.7",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/10/03",
+        "links": []
+      },
+      {
+        "text": "GCC L 東京 ダ1600m 15頭",
+        "links": [
+          "/keiba/race/index/2605040111"
+        ]
+      },
+      {
+        "text": "11",
+        "links": []
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "田辺 裕信(56.0)",
+        "links": [
+          "/keiba/directory/jockey/01075/"
+        ]
+      },
+      {
+        "text": "6(9.5)",
+        "links": []
+      },
+      {
+        "text": "498(0)",
+        "links": []
+      },
+      {
+        "text": "1:36.4(+1.3)",
+        "links": []
+      },
+      {
+        "text": "09-0636.6",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/05/17",
+        "links": []
+      },
+      {
+        "text": "ヴィク GI 東京 芝1600m 18頭",
+        "links": [
+          "/keiba/race/index/2605020811"
+        ]
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "3",
+        "links": []
+      },
+      {
+        "text": "F.ゴンサルベス(56.0)",
+        "links": [
+          "/keiba/directory/jockey/05675/"
+        ]
+      },
+      {
+        "text": "14(83.6)",
+        "links": []
+      },
+      {
+        "text": "498(+4)",
+        "links": []
+      },
+      {
+        "text": "1:31.6(+0.7)",
+        "links": []
+      },
+      {
+        "text": "03-0533.9",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/03/22",
+        "links": []
+      },
+      {
+        "text": "愛知杯 GIII 中京 芝1400m 18頭",
+        "links": [
+          "/keiba/race/index/2607010411"
+        ]
+      },
+      {
+        "text": "6",
+        "links": []
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "田辺 裕信(56.0)",
+        "links": [
+          "/keiba/directory/jockey/01075/"
+        ]
+      },
+      {
+        "text": "3(7.4)",
+        "links": []
+      },
+      {
+        "text": "494(-2)",
+        "links": []
+      },
+      {
+        "text": "1:19.9(+0.3)",
+        "links": []
+      },
+      {
+        "text": "11-0933.7",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/02/01",
+        "links": []
+      },
+      {
+        "text": "根岸S GIII 東京 ダ1400m 16頭",
+        "links": [
+          "/keiba/race/index/2605010211"
+        ]
+      },
+      {
+        "text": "5",
+        "links": []
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "田辺 裕信(54.0)",
+        "links": [
+          "/keiba/directory/jockey/01075/"
+        ]
+      },
+      {
+        "text": "8(25.9)",
+        "links": []
+      },
+      {
+        "text": "496(+2)",
+        "links": []
+      },
+      {
+        "text": "1:23.8(+0.5)",
+        "links": []
+      },
+      {
+        "text": "12-1235.4",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/11/29",
+        "links": []
+      },
+      {
+        "text": "キャピ L 東京 芝1600m 18頭",
+        "links": [
+          "/keiba/race/index/2505050711"
+        ]
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "5",
+        "links": []
+      },
+      {
+        "text": "横山 武史(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01170/"
+        ]
+      },
+      {
+        "text": "5(7.5)",
+        "links": []
+      },
+      {
+        "text": "494(+6)",
+        "links": []
+      },
+      {
+        "text": "1:32.5(+0.6)",
+        "links": []
+      },
+      {
+        "text": "04-0334.6",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/10/19",
+        "links": []
+      },
+      {
+        "text": "秋華賞 GI 京都 芝2000m 18頭",
+        "links": [
+          "/keiba/race/index/2508030711"
+        ]
+      },
+      {
+        "text": "10",
+        "links": []
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "横山 武史(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01170/"
+        ]
+      },
+      {
+        "text": "10(28.1)",
+        "links": []
+      },
+      {
+        "text": "488(0)",
+        "links": []
+      },
+      {
+        "text": "1:59.2(+0.9)",
+        "links": []
+      },
+      {
+        "text": "11-10-09-1035.3",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/08/17",
+        "links": []
+      },
+      {
+        "text": "中京記 GIII 中京 芝1600m 12頭",
+        "links": [
+          "/keiba/race/index/2507030807"
+        ]
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "横山 武史(52.0)",
+        "links": [
+          "/keiba/directory/jockey/01170/"
+        ]
+      },
+      {
+        "text": "5(8.7)",
+        "links": []
+      },
+      {
+        "text": "488(+6)",
+        "links": []
+      },
+      {
+        "text": "1:32.3(-0.1)",
+        "links": []
+      },
+      {
+        "text": "02-02-0233.6",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/05/11",
+        "links": []
+      },
+      {
+        "text": "NHK GI 東京 芝1600m 18頭",
+        "links": [
+          "/keiba/race/index/2505020611"
+        ]
+      },
+      {
+        "text": "7",
+        "links": []
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "田辺 裕信(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01075/"
+        ]
+      },
+      {
+        "text": "5(10.1)",
+        "links": []
+      },
+      {
+        "text": "482(-4)",
+        "links": []
+      },
+      {
+        "text": "1:32.2(+0.5)",
+        "links": []
+      },
+      {
+        "text": "12-1234.6",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/04/13",
+        "links": []
+      },
+      {
+        "text": "桜花賞 GI 阪神 芝1600m 18頭",
+        "links": [
+          "/keiba/race/index/2509020611"
+        ]
+      },
+      {
+        "text": "4",
+        "links": []
+      },
+      {
+        "text": "3",
+        "links": []
+      },
+      {
+        "text": "田辺 裕信(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01075/"
+        ]
+      },
+      {
+        "text": "9(35.8)",
+        "links": []
+      },
+      {
+        "text": "486(-8)",
+        "links": []
+      },
+      {
+        "text": "1:34.0(+0.9)",
+        "links": []
+      },
+      {
+        "text": "12-1234.7",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/02/15",
+        "links": []
+      },
+      {
+        "text": "クイC GIII 東京 芝1600m 14頭",
+        "links": [
+          "/keiba/race/index/2505010511"
+        ]
+      },
+      {
+        "text": "2",
+        "links": []
+      },
+      {
+        "text": "6",
+        "links": []
+      },
+      {
+        "text": "田辺 裕信(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01075/"
+        ]
+      },
+      {
+        "text": "8(23.4)",
+        "links": []
+      },
+      {
+        "text": "494(0)",
+        "links": []
+      },
+      {
+        "text": "1:32.6(+0.4)",
+        "links": []
+      },
+      {
+        "text": "07-0434.8",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2024/11/17",
+        "links": []
+      },
+      {
+        "text": "赤松賞 東京 芝1600m 7頭",
+        "links": [
+          "/keiba/race/index/2405050608"
+        ]
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "5",
+        "links": []
+      },
+      {
+        "text": "田辺 裕信(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01075/"
+        ]
+      },
+      {
+        "text": "3(5.2)",
+        "links": []
+      },
+      {
+        "text": "494(-6)",
+        "links": []
+      },
+      {
+        "text": "1:33.9(-0.1)",
+        "links": []
+      },
+      {
+        "text": "04-0333.8",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2024/10/26",
+        "links": []
+      },
+      {
+        "text": "アルテ GIII 東京 芝1600m 11頭",
+        "links": [
+          "/keiba/race/index/2405040711"
+        ]
+      },
+      {
+        "text": "7",
+        "links": []
+      },
+      {
+        "text": "6",
+        "links": []
+      },
+      {
+        "text": "田辺 裕信(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01075/"
+        ]
+      },
+      {
+        "text": "8(57.9)",
+        "links": []
+      },
+      {
+        "text": "500(+16)",
+        "links": []
+      },
+      {
+        "text": "1:34.3(+0.5)",
+        "links": []
+      },
+      {
+        "text": "08-0833.4",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2024/08/24",
+        "links": []
+      },
+      {
+        "text": "新馬 新潟 芝1600m 12頭",
+        "links": [
+          "/keiba/race/index/2404030505"
+        ]
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "2",
+        "links": []
+      },
+      {
+        "text": "田辺 裕信(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01075/"
+        ]
+      },
+      {
+        "text": "2(6.3)",
+        "links": []
+      },
+      {
+        "text": "484",
+        "links": []
+      },
+      {
+        "text": "1:37.3(-0.0)",
+        "links": []
+      },
+      {
+        "text": "09-0833.8",
+        "links": []
+      }
+    ]
+  ],
+  "rowCount": 15
+}

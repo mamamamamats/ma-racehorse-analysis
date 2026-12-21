@@ -1,0 +1,48 @@
+[
+  {
+    "horseName": "マピュース",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022105467/",
+    "unlinkedReviews": 3,
+    "status": 200,
+    "discoveredFrom": "../20261220-source-investigation/yahoo-result.body.gz",
+    "retrievedAt": "2026-12-21T05:57:00.962674+00:00",
+    "file": "horse-1.html.gz",
+    "sha256": "1a42af7632aae7fcacd1b81492849b0f3795e8a22a0f12db61f0981e167b0947"
+  },
+  {
+    "horseName": "ワタシマツワ",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022101412/",
+    "unlinkedReviews": 2,
+    "status": 200,
+    "discoveredFrom": "../20261220-source-investigation/yahoo-result.body.gz",
+    "retrievedAt": "2026-12-21T05:57:02.102052+00:00",
+    "file": "horse-2.html.gz",
+    "sha256": "f68e4be71ed25c91acdcd49dd4e1e82191d4d662e264f39fc92fbe1e171b0d6a"
+  },
+  {
+    "horseName": "ナムラコスモス",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023106227/",
+    "unlinkedReviews": 2,
+    "status": 200,
+    "discoveredFrom": "../20261220-source-investigation/yahoo-result.body.gz",
+    "retrievedAt": "2026-12-21T05:57:03.432095+00:00",
+    "file": "horse-3.html.gz",
+    "sha256": "2779a6f803c68e59aef2717f8f9c7c3197a0bd21208ccb6ababa46c4a7c5e78c"
+  },
+  {
+    "source": "sportsnavi",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2605050511",
+    "status": 200,
+    "file": "shimotsuki-index.html.gz",
+    "retrievedAt": "2026-12-21T05:58:07.959693+00:00",
+    "sha256": "6245235609710745e3abe877437ef990c0920805414f5c6d2c3997aa35de423e"
+  },
+  {
+    "source": "sportsnavi",
+    "url": "https://sports.yahoo.co.jp/keiba/race/result/2605050511",
+    "status": 200,
+    "file": "shimotsuki-result.html.gz",
+    "retrievedAt": "2026-12-21T05:58:08.928057+00:00",
+    "sha256": "6245235609710745e3abe877437ef990c0920805414f5c6d2c3997aa35de423e"
+  }
+]

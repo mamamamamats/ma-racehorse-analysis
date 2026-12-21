@@ -1,0 +1,403 @@
+[
+  {
+    "source": "sportsnavi",
+    "horseName": "マピュース",
+    "original": {
+      "name": "霜月ステークス",
+      "eval": "C",
+      "track": "東京ダ1400",
+      "comment": "10着。4角5〜7番手の集団から上がり35.7秒。勝ち馬から0.9秒差。4角から着順を落とした。位置取れたが馬群で動きづらかった印象。上位にはキレ負けで完敗",
+      "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11"
+    },
+    "historyRow": [
+      {
+        "text": "2026/11/22",
+        "links": []
+      },
+      {
+        "text": "霜月S 東京 ダ1400m 16頭",
+        "links": [
+          "/keiba/race/index/2605050511"
+        ]
+      },
+      {
+        "text": "10",
+        "links": []
+      },
+      {
+        "text": "10",
+        "links": []
+      },
+      {
+        "text": "横山 和生(56.0)",
+        "links": [
+          "/keiba/directory/jockey/01140/"
+        ]
+      },
+      {
+        "text": "11(30.4)",
+        "links": []
+      },
+      {
+        "text": "498(0)",
+        "links": []
+      },
+      {
+        "text": "1:24.6(+0.9)",
+        "links": []
+      },
+      {
+        "text": "03-0535.7",
+        "links": []
+      }
+    ],
+    "resultRow": [
+      {
+        "text": "10",
+        "links": []
+      },
+      {
+        "text": "5",
+        "links": []
+      },
+      {
+        "text": "10",
+        "links": []
+      },
+      {
+        "text": "マピュース牝4/498(0)",
+        "links": [
+          "/keiba/directory/horse/2022105467/"
+        ]
+      },
+      {
+        "text": "1:24.61/2馬身",
+        "links": []
+      },
+      {
+        "text": "03-0535.7",
+        "links": []
+      },
+      {
+        "text": "横山 和生56.0",
+        "links": [
+          "/keiba/directory/jockey/01140/"
+        ]
+      },
+      {
+        "text": "11(30.4)",
+        "links": []
+      },
+      {
+        "text": "和田 勇介",
+        "links": [
+          "/keiba/directory/trainer/01165/"
+        ]
+      }
+    ],
+    "resultTitle": "競馬 - 2026年霜月ステークス 結果 - スポーツナビ",
+    "appCard": {
+      "dayId": "day-2026-11-22",
+      "date": "2026/11/22",
+      "venue": "東京",
+      "race": {
+        "r": 11,
+        "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+        "name": "霜月ステークス",
+        "horses": [
+          {
+            "name": "メリディアンスター",
+            "num": 1,
+            "frame": 1
+          },
+          {
+            "frame": 1,
+            "name": "スマートジュリアス",
+            "num": 2
+          },
+          {
+            "num": 3,
+            "frame": 2,
+            "name": "ワイワイレジェンド"
+          },
+          {
+            "name": "サトノカルナバル",
+            "frame": 2,
+            "num": 4
+          },
+          {
+            "num": 5,
+            "frame": 3,
+            "name": "スナッピードレッサ"
+          },
+          {
+            "name": "サトノボヤージュ",
+            "frame": 3,
+            "num": 6
+          },
+          {
+            "frame": 4,
+            "num": 7,
+            "name": "ペイシャケイプ"
+          },
+          {
+            "num": 8,
+            "frame": 4,
+            "name": "ヤマニンアストロン"
+          },
+          {
+            "name": "マーゴットゲイン",
+            "num": 9,
+            "frame": 5
+          },
+          {
+            "num": 10,
+            "name": "マピュース",
+            "frame": 5
+          },
+          {
+            "frame": 6,
+            "name": "アスクアイルビゼア",
+            "num": 11
+          },
+          {
+            "frame": 6,
+            "num": 12,
+            "name": "キタノズエッジ"
+          },
+          {
+            "name": "ブレーザー",
+            "num": 13,
+            "frame": 7
+          },
+          {
+            "name": "ユキマル",
+            "num": 14,
+            "frame": 7
+          },
+          {
+            "frame": 8,
+            "name": "ブラウンラチェット",
+            "num": 15
+          },
+          {
+            "name": "ヴィヴァン",
+            "frame": 8,
+            "num": 16
+          }
+        ],
+        "grade": "op",
+        "track": "ダ1400",
+        "reviewed": true
+      }
+    },
+    "resultSourceFile": "maintenance/historical-review-links/daily-maintenance/20261221-1500/shimotsuki-result.html.gz",
+    "resultArchiveSha256": "c0954f74544e4b2d1a13d6efe32b32eccb1867cb0eb883724994447a9997c100",
+    "status": "staged-not-apply-ready",
+    "remaining": [
+      "history completeness/coverage",
+      "explicit formal-name mapping",
+      "source-aware immutable batch support"
+    ]
+  },
+  {
+    "source": "sportsnavi",
+    "horseName": "ワタシマツワ",
+    "original": {
+      "name": "アイルランドT",
+      "track": "東京芝1800",
+      "eval": "F",
+      "comment": "先行して伸びきれず11着。ハイペースで差し有利な展開が向かず相手も強かった。出直し"
+    },
+    "historyRow": [
+      {
+        "text": "2026/10/11",
+        "links": []
+      },
+      {
+        "text": "アイル GII 東京 芝1800m 16頭",
+        "links": [
+          "/keiba/race/index/2605040411"
+        ]
+      },
+      {
+        "text": "11",
+        "links": []
+      },
+      {
+        "text": "13",
+        "links": []
+      },
+      {
+        "text": "小林 美駒(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01206/"
+        ]
+      },
+      {
+        "text": "12(61.2)",
+        "links": []
+      },
+      {
+        "text": "430(-8)",
+        "links": []
+      },
+      {
+        "text": "1:45.5(+1.1)",
+        "links": []
+      },
+      {
+        "text": "03-03-0334.9",
+        "links": []
+      }
+    ],
+    "resultRow": [
+      {
+        "text": "11",
+        "links": []
+      },
+      {
+        "text": "7",
+        "links": []
+      },
+      {
+        "text": "13",
+        "links": []
+      },
+      {
+        "text": "ワタシマツワ牝4/430(-8)",
+        "links": [
+          "/keiba/directory/horse/2022101412/"
+        ]
+      },
+      {
+        "text": "1:45.5クビ",
+        "links": []
+      },
+      {
+        "text": "03-03-0334.9",
+        "links": []
+      },
+      {
+        "text": "小林 美駒55.0",
+        "links": [
+          "/keiba/directory/jockey/01206/"
+        ]
+      },
+      {
+        "text": "12(61.2)",
+        "links": []
+      },
+      {
+        "text": "竹内 正洋",
+        "links": [
+          "/keiba/directory/trainer/01152/"
+        ]
+      }
+    ],
+    "resultTitle": "競馬 - 2026年アイルランドトロフィー 結果 - スポーツナビ",
+    "appCard": {
+      "dayId": "day-2026-10-11",
+      "date": "2026/10/11",
+      "venue": "東京",
+      "race": {
+        "track": "芝1800",
+        "grade": "g2",
+        "horses": [
+          {
+            "num": 1,
+            "frame": 1,
+            "name": "ニシノティアモ"
+          },
+          {
+            "num": 2,
+            "name": "チェルビアット",
+            "frame": 1
+          },
+          {
+            "frame": 2,
+            "num": 3,
+            "name": "クイーンズウォーク"
+          },
+          {
+            "num": 4,
+            "name": "クランフォード",
+            "frame": 2
+          },
+          {
+            "num": 5,
+            "frame": 3,
+            "name": "カネラフィーナ"
+          },
+          {
+            "num": 6,
+            "name": "ムイ",
+            "frame": 3
+          },
+          {
+            "num": 7,
+            "frame": 4,
+            "name": "ミラビリスマジック"
+          },
+          {
+            "name": "ルージュソリテール",
+            "frame": 4,
+            "num": 8
+          },
+          {
+            "frame": 5,
+            "name": "ウイントワイライト",
+            "num": 9
+          },
+          {
+            "num": 10,
+            "frame": 5,
+            "name": "セキトバイースト"
+          },
+          {
+            "frame": 6,
+            "num": 11,
+            "name": "ラヴァンダ"
+          },
+          {
+            "num": 12,
+            "frame": 6,
+            "name": "ミアネーロ"
+          },
+          {
+            "name": "ワタシマツワ",
+            "num": 13,
+            "frame": 7
+          },
+          {
+            "name": "ハワイアンティアレ",
+            "num": 14,
+            "frame": 7
+          },
+          {
+            "name": "ジョスラン",
+            "num": 15,
+            "frame": 8
+          },
+          {
+            "frame": 8,
+            "num": 16,
+            "name": "カムニャック"
+          }
+        ],
+        "reviewed": true,
+        "r": 11,
+        "raceId": "race_day-2026-10-11_%E6%9D%B1%E4%BA%AC_11",
+        "name": "アイルランドT"
+      }
+    },
+    "resultSourceFile": "maintenance/historical-review-links/daily-maintenance/20261221-0900/ireland-result.html.gz",
+    "resultArchiveSha256": "c5196a006d62f6926b7ab9d06252a8d6f18f4f49462babcf9f1f5a8b98b06d8b",
+    "status": "staged-not-apply-ready",
+    "remaining": [
+      "history completeness/coverage",
+      "explicit formal-name mapping",
+      "source-aware immutable batch support"
+    ]
+  }
+]

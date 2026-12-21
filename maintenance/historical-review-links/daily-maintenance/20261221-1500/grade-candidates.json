@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-b73c606c3b97",
+      "horseName": "マピュース",
+      "sourceIndex": 5,
+      "original": {
+        "raceRef": {
+          "dayId": "day-2025-10-19",
+          "track": "芝2000",
+          "trackCondition": "良",
+          "venue": "京都",
+          "name": "秋華賞",
+          "surface": "芝",
+          "raceName": "秋華賞",
+          "grade": "g1",
+          "raceNumber": 11,
+          "date": "2025/10/19",
+          "distance": 2000,
+          "r": 11
+        },
+        "eval": "C",
+        "name": "秋華賞",
+        "track": "京都芝2000",
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialDate": "2025/10/19",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105467/CA",
+          "verifiedAt": "2026-11-27T00:30:32.069Z",
+          "officialFieldSize": 18,
+          "officialFinish": 10,
+          "source": "jra-official-history"
+        },
+        "raceId": "race_day-2025-10-19_%E4%BA%AC%E9%83%BD_11",
+        "comment": "スタート五分で中団後ろから伸び切れず10着。位置悪く直線も進路なかった。止まってはいないが広いコースの方がベストか。初の距離、小回りで評価下げず。"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "10着でも位置取りと直線の進路不足があり、初距離・小回りで評価を下げずと明記。実際スムーズの記載はなく非勝利の悲観不要基準からA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-21",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-7f5e14fabc2d",
+      "horseName": "マピュース",
+      "sourceIndex": 11,
+      "original": {
+        "name": "アルテミスS",
+        "track": "東京芝1600",
+        "raceRef": {
+          "distance": 1600,
+          "date": "2024/10/26",
+          "raceNumber": 11,
+          "raceName": "アルテミスS",
+          "grade": "g3",
+          "venue": "東京",
+          "name": "アルテミスS",
+          "r": 11,
+          "dayId": "day-2024-10-26",
+          "track": "芝1600",
+          "surface": "芝",
+          "trackCondition": "良"
+        },
+        "eval": "C",
+        "comment": "スタート五分で中断後ろから伸びきれず7着。直線詰まって進路切り替えるロスがあったため悲観する必要はない。",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105467/CA",
+          "verifiedAt": "2026-11-27T00:30:32.069Z",
+          "officialFinish": 7,
+          "officialDate": "2024/10/26",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFieldSize": 11
+        },
+        "raceId": "race_day-2024-10-26_%E6%9D%B1%E4%BA%AC_11"
+      },
+      "proposedGrade": "A",
+      "confidence": "高",
+      "reason": "7着でも直線で詰まり進路を切り替えるロスがあり、悲観する必要はないと明記。非勝利の悲観不要基準に沿いA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-21",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-55323fd71876",
+      "horseName": "ワタシマツワ",
+      "sourceIndex": 5,
+      "original": {
+        "comment": "先行して伸びて1着。馬場のいい外目出してスムーズな競馬。マイナス12キロ。馬体増やしたい。",
+        "track": "新潟芝1400",
+        "name": "1勝クラス",
+        "eval": "A",
+        "raceId": "race_day-2025-10-25_%E6%96%B0%E6%BD%9F_12",
+        "raceRef": {
+          "date": "2025/10/25",
+          "dayId": "day-2025-10-25",
+          "venue": "新潟",
+          "raceName": "3歳以上1勝クラス",
+          "name": "3歳以上1勝クラス",
+          "raceNumber": 12,
+          "r": 12,
+          "track": "芝1400",
+          "surface": "芝",
+          "distance": 1400,
+          "grade": "1s",
+          "trackCondition": "良"
+        },
+        "linkVerification": {
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022101412/7F",
+          "officialDate": "2025/10/25",
+          "officialFinish": 1,
+          "officialFieldSize": 17,
+          "officialGoing": "良",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-27T05:38:57.879Z"
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "先行して馬場の良い外へスムーズに出せた勝利。体重減の注意点もあり、原文にAの強い裏付けは乏しく標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-21",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-dfa77833ad05",
+      "horseName": "ワタシマツワ",
+      "sourceIndex": 6,
+      "original": {
+        "track": "札幌芝1500",
+        "eval": "S",
+        "name": "未勝利",
+        "comment": "逃げて押し切って1着。スムーズな競馬も息の入らないラップで押し切れた。持続力見せたが控えてどうか",
+        "raceId": "race_day-2025-08-16_%E6%9C%AD%E5%B9%8C_4",
+        "raceRef": {
+          "date": "2025/8/16",
+          "dayId": "day-2025-08-16",
+          "venue": "札幌",
+          "raceName": "3歳未勝利",
+          "name": "3歳未勝利",
+          "raceNumber": 4,
+          "r": 4,
+          "track": "芝1500",
+          "surface": "芝",
+          "distance": 1500,
+          "grade": "un",
+          "trackCondition": "良"
+        },
+        "linkVerification": {
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022101412/7F",
+          "officialDate": "2025/8/16",
+          "officialFinish": 1,
+          "officialFieldSize": 14,
+          "officialGoing": "良",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-27T05:38:57.879Z"
+        }
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "スムーズな逃げでも息の入らないラップを押し切り持続力を示した点は評価する。ただし独立した強い根拠3点や時計の裏付けは不足し、例外的SよりA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-21",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-dfa77833ad05",
+          "status": null,
+          "approval": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+          "id": "RG-dfa77833ad05",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+          "id": "RG-dfa77833ad05",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-95105ae542ee",
+      "horseName": "ナムラコスモス",
+      "sourceIndex": 5,
+      "original": {
+        "raceId": "race_day-2026-02-14_%E4%BA%AC%E9%83%BD_9",
+        "track": "京都芝1600",
+        "name": "こぶし賞",
+        "comment": "スタートイマイチで中団後ろから伸びて1着。スムーズには走れたがいい末脚で完勝。他のコースでどうか。",
+        "eval": "S",
+        "raceRef": {
+          "r": 9,
+          "name": "こぶし賞",
+          "date": "2026/2/14",
+          "surface": "芝",
+          "raceNumber": 9,
+          "venue": "京都",
+          "dayId": "day-2026-02-14",
+          "distance": 1600,
+          "grade": "g3",
+          "track": "芝1600",
+          "raceName": "こぶし賞",
+          "trackCondition": "良"
+        },
+        "linkVerification": {
+          "officialDate": "2026/2/14",
+          "officialFieldSize": 11,
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialGoing": "良",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002023106227/A3",
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-27T05:34:40.183Z"
+        }
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "良い末脚で完勝した点は評価するがスムーズな競馬で、時計・ラップ等の例外的Sの裏付け不足。A案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-21",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-95105ae542ee",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-e5a1e5cb8821",
+      "horseName": "ナムラコスモス",
+      "sourceIndex": 7,
+      "original": {
+        "eval": "A",
+        "comment": "先行して伸びて2着。スムーズな競馬で前有利の展開が向いた。差はない。",
+        "raceRef": {
+          "r": 3,
+          "venue": "京都",
+          "dayId": "day-2025-10-25",
+          "name": "2歳未勝利",
+          "date": "2025/10/25",
+          "trackCondition": "良",
+          "raceName": "2歳未勝利",
+          "grade": "un",
+          "surface": "芝",
+          "raceNumber": 3,
+          "distance": 1400,
+          "track": "芝1400"
+        },
+        "name": "2歳未勝利",
+        "raceId": "race_day-2025-10-25_%E4%BA%AC%E9%83%BD_3",
+        "track": "京都芝1400",
+        "linkVerification": {
+          "officialFinish": 2,
+          "officialFieldSize": 12,
+          "verifiedAt": "2026-11-27T05:34:40.183Z",
+          "source": "jra-official-history",
+          "officialGoing": "良",
+          "officialDate": "2025/10/25",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002023106227/A3",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着でもスムーズな先行で前有利の展開が向いたと明記。僅差だけでAにせずB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-21",
+      "previousDecisions": []
+    }
+  ]
+}
