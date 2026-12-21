@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": [
+    "unique horse/race keys",
+    "strict before-target reviews and actual previous starts",
+    "strict earlier-date training",
+    "80% coverage",
+    "target-day cutoff respected",
+    "all source/code hashes",
+    "CSV metrics and payout denominators independently recomputed",
+    "serialized model parity checked during fitting"
+  ],
+  "horseRows": 2244,
+  "races": 174,
+  "testRaces": 135,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "previousFrozenModelMetricsVerified": true,
+  "nextWeekTrainCutoff": "20261220",
+  "previousArtifactHashesVerified": true
+}

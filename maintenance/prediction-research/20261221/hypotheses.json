@@ -1,0 +1,23 @@
+{
+  "candidates": [
+    {
+      "id": "PR-20261221-001",
+      "hypothesis": "適性加点半分の改善が未使用週末でも続くか",
+      "result": "今回10/24で標準と同数、複勝85.4<92.5",
+      "status": "collect-only-not-adopted"
+    },
+    {
+      "id": "PR-20261221-002",
+      "hypothesis": "前週固定の拡張モデルに再現性があるか",
+      "result": "11/24・複勝109.2。少数かつ再学習版は8/24で不安定",
+      "status": "collect-only-no-production-change"
+    },
+    {
+      "id": "PR-20261221-003",
+      "hypothesis": "高配当依存を増やさず回収率が改善するか",
+      "result": "累積複勝払戻の25.7%が1件に集中",
+      "status": "collect-more-unseen-weekends"
+    }
+  ],
+  "approvalRequiredBeforeProductionChange": true
+}

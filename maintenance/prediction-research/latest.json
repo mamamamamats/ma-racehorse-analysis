@@ -1,15 +1,21 @@
 {
-  "run": "20261214",
-  "report": "20261214/README.md",
-  "newWeekendRaces": 17,
+  "run": "20261221",
+  "report": "20261221/README.md",
+  "newWeekendRaces": 24,
   "newWeekendDates": [
-    "20261212"
+    "20261219",
+    "20261220"
   ],
-  "missingWeekendDates": [
-    "20261213"
-  ],
-  "cumulativeRaces": 131,
-  "testRaces": 93,
+  "missingWeekendDates": [],
+  "cumulativeRaces": 174,
+  "testRaces": 135,
   "dbReads": 0,
-  "dbWrites": 0
+  "dbWrites": 0,
+  "addedTotalRaces": 43,
+  "backfilledDecember13Races": 18,
+  "olderEligibilityAddedRaces": 1,
+  "savedSnapshotRaces": 37,
+  "savedSnapshotPlaces": 18,
+  "previousRun": "20261214",
+  "nextFrozenModel": "20261221/fitted-models-for-next-week.json"
 }

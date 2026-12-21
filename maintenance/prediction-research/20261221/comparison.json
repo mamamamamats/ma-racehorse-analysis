@@ -1,0 +1,317 @@
+{
+  "previousRun": "20261214",
+  "currentRun": "20261221",
+  "population": {
+    "previousRaces": 131,
+    "currentRaces": 174,
+    "addedRaceIds": [
+      "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_11",
+      "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_10",
+      "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_12",
+      "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_3",
+      "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_6",
+      "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_7",
+      "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_8",
+      "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_9",
+      "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_10",
+      "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_11",
+      "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_12",
+      "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_7",
+      "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_8",
+      "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_10",
+      "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_11",
+      "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_12",
+      "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_7",
+      "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_8",
+      "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_9",
+      "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_10",
+      "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_11",
+      "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_12",
+      "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_2",
+      "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_3",
+      "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_7",
+      "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_8",
+      "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+      "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_8",
+      "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_10",
+      "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_12",
+      "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_8",
+      "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_9",
+      "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_10",
+      "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_11",
+      "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_3",
+      "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_6",
+      "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_7",
+      "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_8",
+      "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_11",
+      "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_9",
+      "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_10",
+      "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_11",
+      "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_12"
+    ],
+    "removedRaceIds": [],
+    "addedByDate": {
+      "20261220": 11,
+      "20261219": 13,
+      "20261213": 18,
+      "20261031": 1
+    },
+    "oldTestRaces": 93,
+    "newTestRaces": 135,
+    "commonTestRaces": 93,
+    "outcomeConflictRaceIds": [],
+    "stableOutcomeCommonTestRaces": 93
+  },
+  "sameRaceComparison": {
+    "score": {
+      "previousVersion": {
+        "races": 93,
+        "wins": 11,
+        "places": 29,
+        "placeRate": 0.3118279569892473,
+        "winROI": {
+          "races": 93,
+          "percent": 69.03225806451613
+        },
+        "placeROI": {
+          "races": 93,
+          "percent": 63.54838709677419
+        }
+      },
+      "currentVersionSameRaces": {
+        "races": 93,
+        "wins": 12,
+        "places": 33,
+        "placeRate": 0.3548387096774194,
+        "winROI": {
+          "races": 93,
+          "percent": 59.24731182795699
+        },
+        "placeROI": {
+          "races": 93,
+          "percent": 69.03225806451613
+        }
+      },
+      "placeRateDifferencePP": 4.301075268817206,
+      "interpretation": "same race outcomes; features corrected and rolling models retrained, not a clean causal model-improvement estimate"
+    },
+    "previous_spec_lr": {
+      "previousVersion": {
+        "races": 93,
+        "wins": 13,
+        "places": 30,
+        "placeRate": 0.3225806451612903,
+        "winROI": {
+          "races": 93,
+          "percent": 64.6236559139785
+        },
+        "placeROI": {
+          "races": 93,
+          "percent": 64.3010752688172
+        }
+      },
+      "currentVersionSameRaces": {
+        "races": 93,
+        "wins": 12,
+        "places": 31,
+        "placeRate": 0.3333333333333333,
+        "winROI": {
+          "races": 93,
+          "percent": 50.43010752688172
+        },
+        "placeROI": {
+          "races": 93,
+          "percent": 69.56989247311827
+        }
+      },
+      "placeRateDifferencePP": 1.0752688172043001,
+      "interpretation": "same race outcomes; features corrected and rolling models retrained, not a clean causal model-improvement estimate"
+    },
+    "weight_bonus_half": {
+      "previousVersion": {
+        "races": 93,
+        "wins": 17,
+        "places": 37,
+        "placeRate": 0.3978494623655914,
+        "winROI": {
+          "races": 93,
+          "percent": 95.80645161290323
+        },
+        "placeROI": {
+          "races": 93,
+          "percent": 77.31182795698925
+        }
+      },
+      "currentVersionSameRaces": {
+        "races": 93,
+        "wins": 15,
+        "places": 37,
+        "placeRate": 0.3978494623655914,
+        "winROI": {
+          "races": 93,
+          "percent": 72.15053763440861
+        },
+        "placeROI": {
+          "races": 93,
+          "percent": 72.68817204301075
+        }
+      },
+      "placeRateDifferencePP": 0.0,
+      "interpretation": "same race outcomes; features corrected and rolling models retrained, not a clean causal model-improvement estimate"
+    },
+    "extended_lr": {
+      "previousVersion": {
+        "races": 93,
+        "wins": 14,
+        "places": 29,
+        "placeRate": 0.3118279569892473,
+        "winROI": {
+          "races": 93,
+          "percent": 58.494623655913976
+        },
+        "placeROI": {
+          "races": 93,
+          "percent": 66.12903225806451
+        }
+      },
+      "currentVersionSameRaces": {
+        "races": 93,
+        "wins": 13,
+        "places": 30,
+        "placeRate": 0.3225806451612903,
+        "winROI": {
+          "races": 93,
+          "percent": 55.053763440860216
+        },
+        "placeROI": {
+          "races": 93,
+          "percent": 79.6774193548387
+        }
+      },
+      "placeRateDifferencePP": 1.0752688172043001,
+      "interpretation": "same race outcomes; features corrected and rolling models retrained, not a clean causal model-improvement estimate"
+    }
+  },
+  "savedWeekComparison": {
+    "previousWeekendRecompleted": {
+      "races": 40,
+      "wins": 10,
+      "places": 20,
+      "timing": {
+        "later-day-retrospective": 9,
+        "same-day-preoff-unverified": 31
+      },
+      "placeRate": 0.5,
+      "winROI": {
+        "races": 40,
+        "percent": 84.0
+      },
+      "placeROI": {
+        "races": 40,
+        "percent": 85.25
+      }
+    },
+    "currentWeekend": {
+      "races": 37,
+      "wins": 6,
+      "places": 18,
+      "timing": {
+        "same-day-preoff-unverified": 37
+      },
+      "placeRate": 0.4864864864864865,
+      "winROI": {
+        "races": 37,
+        "percent": 59.45945945945946
+      },
+      "placeROI": {
+        "races": 37,
+        "percent": 100.8108108108108
+      }
+    },
+    "placeRateDifferencePP": -1.3513513513513487,
+    "interpretation": "different weekends; registration pre-off unverified, no causal improvement claim"
+  },
+  "factorCoefficientChanges": {
+    "overall": {
+      "previousLatest": 0.14945167450275104,
+      "currentLatest": 0.022192734309341478,
+      "change": -0.12725894019340955,
+      "previousRemovedLossPP": -3.2258064516129057,
+      "currentRemovedLossPP": -0.7407407407407363
+    },
+    "venue_factor": {
+      "previousLatest": 0.017556391052397813,
+      "currentLatest": 0.013847104942625092,
+      "change": -0.0037092861097727213,
+      "previousRemovedLossPP": -2.1505376344086056,
+      "currentRemovedLossPP": -2.2222222222222197
+    },
+    "distance_factor": {
+      "previousLatest": 0.1675103837814446,
+      "currentLatest": 0.14376590201404657,
+      "change": -0.023744481767398018,
+      "previousRemovedLossPP": -3.2258064516129057,
+      "currentRemovedLossPP": -0.7407407407407363
+    },
+    "going_factor": {
+      "previousLatest": 0.07708303343424466,
+      "currentLatest": 0.11447761242741539,
+      "change": 0.037394578993170724,
+      "previousRemovedLossPP": 1.0752688172043001,
+      "currentRemovedLossPP": -1.481481481481478
+    },
+    "form": {
+      "previousLatest": 0.03364100132896825,
+      "currentLatest": 0.13193296198821786,
+      "change": 0.09829196065924961,
+      "previousRemovedLossPP": 1.0752688172043001,
+      "currentRemovedLossPP": -1.481481481481478
+    },
+    "lap": {
+      "previousLatest": 0.017495800286309645,
+      "currentLatest": 0.1480410991678264,
+      "change": 0.13054529888151675,
+      "previousRemovedLossPP": -2.1505376344086056,
+      "currentRemovedLossPP": -1.481481481481478
+    }
+  },
+  "payoutConcentration": {
+    "top5PlaceReturns": [
+      {
+        "raceId": "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_8",
+        "date": "20261213",
+        "horse": "リアルショット",
+        "payout": 3480.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_10",
+        "date": "20261220",
+        "horse": "リアライズカミオン",
+        "payout": 500.0
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E4%B8%AD%E5%B1%B1_11",
+        "date": "20261205",
+        "horse": "パンジャ",
+        "payout": 470.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_11",
+        "date": "20261220",
+        "horse": "ラーンザロープス",
+        "payout": 440.0
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E6%9D%B1%E4%BA%AC_10",
+        "date": "20261115",
+        "horse": "ハートメテオ",
+        "payout": 380.0
+      }
+    ],
+    "totalPlaceReturns": 13550.0,
+    "largestShare": 0.2568265682656827
+  },
+  "productionWeightsChanged": false,
+  "dbReads": 0,
+  "dbWrites": 0
+}
