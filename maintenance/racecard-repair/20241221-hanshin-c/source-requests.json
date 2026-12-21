@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://sports.yahoo.co.jp/keiba/schedule/monthly/?year=2024&month=12",
+    "httpStatus": 200,
+    "file": "schedule.html.gz",
+    "sha256": "c62c86be3a2c69983d3691c0255cd4ba57e81273117d1ceb3becd2c10d077beb",
+    "capturedAt": "2026-12-21T15:46:34.711884+00:00"
+  },
+  {
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2408070711",
+    "httpStatus": 200,
+    "file": "race-index.html.gz",
+    "sha256": "ad6a00d655d293262b24b8c1457d4b73c7bbdc6ef8683e9bbf375e9f3fc48089",
+    "capturedAt": "2026-12-21T15:46:58.932586+00:00"
+  },
+  {
+    "url": "https://sports.yahoo.co.jp/keiba/race/result/2408070711",
+    "httpStatus": 200,
+    "file": "race-result.html.gz",
+    "sha256": "ad6a00d655d293262b24b8c1457d4b73c7bbdc6ef8683e9bbf375e9f3fc48089",
+    "capturedAt": "2026-12-21T15:47:00.111387+00:00"
+  }
+]

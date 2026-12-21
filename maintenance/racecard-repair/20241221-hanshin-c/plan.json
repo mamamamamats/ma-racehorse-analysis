@@ -1,0 +1,240 @@
+{
+  "target": "projects/ma-racehorse-analysis/databases/(default)/documents/raceDays/day-2024-12-21",
+  "updateTime": "2026-06-20T00:31:05.246947Z",
+  "before": {
+    "notionId": "160814ebf3698172a8b7d5ff65e0b882",
+    "track": "芝1400",
+    "grade": "op",
+    "name": "阪神C",
+    "r": 11,
+    "horses": [
+      {
+        "frame": 1,
+        "checked": true,
+        "name": "x",
+        "num": 1
+      },
+      {
+        "name": "x",
+        "checked": true,
+        "frame": 1,
+        "num": 2
+      },
+      {
+        "name": " ",
+        "num": 3,
+        "checked": false,
+        "frame": 2
+      },
+      {
+        "frame": 2,
+        "num": 4,
+        "name": "x",
+        "checked": true
+      },
+      {
+        "frame": 3,
+        "checked": false,
+        "num": 5,
+        "name": " "
+      },
+      {
+        "frame": 3,
+        "name": " ",
+        "num": 6,
+        "checked": false
+      },
+      {
+        "frame": 4,
+        "num": 7,
+        "name": "x",
+        "checked": true
+      },
+      {
+        "name": "x",
+        "num": 8,
+        "checked": true,
+        "frame": 4
+      },
+      {
+        "name": " ",
+        "checked": false,
+        "num": 9,
+        "frame": 5
+      },
+      {
+        "frame": 5,
+        "num": 10,
+        "checked": true,
+        "name": "x"
+      },
+      {
+        "name": " ",
+        "checked": false,
+        "frame": 6,
+        "num": 11
+      },
+      {
+        "name": " ",
+        "num": 12,
+        "frame": 6,
+        "checked": false
+      },
+      {
+        "name": " ",
+        "num": 13,
+        "frame": 7,
+        "checked": false
+      },
+      {
+        "checked": true,
+        "frame": 7,
+        "name": "x",
+        "num": 14
+      },
+      {
+        "checked": false,
+        "frame": 7,
+        "num": 15,
+        "name": " "
+      },
+      {
+        "num": 16,
+        "checked": false,
+        "frame": 8,
+        "name": " "
+      },
+      {
+        "name": " ",
+        "checked": false,
+        "frame": 8,
+        "num": 17
+      },
+      {
+        "name": "x",
+        "checked": true,
+        "num": 18,
+        "frame": 8
+      }
+    ]
+  },
+  "after": {
+    "notionId": "160814ebf3698172a8b7d5ff65e0b882",
+    "track": "芝1400",
+    "grade": "g2",
+    "name": "阪神C",
+    "r": 11,
+    "horses": [
+      {
+        "frame": 1,
+        "checked": true,
+        "name": "ソーダズリング",
+        "num": 1
+      },
+      {
+        "name": "ダノンスコーピオン",
+        "checked": true,
+        "frame": 1,
+        "num": 2
+      },
+      {
+        "name": "セリフォス",
+        "num": 3,
+        "checked": false,
+        "frame": 2
+      },
+      {
+        "frame": 2,
+        "num": 4,
+        "name": "モズメイメイ",
+        "checked": true
+      },
+      {
+        "frame": 3,
+        "checked": false,
+        "num": 5,
+        "name": "トゥラヴェスーラ"
+      },
+      {
+        "frame": 3,
+        "name": "ウイングレイテスト",
+        "num": 6,
+        "checked": false
+      },
+      {
+        "frame": 4,
+        "num": 7,
+        "name": "アサカラキング",
+        "checked": true
+      },
+      {
+        "name": "マテンロウオリオン",
+        "num": 8,
+        "checked": true,
+        "frame": 4
+      },
+      {
+        "name": "エイシンスポッター",
+        "checked": false,
+        "num": 9,
+        "frame": 5
+      },
+      {
+        "frame": 5,
+        "num": 10,
+        "checked": true,
+        "name": "シャンパンカラー"
+      },
+      {
+        "name": "マッドクール",
+        "checked": false,
+        "frame": 6,
+        "num": 11
+      },
+      {
+        "name": "ウインマーベル",
+        "num": 12,
+        "frame": 6,
+        "checked": false
+      },
+      {
+        "name": "ダノンマッキンリー",
+        "num": 13,
+        "frame": 7,
+        "checked": false
+      },
+      {
+        "checked": true,
+        "frame": 7,
+        "name": "オフトレイル",
+        "num": 14
+      },
+      {
+        "checked": false,
+        "frame": 7,
+        "num": 15,
+        "name": "ママコチャ"
+      },
+      {
+        "num": 16,
+        "checked": false,
+        "frame": 8,
+        "name": "ナムラクレア"
+      },
+      {
+        "name": "レッドモンレーヴ",
+        "checked": false,
+        "frame": 8,
+        "num": 17
+      },
+      {
+        "name": "エトヴプレ",
+        "checked": true,
+        "num": 18,
+        "frame": 8
+      }
+    ]
+  },
+  "dbReads": 1,
+  "dbWrites": 0
+}
