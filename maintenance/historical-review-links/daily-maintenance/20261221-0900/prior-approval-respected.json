@@ -1,0 +1,54 @@
+[
+  {
+    "horseName": "リラボニート",
+    "original": {
+      "raceRef": {
+        "raceNumber": 11,
+        "r": 11,
+        "name": "ターコイズS",
+        "surface": "芝",
+        "trackCondition": "良",
+        "track": "芝1600",
+        "grade": "g2",
+        "date": "2025/12/20",
+        "distance": 1600,
+        "raceName": "ターコイズS",
+        "venue": "中山",
+        "dayId": "day-2025-12-20"
+      },
+      "track": "中山芝1600",
+      "linkVerification": {
+        "officialFieldSize": 16,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialDate": "2025/12/20",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021103519/27",
+        "verifiedAt": "2026-11-26T09:41:32.700Z",
+        "source": "jra-official-history",
+        "officialFinish": 2
+      },
+      "raceId": "race_day-2025-12-20_%E4%B8%AD%E5%B1%B1_11",
+      "comment": "スタートよく先行して伸びて2着。ロスなく走れて完璧な競馬。内前有利の展開が向いた。斤量軽かった。",
+      "eval": "A",
+      "name": "ターコイズS"
+    },
+    "prior": [
+      {
+        "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/plan.json",
+        "id": "RG-f50f61d15876",
+        "status": "apply",
+        "approval": {
+          "type": "user-explicit",
+          "dateJST": "2026-12-16",
+          "scope": "着差以上に評価できないはB。非勝利で悲観不要はA、スムーズ記載ならB。非勝利Sは原則禁止。"
+        }
+      }
+    ],
+    "decision": "respect-prior-approval"
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-2be855e08fe4",
+      "horseName": "ミアネーロ",
+      "sourceIndex": 12,
+      "original": {
+        "name": "フラワーC",
+        "eval": "A",
+        "track": "中山芝1800",
+        "comment": "スタート良かったが控えて中団内につけて直線内から伸びて１着。終始内をロスなく立ち回れておりややタフな展開が向いてはいたが外伸び馬場の中、内から伸びてきたのは評価できる。高評価まではできないが。"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "内をロスなく立ち回れて展開も向き、高評価まではできないと明記。外伸び馬場の内から勝った点は認めつつ、原文の抑制的な評価に沿いAからB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-21",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-be593cb97742",
+      "horseName": "リラボニート",
+      "sourceIndex": 9,
+      "original": {
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021103519/27",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-26T09:41:32.700Z",
+          "officialFinish": 8,
+          "officialDate": "2025/6/14",
+          "officialFieldSize": 16
+        },
+        "track": "函館芝1800",
+        "raceRef": {
+          "track": "芝1800",
+          "date": "2025/6/14",
+          "grade": "op",
+          "raceNumber": 10,
+          "r": 10,
+          "dayId": "day-2025-06-14",
+          "venue": "函館",
+          "distance": 1800,
+          "trackCondition": "良",
+          "surface": "芝",
+          "name": "松前特別",
+          "raceName": "松前特別"
+        },
+        "comment": "中団前目から早めに仕掛けて伸びきれず8着。ペース流れている中早めに足使って外を回しており開幕週の馬場では流石に厳しかった印象。評価下げる必要はない。",
+        "raceId": "race_day-2025-06-14_%E5%87%BD%E9%A4%A8_10",
+        "name": "松前特別",
+        "eval": "D"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "8着でも流れた中で早めに脚を使い外を回すロスがあり、開幕週の馬場も不向きで評価を下げる必要はないと明記。非勝利の悲観不要基準からA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-21",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-74bc26b34266",
+      "horseName": "ランフォーヴァウ",
+      "sourceIndex": 13,
+      "original": {
+        "raceRef": {
+          "dayId": "day-2024-10-06",
+          "track": "芝1400",
+          "raceNumber": 2,
+          "r": 2,
+          "grade": "un",
+          "distance": 1400,
+          "surface": "芝",
+          "trackCondition": "良",
+          "raceName": "2歳未勝利",
+          "venue": "京都",
+          "date": "2024/10/6",
+          "name": "2歳未勝利"
+        },
+        "linkVerification": {
+          "officialDate": "2024/10/6",
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-27T02:04:50.563Z",
+          "officialFieldSize": 14,
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105291/E6",
+          "officialGoing": "良"
+        },
+        "comment": "スタートイマイチで中団後ろ内から伸びて1着。ロスなく立ち回れてうまく進出できておりハマったため高評価はできない。他馬の次走に注目",
+        "raceId": "race_day-2024-10-06_%E4%BA%AC%E9%83%BD_2",
+        "name": "2歳未勝利",
+        "eval": "A",
+        "track": "京都芝1400"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "未勝利勝ちも内でロスなく立ち回り進出がはまり、高評価できないと明記。クラスではなく内容からAよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-21",
+      "previousDecisions": []
+    }
+  ]
+}

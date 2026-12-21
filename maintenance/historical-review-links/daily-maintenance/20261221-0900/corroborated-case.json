@@ -1,0 +1,198 @@
+{
+  "source": "sportsnavi",
+  "horseName": "ミアネーロ",
+  "original": {
+    "eval": "B",
+    "name": "アイルランドT",
+    "track": "東京芝1800",
+    "comment": "後方から伸びきれず5着。ハイペースで差し有利な展開が向いた。上位の後ろからスムーズな競馬で完敗で現状力負け。G3以下なら"
+  },
+  "historyRow": [
+    {
+      "text": "2026/10/11",
+      "links": []
+    },
+    {
+      "text": "アイル GII 東京 芝1800m 16頭",
+      "links": [
+        "/keiba/race/index/2605040411"
+      ]
+    },
+    {
+      "text": "5",
+      "links": []
+    },
+    {
+      "text": "12",
+      "links": []
+    },
+    {
+      "text": "大野 拓弥(55.0)",
+      "links": [
+        "/keiba/directory/jockey/01096/"
+      ]
+    },
+    {
+      "text": "11(48.1)",
+      "links": []
+    },
+    {
+      "text": "504(+4)",
+      "links": []
+    },
+    {
+      "text": "1:45.1(+0.7)",
+      "links": []
+    },
+    {
+      "text": "12-12-1333.5",
+      "links": []
+    }
+  ],
+  "resultRow": [
+    {
+      "text": "5",
+      "links": []
+    },
+    {
+      "text": "6",
+      "links": []
+    },
+    {
+      "text": "12",
+      "links": []
+    },
+    {
+      "text": "ミアネーロ牝5/504(+4)",
+      "links": [
+        "/keiba/directory/horse/2021105801/"
+      ]
+    },
+    {
+      "text": "1:45.13/4馬身",
+      "links": []
+    },
+    {
+      "text": "12-12-1333.5",
+      "links": []
+    },
+    {
+      "text": "大野 拓弥55.0",
+      "links": [
+        "/keiba/directory/jockey/01096/"
+      ]
+    },
+    {
+      "text": "11(48.1)",
+      "links": []
+    },
+    {
+      "text": "林 徹",
+      "links": [
+        "/keiba/directory/trainer/01163/"
+      ]
+    }
+  ],
+  "resultTitle": "競馬 - 2026年アイルランドトロフィー 結果 - スポーツナビ",
+  "appCard": {
+    "dayId": "day-2026-10-11",
+    "date": "2026/10/11",
+    "venue": "東京",
+    "race": {
+      "track": "芝1800",
+      "grade": "g2",
+      "horses": [
+        {
+          "num": 1,
+          "frame": 1,
+          "name": "ニシノティアモ"
+        },
+        {
+          "num": 2,
+          "name": "チェルビアット",
+          "frame": 1
+        },
+        {
+          "frame": 2,
+          "num": 3,
+          "name": "クイーンズウォーク"
+        },
+        {
+          "num": 4,
+          "name": "クランフォード",
+          "frame": 2
+        },
+        {
+          "num": 5,
+          "frame": 3,
+          "name": "カネラフィーナ"
+        },
+        {
+          "num": 6,
+          "name": "ムイ",
+          "frame": 3
+        },
+        {
+          "num": 7,
+          "frame": 4,
+          "name": "ミラビリスマジック"
+        },
+        {
+          "name": "ルージュソリテール",
+          "frame": 4,
+          "num": 8
+        },
+        {
+          "frame": 5,
+          "name": "ウイントワイライト",
+          "num": 9
+        },
+        {
+          "num": 10,
+          "frame": 5,
+          "name": "セキトバイースト"
+        },
+        {
+          "frame": 6,
+          "num": 11,
+          "name": "ラヴァンダ"
+        },
+        {
+          "num": 12,
+          "frame": 6,
+          "name": "ミアネーロ"
+        },
+        {
+          "name": "ワタシマツワ",
+          "num": 13,
+          "frame": 7
+        },
+        {
+          "name": "ハワイアンティアレ",
+          "num": 14,
+          "frame": 7
+        },
+        {
+          "name": "ジョスラン",
+          "num": 15,
+          "frame": 8
+        },
+        {
+          "frame": 8,
+          "num": 16,
+          "name": "カムニャック"
+        }
+      ],
+      "reviewed": true,
+      "r": 11,
+      "raceId": "race_day-2026-10-11_%E6%9D%B1%E4%BA%AC_11",
+      "name": "アイルランドT"
+    }
+  },
+  "status": "staged-not-apply-ready",
+  "remaining": [
+    "history completeness/coverage",
+    "explicit formal-name mapping",
+    "source-aware immutable batch support"
+  ]
+}

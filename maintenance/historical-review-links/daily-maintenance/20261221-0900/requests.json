@@ -1,0 +1,48 @@
+[
+  {
+    "horseName": "ミアネーロ",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021105801/",
+    "unlinkedReviews": 6,
+    "status": 200,
+    "discoveredFrom": "../20261220-source-investigation/yahoo-result.body.gz",
+    "retrievedAt": "2026-12-20T23:59:53.433495+00:00",
+    "file": "horse-1.html.gz",
+    "sha256": "cca81d4312e167d47ecadc82bf584b34960ffaffade8213edecf15916a386dbc"
+  },
+  {
+    "horseName": "リラボニート",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021103519/",
+    "unlinkedReviews": 5,
+    "status": 200,
+    "discoveredFrom": "../20261220-source-investigation/yahoo-result.body.gz",
+    "retrievedAt": "2026-12-20T23:59:54.575221+00:00",
+    "file": "horse-2.html.gz",
+    "sha256": "d3a79ea674b04c74a71022e868453ca05fca7e186577eaa4f326c14f6001edb1"
+  },
+  {
+    "horseName": "ランフォーヴァウ",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022105291/",
+    "unlinkedReviews": 5,
+    "status": 200,
+    "discoveredFrom": "../20261220-source-investigation/yahoo-result.body.gz",
+    "retrievedAt": "2026-12-20T23:59:55.646862+00:00",
+    "file": "horse-3.html.gz",
+    "sha256": "647d6c93497cb370ebc2646f5c69458d249e2edcd7c58419981c0d9b2be6aee1"
+  },
+  {
+    "source": "sportsnavi",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2605040411",
+    "status": 200,
+    "file": "ireland-index.html.gz",
+    "retrievedAt": "2026-12-21T00:07:59.923935+00:00",
+    "sha256": "8cfc8c1efe66142175b27783f4aff45646bf682a57516c97aa6fba0a6f61f72a"
+  },
+  {
+    "source": "sportsnavi",
+    "url": "https://sports.yahoo.co.jp/keiba/race/result/2605040411",
+    "status": 200,
+    "file": "ireland-result.html.gz",
+    "retrievedAt": "2026-12-21T00:08:00.888650+00:00",
+    "sha256": "7452c68bec0bc9a65f93aae09fc8d01dd475f8ac030d747e73cb96d7356eff7a"
+  }
+]
