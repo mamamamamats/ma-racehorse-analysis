@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-f70bbfcbdee1",
+      "horseName": "ルージュソリテール",
+      "sourceIndex": 9,
+      "original": {
+        "track": "東京芝1800",
+        "comment": "先行して伸びて1着。スローペースで内前有利の展開が向いた。いい足は使えている。",
+        "eval": "S",
+        "name": "スイートピーS"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "1着だがスローペースと内前有利の展開が向いたと明記。いい脚を使った点だけで例外的SとはせずB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-21",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-f70bbfcbdee1",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-294a2e1e06db",
+      "horseName": "エリカエクスプレス",
+      "sourceIndex": 6,
+      "original": {
+        "raceRef": {
+          "name": "秋華賞",
+          "dayId": "day-2025-10-19",
+          "trackCondition": "良",
+          "r": 11,
+          "raceNumber": 11,
+          "venue": "京都",
+          "surface": "芝",
+          "track": "芝2000",
+          "raceName": "秋華賞",
+          "distance": 2000,
+          "date": "2025/10/19",
+          "grade": "g1"
+        },
+        "linkVerification": {
+          "verifiedAt": "2026-11-27T04:05:34.662Z",
+          "officialGoing": "良",
+          "source": "jra-official-history",
+          "officialFieldSize": 18,
+          "officialFinish": 2,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022103205/2B",
+          "officialDate": "2025/10/19",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        },
+        "name": "秋華賞",
+        "eval": "A",
+        "raceId": "race_day-2025-10-19_%E4%BA%AC%E9%83%BD_11",
+        "track": "京都芝2000",
+        "comment": "逃げて粘って2着。マイペースの競馬も復調してきた。騎手の逃げがうまかった。"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "2着で復調したがマイペースで運べ、騎手の逃げがうまかったと記載。Aより条件を生かした標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-21",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-9c8ca4852f98",
+      "horseName": "エリカエクスプレス",
+      "sourceIndex": 10,
+      "original": {
+        "comment": "先行して伸びて1着。スムーズな競馬も流れたペースで完勝。地力高い。瞬発力勝負どうか。",
+        "eval": "S",
+        "name": "フェアリーS",
+        "raceRef": {
+          "r": 11,
+          "date": "2025/1/12",
+          "trackCondition": "良",
+          "dayId": "day-2025-01-12",
+          "grade": "g3",
+          "raceNumber": 11,
+          "surface": "芝",
+          "track": "芝1600",
+          "venue": "中山",
+          "distance": 1600,
+          "raceName": "フェアリーS",
+          "name": "フェアリーS"
+        },
+        "raceId": "race_day-2025-01-12_%E4%B8%AD%E5%B1%B1_11",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "officialDate": "2025/1/12",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-27T04:05:34.662Z",
+          "officialGoing": "良",
+          "officialFinish": 1,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022103205/2B",
+          "officialFieldSize": 16
+        },
+        "track": "中山芝1600"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "流れたペースで完勝し地力を示した点は評価。ただしスムーズに先行でき、時計・ラップ等の例外的Sの具体的な裏付けは不足するためA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-21",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-9c8ca4852f98",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-bab4426e3839",
+      "horseName": "エリカエクスプレス",
+      "sourceIndex": 11,
+      "original": {
+        "comment": "逃げて押し切って1着。スムーズな競馬だったがそこまでペース遅くなく良い走りだった？逃げずに競馬できるか",
+        "track": "京都芝1600稍重",
+        "name": "新馬2024/10/20",
+        "eval": "S",
+        "raceId": "race_day-2024-10-20_%E4%BA%AC%E9%83%BD_4",
+        "raceRef": {
+          "date": "2024/10/20",
+          "dayId": "day-2024-10-20",
+          "venue": "京都",
+          "raceName": "2歳新馬",
+          "name": "2歳新馬",
+          "raceNumber": 4,
+          "r": 4,
+          "track": "芝1600",
+          "surface": "芝",
+          "distance": 1600,
+          "grade": "new",
+          "trackCondition": "稍重"
+        },
+        "linkVerification": {
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022103205/2B",
+          "officialDate": "2024/10/20",
+          "officialFinish": 1,
+          "officialFieldSize": 17,
+          "officialGoing": "稍重",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going",
+            "date-in-review"
+          ],
+          "verifiedAt": "2026-11-27T04:05:34.662Z"
+        }
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "スムーズな逃げ切りでペースも極端に遅くなかった点は認める。時計等の強い根拠が本文に不足し、疑問形の評価もあるため例外的SではなくA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-21",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-bab4426e3839",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-24bb813a9dca",
+      "horseName": "ウイントワイライト",
+      "sourceIndex": 8,
+      "original": {
+        "name": "新馬2025/2/15",
+        "track": "東京ダ1400",
+        "eval": "S",
+        "comment": "逃げて押し切って1着。ペース早くなくはまった。ペース上がってどうか。"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "新馬を逃げ切ったがペースが早くなくはまったと明記。ペース上昇時の不安もあるため例外的SではなくB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-21",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-24bb813a9dca",
+          "status": null,
+          "approval": null
+        }
+      ]
+    }
+  ]
+}

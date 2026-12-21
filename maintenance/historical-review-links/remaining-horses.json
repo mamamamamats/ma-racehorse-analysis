@@ -43652,25 +43652,28 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261221-0900",
-    "finishedAtUTC": "2026-12-21T00:01:32.010654+00:00",
+    "run": "20261221-1100",
+    "finishedAtUTC": "2026-12-21T02:01:48.076446+00:00",
     "source": "sportsnavi",
     "masterExportedAt": "2026-12-20T14:58:04.405Z",
     "httpRequests": 3,
     "fetchedHorseProfiles": 3,
-    "historyRows": 58,
-    "reviewsScreened": 52,
-    "stagedUnlinkedReviews": 16,
+    "historyRows": 36,
+    "reviewsScreened": 33,
+    "stagedUnlinkedReviews": 13,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 3,
-    "pendingGradeCandidates": 80,
-    "priorApprovedRespected": 1,
+    "newGradeCandidates": 5,
+    "pendingGradeCandidates": 85,
+    "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
     "oldUnappliedLinks": 5,
     "dbReads": 0,
     "dbWrites": 0,
-    "dbErrors": 0
+    "dbErrors": 0,
+    "resultCasesCorroborated": 2,
+    "cachedResultPagesReused": 2,
+    "metadataConflictHolds": 1
   },
   "recordCollisionHolds": [
     {
@@ -44599,6 +44602,17 @@
       ],
       "totalReviewsInSource": 52,
       "report": "maintenance/historical-review-links/daily-maintenance/20261221-0900/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261221-1100",
+      "horseNames": [
+        "ルージュソリテール",
+        "エリカエクスプレス",
+        "ウイントワイライト"
+      ],
+      "totalReviewsInSource": 33,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261221-1100/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
