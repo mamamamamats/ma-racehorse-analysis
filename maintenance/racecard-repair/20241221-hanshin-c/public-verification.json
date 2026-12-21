@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-21T15:59:10.068925+00:00",
+  "files": [
+    {
+      "path": "index.html",
+      "matches": true,
+      "sha256": "5771c188a28d4f292b4657184d808e1f848b0a62deed01d35ddc083d3c465d91"
+    },
+    {
+      "path": "keiba-data.json.zip",
+      "matches": true,
+      "sha256": "a6942ee96bb6e50ec04cac3c8b168606ae4d06d6e7708e7c81a1a63cfa1687f2"
+    },
+    {
+      "path": "prediction-data/manifest.json",
+      "matches": true,
+      "sha256": "1941b09d36a7dff33a97d29d1f757dbe9755e8d2b8d9249e16fdf436985b08c6"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-12-53eb153b25d13ccb.json",
+      "matches": true,
+      "sha256": "53eb153b25d13ccbb8b3c8b2543a67cf54e566a3c9a2bac2084c87487e3dff75"
+    }
+  ],
+  "passed": true,
+  "dbReadsForPublicationCheck": 0,
+  "preferredJson": {
+    "status": 404,
+    "behavior": "app falls back to verified ZIP"
+  }
+}
