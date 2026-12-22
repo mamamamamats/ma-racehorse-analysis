@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-fd730d43e8a8",
+      "horseName": "サトノカルナバル",
+      "sourceIndex": 8,
+      "original": {
+        "track": "東京芝1400稍重",
+        "comment": "スタート良かったが控えて中団前目から突き抜けて1着。圧勝。時計は早くなく、ラップ的にも強調できる点はないため次走が資金石。",
+        "eval": "S",
+        "name": "新馬2024/6/22"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "圧勝だが時計・ラップとも強調できないと明記。着差より本文の否定評価を優先しSからB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-fd730d43e8a8",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-888d85fcc260",
+      "horseName": "サトノボヤージュ",
+      "sourceIndex": 1,
+      "original": {
+        "name": "カトレアS",
+        "track": "東京ダ1600",
+        "eval": "A",
+        "comment": "スタート悪くなく先行して伸びて1着。スムーズな競馬で道中ラップ緩んで足ためることができた。砂も被らず走れたがマイルまで対応できた。砂かぶっても対応できるか。"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "スムーズに先行し道中も緩んで脚をためられ、砂も被らず勝利。距離対応は評価するが有利な条件でB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-153591840093",
+      "horseName": "サトノボヤージュ",
+      "sourceIndex": 2,
+      "original": {
+        "eval": "S",
+        "name": "オキザリス賞",
+        "comment": "中団前目から伸びて1着。進路空いてスムーズな競馬も完勝。能力非常に高い。プラス12キロ",
+        "track": "東京ダ1400稍重"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "完勝と能力の高さは評価するが、進路が空いたスムーズな競馬で例外的Sの独立根拠不足。A案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-153591840093",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-6ac02dfacf15",
+      "horseName": "サトノボヤージュ",
+      "sourceIndex": 3,
+      "original": {
+        "name": "2歳未勝利",
+        "eval": "S",
+        "track": "新潟ダ1200",
+        "comment": "二の足で逃げて圧勝。砂を被らずロスなく走れたが力上位だった。時計も優秀。"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "圧勝と優秀な時計は評価するが、砂を被らずロスなく逃げた競馬。未勝利Sの例外根拠は不足しA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-6ac02dfacf15",
+          "status": null,
+          "approval": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+          "id": "RG-6ac02dfacf15",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+          "id": "RG-6ac02dfacf15",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-a32410f56f6c",
+      "horseName": "サトノボヤージュ",
+      "sourceIndex": 4,
+      "original": {
+        "name": "新馬2025/6/14",
+        "eval": "A",
+        "comment": "先行して2着。ロスなく立ち回れて内前有利の展開と馬場が向いた。",
+        "track": "阪神芝1200稍重"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着で内前有利の展開・馬場が向き、ロスなく立ち回れたと明記。AよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-c04301780b80",
+      "horseName": "ブレーザー",
+      "sourceIndex": 2,
+      "original": {
+        "name": "ラジオ日本賞",
+        "track": "中山ダ1200重",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-26T10:27:08.710Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021100114/57",
+          "officialFinish": 6,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialFieldSize": 15,
+          "officialDate": "2026/9/12"
+        },
+        "eval": "B",
+        "raceId": "race_day-2026-09-12_%E4%B8%AD%E5%B1%B1_11",
+        "comment": "スタート五分で中団から伸びきれず6着。止まってはいないが直線時点で前の馬が上位。休み明けでもあり悲観する必要はない。",
+        "raceRef": {
+          "distance": 1200,
+          "grade": "op",
+          "venue": "中山",
+          "raceName": "ラジオ日本賞",
+          "r": 11,
+          "date": "2026/9/12",
+          "raceNumber": 11,
+          "surface": "ダート",
+          "trackCondition": "重",
+          "track": "ダート1200重",
+          "dayId": "day-2026-09-12",
+          "name": "ラジオ日本賞"
+        }
+      },
+      "proposedGrade": "A",
+      "confidence": "高",
+      "reason": "6着でも前が残る展開で位置が後ろ、休養明けで悲観不要と明記。実際スムーズの記載はなくA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-bbc7bdba84fb",
+      "horseName": "ブレーザー",
+      "sourceIndex": 3,
+      "original": {
+        "name": "越後S",
+        "raceId": "race_day-2026-05-03_%E6%96%B0%E6%BD%9F_11",
+        "track": "新潟ダ1200稍重",
+        "eval": "S",
+        "raceRef": {
+          "track": "ダート1200",
+          "distance": 1200,
+          "dayId": "day-2026-05-03",
+          "date": "2026/5/3",
+          "surface": "ダート",
+          "raceName": "越後S",
+          "raceNumber": 11,
+          "r": 11,
+          "name": "越後S",
+          "trackCondition": "稍重",
+          "venue": "新潟",
+          "grade": "g3"
+        },
+        "comment": "スタート五分で中団前目から伸びて1着。スムーズな競馬でタフな展開も向いた。完璧な競馬も着差つけることができた。",
+        "linkVerification": {
+          "officialFinish": 1,
+          "officialFieldSize": 15,
+          "officialDate": "2026/5/3",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021100114/57",
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-26T10:27:08.710Z"
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "スムーズでタフな展開も向いた完璧な競馬と明記。着差のみでSとせずB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-bbc7bdba84fb",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-385719f767c2",
+      "horseName": "ブレーザー",
+      "sourceIndex": 4,
+      "original": {
+        "linkVerification": {
+          "verifiedAt": "2026-11-26T10:27:08.710Z",
+          "source": "jra-official-history",
+          "officialFieldSize": 16,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021100114/57",
+          "officialDate": "2026/2/28",
+          "officialFinish": 1
+        },
+        "track": "中山ダ1200稍重",
+        "raceId": "race_day-2026-02-28_%E4%B8%AD%E5%B1%B1_10",
+        "eval": "S",
+        "comment": "スタート良かったが控えて中団前目から伸びて1着。ペースタフで砂被らず展開向いて力出しきれた。時計優秀で力つけている。",
+        "raceRef": {
+          "distance": 1200,
+          "raceNumber": 10,
+          "trackCondition": "稍重",
+          "track": "ダート1200",
+          "name": "春風S",
+          "dayId": "day-2026-02-28",
+          "raceName": "春風S",
+          "grade": "g3",
+          "venue": "中山",
+          "r": 10,
+          "date": "2026/2/28",
+          "surface": "ダート"
+        },
+        "name": "春風S"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "砂を被らず展開が向いて力を出し切ったと明記。時計は評価するが例外的SではなくB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-385719f767c2",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-e6080686960a",
+      "horseName": "ブレーザー",
+      "sourceIndex": 7,
+      "original": {
+        "raceRef": {
+          "trackCondition": "良",
+          "surface": "ダート",
+          "date": "2025/9/28",
+          "venue": "中山",
+          "grade": "g3",
+          "raceNumber": 12,
+          "dayId": "day-2025-09-28",
+          "distance": 1200,
+          "track": "ダート1200",
+          "raceName": "外房S",
+          "name": "外房S",
+          "r": 12
+        },
+        "comment": "スタート早くなく中団後ろから伸びきれず5着。進路なく追い出し遅れるロスがあった。最後まで止まっていない。スタートもう少し。はまれば。",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-26T10:27:08.710Z",
+          "officialDate": "2025/9/28",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021100114/57",
+          "officialFieldSize": 16,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 5
+        },
+        "eval": "C",
+        "raceId": "race_day-2025-09-28_%E4%B8%AD%E5%B1%B1_12",
+        "name": "外房S",
+        "track": "中山ダ1200"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "5着でも進路がなく追い出し遅れのロスと最後まで止まらない脚を明記。非勝利の悲観不要に相当する内容としてA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-612f16561842",
+      "horseName": "ブレーザー",
+      "sourceIndex": 11,
+      "original": {
+        "name": "喜多方特別",
+        "raceRef": {
+          "grade": "op",
+          "venue": "福島",
+          "name": "喜多方特別",
+          "trackCondition": "良",
+          "raceName": "喜多方特別",
+          "date": "2025/4/12",
+          "track": "ダート1150",
+          "surface": "ダート",
+          "dayId": "day-2025-04-12",
+          "distance": 1150,
+          "r": 10,
+          "raceNumber": 10
+        },
+        "comment": "スタート悪くなく中団前目内から伸びて1着。内をロスなく走ってうまく伸びた。スムーズな競馬",
+        "eval": "A",
+        "raceId": "race_day-2025-04-12_%E7%A6%8F%E5%B3%B6_10",
+        "linkVerification": {
+          "officialFieldSize": 16,
+          "officialDate": "2025/4/12",
+          "source": "jra-official-history",
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-26T10:27:08.710Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021100114/57"
+        },
+        "track": "福島ダ1150"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "内をロスなく立ち回ったスムーズな勝利。明確な強さの追加根拠は乏しく標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": []
+    }
+  ]
+}

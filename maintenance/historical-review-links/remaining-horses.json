@@ -43652,18 +43652,18 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261222-1100",
-    "finishedAtUTC": "2026-12-22T02:01:23.086256+00:00",
+    "run": "20261222-1300",
+    "finishedAtUTC": "2026-12-22T04:02:49.665886+00:00",
     "source": "sportsnavi",
     "masterExportedAt": "2026-12-21T14:55:32.776Z",
     "httpRequests": 5,
     "fetchedHorseProfiles": 3,
-    "historyRows": 47,
-    "reviewsScreened": 36,
-    "stagedUnlinkedReviews": 20,
+    "historyRows": 34,
+    "reviewsScreened": 32,
+    "stagedUnlinkedReviews": 11,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 7,
-    "pendingGradeCandidates": 108,
+    "newGradeCandidates": 10,
+    "pendingGradeCandidates": 118,
     "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
@@ -43671,7 +43671,7 @@
     "dbReads": 0,
     "dbWrites": 0,
     "dbErrors": 0,
-    "stagedUnlinkedReviewsCumulative": 104,
+    "stagedUnlinkedReviewsCumulative": 115,
     "resultCasesChecked": 1,
     "resultCasesWithDiscrepancy": 1,
     "newFullyVerifiedLinks": 0
@@ -44658,6 +44658,17 @@
       ],
       "totalReviewsInSource": 36,
       "report": "maintenance/historical-review-links/daily-maintenance/20261222-1100/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261222-1300",
+      "horseNames": [
+        "サトノボヤージュ",
+        "サトノカルナバル",
+        "ブレーザー"
+      ],
+      "totalReviewsInSource": 32,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261222-1300/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],

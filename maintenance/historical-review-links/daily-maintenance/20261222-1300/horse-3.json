@@ -1,0 +1,846 @@
+{
+  "source": "sportsnavi",
+  "horseName": "ブレーザー",
+  "title": "競馬 - ブレーザー データベース - スポーツナビ",
+  "complete": false,
+  "status": "raw-extracted-requires-coverage-and-result-check",
+  "headers": [
+    {
+      "text": "日付",
+      "links": []
+    },
+    {
+      "text": "レース",
+      "links": []
+    },
+    {
+      "text": "着順",
+      "links": []
+    },
+    {
+      "text": "馬番",
+      "links": []
+    },
+    {
+      "text": "騎手(斤量)",
+      "links": []
+    },
+    {
+      "text": "人気(オッズ)",
+      "links": []
+    },
+    {
+      "text": "馬体重",
+      "links": []
+    },
+    {
+      "text": "タイム差",
+      "links": []
+    },
+    {
+      "text": "通過順位上3F",
+      "links": []
+    }
+  ],
+  "rows": [
+    [
+      {
+        "text": "2026/12/13",
+        "links": []
+      },
+      {
+        "text": "カペラ GIII 中山 ダ1200m 16頭",
+        "links": [
+          "/keiba/race/index/2606050411"
+        ]
+      },
+      {
+        "text": "中止",
+        "links": []
+      },
+      {
+        "text": "7",
+        "links": []
+      },
+      {
+        "text": "田辺 裕信(57.0)",
+        "links": [
+          "/keiba/directory/jockey/01075/"
+        ]
+      },
+      {
+        "text": "13(66.8)",
+        "links": []
+      },
+      {
+        "text": "528(0)",
+        "links": []
+      },
+      {
+        "text": "",
+        "links": []
+      },
+      {
+        "text": "-",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/11/22",
+        "links": []
+      },
+      {
+        "text": "霜月S 東京 ダ1400m 16頭",
+        "links": [
+          "/keiba/race/index/2605050511"
+        ]
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "13",
+        "links": []
+      },
+      {
+        "text": "横山 武史(58.0)",
+        "links": [
+          "/keiba/directory/jockey/01170/"
+        ]
+      },
+      {
+        "text": "13(67.6)",
+        "links": []
+      },
+      {
+        "text": "528(+8)",
+        "links": []
+      },
+      {
+        "text": "1:25.0(+1.3)",
+        "links": []
+      },
+      {
+        "text": "01-0136.5",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/09/12",
+        "links": []
+      },
+      {
+        "text": "ラジ日 中山 ダ1200m 16頭",
+        "links": [
+          "/keiba/race/index/2606040311"
+        ]
+      },
+      {
+        "text": "6",
+        "links": []
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "戸崎 圭太(58.0)",
+        "links": [
+          "/keiba/directory/jockey/05386/"
+        ]
+      },
+      {
+        "text": "2(5.2)",
+        "links": []
+      },
+      {
+        "text": "520(-2)",
+        "links": []
+      },
+      {
+        "text": "1:09.4(+0.4)",
+        "links": []
+      },
+      {
+        "text": "08-0835.7",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/05/03",
+        "links": []
+      },
+      {
+        "text": "越後S 新潟 ダ1200m 15頭",
+        "links": [
+          "/keiba/race/index/2604010211"
+        ]
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "4",
+        "links": []
+      },
+      {
+        "text": "斎藤 新(58.0)",
+        "links": [
+          "/keiba/directory/jockey/01178/"
+        ]
+      },
+      {
+        "text": "8(14.3)",
+        "links": []
+      },
+      {
+        "text": "522(-10)",
+        "links": []
+      },
+      {
+        "text": "1:10.1(-0.4)",
+        "links": []
+      },
+      {
+        "text": "05-0435.9",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/03/22",
+        "links": []
+      },
+      {
+        "text": "千葉S 中山 ダ1200m 16頭",
+        "links": [
+          "/keiba/race/index/2606020811"
+        ]
+      },
+      {
+        "text": "8",
+        "links": []
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "荻野 極(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01160/"
+        ]
+      },
+      {
+        "text": "4(9.3)",
+        "links": []
+      },
+      {
+        "text": "532(+2)",
+        "links": []
+      },
+      {
+        "text": "1:11.6(+0.9)",
+        "links": []
+      },
+      {
+        "text": "10-0936.9",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/02/28",
+        "links": []
+      },
+      {
+        "text": "春風S 中山 ダ1200m 16頭",
+        "links": [
+          "/keiba/race/index/2606020110"
+        ]
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "16",
+        "links": []
+      },
+      {
+        "text": "戸崎 圭太(57.0)",
+        "links": [
+          "/keiba/directory/jockey/05386/"
+        ]
+      },
+      {
+        "text": "4(6.6)",
+        "links": []
+      },
+      {
+        "text": "530(+2)",
+        "links": []
+      },
+      {
+        "text": "1:10.0(-0.3)",
+        "links": []
+      },
+      {
+        "text": "06-0536.2",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/12/13",
+        "links": []
+      },
+      {
+        "text": "Aライ 中山 ダ1200m 15頭",
+        "links": [
+          "/keiba/race/index/2506050310"
+        ]
+      },
+      {
+        "text": "4",
+        "links": []
+      },
+      {
+        "text": "11",
+        "links": []
+      },
+      {
+        "text": "荻野 極(56.0)",
+        "links": [
+          "/keiba/directory/jockey/01160/"
+        ]
+      },
+      {
+        "text": "2(4.5)",
+        "links": []
+      },
+      {
+        "text": "528(+6)",
+        "links": []
+      },
+      {
+        "text": "1:11.1(+0.2)",
+        "links": []
+      },
+      {
+        "text": "08-0736.2",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/11/15",
+        "links": []
+      },
+      {
+        "text": "フルー 福島 ダ1150m 16頭",
+        "links": [
+          "/keiba/race/index/2503030311"
+        ]
+      },
+      {
+        "text": "3",
+        "links": []
+      },
+      {
+        "text": "8",
+        "links": []
+      },
+      {
+        "text": "荻野 極(58.0)",
+        "links": [
+          "/keiba/directory/jockey/01160/"
+        ]
+      },
+      {
+        "text": "3(6.3)",
+        "links": []
+      },
+      {
+        "text": "522(0)",
+        "links": []
+      },
+      {
+        "text": "1:08.7(+0.1)",
+        "links": []
+      },
+      {
+        "text": "07-0636.3",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/09/28",
+        "links": []
+      },
+      {
+        "text": "外房S 中山 ダ1200m 16頭",
+        "links": [
+          "/keiba/race/index/2506040912"
+        ]
+      },
+      {
+        "text": "5",
+        "links": []
+      },
+      {
+        "text": "3",
+        "links": []
+      },
+      {
+        "text": "坂井 瑠星(56.0)",
+        "links": [
+          "/keiba/directory/jockey/01163/"
+        ]
+      },
+      {
+        "text": "9(13.7)",
+        "links": []
+      },
+      {
+        "text": "522(+4)",
+        "links": []
+      },
+      {
+        "text": "1:11.3(+0.4)",
+        "links": []
+      },
+      {
+        "text": "10-0936.6",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/09/13",
+        "links": []
+      },
+      {
+        "text": "初風S 中山 ダ1200m 10頭",
+        "links": [
+          "/keiba/race/index/2506040311"
+        ]
+      },
+      {
+        "text": "3",
+        "links": []
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "荻野 極(58.0)",
+        "links": [
+          "/keiba/directory/jockey/01160/"
+        ]
+      },
+      {
+        "text": "7(15.5)",
+        "links": []
+      },
+      {
+        "text": "518(-4)",
+        "links": []
+      },
+      {
+        "text": "1:10.1(+0.2)",
+        "links": []
+      },
+      {
+        "text": "05-0535.5",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/07/05",
+        "links": []
+      },
+      {
+        "text": "TUF 福島 ダ1150m 16頭",
+        "links": [
+          "/keiba/race/index/2503020311"
+        ]
+      },
+      {
+        "text": "7",
+        "links": []
+      },
+      {
+        "text": "13",
+        "links": []
+      },
+      {
+        "text": "田辺 裕信(58.0)",
+        "links": [
+          "/keiba/directory/jockey/01075/"
+        ]
+      },
+      {
+        "text": "7(21.1)",
+        "links": []
+      },
+      {
+        "text": "522(-2)",
+        "links": []
+      },
+      {
+        "text": "1:08.4(+0.7)",
+        "links": []
+      },
+      {
+        "text": "05-0736.4",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/05/04",
+        "links": []
+      },
+      {
+        "text": "巨椋池 京都 ダ1200m 16頭",
+        "links": [
+          "/keiba/race/index/2508020412"
+        ]
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "2",
+        "links": []
+      },
+      {
+        "text": "菱田 裕二(54.0)",
+        "links": [
+          "/keiba/directory/jockey/01144/"
+        ]
+      },
+      {
+        "text": "16(107.8)",
+        "links": []
+      },
+      {
+        "text": "524(+4)",
+        "links": []
+      },
+      {
+        "text": "1:11.0(+0.8)",
+        "links": []
+      },
+      {
+        "text": "11-1036.1",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/04/12",
+        "links": []
+      },
+      {
+        "text": "喜多方 福島 ダ1150m 16頭",
+        "links": [
+          "/keiba/race/index/2503010110"
+        ]
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "14",
+        "links": []
+      },
+      {
+        "text": "荻野 極(58.0)",
+        "links": [
+          "/keiba/directory/jockey/01160/"
+        ]
+      },
+      {
+        "text": "6(14.8)",
+        "links": []
+      },
+      {
+        "text": "520(-2)",
+        "links": []
+      },
+      {
+        "text": "1:08.6(-0.0)",
+        "links": []
+      },
+      {
+        "text": "07-0437.4",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/02/09",
+        "links": []
+      },
+      {
+        "text": "4歳上 京都 ダ1200m 16頭",
+        "links": [
+          "/keiba/race/index/2508010412"
+        ]
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "2",
+        "links": []
+      },
+      {
+        "text": "鮫島 克駿(58.0)",
+        "links": [
+          "/keiba/directory/jockey/01157/"
+        ]
+      },
+      {
+        "text": "13(75.4)",
+        "links": []
+      },
+      {
+        "text": "522(-10)",
+        "links": []
+      },
+      {
+        "text": "1:13.5(+0.9)",
+        "links": []
+      },
+      {
+        "text": "10-1137.4",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/01/26",
+        "links": []
+      },
+      {
+        "text": "4歳上 中山 ダ1200m 14頭",
+        "links": [
+          "/keiba/race/index/2506010908"
+        ]
+      },
+      {
+        "text": "10",
+        "links": []
+      },
+      {
+        "text": "2",
+        "links": []
+      },
+      {
+        "text": "嶋田 純次(58.0)",
+        "links": [
+          "/keiba/directory/jockey/01134/"
+        ]
+      },
+      {
+        "text": "7(18.3)",
+        "links": []
+      },
+      {
+        "text": "532(+10)",
+        "links": []
+      },
+      {
+        "text": "1:12.6(+1.2)",
+        "links": []
+      },
+      {
+        "text": "01-0139.2",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2024/12/14",
+        "links": []
+      },
+      {
+        "text": "3歳上 中山 ダ1200m 16頭",
+        "links": [
+          "/keiba/race/index/2406050512"
+        ]
+      },
+      {
+        "text": "8",
+        "links": []
+      },
+      {
+        "text": "3",
+        "links": []
+      },
+      {
+        "text": "T.マーカンド(57.0)",
+        "links": [
+          "/keiba/directory/jockey/05626/"
+        ]
+      },
+      {
+        "text": "4(10.2)",
+        "links": []
+      },
+      {
+        "text": "522(+10)",
+        "links": []
+      },
+      {
+        "text": "1:12.7(+0.7)",
+        "links": []
+      },
+      {
+        "text": "01-0238.6",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2024/08/17",
+        "links": []
+      },
+      {
+        "text": "3歳上 札幌 ダ1000m 12頭",
+        "links": [
+          "/keiba/race/index/2401020308"
+        ]
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "10",
+        "links": []
+      },
+      {
+        "text": "長浜 鴻緒(▲53.0)",
+        "links": [
+          "/keiba/directory/jockey/01214/"
+        ]
+      },
+      {
+        "text": "1(2.2)",
+        "links": []
+      },
+      {
+        "text": "512(-2)",
+        "links": []
+      },
+      {
+        "text": "59.6(-0.3)",
+        "links": []
+      },
+      {
+        "text": "04-0435.9",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2024/06/09",
+        "links": []
+      },
+      {
+        "text": "未勝利 函館 ダ1000m 10頭",
+        "links": [
+          "/keiba/race/index/2402010203"
+        ]
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "10",
+        "links": []
+      },
+      {
+        "text": "嶋田 純次(57.0)",
+        "links": [
+          "/keiba/directory/jockey/01134/"
+        ]
+      },
+      {
+        "text": "1(3.1)",
+        "links": []
+      },
+      {
+        "text": "514(-16)",
+        "links": []
+      },
+      {
+        "text": "58.7(-0.4)",
+        "links": []
+      },
+      {
+        "text": "02-0235.4",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2024/05/18",
+        "links": []
+      },
+      {
+        "text": "未勝利 新潟 ダ1200m 15頭",
+        "links": [
+          "/keiba/race/index/2404010703"
+        ]
+      },
+      {
+        "text": "5",
+        "links": []
+      },
+      {
+        "text": "11",
+        "links": []
+      },
+      {
+        "text": "嶋田 純次(57.0)",
+        "links": [
+          "/keiba/directory/jockey/01134/"
+        ]
+      },
+      {
+        "text": "10(95.2)",
+        "links": []
+      },
+      {
+        "text": "530",
+        "links": []
+      },
+      {
+        "text": "1:13.2(+1.8)",
+        "links": []
+      },
+      {
+        "text": "04-0337.9",
+        "links": []
+      }
+    ]
+  ],
+  "rowCount": 19
+}
