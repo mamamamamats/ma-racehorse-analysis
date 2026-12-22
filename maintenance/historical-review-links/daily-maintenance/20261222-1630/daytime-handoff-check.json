@@ -1,0 +1,19 @@
+{
+  "runs": [
+    "maintenance/historical-review-links/daily-maintenance/20261222-0900",
+    "maintenance/historical-review-links/daily-maintenance/20261222-1100",
+    "maintenance/historical-review-links/daily-maintenance/20261222-1300",
+    "maintenance/historical-review-links/daily-maintenance/20261222-1500"
+  ],
+  "fetchedProfiles": 12,
+  "historyRows": 181,
+  "screenedReviews": 142,
+  "resultCasesChecked": 4,
+  "stagedUnlinkedReviews": 67,
+  "stagedCumulative": 121,
+  "newGradeCandidates": 28,
+  "pendingGrades": 123,
+  "applyReady": 0,
+  "source": "sportsnavi",
+  "note": "Third-party staging, not registered official-only immutable apply batch. No DB activity."
+}
