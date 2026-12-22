@@ -46374,5 +46374,13 @@
     "plan": "maintenance/review-grade-audit/20261214-user-approved/plan.json",
     "receipts": "maintenance/review-grade-audit/20261214-user-approved/run-5UG5lA",
     "publicSource": "keiba-data.json.zip"
+  },
+  "lastManualGradeApproval": {
+    "report": "maintenance/review-grade-audit/20261223-five-approved/README.md",
+    "savedReviews": 5,
+    "remainingPendingGrades": 118,
+    "dbReads": 5,
+    "dbWrites": 5,
+    "dbErrors": 0
   }
 }

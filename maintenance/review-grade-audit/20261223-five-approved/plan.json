@@ -1,0 +1,195 @@
+{
+  "source": "maintenance/review-grade-audit/20261223-five-approved/source.json.gz",
+  "sourceSha256": "51549e0e14b5999aac7620966d3f6c61e4e175b950bb5bfd5ff6d26b15a3bce0",
+  "updates": [
+    {
+      "id": "RG-2fa1c95fdf84",
+      "horseName": "ダディーズビビット",
+      "sourceIndex": 11,
+      "original": {
+        "track": "中山芝1200",
+        "eval": "S",
+        "comment": "スタートやや行き足つかず中団後方外から伸びきれず。後ろすぎたかつ外を回されるロスがあったため大きく評価を落とす必要はない。やはりスタートで前にいける1400が良い。",
+        "name": "オーシャンS"
+      },
+      "proposedGrade": "F",
+      "confidence": "中",
+      "reason": "「伸びきれず」「後ろすぎた」「外を回されるロス」「大きく評価を落とす必要はない」。Sの根拠に乏しくA案。本人の数値着順・公式馬名との同一性が未確定のため承認前に要確認。以前の本人着順不明保留を維持しつつ評価案だけ提示。",
+      "status": "apply",
+      "firstProposedOn": "2026-12-17",
+      "previousStatus": "held-without-proposed-grade",
+      "identityStatus": "unresolved-name-variant; no race linkage authorized",
+      "previousProposedGrade": "A",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-2fa1c95fdf84はF、RG-b9b81cb6f952, RG-bf3f2f314fb0, RG-7a5efe9c3291はC、RG-a818edc832c9はBで一旦ここまで更新",
+        "recordedAt": "2026-12-22T23:29:58.026586+00:00",
+        "scope": "Only five specified grades; no race linkage or other candidates approved"
+      }
+    },
+    {
+      "id": "RG-b9b81cb6f952",
+      "horseName": "マテンロウアレス",
+      "sourceIndex": 3,
+      "original": {
+        "eval": "D",
+        "raceRef": {
+          "date": "2024/7/20",
+          "surface": "芝",
+          "distance": 2000,
+          "grade": "op",
+          "trackCondition": "稍重",
+          "name": "テレQ杯",
+          "track": "芝2000",
+          "raceName": "テレQ杯",
+          "raceNumber": 11,
+          "dayId": "day-2024-07-20",
+          "r": 11,
+          "venue": "小倉"
+        },
+        "name": "テレQ杯",
+        "raceId": "race_day-2024-07-20_%E5%B0%8F%E5%80%89_11",
+        "linkVerification": {
+          "officialFinish": 4,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialGoing": "稍重",
+          "officialFieldSize": 12,
+          "source": "jra-official-history",
+          "officialDate": "2024/7/20",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102018103927/65",
+          "verifiedAt": "2026-12-02T14:02:54Z"
+        },
+        "comment": "スタートよく逃げて粘りきれず4着。マイペースでの逃げのため素直に好評価はできない。少し早かったか？前残りなら",
+        "track": "小倉芝2000稍重"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "4着でマイペースの逃げ。高評価できないが4着に残っておりDは厳しい可能性。素直な高評価とはせず標準B案。時計・着差と同条件比較が未確認のため承認待ち。",
+      "status": "apply",
+      "firstProposedOn": "2026-12-17",
+      "previousProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-2fa1c95fdf84はF、RG-b9b81cb6f952, RG-bf3f2f314fb0, RG-7a5efe9c3291はC、RG-a818edc832c9はBで一旦ここまで更新",
+        "recordedAt": "2026-12-22T23:29:58.026623+00:00",
+        "scope": "Only five specified grades; no race linkage or other candidates approved"
+      }
+    },
+    {
+      "id": "RG-bf3f2f314fb0",
+      "horseName": "ナルキッソス",
+      "sourceIndex": 4,
+      "original": {
+        "eval": "D",
+        "name": "1勝クラス",
+        "comment": "行き足ついて先行して伸びきれず6着。位置取れてスムーズな競馬で伸び負け。大きく負けているわけではないが力は出しきれた。上がりかかれば",
+        "track": "東京芝1600"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "6着でスムーズに位置を取れて伸び負けたが、大きく負けていない・力は出し切ったとも記載。能力否定のDより標準B案。着差・時計比較は未確認なので承認待ち。",
+      "status": "apply",
+      "firstProposedOn": "2026-12-17",
+      "previousProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-2fa1c95fdf84はF、RG-b9b81cb6f952, RG-bf3f2f314fb0, RG-7a5efe9c3291はC、RG-a818edc832c9はBで一旦ここまで更新",
+        "recordedAt": "2026-12-22T23:29:58.026633+00:00",
+        "scope": "Only five specified grades; no race linkage or other candidates approved"
+      }
+    },
+    {
+      "id": "RG-7a5efe9c3291",
+      "horseName": "メッエフアパラ",
+      "sourceIndex": 11,
+      "original": {
+        "raceRef": {
+          "name": "3歳以上1勝クラス",
+          "raceName": "3歳以上1勝クラス",
+          "grade": "1s",
+          "date": "2025/6/7",
+          "distance": 1600,
+          "track": "ダート1600",
+          "venue": "東京",
+          "dayId": "day-2025-06-07",
+          "trackCondition": "良",
+          "raceNumber": 12,
+          "surface": "ダート",
+          "r": 12
+        },
+        "raceId": "race_day-2025-06-07_%E6%9D%B1%E4%BA%AC_12",
+        "linkVerification": {
+          "officialFieldSize": 15,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021106066/DD",
+          "officialDate": "2025/6/7",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-26T09:41:32.707Z",
+          "officialFinish": 5
+        },
+        "track": "東京ダ1600",
+        "eval": "D",
+        "comment": "行き足ついて中団前目から伸びきれず5着。スムーズな競馬で最後まで止まってはいないがジリジリ。徐々に走れるようになっている。スタート若干不安",
+        "name": "1勝クラス"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "5着でスムーズな競馬、ジリジリだが最後まで止まらず徐々に走れるようになったと記載。Dより標準Bとして能力評価を保留する案。",
+      "status": "apply",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": [],
+      "previousProposedGrade": "B",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-2fa1c95fdf84はF、RG-b9b81cb6f952, RG-bf3f2f314fb0, RG-7a5efe9c3291はC、RG-a818edc832c9はBで一旦ここまで更新",
+        "recordedAt": "2026-12-22T23:29:58.026640+00:00",
+        "scope": "Only five specified grades; no race linkage or other candidates approved"
+      }
+    },
+    {
+      "id": "RG-a818edc832c9",
+      "horseName": "エンマ",
+      "sourceIndex": 9,
+      "original": {
+        "eval": "S",
+        "track": "京都ダ1900",
+        "name": "1勝クラス",
+        "comment": "後方からまくって押し切って1着。うまく捲れた。"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "まくって勝利した点はプラスだが「うまく捲れた」のみで、時計・ラップ・不利克服等の例外Sの裏付けは未確認。Bと断定せずSからA案。",
+      "status": "apply",
+      "firstProposedOn": "2026-12-19",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-a818edc832c9",
+          "status": null,
+          "approval": null,
+          "proposedGrade": null
+        }
+      ],
+      "previousProposedGrade": "A",
+      "approval": {
+        "type": "user-explicit",
+        "instruction": "RG-2fa1c95fdf84はF、RG-b9b81cb6f952, RG-bf3f2f314fb0, RG-7a5efe9c3291はC、RG-a818edc832c9はBで一旦ここまで更新",
+        "recordedAt": "2026-12-22T23:29:58.026647+00:00",
+        "scope": "Only five specified grades; no race linkage or other candidates approved"
+      }
+    }
+  ]
+}
