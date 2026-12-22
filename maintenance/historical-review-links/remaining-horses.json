@@ -43652,18 +43652,18 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261222-0900",
-    "finishedAtUTC": "2026-12-22T00:05:30.634593+00:00",
+    "run": "20261222-1100",
+    "finishedAtUTC": "2026-12-22T02:01:23.086256+00:00",
     "source": "sportsnavi",
     "masterExportedAt": "2026-12-21T14:55:32.776Z",
     "httpRequests": 5,
     "fetchedHorseProfiles": 3,
-    "historyRows": 41,
-    "reviewsScreened": 40,
-    "stagedUnlinkedReviews": 30,
+    "historyRows": 47,
+    "reviewsScreened": 36,
+    "stagedUnlinkedReviews": 20,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 6,
-    "pendingGradeCandidates": 101,
+    "newGradeCandidates": 7,
+    "pendingGradeCandidates": 108,
     "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
@@ -43671,8 +43671,10 @@
     "dbReads": 0,
     "dbWrites": 0,
     "dbErrors": 0,
-    "resultCasesCorroborated": 1,
-    "stagedUnlinkedReviewsCumulative": 84
+    "stagedUnlinkedReviewsCumulative": 104,
+    "resultCasesChecked": 1,
+    "resultCasesWithDiscrepancy": 1,
+    "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
     {
@@ -44645,6 +44647,17 @@
       ],
       "totalReviewsInSource": 40,
       "report": "maintenance/historical-review-links/daily-maintenance/20261222-0900/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261222-1100",
+      "horseNames": [
+        "スナッピードレッサ",
+        "ワイワイレジェンド",
+        "スマートジュリアス"
+      ],
+      "totalReviewsInSource": 36,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261222-1100/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],

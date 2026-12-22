@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-95bc149943ec",
+      "horseName": "スナッピードレッサ",
+      "sourceIndex": 3,
+      "original": {
+        "comment": "中団前目から伸びて2着。スムーズな競馬で力は出しきれたが勝ち馬にややマークされた印象。3着以下は離しており斤量も何故か勝ち馬より重かった。スムーズなら",
+        "name": "麦秋S",
+        "eval": "A",
+        "track": "東京ダ1400"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "2着で実際にスムーズに力を出し切ったと明記。斤量差やマークの不利もあり判断は中確信度だが、標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-2cc5e0cb7b76",
+      "horseName": "スナッピードレッサ",
+      "sourceIndex": 4,
+      "original": {
+        "eval": "S",
+        "track": "東京ダ1400",
+        "name": "1勝クラス",
+        "comment": "中団前目から伸びて1着。長期休養明けも位置取れて圧勝。時計も優秀。能力やはり高い。"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "休養明けの圧勝と優秀な時計は評価するが、例外的Sを裏付ける独立した根拠は不足。A案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-2cc5e0cb7b76",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-fec3aa0a010d",
+      "horseName": "ワイワイレジェンド",
+      "sourceIndex": 7,
+      "original": {
+        "comment": "逃げて押し切って1着。ペースかなり楽で前残りの展開が向いた。後ろに差を詰めさせなかった。ペース流れてどうか。",
+        "raceRef": {
+          "name": "テレビ静岡賞",
+          "trackCondition": "良",
+          "date": "2025/10/12",
+          "grade": "g3",
+          "surface": "ダート",
+          "dayId": "day-2025-10-12",
+          "venue": "東京",
+          "distance": 1400,
+          "r": 10,
+          "raceName": "テレビ静岡賞",
+          "raceNumber": 10,
+          "track": "ダート1400"
+        },
+        "name": "テレビ静岡賞",
+        "eval": "S",
+        "raceId": "race_day-2025-10-12_%E6%9D%B1%E4%BA%AC_10",
+        "linkVerification": {
+          "officialDate": "2025/10/12",
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFieldSize": 16,
+          "officialFinish": 1,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021103812/95",
+          "verifiedAt": "2026-11-26T09:41:32.686Z"
+        },
+        "track": "東京ダ1400"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "かなり楽なペースと前残りの展開が向いたと明記。勝利のみでSとせずB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-fec3aa0a010d",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-608f70f9c9e0",
+      "horseName": "ワイワイレジェンド",
+      "sourceIndex": 9,
+      "original": {
+        "track": "中京ダ1400",
+        "comment": "逃げて押し切って1着。ペース早かったが直線時点で後ろを大きく離せた。最後ラップ苦しくなっているが時計は悪くない。ハマった印象はある。",
+        "eval": "S",
+        "raceRef": {
+          "dayId": "day-2025-07-26",
+          "grade": "op",
+          "venue": "中京",
+          "date": "2025/7/26",
+          "name": "四日市特別",
+          "raceName": "四日市特別",
+          "r": 6,
+          "distance": 1400,
+          "raceNumber": 6,
+          "track": "ダート1400",
+          "trackCondition": "良",
+          "surface": "ダート"
+        },
+        "linkVerification": {
+          "officialFinish": 1,
+          "verifiedAt": "2026-11-26T09:41:32.686Z",
+          "officialFieldSize": 16,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021103812/95",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialDate": "2025/7/26",
+          "source": "jra-official-history"
+        },
+        "raceId": "race_day-2025-07-26_%E4%B8%AD%E4%BA%AC_6",
+        "name": "四日市特別"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "速いペースの押し切りと時計は評価するが、最後は苦しくハマった印象もあり例外的Sの根拠不足。A案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-608f70f9c9e0",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-47ef1eb0994b",
+      "horseName": "スマートジュリアス",
+      "sourceIndex": 3,
+      "original": {
+        "name": "2歳未勝利",
+        "comment": "逃げて押し切って1着。着差つけて快勝。加速ラップでの勝利もペースは楽。揉まれてどうか",
+        "track": "京都ダ1400",
+        "eval": "S"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "加速ラップの快勝だが楽なペースで揉まれる課題も残る。例外的SにせずB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-47ef1eb0994b",
+          "status": null,
+          "approval": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+          "id": "RG-47ef1eb0994b",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+          "id": "RG-47ef1eb0994b",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-2f5ef4791296",
+      "horseName": "スマートジュリアス",
+      "sourceIndex": 4,
+      "original": {
+        "name": "2歳未勝利",
+        "comment": "先行して伸びて2着。前残りの展開と馬場が向いた。砂被らず。",
+        "track": "京都ダ1400重",
+        "eval": "A"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着で前残りの展開と馬場が向き、砂を被らず走れたと明記。AよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-1a2239be64f2",
+      "horseName": "スマートジュリアス",
+      "sourceIndex": 6,
+      "original": {
+        "name": "新馬2025/8/9",
+        "comment": "スタート五分も行き足ついて逃げて粘って2着。スローペースで前有利の展開が向いた。控えてどうか",
+        "track": "中京芝1400",
+        "eval": "A"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着でスローの前有利が向いた逃げ。控えた際の課題がありAよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-22",
+      "previousDecisions": []
+    }
+  ]
+}
