@@ -1,0 +1,202 @@
+{
+  "source": "sportsnavi",
+  "horseName": "ヴィヴァン",
+  "original": {
+    "track": "東京ダ1600",
+    "eval": "S",
+    "comment": "スタート五分で中団につけて伸びて1着。ロスなく走れて直線うまく外出せた。休み明けも力出しきれた。",
+    "raceRef": {
+      "raceNumber": 9,
+      "grade": "g3",
+      "venue": "東京",
+      "r": 9,
+      "date": "2026/1/31",
+      "surface": "ダート",
+      "raceName": "白嶺S",
+      "track": "ダート1600",
+      "dayId": "day-2026-01-31",
+      "trackCondition": "良",
+      "name": "白嶺S",
+      "distance": 1600
+    },
+    "name": "白嶺S",
+    "raceId": "race_day-2026-01-31_%E6%9D%B1%E4%BA%AC_9",
+    "linkVerification": {
+      "source": "jra-official-history",
+      "evidence": [
+        "official-horse-history",
+        "app-starting-list",
+        "race-name",
+        "course",
+        "own-finish"
+      ],
+      "officialFieldSize": 16,
+      "officialDate": "2026/1/31",
+      "officialGoing": "良",
+      "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002018102040/D1",
+      "verifiedAt": "2026-11-27T06:36:03.465Z",
+      "officialFinish": 1
+    }
+  },
+  "historyRow": [
+    {
+      "text": "2026/01/31",
+      "links": []
+    },
+    {
+      "text": "白嶺S 東京 ダ1600m 16頭",
+      "links": [
+        "/keiba/race/index/2605010109"
+      ]
+    },
+    {
+      "text": "1",
+      "links": []
+    },
+    {
+      "text": "1",
+      "links": []
+    },
+    {
+      "text": "戸崎 圭太(55.0)",
+      "links": [
+        "/keiba/directory/jockey/05386/"
+      ]
+    },
+    {
+      "text": "12(63.8)",
+      "links": []
+    },
+    {
+      "text": "502(+6)",
+      "links": []
+    },
+    {
+      "text": "1:36.4(-0.2)",
+      "links": []
+    },
+    {
+      "text": "07-0735.8",
+      "links": []
+    }
+  ],
+  "resultRow": [
+    {
+      "text": "1",
+      "links": []
+    },
+    {
+      "text": "1",
+      "links": []
+    },
+    {
+      "text": "1",
+      "links": []
+    },
+    {
+      "text": "ヴィヴァン牡8/502(+6)",
+      "links": [
+        "/keiba/directory/horse/2018102040/"
+      ]
+    },
+    {
+      "text": "1:36.4-",
+      "links": []
+    },
+    {
+      "text": "07-0735.8",
+      "links": []
+    },
+    {
+      "text": "戸崎 圭太55.0",
+      "links": [
+        "/keiba/directory/jockey/05386/"
+      ]
+    },
+    {
+      "text": "12(63.8)",
+      "links": []
+    },
+    {
+      "text": "池江 泰寿",
+      "links": [
+        "/keiba/directory/trainer/01071/"
+      ]
+    }
+  ],
+  "resultTitle": "競馬 - 2026年白嶺ステークス 結果 - スポーツナビ",
+  "resultUrl": "https://sports.yahoo.co.jp/keiba/race/result/2605010109",
+  "appCard": {
+    "date": "2026/1/31",
+    "venue": "東京",
+    "grade": "g3",
+    "track": "ダート1600",
+    "r": 9,
+    "horses": [
+      {
+        "num": 1,
+        "name": "ヴィヴァン",
+        "frame": 1
+      },
+      {
+        "name": "ロッシニアーナ",
+        "frame": 1,
+        "num": 2
+      },
+      {
+        "num": 5,
+        "frame": 3,
+        "name": "ジェイエルマスター"
+      },
+      {
+        "frame": 4,
+        "name": "ルグランヴァン",
+        "num": 8
+      },
+      {
+        "name": "イデアイゴッソウ",
+        "frame": 5,
+        "num": 9
+      },
+      {
+        "frame": 5,
+        "name": "ゴールデンオスカー",
+        "num": 10
+      },
+      {
+        "num": 11,
+        "frame": 6,
+        "name": "ニシノライコウ"
+      },
+      {
+        "name": "ファリーザ",
+        "frame": 7,
+        "num": 13
+      },
+      {
+        "num": 14,
+        "frame": 7,
+        "name": "ベルダイナフェロー"
+      },
+      {
+        "name": "ヴァンドーム",
+        "frame": 7,
+        "num": 15
+      },
+      {
+        "frame": 8,
+        "name": "ヒルノハンブルク",
+        "num": 16
+      }
+    ],
+    "name": "白嶺S",
+    "notionId": "2f9814ebf36980d18d5fe2113d56b05b"
+  },
+  "status": "single-case-name-course-finish-matched-not-apply-ready",
+  "remaining": [
+    "full-history-coverage",
+    "source-aware-immutable-batch-support",
+    "app-card-grade-check"
+  ],
+  "note": "馬名・開催日・競馬場・ダ1600・本人1着/馬番1・出馬表の存在が一致。出馬表grade:g3は白嶺Sのクラスと要確認。原データ不変。"
+}
