@@ -96,7 +96,7 @@
     for(const {rows} of build(records,{includeLaps:!!timings})){
       for(const row of rows){
         if(rows.length>=5)index.set(row.id,row.ranks.load.percent);
-        timings?.set(row.id,{total:row.total,laps:row.laps,segments:row.segments,rank:row.ranks.total,count:rows.length});
+        timings?.set(row.id,{total:row.total,laps:row.laps,segments:row.segments,rank:row.ranks.total,front:row.front,back:row.back,frontRank:row.ranks.front,backRank:row.ranks.back,loadRank:row.ranks.load,count:rows.length});
       }
     }
     return index;

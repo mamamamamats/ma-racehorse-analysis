@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
 
-const {build}=createRequire(import.meta.url)('../race-lap-ranking.js');
+const {build,loadIndex}=createRequire(import.meta.url)('../race-lap-ranking.js');
 function review(number,laps,ref={}){
   return {
     raceId:'race-'+number,
@@ -85,4 +85,17 @@ test('race-level points use all matched runs, include zeros, exclude F, and coun
   assert.ok(Math.abs(result.points-(6+4.8+4+2.4)/6)<1e-9);
   assert.equal(result.bonus,result.points*0.75);
   assert.deepEqual(R.horseLevel({races:[{num:6,eval:'F'}]},run=>rows[run.num],loads),{points:null,count:0,bonus:0});
+});
+
+test('assistant timing exposes half and combined load ranks separately from finishing time rank',()=>{
+  const records=[review(1,[10,10,10,12,12,12]),review(2,[12,12,12,10,10,10]),review(3,[11,11,11,11,11,11]),review(4,[10,10,10,10,10,10]),review(5,[13,13,13,13,13,13])];
+  const timings=new Map(),loads=loadIndex(records,{timings});
+  const [group]=build(records);
+  const row=group.rows[0],timing=timings.get(row.id);
+  assert.equal(timing.total,66);
+  assert.equal(timing.rank.percent,50);
+  assert.equal(timing.frontRank.percent,20);
+  assert.equal(timing.backRank.percent,70);
+  assert.equal(timing.loadRank.percent,40);
+  assert.equal(loads.get(row.id),timing.loadRank.percent);
 });

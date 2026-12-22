@@ -160,10 +160,11 @@
     const evaluation=['S','A','B','C','D','F','good','mid','bad'].includes(run.evaluation)?aiNormEval(run.evaluation):null;
     const comment=String(run.comment||'').trim();
     const timing=run.timing;
-    const rank=timing?.rank?.percent==null?'':` · 同条件で上位${num(timing.rank.percent)}%（${timing.rank.place}位／${timing.count}件）`;
+    const halfLoad=timing?.frontRank?.percent==null||timing?.backRank?.percent==null?'未確認':`前半 上位${num(timing.frontRank.percent)}% ／ 後半 上位${num(timing.backRank.percent)}%`;
+    const load=run.percent==null?'未確認':`上位${num(run.percent)}%${timing?.loadRank?`（${timing.loadRank.place}位／${timing.count}件）`:''}`;
     const laps=timing?.laps.map((seconds,index)=>`${timing.segments[index]===200?'':timing.segments[index]+'m '}${num(seconds)}`).join(' − ');
     return `<details class="pa-run-review"><summary>
-      <span class="pa-recent-race"><strong>${E(run.name)}</strong><small>${E(historyDate(run.date))}${run.conditions?' · '+E(run.conditions):''}</small><small>決着時計 ${timing?RaceConditionSummary.formatTime(timing.total)+rank:'未確認'}</small></span>
+      <span class="pa-recent-race"><strong>${E(run.name)}</strong><small>${E(historyDate(run.date))}${run.conditions?' · '+E(run.conditions):''}</small><small>決着時計 ${timing?RaceConditionSummary.formatTime(timing.total):'未確認'}</small><small>前後半負荷 ${halfLoad}</small><small>同条件での負荷 ${load}</small></span>
       <span class="pa-recent-grades">
         ${run.level?`<span class="pa-history-grade pa-history-level" data-grade="${E(run.level)}">レースレベル ${E(run.level)}</span>`:''}
         <span class="pa-history-grade" data-grade="${E(evaluation)}">馬の回顧 ${evaluation||'—'}</span>
