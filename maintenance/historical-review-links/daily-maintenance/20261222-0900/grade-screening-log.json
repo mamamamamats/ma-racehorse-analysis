@@ -1,0 +1,744 @@
+[
+  {
+    "horseName": "タイセイボーグ",
+    "sourceIndex": 0,
+    "original": {
+      "name": "ターコイズステークス",
+      "track": "中山芝1600良",
+      "eval": "D",
+      "comment": "12着。4角9番手から上がり35.6秒。勝ち馬から1.7秒差。通過順位は8-8-9。4角から順位を3番手分落とした。直線時点で前の馬が上位も手ごたえ悪くじり脚。立て直せていない",
+      "raceId": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "タイセイボーグ",
+    "sourceIndex": 1,
+    "original": {
+      "raceRef": {
+        "dayId": "day-2026-10-18",
+        "grade": "g1",
+        "venue": "京都",
+        "date": "2026/10/18",
+        "name": "秋華賞",
+        "surface": "芝",
+        "raceName": "秋華賞",
+        "trackCondition": "良",
+        "distance": 2000,
+        "raceNumber": 11,
+        "track": "芝2000",
+        "r": 11
+      },
+      "raceId": "race_day-2026-10-18_%E4%BA%AC%E9%83%BD_11",
+      "eval": "C",
+      "comment": "中団から伸びきれず10着。かなりの高速馬場もタフな展開が向いて差を詰めれず着差つけられた。マイル以下で出直し。",
+      "track": "京都芝2000",
+      "name": "秋華賞",
+      "linkVerification": {
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106900/9C",
+        "officialFieldSize": 17,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialGoing": "良",
+        "officialDate": "2026/10/18",
+        "source": "jra-official-history",
+        "verifiedAt": "2026-11-27T06:12:03.174Z",
+        "officialFinish": 10
+      }
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "タイセイボーグ",
+    "sourceIndex": 2,
+    "original": {
+      "track": "阪神芝1800",
+      "linkVerification": {
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106900/9C",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFinish": 12,
+        "verifiedAt": "2026-11-27T06:12:03.174Z",
+        "officialFieldSize": 12,
+        "officialDate": "2026/9/13",
+        "officialGoing": "良",
+        "source": "jra-official-history"
+      },
+      "eval": "F",
+      "comment": "中団から伸びず12着。終始外を回すロス。長期の休養明け。",
+      "name": "ローズS",
+      "raceId": "race_day-2026-09-13_%E9%98%AA%E7%A5%9E_11",
+      "raceRef": {
+        "trackCondition": "良",
+        "track": "芝1800",
+        "distance": 1800,
+        "raceName": "ローズS",
+        "surface": "芝",
+        "date": "2026/9/13",
+        "venue": "阪神",
+        "name": "ローズS",
+        "r": 11,
+        "raceNumber": 11,
+        "dayId": "day-2026-09-13",
+        "grade": "g2"
+      }
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "タイセイボーグ",
+    "sourceIndex": 3,
+    "original": {
+      "name": "チューリップ賞",
+      "comment": "中団から伸びて1着。外回すロスありどスローペースで逃げ番手が粘っている展開の中さしきれて自力見せた。プラス10キロで成長もあるか",
+      "track": "阪神芝1600",
+      "eval": "S"
+    },
+    "decision": "hold-mixed-positive-evidence",
+    "candidateId": null,
+    "reason": "外を回すロス、前が残るスローで差し切り、成長の記載。例外的Sの複合根拠になり得るため機械的に下げず保留。"
+  },
+  {
+    "horseName": "タイセイボーグ",
+    "sourceIndex": 4,
+    "original": {
+      "linkVerification": {
+        "officialDate": "2025/12/14",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106900/9C",
+        "verifiedAt": "2026-11-27T06:12:03.174Z",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFinish": 3,
+        "source": "jra-official-history",
+        "officialGoing": "良",
+        "officialFieldSize": 18
+      },
+      "raceRef": {
+        "track": "芝1600",
+        "trackCondition": "良",
+        "surface": "芝",
+        "raceNumber": 11,
+        "name": "阪神JF",
+        "date": "2025/12/14",
+        "venue": "阪神",
+        "raceName": "阪神JF",
+        "r": 11,
+        "distance": 1600,
+        "grade": "g1",
+        "dayId": "day-2025-12-14"
+      },
+      "comment": "中団から伸びて3着。ペース流れて差し有利の展開が向いた。外回しすぎずスタートもきれた。",
+      "name": "阪神JF",
+      "track": "阪神芝1600",
+      "eval": "B",
+      "raceId": "race_day-2025-12-14_%E9%98%AA%E7%A5%9E_11"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "タイセイボーグ",
+    "sourceIndex": 5,
+    "original": {
+      "eval": "B",
+      "linkVerification": {
+        "officialFieldSize": 10,
+        "officialDate": "2025/10/25",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106900/9C",
+        "officialGoing": "稍重",
+        "source": "jra-official-history",
+        "verifiedAt": "2026-11-27T06:12:03.174Z",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "going"
+        ],
+        "officialFinish": 3
+      },
+      "track": "東京芝1600稍重",
+      "comment": "やや出遅れて後方内から伸びて3着。内からうまく伸びてきたがスタートの出遅れが致命的。上位は前の馬。評価下げる必要はない。",
+      "raceId": "race_day-2025-10-25_%E6%9D%B1%E4%BA%AC_11",
+      "raceRef": {
+        "trackCondition": "稍重",
+        "venue": "東京",
+        "surface": "芝",
+        "raceName": "アルテミスS",
+        "r": 11,
+        "grade": "g3",
+        "dayId": "day-2025-10-25",
+        "distance": 1600,
+        "track": "芝1600",
+        "raceNumber": 11,
+        "name": "アルテミスS",
+        "date": "2025/10/25"
+      },
+      "name": "アルテミスS"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "タイセイボーグ",
+    "sourceIndex": 6,
+    "original": {
+      "linkVerification": {
+        "officialFinish": 2,
+        "officialDate": "2025/8/24",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106900/9C",
+        "verifiedAt": "2026-11-27T06:12:03.174Z",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFieldSize": 10,
+        "officialGoing": "良",
+        "source": "jra-official-history"
+      },
+      "raceRef": {
+        "r": 11,
+        "trackCondition": "良",
+        "track": "芝1600",
+        "raceNumber": 11,
+        "date": "2025/8/24",
+        "surface": "芝",
+        "raceName": "新潟2歳S",
+        "venue": "新潟",
+        "name": "新潟2歳S",
+        "distance": 1600,
+        "grade": "g3",
+        "dayId": "day-2025-08-24"
+      },
+      "name": "新潟2歳S",
+      "raceId": "race_day-2025-08-24_%E6%96%B0%E6%BD%9F_11",
+      "comment": "スタート五分で中団前目から伸びて2着。スムーズな競馬で馬場の良いところ走れた。勝ち馬とは差を詰めれず。距離対応もギリギリなところありG1などでは馬体増えて成長できるかどうか。",
+      "track": "新潟芝1600",
+      "eval": "A"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-f748a68aaae1",
+    "reason": "2着でもスムーズに馬場の良いところを走り、勝ち馬には差を詰め切れずと明記。Aより標準B案。"
+  },
+  {
+    "horseName": "タイセイボーグ",
+    "sourceIndex": 7,
+    "original": {
+      "raceRef": {
+        "date": "2025/8/9",
+        "trackCondition": "良",
+        "raceName": "ダリア賞",
+        "raceNumber": 8,
+        "name": "ダリア賞",
+        "distance": 1400,
+        "r": 8,
+        "track": "芝1400",
+        "surface": "芝",
+        "dayId": "day-2025-08-09",
+        "grade": "g3",
+        "venue": "新潟"
+      },
+      "eval": "A",
+      "raceId": "race_day-2025-08-09_%E6%96%B0%E6%BD%9F_8",
+      "comment": "出遅れて後方から伸びて2着。スローペースで内前有利の展開を後方外から早めに押し上げながらも最後まで足使えた。勝ち馬はマイペースで加速ラップ。スタート課題も能力は見せた。控えれるならマイルでも？プラス10キロ",
+      "track": "新潟芝1400",
+      "name": "ダリア賞",
+      "linkVerification": {
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106900/9C",
+        "verifiedAt": "2026-11-27T06:12:03.174Z",
+        "officialFinish": 2,
+        "officialFieldSize": 9,
+        "officialDate": "2025/8/9",
+        "source": "jra-official-history",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialGoing": "良"
+      }
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "タイセイボーグ",
+    "sourceIndex": 8,
+    "original": {
+      "eval": "A",
+      "track": "阪神芝1400",
+      "name": "新馬2025/6/21",
+      "comment": "先行して伸びて1着。スムーズな競馬で内前有利の展開が向いた。",
+      "raceId": "race_day-2025-06-21_%E9%98%AA%E7%A5%9E_5",
+      "raceRef": {
+        "date": "2025/6/21",
+        "dayId": "day-2025-06-21",
+        "venue": "阪神",
+        "raceName": "2歳新馬",
+        "name": "2歳新馬",
+        "raceNumber": 5,
+        "r": 5,
+        "track": "芝1400",
+        "surface": "芝",
+        "distance": 1400,
+        "grade": "new",
+        "trackCondition": "良"
+      },
+      "linkVerification": {
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106900/9C",
+        "officialDate": "2025/6/21",
+        "officialFinish": 1,
+        "officialFieldSize": 12,
+        "officialGoing": "良",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "date-in-review"
+        ],
+        "verifiedAt": "2026-11-27T06:12:03.174Z"
+      }
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-b81c9bb45afc",
+    "reason": "新馬勝ちだがスムーズな先行で内前有利の展開が向いたと明記。Aより標準B案。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 0,
+    "original": {
+      "comment": "5着。4角14〜15番手の集団から上がり34.6秒（最速）。勝ち馬から0.4秒差。4角から着順を上げた。流石にうしろすぎ",
+      "track": "東京ダ1400",
+      "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+      "eval": "B",
+      "name": "霜月ステークス"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 1,
+    "original": {
+      "eval": "B",
+      "name": "テレビ静岡賞",
+      "track": "東京ダ1400",
+      "comment": "後方から伸びて1着。スローペースの展開を大外一気で差しきれた。馬群密集したのがよかった可能性はあるが上がりは優秀。スタート課題で上のクラスでは展開待ち"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 2,
+    "original": {
+      "eval": "B",
+      "comment": "後方から伸びきれず4着。内前有利の展開が向かず後ろすぎたがいい足使っていた。展開待ち",
+      "name": "桶狭間S",
+      "track": "中京ダ1400"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 3,
+    "original": {
+      "eval": "B",
+      "track": "京都ダ1400稍重",
+      "name": "東大路S",
+      "comment": "行き足つかず中団後ろから伸びて3着。タフな展開もいい足使えた。展開待ちで京都はあっている。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 4,
+    "original": {
+      "eval": "F",
+      "track": "中京ダ1400",
+      "comment": "スタートイマイチで後方から伸びきれず11着。直線時点で後ろすぎた。ノーチャンス。",
+      "name": "豊明S"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 5,
+    "original": {
+      "eval": "A",
+      "comment": "中団後ろから伸びて3着。ダートでも足使えた。時計悪くないがもう少し位置取れるとベスト",
+      "track": "阪神ダ1400",
+      "name": "鳴門S"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 6,
+    "original": {
+      "comment": "中団から伸びきれず5着。内をロスなく走ったがやや競り負け。大きく負けているわけではない。足はためれた。1400はやはりあっていそう。",
+      "name": "長岡京S",
+      "eval": "D",
+      "track": "京都芝1400"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 7,
+    "original": {
+      "track": "阪神芝1200",
+      "comment": "中団後ろから伸びきれず8着。内を走れたが位置悪かった。スタートもう少し。1400の方が良いような",
+      "eval": "D",
+      "name": "道頓堀S"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 8,
+    "original": {
+      "eval": "D",
+      "track": "京都芝1400",
+      "name": "渡月橋S",
+      "comment": "スタート悪くなく中団前目から伸びきれず6着。外伸び馬場が向いて止まってはいないがきれ負けの印象。もう少し上がりかかった方が良さそう。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 9,
+    "original": {
+      "comment": "スタート五分で中団から伸びず。終始外を回すロスがあり内有利の展開が向かず。距離も長いため度外視可能。",
+      "name": "夢洲S",
+      "eval": "F",
+      "track": "阪神芝1600"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 10,
+    "original": {
+      "track": "中距離芝1400稍重",
+      "comment": "先行して伸びて1着。スムーズな競馬で展開向いた。揉まれてどうか",
+      "eval": "B",
+      "name": "岡崎特別"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 11,
+    "original": {
+      "eval": "C",
+      "comment": "スタートイマイチで中団後方から伸びて３着。ペースやや流れて展開向いた？馬場荒れてきて前も止まる流れが良かった。大外ぶん回し。スタート改善すればもっと僅差か",
+      "track": "中京芝1400",
+      "name": "2勝クラス"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 12,
+    "original": {
+      "name": "2勝クラス",
+      "comment": "スタート五分で中団から伸びきれず５着。直線進路なく追い出しが遅れるロスがあった。休み明けでプラス22キロ。評価下げず。次走良くなれば",
+      "eval": "A",
+      "track": "中京芝1200次走小注目"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 13,
+    "original": {
+      "eval": "C",
+      "track": "札幌芝1200稍重",
+      "comment": "行き足つかず後方まま。後ろすぎたかつ詰まって追えていない。",
+      "name": "札幌スポニチ賞"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 14,
+    "original": {
+      "eval": "C",
+      "track": "函館芝1200",
+      "name": "湯の川温泉特別",
+      "comment": "スタート五分も中団後ろから伸びきれず8着。大きくは負けていない。ペースが早くなく後ろすぎたか。大きくは負けていないが1200だとやや位置悪くなる可能性ある。時計早い方がパフォーマンス良い"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 15,
+    "original": {
+      "name": "1勝クラス",
+      "track": "函館芝1200",
+      "comment": "スタート悪くなかったが控えて5番手から伸びて1着。ハナ争いに参加せず一つ後ろから伸びるという理想的な競馬。2戦目で早いペースになれることができた印象。休み明け2戦目で良化していた。完璧なレース",
+      "eval": "S"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-1c643b09bf51",
+    "reason": "理想的な位置でハナ争いに加わらず完璧なレースと明記。良化は認めるが例外的SではなくB案。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 16,
+    "original": {
+      "name": "1勝クラス",
+      "eval": "C",
+      "comment": "スタート悪くなく中団前目につけたが追走に苦労したのか押し通しの競馬で直線は中断後方から伸びきれず10着。休み明けでプラス12キロのため見直しは可能。最後まで止まってはいないが1200のペースで戸惑った可能性も。",
+      "track": "函館芝1200"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 17,
+    "original": {
+      "comment": "スタートよかったが控えて中団外から８着。スローペースではあったが差し決着で伸び負けており評価はできない。最内枠で何故か終始外を回してはいた。先行した方がよい。",
+      "eval": "D",
+      "track": "阪神芝1600",
+      "name": "1勝クラス"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 18,
+    "original": {
+      "comment": "スタートよく先行して内から伸びて２着。直線一回進路を切り替えるロスがあったため完璧なレースではなかった。マイナス12キロでも走れていた。スローペースで前有利な展開は向いていた？",
+      "eval": "A",
+      "track": "京都芝1400",
+      "name": "1勝クラス"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 19,
+    "original": {
+      "track": "京都芝1600",
+      "comment": "先行して粘って3着。先行した馬では唯一残っており評価できる。距離延長にも対応できており次走もマイルでみたい。小頭数のため次走見たい（カエルムが次走負け）",
+      "eval": "B",
+      "name": "白梅賞"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "sourceIndex": 20,
+    "original": {
+      "eval": "S",
+      "comment": "終始外3番手追走で最後抜け出して１着。前有利の展開が向いたため高評価はできないものの完勝。",
+      "track": "芝1400",
+      "name": "新馬2023/11/25京都5R"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-a17a82ff5ad5",
+    "reason": "前有利の展開が向き高評価できないと明記。完勝の着差より抑制的な本文評価を優先してB案。原文のコース不足は別途保留する。"
+  },
+  {
+    "horseName": "ブラウンラチェット",
+    "sourceIndex": 0,
+    "original": {
+      "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+      "track": "東京ダ1400",
+      "name": "霜月ステークス",
+      "eval": "D",
+      "comment": "15着。4角最後方から上がり36.4秒。勝ち馬から2.6秒差。4角から着順を上げた。通過順位は13→16。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ブラウンラチェット",
+    "sourceIndex": 1,
+    "original": {
+      "track": "中山ダ1200重",
+      "name": "ラジオ日本賞",
+      "comment": "スタート五分も行き足つかず後方まま。着順ほど着差はなく後ろすぎた。良馬場も未知",
+      "eval": "F"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ブラウンラチェット",
+    "sourceIndex": 2,
+    "original": {
+      "eval": "B",
+      "track": "福島芝1800",
+      "comment": "行き足ついて先行して伸びきれず11着。ロスなく走れたがペース流れて上位は差し馬。現状まだ厳しいか。マイルがベストでは？",
+      "name": "福島牝馬S"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ブラウンラチェット",
+    "sourceIndex": 3,
+    "original": {
+      "eval": "D",
+      "track": "小倉芝2000",
+      "comment": "スタートよく逃げて粘りきれず13着。マイペースで走れたがジリ足。プラス14キロで馬体戻せはした。次走控えられるか。着順ほど負けてはいない。",
+      "name": "小倉牝馬S"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ブラウンラチェット",
+    "sourceIndex": 4,
+    "original": {
+      "eval": "D",
+      "comment": "スタート五分で中団につけたが折り合い欠いてズルズル後退。大敗で出直し。輸送すると全くダメな印象。",
+      "track": "京都芝2000",
+      "name": "秋華賞"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ブラウンラチェット",
+    "sourceIndex": 5,
+    "original": {
+      "track": "東京芝2400",
+      "comment": "中団後ろから伸びきれず7着。4コーナーで早めに仕掛ける馬がおり若干位置下げてしまったか。上位とやや着差ある。距離もやや長そう。",
+      "name": "オークス",
+      "eval": "D"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ブラウンラチェット",
+    "sourceIndex": 6,
+    "original": {
+      "eval": "C",
+      "track": "阪神芝1600稍重",
+      "comment": "出遅れて後方内から伸びきれず9着。致命的な出遅れで内を走っていた。枠も流石に厳しく評価下げず。馬体戻って走れてはいた",
+      "name": "桜花賞"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-5282bb9bffdd",
+    "reason": "9着でも致命的な出遅れ・内枠の不利があり評価を下げずと明記。実際スムーズな記載はなく非勝利の悲観不要基準でA案。"
+  },
+  {
+    "horseName": "ブラウンラチェット",
+    "sourceIndex": 7,
+    "original": {
+      "track": "京都芝1600",
+      "name": "阪神JF",
+      "eval": "D",
+      "comment": "スタート早くなく中団後方から伸びきれず16着。差しの届く展開向いていた。折り合い欠いておりリズム崩したか。馬体も大きく減っていた。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ブラウンラチェット",
+    "sourceIndex": 8,
+    "original": {
+      "eval": "B",
+      "track": "東京芝1600",
+      "comment": "スタートよく先行して内から伸びて1着。ロスなく立ち回れて完璧な競馬だったため着差以上の評価はできないが加速ラップでの勝利で地力高い。",
+      "name": "アルテミスS"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ブラウンラチェット",
+    "sourceIndex": 9,
+    "original": {
+      "eval": "S",
+      "name": "新馬2024/9/16",
+      "track": "中山芝1800",
+      "comment": "スタート悪くなく先行して早めに仕掛けて直線伸びて1着。自分から動いて勝ち切れた。完勝だった。"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-cf2817120ce1",
+    "reason": "自分から動いて完勝した点は評価するが、時計やラップ等の例外的Sの裏付け不足。A案。"
+  }
+]

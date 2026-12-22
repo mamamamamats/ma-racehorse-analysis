@@ -1,0 +1,48 @@
+[
+  {
+    "horseName": "タイセイボーグ",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023106900/",
+    "unlinkedReviews": 1,
+    "status": 200,
+    "discoveredFrom": "../20261220-source-investigation/yahoo-result.body.gz",
+    "retrievedAt": "2026-12-22T00:00:28.971635+00:00",
+    "file": "horse-1.html.gz",
+    "sha256": "1309aaca5028e83f743b68a01fa835f2b3ca6684c83ee2e3213cf5dde3295fb6"
+  },
+  {
+    "horseName": "ヤマニンアストロン",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021106594/",
+    "unlinkedReviews": 20,
+    "status": 200,
+    "discoveredFrom": "maintenance/historical-review-links/daily-maintenance/20261221-1500/shimotsuki-result.html.gz",
+    "retrievedAt": "2026-12-22T00:00:30.302392+00:00",
+    "file": "horse-2.html.gz",
+    "sha256": "4148e4f4d42225a94dc00c596e1d3f10190c72439506be82684014c3197dc499"
+  },
+  {
+    "horseName": "ブラウンラチェット",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022104994/",
+    "unlinkedReviews": 9,
+    "status": 200,
+    "discoveredFrom": "maintenance/historical-review-links/daily-maintenance/20261221-1500/shimotsuki-result.html.gz",
+    "retrievedAt": "2026-12-22T00:00:30.836497+00:00",
+    "file": "horse-3.html.gz",
+    "sha256": "50fa2de64d5c09c4a212c05ac9aa8b6d6f6bd8866b2839df199fa9f11c0e17c9"
+  },
+  {
+    "source": "sportsnavi",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2609010411",
+    "status": 200,
+    "file": "tulip-index.html.gz",
+    "retrievedAt": "2026-12-22T00:01:43.886045+00:00",
+    "sha256": "f553430fd29dd2e03ee294936fc23257c9a9268ef827b6fc7fe404ff508929b7"
+  },
+  {
+    "source": "sportsnavi",
+    "url": "https://sports.yahoo.co.jp/keiba/race/result/2609010411",
+    "status": 200,
+    "file": "tulip-result.html.gz",
+    "retrievedAt": "2026-12-22T00:01:44.937398+00:00",
+    "sha256": "ab63454f4f1731dd42a54dc3c7f00db79a9926646a1f7d51aa8e4195903b2bb9"
+  }
+]
