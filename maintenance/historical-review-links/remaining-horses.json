@@ -43652,19 +43652,19 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261223-1100",
-    "finishedAtUTC": "2026-12-23T02:06:05.457729+00:00",
+    "run": "20261223-1300",
+    "finishedAtUTC": "2026-12-23T04:05:54.907274+00:00",
     "source": "sportsnavi",
     "masterExportedAt": "2026-12-22T15:04:43.467Z",
     "httpRequests": 3,
     "fetchedHorseProfiles": 3,
-    "historyRows": 29,
-    "reviewsScreened": 28,
-    "stagedUnlinkedReviews": 16,
+    "historyRows": 15,
+    "reviewsScreened": 12,
+    "stagedUnlinkedReviews": 12,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 3,
-    "pendingGradeCandidates": 125,
-    "priorApprovedRespected": 1,
+    "newGradeCandidates": 1,
+    "pendingGradeCandidates": 126,
+    "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
     "oldUnappliedLinks": 5,
@@ -43672,8 +43672,8 @@
     "dbWrites": 0,
     "dbErrors": 0,
     "resultCasesChecked": 3,
-    "resultCasesWithDiscrepancy": 2,
-    "stagedUnlinkedReviewsCumulative": 138,
+    "resultCasesWithDiscrepancy": 3,
+    "stagedUnlinkedReviewsCumulative": 150,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44700,6 +44700,17 @@
       ],
       "totalReviewsInSource": 28,
       "report": "maintenance/historical-review-links/daily-maintenance/20261223-1100/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261223-1300",
+      "horseNames": [
+        "ロードジェネシス",
+        "アーバンガール",
+        "アスクサヴァイバル"
+      ],
+      "totalReviewsInSource": 12,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261223-1300/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
