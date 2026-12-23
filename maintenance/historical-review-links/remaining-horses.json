@@ -43652,28 +43652,28 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261223-0900",
-    "finishedAtUTC": "2026-12-23T00:06:04.324852+00:00",
+    "run": "20261223-1100",
+    "finishedAtUTC": "2026-12-23T02:06:05.457729+00:00",
     "source": "sportsnavi",
     "masterExportedAt": "2026-12-22T15:04:43.467Z",
     "httpRequests": 3,
-    "fetchedHorseProfiles": 1,
-    "historyRows": 8,
-    "reviewsScreened": 8,
-    "stagedUnlinkedReviews": 1,
+    "fetchedHorseProfiles": 3,
+    "historyRows": 29,
+    "reviewsScreened": 28,
+    "stagedUnlinkedReviews": 16,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 4,
-    "pendingGradeCandidates": 122,
-    "priorApprovedRespected": 0,
+    "newGradeCandidates": 3,
+    "pendingGradeCandidates": 125,
+    "priorApprovedRespected": 1,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
     "oldUnappliedLinks": 5,
     "dbReads": 0,
     "dbWrites": 0,
     "dbErrors": 0,
-    "resultCasesChecked": 1,
-    "resultCasesWithDiscrepancy": 1,
-    "stagedUnlinkedReviewsCumulative": 122,
+    "resultCasesChecked": 3,
+    "resultCasesWithDiscrepancy": 2,
+    "stagedUnlinkedReviewsCumulative": 138,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44689,6 +44689,17 @@
       ],
       "totalReviewsInSource": 8,
       "report": "maintenance/historical-review-links/daily-maintenance/20261223-0900/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261223-1100",
+      "horseNames": [
+        "ビアンカネーヴェ",
+        "ワールドキッス",
+        "レーヴレジェンド"
+      ],
+      "totalReviewsInSource": 28,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261223-1100/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
