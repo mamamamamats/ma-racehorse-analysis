@@ -43652,18 +43652,18 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261222-1500",
-    "finishedAtUTC": "2026-12-22T06:02:13.743647+00:00",
+    "run": "20261223-0900",
+    "finishedAtUTC": "2026-12-23T00:06:04.324852+00:00",
     "source": "sportsnavi",
-    "masterExportedAt": "2026-12-21T14:55:32.776Z",
-    "httpRequests": 5,
-    "fetchedHorseProfiles": 3,
-    "historyRows": 59,
-    "reviewsScreened": 34,
-    "stagedUnlinkedReviews": 6,
+    "masterExportedAt": "2026-12-22T15:04:43.467Z",
+    "httpRequests": 3,
+    "fetchedHorseProfiles": 1,
+    "historyRows": 8,
+    "reviewsScreened": 8,
+    "stagedUnlinkedReviews": 1,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 5,
-    "pendingGradeCandidates": 123,
+    "newGradeCandidates": 4,
+    "pendingGradeCandidates": 122,
     "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
@@ -43672,7 +43672,8 @@
     "dbWrites": 0,
     "dbErrors": 0,
     "resultCasesChecked": 1,
-    "stagedUnlinkedReviewsCumulative": 121,
+    "resultCasesWithDiscrepancy": 1,
+    "stagedUnlinkedReviewsCumulative": 122,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44679,6 +44680,15 @@
       ],
       "totalReviewsInSource": 34,
       "report": "maintenance/historical-review-links/daily-maintenance/20261222-1500/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261223-0900",
+      "horseNames": [
+        "メリディアンスター"
+      ],
+      "totalReviewsInSource": 8,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261223-0900/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],

@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-39eeafd1a1da",
+      "horseName": "メリディアンスター",
+      "sourceIndex": 2,
+      "original": {
+        "raceId": "race_day-2026-06-06_%E6%9D%B1%E4%BA%AC_11",
+        "comment": "中団から伸びて1着。スムーズな競馬も力のある2着馬を差しきれた。時計悪くないが未だ揉まれていない。",
+        "linkVerification": {
+          "officialFieldSize": 15,
+          "officialGoing": "良",
+          "officialFinish": 1,
+          "verifiedAt": "2026-11-27T06:33:50.270Z",
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022100905/CE",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialDate": "2026/6/6"
+        },
+        "track": "東京ダ1400",
+        "name": "麦秋S",
+        "eval": "S",
+        "raceRef": {
+          "raceName": "麦秋S",
+          "trackCondition": "良",
+          "raceNumber": 11,
+          "distance": 1400,
+          "date": "2026/6/6",
+          "dayId": "day-2026-06-06",
+          "venue": "東京",
+          "track": "ダート1400",
+          "r": 11,
+          "grade": "g3",
+          "surface": "ダート",
+          "name": "麦秋S"
+        }
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "スムーズな完勝と相手比較は評価するが、時計は悪くない程度で揉まれる課題もある。例外的Sの裏付け不足でA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-23",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-39eeafd1a1da",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-acb9bda13600",
+      "horseName": "メリディアンスター",
+      "sourceIndex": 4,
+      "original": {
+        "raceId": "race_day-2025-10-25_%E6%9D%B1%E4%BA%AC_7",
+        "name": "1勝クラス",
+        "raceRef": {
+          "dayId": "day-2025-10-25",
+          "venue": "東京",
+          "track": "ダート1400",
+          "trackCondition": "稍重",
+          "grade": "1s",
+          "raceNumber": 7,
+          "surface": "ダート",
+          "r": 7,
+          "raceName": "3歳以上1勝クラス",
+          "date": "2025/10/25",
+          "name": "3歳以上1勝クラス",
+          "distance": 1400
+        },
+        "eval": "S",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "officialDate": "2025/10/25",
+          "officialGoing": "稍重",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialFieldSize": 16,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022100905/CE",
+          "verifiedAt": "2026-11-27T06:33:50.270Z",
+          "officialFinish": 1
+        },
+        "comment": "中団前目から早めに仕掛けて伸びて1着。砂を被らず前有利の展開と馬場が向いたが着差をつけて完勝。時計も優秀。良馬場で砂をかぶってどうか。",
+        "track": "東京ダ1400稍重"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "前有利の展開と馬場が向き、砂も被らず勝利。時計と着差のみでSにせずB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-23",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-acb9bda13600",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-b07f0d98e73b",
+      "horseName": "メリディアンスター",
+      "sourceIndex": 5,
+      "original": {
+        "raceId": "race_day-2025-08-23_%E6%9C%AD%E5%B9%8C_7",
+        "name": "1勝クラス",
+        "comment": "後方から早めに仕掛けて伸びきれず5着。うまく馬群の間をついたが若干後ろ。スタート課題も位置取れればなくはない。",
+        "eval": "D",
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialGoing": "稍重",
+          "officialFieldSize": 14,
+          "verifiedAt": "2026-11-27T06:33:50.270Z",
+          "officialDate": "2025/8/23",
+          "source": "jra-official-history",
+          "officialFinish": 5,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022100905/CE"
+        },
+        "raceRef": {
+          "grade": "1s",
+          "raceName": "3歳以上1勝クラス",
+          "raceNumber": 7,
+          "dayId": "day-2025-08-23",
+          "track": "芝1500",
+          "venue": "札幌",
+          "distance": 1500,
+          "r": 7,
+          "name": "3歳以上1勝クラス",
+          "date": "2025/8/23",
+          "trackCondition": "稍重",
+          "surface": "芝"
+        },
+        "track": "札幌芝1500稍重"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "5着でも位置が後ろだった課題を記す一方で、位置を取れれば可能性ありとの内容。Dより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-23",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-3f5a73e7ac96",
+      "horseName": "メリディアンスター",
+      "sourceIndex": 7,
+      "original": {
+        "name": "新馬2024/8/17",
+        "eval": "S",
+        "comment": "スタートよく逃げて押し切って1着。マイペースの逃げだった為素直に高評価はできない。着差をつけて完勝。",
+        "track": "札幌芝1500"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "マイペースの逃げで素直に高評価できないと明記。着差より否定評価を優先してSからB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-23",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-3f5a73e7ac96",
+          "status": null,
+          "approval": null
+        }
+      ]
+    }
+  ]
+}

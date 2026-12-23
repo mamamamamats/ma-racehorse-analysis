@@ -1,8 +1,8 @@
 {
-  "run": "20261222-1500",
-  "report": "maintenance/historical-review-links/daily-maintenance/20261222-1500/README.md",
-  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261222-1500/grade-candidates.json",
-  "pendingGradeCandidates": 118,
+  "run": "20261223-0900",
+  "report": "maintenance/historical-review-links/daily-maintenance/20261223-0900/README.md",
+  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261223-0900/grade-candidates.json",
+  "pendingGradeCandidates": 122,
   "newPreparedReviews": 0,
   "nextBatch": "batch-105",
   "dbReads": 0,
@@ -74,15 +74,16 @@
     "maintenance/historical-review-links/daily-maintenance/20261222-0900/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261222-1100/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261222-1300/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261222-1500/grade-candidates.json"
+    "maintenance/historical-review-links/daily-maintenance/20261222-1500/grade-candidates.json",
+    "maintenance/historical-review-links/daily-maintenance/20261223-0900/grade-candidates.json"
   ],
-  "newGradeCandidates": 5,
-  "applyHandoff": "New apply-ready0; old5 holds/2 horses unresolved offline. Sportsnavi121 staged originals held for coverage, discrepancies and source-aware immutable pipeline.123 grades awaiting approval. DB0. Next Dec23 09:00 use nextSportsnaviHorseQueue.",
+  "newGradeCandidates": 4,
+  "applyHandoff": "Sportsnavi1 profile8 rows,8 reviews,1 result checked; frame discrepancy held. Staged1,cumulative122; apply-ready0. Old5 holds;122 grades awaiting approval. Prior5 explicit grades saved, never reapply. DB0.",
   "lastApplyResult": "no-applicable-confirmed-links",
   "lastApplyDbReads": 0,
   "lastApplyDbWrites": 0,
   "lastApplyCheckedAt": "2026-12-22T07:34:43.240401+00:00",
-  "pendingGradeCandidatesToday": 0,
+  "pendingGradeCandidatesToday": 4,
   "pendingGradeCandidatesCarried": 118,
   "lastGradeApprovalAt": "2026-12-18T13:36:26.916557+00:00",
   "lastGradeApprovalSavedReviews": 32,
@@ -97,7 +98,7 @@
   "cachedOfficialHistories": "maintenance/historical-review-links/batch-102/official-histories.json",
   "officialAcquisitionResumed": true,
   "officialAcquisitionAutomationUpdatedAt": "2026-12-09T15:37:17.018345+00:00",
-  "nextPreparationScheduledAt": "2026-12-23T09:00:00+09:00",
+  "nextPreparationScheduledAt": "2026-12-23T11:00:00+09:00",
   "lastApplyDbErrors": 0,
   "lastApplySavedReviews": 0,
   "lastManualApplyReport": "maintenance/historical-review-links/daily-maintenance/20261218-manual-dec19/README.md",
@@ -120,7 +121,8 @@
   "lastGradeApprovalDbErrors": 0,
   "lastPublicJsonRefreshReport": "maintenance/historical-review-links/daily-maintenance/20261218-manual-dec19/README.md",
   "pendingGradeCandidateFiles": [
-    "maintenance/review-grade-audit/20261223-five-approved/remaining-pending.json"
+    "maintenance/review-grade-audit/20261223-five-approved/remaining-pending.json",
+    "maintenance/historical-review-links/daily-maintenance/20261223-0900/grade-candidates.json"
   ],
   "lastPublicScheduleRefresh": {
     "date": "2026/12/13",
@@ -170,8 +172,8 @@
   "latestSourceInvestigation": "maintenance/historical-review-links/daily-maintenance/20261220-source-investigation/README.md",
   "preferredHistorySource": "sportsnavi",
   "sourcePolicy": "スポーツナビ優先。取得可能な馬から準備し、取得元を区別。拒否時は同一サイトを反復しない。",
-  "sportsnaviPreparationReport": "maintenance/historical-review-links/daily-maintenance/20261222-1500/README.md",
-  "nextSportsnaviHorseQueue": "maintenance/historical-review-links/daily-maintenance/20261222-1500/next-horses.json",
+  "sportsnaviPreparationReport": "maintenance/historical-review-links/daily-maintenance/20261223-0900/README.md",
+  "nextSportsnaviHorseQueue": "maintenance/historical-review-links/daily-maintenance/20261223-0900/next-horses.json",
   "preparationAutomationSourcePolicyUpdated": true,
   "lastManualGradeApprovalReport": "maintenance/review-grade-audit/20261223-five-approved/README.md"
 }
