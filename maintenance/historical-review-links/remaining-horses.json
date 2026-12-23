@@ -43652,18 +43652,18 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261223-1300",
-    "finishedAtUTC": "2026-12-23T04:05:54.907274+00:00",
+    "run": "20261223-1500",
+    "finishedAtUTC": "2026-12-23T06:04:53.114863+00:00",
     "source": "sportsnavi",
     "masterExportedAt": "2026-12-22T15:04:43.467Z",
-    "httpRequests": 3,
-    "fetchedHorseProfiles": 3,
-    "historyRows": 15,
-    "reviewsScreened": 12,
-    "stagedUnlinkedReviews": 12,
+    "httpRequests": 1,
+    "fetchedHorseProfiles": 1,
+    "historyRows": 4,
+    "reviewsScreened": 4,
+    "stagedUnlinkedReviews": 4,
     "newPreparedReviews": 0,
     "newGradeCandidates": 1,
-    "pendingGradeCandidates": 126,
+    "pendingGradeCandidates": 127,
     "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
@@ -43671,9 +43671,9 @@
     "dbReads": 0,
     "dbWrites": 0,
     "dbErrors": 0,
-    "resultCasesChecked": 3,
-    "resultCasesWithDiscrepancy": 3,
-    "stagedUnlinkedReviewsCumulative": 150,
+    "resultCasesChecked": 1,
+    "resultCasesWithDiscrepancy": 1,
+    "stagedUnlinkedReviewsCumulative": 154,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44711,6 +44711,15 @@
       ],
       "totalReviewsInSource": 12,
       "report": "maintenance/historical-review-links/daily-maintenance/20261223-1300/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261223-1500",
+      "horseNames": [
+        "キタノエーシン"
+      ],
+      "totalReviewsInSource": 4,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261223-1500/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
