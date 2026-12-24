@@ -1,0 +1,19 @@
+✔ missing reviews do not shift alignment: each review matches its own official facts (7.05481ms)
+✔ two official starts remain ambiguous even if only one appears in app starting lists (0.377859ms)
+✔ same course alone or vague generic text does not authorize a link (1.677279ms)
+✔ incomplete official history, different horse identity, missing app cards and duplicate targets are held (2.211432ms)
+✔ first-sentence own placing supports kanji and ignores another horse and position numbers (0.317105ms)
+✔ course, explicit going, age restriction and obstacle type must agree (1.623597ms)
+✔ date-and-venue in a debut title can validate identity without assuming review chronology (0.899013ms)
+✔ only grade changes; latest links, comments, order and update precondition are retained (6.200954ms)
+✔ changed, ambiguous or conflicting records are skipped and pending decisions rejected (0.932237ms)
+✔ F requires explicit approval; approved F excludes the run without changing its text (0.576458ms)
+✔ D corrections require explicit approval and retain all other review fields (1.133227ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 295.194039

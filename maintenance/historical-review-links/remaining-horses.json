@@ -43652,19 +43652,19 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261224-1100",
-    "finishedAtUTC": "2026-12-24T02:02:30.780929+00:00",
+    "run": "20261224-1300",
+    "finishedAtUTC": "2026-12-24T04:04:50.489265+00:00",
     "source": "sportsnavi",
     "masterExportedAt": "2026-12-23T15:02:46.507Z",
     "httpRequests": 3,
     "fetchedHorseProfiles": 3,
-    "historyRows": 62,
-    "reviewsScreened": 50,
-    "stagedUnlinkedReviews": 21,
+    "historyRows": 33,
+    "reviewsScreened": 30,
+    "stagedUnlinkedReviews": 18,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 11,
-    "pendingGradeCandidates": 145,
-    "priorApprovedRespected": 2,
+    "newGradeCandidates": 10,
+    "pendingGradeCandidates": 155,
+    "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
     "oldUnappliedLinks": 5,
@@ -43673,7 +43673,7 @@
     "dbErrors": 0,
     "resultCasesChecked": 3,
     "resultCasesWithDiscrepancy": 0,
-    "stagedUnlinkedReviewsCumulative": 202,
+    "stagedUnlinkedReviewsCumulative": 220,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44742,6 +44742,17 @@
       ],
       "totalReviewsInSource": 50,
       "report": "maintenance/historical-review-links/daily-maintenance/20261224-1100/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261224-1300",
+      "horseNames": [
+        "カムニャック",
+        "ギャラボーグ",
+        "クイーンズウォーク"
+      ],
+      "totalReviewsInSource": 30,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261224-1300/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
