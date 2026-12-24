@@ -1,0 +1,76 @@
+[
+  {
+    "horseName": "ラヴァンダ",
+    "original": {
+      "comment": "スタート良かったが控えて中団から伸びて2着。内をロスなく立ち回れて完璧な競馬。勝ち馬にはきれ負け。",
+      "linkVerification": {
+        "officialDate": "2025/3/15",
+        "verifiedAt": "2026-11-26T10:27:08.727Z",
+        "officialFinish": 2,
+        "source": "jra-official-history",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021107098/E2",
+        "officialFieldSize": 15
+      },
+      "name": "難波S",
+      "eval": "A",
+      "raceRef": {
+        "track": "芝1800",
+        "r": 10,
+        "date": "2025/3/15",
+        "raceName": "難波S",
+        "dayId": "day-2025-03-15",
+        "surface": "芝",
+        "distance": 1800,
+        "trackCondition": "良",
+        "name": "難波S",
+        "venue": "阪神",
+        "grade": "g3",
+        "raceNumber": 10
+      },
+      "raceId": "race_day-2025-03-15_%E9%98%AA%E7%A5%9E_10",
+      "track": "阪神芝1800"
+    },
+    "prior": [
+      {
+        "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/plan.json",
+        "id": "RG-3e346b9c3372",
+        "status": "apply",
+        "approval": {
+          "type": "user-explicit",
+          "dateJST": "2026-12-16",
+          "scope": "着差以上に評価できないはB。非勝利で悲観不要はA、スムーズ記載ならB。非勝利Sは原則禁止。"
+        }
+      }
+    ],
+    "decision": "respect-prior-approval"
+  },
+  {
+    "horseName": "ラヴァンダ",
+    "original": {
+      "name": "フローラS",
+      "comment": "スタートよく先行して内から伸びて２着。内をロスなく立ち回れてはいたが直線進路が狭いところを通ってはいた。ほぼ完璧な競馬だったものの距離延長には対応した。",
+      "eval": "A",
+      "track": "東京芝2000"
+    },
+    "prior": [
+      {
+        "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/plan.json",
+        "id": "RG-51a9dbc113c4",
+        "status": "apply",
+        "approval": {
+          "type": "user-explicit",
+          "dateJST": "2026-12-16",
+          "scope": "着差以上に評価できないはB。非勝利で悲観不要はA、スムーズ記載ならB。非勝利Sは原則禁止。"
+        }
+      }
+    ],
+    "decision": "respect-prior-approval"
+  }
+]

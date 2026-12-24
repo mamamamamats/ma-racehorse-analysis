@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-fa521da3bdf2",
+      "horseName": "ショウナンザナドゥ",
+      "sourceIndex": 5,
+      "original": {
+        "eval": "C",
+        "name": "スワンS",
+        "comment": "中団やや後ろ外から伸びきれず10着。超高速馬場で外回すロスがありハイペースの展開でもあり外回した馬はほぼ全滅。評価下げる必要はない。",
+        "track": "京都芝1400"
+      },
+      "proposedGrade": "A",
+      "confidence": "高",
+      "reason": "10着でも高速馬場で外を回すロス、外を回った馬が全滅し評価を下げる必要はないと明記。実際スムーズの記載なしでA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-e388c22b28ca",
+      "horseName": "ショウナンザナドゥ",
+      "sourceIndex": 9,
+      "original": {
+        "eval": "A",
+        "comment": "スタート五分も控えて中団後ろから伸びて1着。ハイペースで差し有利の展開が向いた。輸送なく馬体戻った。スタート",
+        "name": "フィリーズレビュー",
+        "track": "阪神芝1400"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "ハイペースで差し有利の展開が向いた勝利と明記。馬体回復は評価するがAより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-46dfc1675eef",
+      "horseName": "ショウナンザナドゥ",
+      "sourceIndex": 11,
+      "original": {
+        "name": "阪神JF",
+        "comment": "行き足ついて先行して伸びきれず4着。差し有利の展開な中早めに仕掛けており悲観する必要はない。地力は示した。",
+        "eval": "C",
+        "track": "京都芝1600 次走注目"
+      },
+      "proposedGrade": "A",
+      "confidence": "高",
+      "reason": "4着でも差し有利の中で早めに仕掛け、悲観不要・地力を示したと明記。A案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-a601251c4fec",
+      "horseName": "ショウナンザナドゥ",
+      "sourceIndex": 13,
+      "original": {
+        "name": "2歳未勝利",
+        "track": "京都芝1600",
+        "comment": "スタートよく先行して番手から抜け出して圧勝。スムーズな競馬だったが勝ち時計は優秀で他馬が相手になっていない。上のクラスで間違いなく上位争いをしそうな一頭。",
+        "eval": "S"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "スムーズな圧勝と優秀な時計は評価するが、例外的Sを裏付ける独立した追加根拠不足。未勝利のクラスだけでなく本文からA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-a601251c4fec",
+          "status": null,
+          "approval": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+          "id": "RG-a601251c4fec",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+          "id": "RG-a601251c4fec",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-fdf6e5c2a3dd",
+      "horseName": "ショウナンザナドゥ",
+      "sourceIndex": 14,
+      "original": {
+        "name": "新馬2024/6/1",
+        "track": "京都芝1600",
+        "comment": "スタートよく先行して2着。スムーズな競馬ではあったが勝ち馬とは位置取りの差で悲観する必要はない。時計は優秀で後ろは大きく離しているため次走勝ち負け可能。",
+        "eval": "A"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "2着で悲観不要だが実際スムーズと明記。時計と後続差は評価しつつユーザー基準でB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-ea14ce768edd",
+      "horseName": "セキトバイースト",
+      "sourceIndex": 5,
+      "original": {
+        "eval": "D",
+        "comment": "スタート悪くなく先行して伸びきれず6着。ロスなく走れたが外が伸びる馬場で差し有利の展開が向かない中思ったより粘れた。タフな馬場と京都が得意。",
+        "name": "エリザベス女王杯",
+        "track": "京都芝2200"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "6着でも差し有利が向かない中で思ったより粘れたと記載。一方ロスなく走れたためAまで上げずDからB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-38b3b3c36998",
+      "horseName": "セキトバイースト",
+      "sourceIndex": 8,
+      "original": {
+        "eval": "S",
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021103975/66",
+          "officialFieldSize": 17,
+          "officialDate": "2025/5/25",
+          "officialFinish": 1,
+          "verifiedAt": "2026-11-26T23:00:45.874Z",
+          "source": "jra-official-history"
+        },
+        "comment": "スタート悪くなく中団から早めに仕掛けて伸びて1着。かなりタフなペースも早じかけで完勝。タフな馬場、展開が全てハマった印象でベストな条件だったか。",
+        "raceRef": {
+          "trackCondition": "稍重",
+          "raceName": "都大路S",
+          "venue": "京都",
+          "r": 11,
+          "raceNumber": 11,
+          "distance": 1800,
+          "name": "都大路S",
+          "surface": "芝",
+          "date": "2025/5/25",
+          "dayId": "day-2025-05-25",
+          "grade": "g3",
+          "track": "芝1800"
+        },
+        "track": "京都芝1800稍重",
+        "raceId": "race_day-2025-05-25_%E4%BA%AC%E9%83%BD_11",
+        "name": "都大路S"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "タフな馬場と展開が全てハマったベスト条件と明記。完勝のみでSとせずB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-38b3b3c36998",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-88f37f264fc1",
+      "horseName": "セキトバイースト",
+      "sourceIndex": 11,
+      "original": {
+        "name": "壇ノ浦S",
+        "track": "小倉芝1800",
+        "comment": "先行して伸びて1着。スムーズな競馬で内前有利の展開が向いた。",
+        "eval": "A"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "スムーズな先行で内前有利の展開が向いたと明記。Aより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-24bb7bb36877",
+      "horseName": "セキトバイースト",
+      "sourceIndex": 14,
+      "original": {
+        "eval": "D",
+        "track": "阪神芝1600",
+        "name": "桜花賞",
+        "comment": "スタートよく一回待って先行争いが終わった後に二の足で先行して直線伸び切れず7着。この馬もかなり頑張ったが上位が強すぎた。スムーズな競馬ではあったが地力は示した。"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "7着でも頑張って地力を示したと記す一方、スムーズな競馬だったと明記。DからB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-58c5b010bfe6",
+      "horseName": "ラヴァンダ",
+      "sourceIndex": 7,
+      "original": {
+        "comment": "スタート悪くなく中団前目から伸びて1着。終始外を回すロスがありながら勝ちきれた。早い足使って差し切った。マイル~2000まで走れる。内の馬が故障馬を避ける不利があり外をスムーズに走った馬が上位。",
+        "eval": "S",
+        "linkVerification": {
+          "officialDate": "2025/9/14",
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021107098/E2",
+          "officialFieldSize": 11,
+          "verifiedAt": "2026-11-26T10:27:08.727Z",
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        },
+        "raceId": "race_day-2025-09-14_%E9%98%AA%E7%A5%9E_10",
+        "name": "仲秋S",
+        "raceRef": {
+          "venue": "阪神",
+          "date": "2025/9/14",
+          "grade": "g3",
+          "trackCondition": "良",
+          "raceName": "仲秋S",
+          "track": "芝1600",
+          "distance": 1600,
+          "surface": "芝",
+          "r": 10,
+          "name": "仲秋S",
+          "raceNumber": 10,
+          "dayId": "day-2025-09-14"
+        },
+        "track": "阪神芝1600"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "外を回すロスは評価するが、内の馬が故障馬を避ける不利を受け、外をスムーズに走れた馬が上位だったと明記。例外的SにせずB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-58c5b010bfe6",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-cf510225887b",
+      "horseName": "ラヴァンダ",
+      "sourceIndex": 9,
+      "original": {
+        "raceRef": {
+          "venue": "京都",
+          "distance": 2000,
+          "raceNumber": 10,
+          "grade": "op",
+          "date": "2025/5/24",
+          "trackCondition": "稍重",
+          "track": "芝2000",
+          "raceName": "シドニーT",
+          "dayId": "day-2025-05-24",
+          "name": "シドニーT",
+          "surface": "芝",
+          "r": 10
+        },
+        "track": "京都芝2000稍重",
+        "raceId": "race_day-2025-05-24_%E4%BA%AC%E9%83%BD_10",
+        "eval": "A",
+        "name": "シドニーT",
+        "linkVerification": {
+          "officialFieldSize": 8,
+          "verifiedAt": "2026-11-26T10:27:08.727Z",
+          "officialFinish": 2,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021107098/E2",
+          "officialDate": "2025/5/24"
+        },
+        "comment": "逃げて粘って2着。超どスローペースで展開は向いた。瞬発力活かす方があっている？"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着で超スローペースの展開が向いたと明記。標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": []
+    }
+  ]
+}

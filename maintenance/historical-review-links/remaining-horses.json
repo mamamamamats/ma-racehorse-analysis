@@ -43652,19 +43652,19 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261224-0900",
-    "finishedAtUTC": "2026-12-24T00:07:21.415853+00:00",
+    "run": "20261224-1100",
+    "finishedAtUTC": "2026-12-24T02:02:30.780929+00:00",
     "source": "sportsnavi",
     "masterExportedAt": "2026-12-23T15:02:46.507Z",
     "httpRequests": 3,
     "fetchedHorseProfiles": 3,
-    "historyRows": 71,
+    "historyRows": 62,
     "reviewsScreened": 50,
-    "stagedUnlinkedReviews": 27,
+    "stagedUnlinkedReviews": 21,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 7,
-    "pendingGradeCandidates": 134,
-    "priorApprovedRespected": 0,
+    "newGradeCandidates": 11,
+    "pendingGradeCandidates": 145,
+    "priorApprovedRespected": 2,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
     "oldUnappliedLinks": 5,
@@ -43673,7 +43673,7 @@
     "dbErrors": 0,
     "resultCasesChecked": 3,
     "resultCasesWithDiscrepancy": 0,
-    "stagedUnlinkedReviewsCumulative": 181,
+    "stagedUnlinkedReviewsCumulative": 202,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44731,6 +44731,17 @@
       ],
       "totalReviewsInSource": 50,
       "report": "maintenance/historical-review-links/daily-maintenance/20261224-0900/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261224-1100",
+      "horseNames": [
+        "ショウナンザナドゥ",
+        "セキトバイースト",
+        "ラヴァンダ"
+      ],
+      "totalReviewsInSource": 50,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261224-1100/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
