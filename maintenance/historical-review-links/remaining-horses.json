@@ -43652,18 +43652,18 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261223-1500",
-    "finishedAtUTC": "2026-12-23T06:04:53.114863+00:00",
+    "run": "20261224-0900",
+    "finishedAtUTC": "2026-12-24T00:07:21.415853+00:00",
     "source": "sportsnavi",
-    "masterExportedAt": "2026-12-22T15:04:43.467Z",
-    "httpRequests": 1,
-    "fetchedHorseProfiles": 1,
-    "historyRows": 4,
-    "reviewsScreened": 4,
-    "stagedUnlinkedReviews": 4,
+    "masterExportedAt": "2026-12-23T15:02:46.507Z",
+    "httpRequests": 3,
+    "fetchedHorseProfiles": 3,
+    "historyRows": 71,
+    "reviewsScreened": 50,
+    "stagedUnlinkedReviews": 27,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 1,
-    "pendingGradeCandidates": 127,
+    "newGradeCandidates": 7,
+    "pendingGradeCandidates": 134,
     "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
@@ -43671,9 +43671,9 @@
     "dbReads": 0,
     "dbWrites": 0,
     "dbErrors": 0,
-    "resultCasesChecked": 1,
-    "resultCasesWithDiscrepancy": 1,
-    "stagedUnlinkedReviewsCumulative": 154,
+    "resultCasesChecked": 3,
+    "resultCasesWithDiscrepancy": 0,
+    "stagedUnlinkedReviewsCumulative": 181,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44720,6 +44720,17 @@
       ],
       "totalReviewsInSource": 4,
       "report": "maintenance/historical-review-links/daily-maintenance/20261223-1500/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261224-0900",
+      "horseNames": [
+        "スズハローム",
+        "オフトレイル",
+        "ビッグシーザー"
+      ],
+      "totalReviewsInSource": 50,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261224-0900/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],

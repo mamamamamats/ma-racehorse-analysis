@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-5f11223d41d0",
+      "horseName": "スズハローム",
+      "sourceIndex": 4,
+      "original": {
+        "raceRef": {
+          "r": 11,
+          "venue": "京都",
+          "raceName": "洛陽S",
+          "name": "洛陽S",
+          "track": "芝1600",
+          "dayId": "day-2026-02-14",
+          "distance": 1600,
+          "date": "2026/2/14",
+          "raceNumber": 11,
+          "trackCondition": "良",
+          "surface": "芝",
+          "grade": "g3"
+        },
+        "track": "京都芝1600",
+        "comment": "後方から伸びて1着。外のび馬場は向いたがいい足使えた。以前の足が使えるようになってきた。",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "officialDate": "2026/2/14",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102020105018/F8",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFieldSize": 14,
+          "officialFinish": 1,
+          "verifiedAt": "2026-11-26T10:27:08.693Z"
+        },
+        "eval": "S",
+        "name": "洛陽S",
+        "raceId": "race_day-2026-02-14_%E4%BA%AC%E9%83%BD_11"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "外伸びの馬場が向いた勝利で、良い脚と復調以外に例外的Sの根拠不足。B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-5f11223d41d0",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-88a8836d3d21",
+      "horseName": "スズハローム",
+      "sourceIndex": 10,
+      "original": {
+        "track": "中山芝1200",
+        "comment": "スタート良かったが控えて中団外から伸びきれず6着。内前有利の展開向かず外を回すロス。悲観する必要はない。",
+        "eval": "B",
+        "name": "ラピスラズリS"
+      },
+      "proposedGrade": "A",
+      "confidence": "高",
+      "reason": "6着でも内前有利が向かず外を回すロス、悲観不要と明記。実際スムーズの記載はなくA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-d33f9b041410",
+      "horseName": "スズハローム",
+      "sourceIndex": 12,
+      "original": {
+        "name": "CBC賞",
+        "raceRef": {
+          "distance": 1200,
+          "grade": "g2",
+          "r": 11,
+          "date": "2024/8/18",
+          "raceNumber": 11,
+          "surface": "芝",
+          "raceName": "CBC賞",
+          "name": "CBC賞",
+          "trackCondition": "良",
+          "venue": "中京",
+          "dayId": "day-2024-08-18",
+          "track": "芝1200"
+        },
+        "eval": "A",
+        "comment": "ロケットスタートだったが控えて中団前目から伸びて2着。内前有利の展開が向いていたため素直に高評価はできない。スタートよすぎたからそのまま逃げても良かったか。",
+        "linkVerification": {
+          "officialFieldSize": 18,
+          "officialDate": "2024/8/18",
+          "officialFinish": 2,
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-26T10:27:08.693Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102020105018/F8"
+        },
+        "raceId": "race_day-2024-08-18_%E4%B8%AD%E4%BA%AC_11",
+        "track": "中京芝1200"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着で内前有利の展開が向き素直に高評価できないと明記。Aより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-f5e458e42e26",
+      "horseName": "スズハローム",
+      "sourceIndex": 16,
+      "original": {
+        "eval": "C",
+        "track": "京都芝1600",
+        "name": "清水ステークス",
+        "comment": "中団後方から追い込んで三着。外は伸びるとは言っても直線に入った時に上位の馬よりもさらに２、３等分外を回していたため評価できる。"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "3着で外伸びでも上位馬よりさらに外を回すロスがあり評価できると明記。CよりA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-a753425ebb9f",
+      "horseName": "オフトレイル",
+      "sourceIndex": 5,
+      "original": {
+        "eval": "S",
+        "comment": "スタートイマイチで中団後方から伸びて1着。ハイペースの展開が向いて馬群をうまく捌けた。時計は非常に優秀でレコード。末脚は素晴らしい",
+        "name": "スワンS",
+        "track": "京都芝1400"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "レコードと末脚は評価するがハイペースが向き馬群を上手く捌けたと明記。例外的SではなくB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-a753425ebb9f",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-8193345628fc",
+      "horseName": "オフトレイル",
+      "sourceIndex": 6,
+      "original": {
+        "comment": "スタート五分で中団から伸び2着。最内枠活かしてロスなく開幕週の馬場が向いた。ペース流れて差しの届く展開も向いた。末脚は堅実。マイルはあっている",
+        "linkVerification": {
+          "officialGoing": "良",
+          "verifiedAt": "2026-11-29T05:06:24.627Z",
+          "source": "jra-official-history",
+          "officialFieldSize": 18,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 2,
+          "officialDate": "2025/7/27",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021110031/A2"
+        },
+        "name": "関屋記念",
+        "eval": "A",
+        "raceId": "race_day-2025-07-27_%E6%96%B0%E6%BD%9F_7",
+        "raceRef": {
+          "distance": 1600,
+          "trackCondition": "良",
+          "name": "関屋記念",
+          "surface": "芝",
+          "date": "2025/7/27",
+          "dayId": "day-2025-07-27",
+          "raceName": "関屋記念",
+          "venue": "新潟",
+          "raceNumber": 7,
+          "track": "芝1600",
+          "grade": "g2",
+          "r": 7
+        },
+        "track": "新潟芝1600"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着で最内枠・開幕週の馬場・差しが届く展開のいずれも向いたと明記。AよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-6743486f2bcf",
+      "horseName": "オフトレイル",
+      "sourceIndex": 11,
+      "original": {
+        "name": "スワンS",
+        "comment": "後方から伸びて2着。馬場展開が向いていた。末脚は良い。広いコースで",
+        "track": "京都芝1400",
+        "eval": "A"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着で馬場と展開が向いたと明記。末脚は評価するが標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": []
+    }
+  ]
+}
