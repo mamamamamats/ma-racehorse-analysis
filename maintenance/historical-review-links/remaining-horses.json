@@ -43652,18 +43652,18 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261224-1300",
-    "finishedAtUTC": "2026-12-24T04:04:50.489265+00:00",
+    "run": "20261224-1500",
+    "finishedAtUTC": "2026-12-24T06:02:08.934577+00:00",
     "source": "sportsnavi",
     "masterExportedAt": "2026-12-23T15:02:46.507Z",
     "httpRequests": 3,
     "fetchedHorseProfiles": 3,
-    "historyRows": 33,
-    "reviewsScreened": 30,
+    "historyRows": 22,
+    "reviewsScreened": 20,
     "stagedUnlinkedReviews": 18,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 10,
-    "pendingGradeCandidates": 155,
+    "newGradeCandidates": 5,
+    "pendingGradeCandidates": 160,
     "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
@@ -43672,8 +43672,8 @@
     "dbWrites": 0,
     "dbErrors": 0,
     "resultCasesChecked": 3,
-    "resultCasesWithDiscrepancy": 0,
-    "stagedUnlinkedReviewsCumulative": 220,
+    "resultCasesWithDiscrepancy": 1,
+    "stagedUnlinkedReviewsCumulative": 238,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44753,6 +44753,17 @@
       ],
       "totalReviewsInSource": 30,
       "report": "maintenance/historical-review-links/daily-maintenance/20261224-1300/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261224-1500",
+      "horseNames": [
+        "コウソクグルーヴ",
+        "ダンデノン",
+        "ニシノサリーナ"
+      ],
+      "totalReviewsInSource": 20,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261224-1500/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],

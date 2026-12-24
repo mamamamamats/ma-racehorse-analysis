@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-ae2036adeaf7",
+      "horseName": "コウソクグルーヴ",
+      "sourceIndex": 1,
+      "original": {
+        "eval": "D",
+        "track": "中山ダ1200重",
+        "comment": "スタートイマイチもまくっていって伸びきれず6着。ロスの多い競馬。評価下げる必要はないが着差ある。",
+        "name": "未勝利"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "6着でも出遅れ後のまくりでロスが多く、評価を下げる必要はないと明記。着差は留保するが実際スムーズの記載なしでA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-08e13aefa04f",
+      "horseName": "コウソクグルーヴ",
+      "sourceIndex": 4,
+      "original": {
+        "track": "新潟芝1600",
+        "eval": "D",
+        "comment": "スタート早くなく中断後ろから伸び切れず4着。内前有利の展開が向いていないため評価を下げる必要はない。",
+        "name": "2歳未勝利"
+      },
+      "proposedGrade": "A",
+      "confidence": "高",
+      "reason": "4着でも内前有利が向かず評価を下げる必要はないと明記。実際スムーズの記載はなくA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-cfc490cabc87",
+      "horseName": "ダンデノン",
+      "sourceIndex": 3,
+      "original": {
+        "eval": "A",
+        "track": "阪神芝1400稍重",
+        "comment": "番手から伸びて2着。スムーズな競馬で前有利の展開が向いた。力は出しきれて勝ち馬に完敗。休み明け。",
+        "name": "1勝クラス"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着でスムーズかつ前有利の展開が向き、力を出し切って勝ち馬に完敗と明記。AよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-a75f85bbfb3c",
+      "horseName": "ダンデノン",
+      "sourceIndex": 5,
+      "original": {
+        "eval": "S",
+        "comment": "逃げて押し切って1着。マイペースで走れたが加速ラップで勝利できた。次走控えてどうか",
+        "track": "京都芝1600",
+        "name": "未勝利"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "マイペースで逃げた加速ラップの勝利。加速ラップは評価するが控えた際の課題があり例外的SにせずB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-a75f85bbfb3c",
+          "status": null,
+          "approval": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+          "id": "RG-a75f85bbfb3c",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+          "id": "RG-a75f85bbfb3c",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-f90a62fe83b5",
+      "horseName": "ニシノサリーナ",
+      "sourceIndex": 6,
+      "original": {
+        "eval": "S",
+        "name": "新馬2026/1/12",
+        "track": "京都芝1600",
+        "comment": "逃げて押し切って1着。マイペースで走れたが圧勝。控えて走れるか時計早くなってどうか。"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "マイペースの逃げで圧勝も、控えた場合と時計が速まった場合への課題を明記。勝ち方のみでSにせずB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-24",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-f90a62fe83b5",
+          "status": null,
+          "approval": null
+        }
+      ]
+    }
+  ]
+}
