@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-fc685161144a",
+      "horseName": "ハワイアンティアレ",
+      "sourceIndex": 3,
+      "original": {
+        "comment": "出遅れて後方から伸びきれず10着。内に入れてロスなく走ったが後ろすぎた。スローペースで上がりがかなり早い展開。着順ほど大きくは負けていない。展開待ちでハンデ軽かった。",
+        "eval": "D",
+        "name": "錦S",
+        "track": "京都芝1600"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "10着でも後方でスローの展開が向かず着順ほど大きく負けていないと記載。一方内をロスなく走れておりAではなくDからB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-25",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-0b4b20872f25",
+      "horseName": "ハワイアンティアレ",
+      "sourceIndex": 7,
+      "original": {
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021105255/CD",
+          "officialFinish": 6,
+          "verifiedAt": "2026-11-26T10:27:08.688Z",
+          "source": "jra-official-history",
+          "officialFieldSize": 11,
+          "officialDate": "2025/9/14"
+        },
+        "comment": "中団やや後ろから伸びきれず6着。スタート若干つまづいた。4コーナーで故障した馬を避けるロスあった。もう少し位置とって勝負できれば。",
+        "name": "仲秋S",
+        "raceRef": {
+          "name": "仲秋S",
+          "trackCondition": "良",
+          "date": "2025/9/14",
+          "distance": 1600,
+          "raceNumber": 10,
+          "surface": "芝",
+          "grade": "g3",
+          "raceName": "仲秋S",
+          "venue": "阪神",
+          "track": "芝1600",
+          "dayId": "day-2025-09-14",
+          "r": 10
+        },
+        "track": "阪神芝1600",
+        "eval": "D",
+        "raceId": "race_day-2025-09-14_%E9%98%AA%E7%A5%9E_10"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "6着でスタートの躓きと故障馬を避けるロスがあり位置を取れれば勝負可能と記載。実際スムーズの記載はなくA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-25",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-e78d7dffdc92",
+      "horseName": "ハワイアンティアレ",
+      "sourceIndex": 9,
+      "original": {
+        "eval": "A",
+        "name": "舞子特別",
+        "linkVerification": {
+          "officialFinish": 1,
+          "verifiedAt": "2026-11-26T10:27:08.688Z",
+          "officialDate": "2025/6/21",
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021105255/CD",
+          "officialFieldSize": 13,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        },
+        "raceId": "race_day-2025-06-21_%E9%98%AA%E7%A5%9E_9",
+        "track": "阪神芝1600",
+        "comment": "スタート早くなく中団後方から伸びて1着。位置取り悪かったがペース流れて展開は向いた。ペース流れて持続力勝負の方があっている。",
+        "raceRef": {
+          "surface": "芝",
+          "r": 9,
+          "name": "舞子特別",
+          "raceNumber": 9,
+          "date": "2025/6/21",
+          "raceName": "舞子特別",
+          "distance": 1600,
+          "grade": "op",
+          "venue": "阪神",
+          "track": "芝1600",
+          "dayId": "day-2025-06-21",
+          "trackCondition": "良"
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "位置は後ろだったがペースが流れて展開が向いた勝利と明記。Aより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-25",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-253de009dd7e",
+      "horseName": "ハワイアンティアレ",
+      "sourceIndex": 15,
+      "original": {
+        "comment": "スタートやや行き足つかず後方から伸びきれず8着。後ろすぎたため大きく評価を下げる必要はないがスタート改善しないと厳しい競馬が続く。",
+        "track": "東京芝1800",
+        "name": "スイートピーS",
+        "eval": "D"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "8着でも後ろすぎたため大きく評価を下げる必要はないと明記。実際スムーズの記載はなくA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-25",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-69248c2e8ff2",
+      "horseName": "マイネルチケット",
+      "sourceIndex": 5,
+      "original": {
+        "track": "東京芝1400",
+        "name": "奥多摩S",
+        "comment": "中断後ろ内から伸びて1着。足溜まったがいい足で完勝。近走の相手はOP,重賞でも好走しているため上のクラスでも",
+        "linkVerification": {
+          "officialFinish": 1,
+          "source": "jra-official-history",
+          "officialFieldSize": 18,
+          "verifiedAt": "2026-11-27T00:02:10.836Z",
+          "officialDate": "2025/11/15",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106768/BF",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        },
+        "raceRef": {
+          "distance": 1400,
+          "venue": "東京",
+          "dayId": "day-2025-11-15",
+          "surface": "芝",
+          "date": "2025/11/15",
+          "raceName": "奥多摩S",
+          "trackCondition": "良",
+          "grade": "g3",
+          "r": 10,
+          "raceNumber": 10,
+          "name": "奥多摩S",
+          "track": "芝1400"
+        },
+        "raceId": "race_day-2025-11-15_%E6%9D%B1%E4%BA%AC_10",
+        "eval": "S"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "鋭い脚で完勝し相手の好走も評価するが、例外的Sを裏付ける時計・ラップ・不利克服等の追加根拠不足。A案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-25",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-69248c2e8ff2",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-1ab909ad08bc",
+      "horseName": "マイネルチケット",
+      "sourceIndex": 11,
+      "original": {
+        "comment": "スタートよく4番手から伸びて2着。スムーズな競馬で着差以上の評価はできない。勝ち馬との差もない。綺麗な馬場はどうか",
+        "eval": "C",
+        "raceRef": {
+          "r": 11,
+          "venue": "東京",
+          "dayId": "day-2024-11-02",
+          "date": "2024/11/2",
+          "grade": "g3",
+          "distance": 1400,
+          "raceNumber": 11,
+          "surface": "芝",
+          "raceName": "京王杯2歳S",
+          "trackCondition": "稍重",
+          "name": "京王杯2歳S",
+          "track": "芝1400"
+        },
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "verifiedAt": "2026-11-27T00:02:10.836Z",
+          "officialFinish": 2,
+          "source": "jra-official-history",
+          "officialFieldSize": 14,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106768/BF",
+          "officialDate": "2024/11/2"
+        },
+        "name": "京王杯2歳S",
+        "raceId": "race_day-2024-11-02_%E6%9D%B1%E4%BA%AC_11",
+        "track": "東京芝1400稍重"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着でスムーズな競馬、着差以上の評価はできないと明記。否定評価を優先するユーザー基準でCからB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-25",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-656cb433a322",
+      "horseName": "マイネルチケット",
+      "sourceIndex": 13,
+      "original": {
+        "eval": "S",
+        "raceRef": {
+          "dayId": "day-2024-09-08",
+          "r": 3,
+          "venue": "中京",
+          "raceNumber": 3,
+          "date": "2024/9/8",
+          "raceName": "2歳未勝利",
+          "surface": "芝",
+          "grade": "un",
+          "distance": 1600,
+          "name": "2歳未勝利",
+          "track": "芝1600",
+          "trackCondition": "良"
+        },
+        "comment": "スタート五分で直線伸びて1着。進路を切り替えるロスがありながら最後よく伸びていた。最後は上がりがかかっているため軽い馬場での瞬発力勝負はどうか。",
+        "name": "2歳未勝利",
+        "raceId": "race_day-2024-09-08_%E4%B8%AD%E4%BA%AC_3",
+        "track": "中京芝1600",
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 1,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106768/BF",
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-27T00:02:10.836Z",
+          "officialDate": "2024/9/8",
+          "officialFieldSize": 7
+        }
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "進路切替のロスを克服し勝利した点は評価するが、終盤上がりがかかり軽い馬場への課題も記載。例外的Sの追加根拠不足でA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-25",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-656cb433a322",
+          "status": null,
+          "approval": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+          "id": "RG-656cb433a322",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null
+        },
+        {
+          "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+          "id": "RG-656cb433a322",
+          "status": "extracted-awaiting-review-not-approved",
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-ab5c3f0d85b8",
+      "horseName": "ララマセラシオン",
+      "sourceIndex": 4,
+      "original": {
+        "track": "阪神芝1400",
+        "name": "阪急杯",
+        "comment": "中団後ろから伸びて2着。ハイペースの展開と開幕週の馬場が向いて内つけたが高速時計でも走れた。ハマった印象はあるもやはり力つけている。",
+        "raceId": "race_day-2026-02-21_%E9%98%AA%E7%A5%9E_11",
+        "raceRef": {
+          "dayId": "day-2026-02-21",
+          "r": 11,
+          "surface": "芝",
+          "raceName": "阪急杯",
+          "name": "阪急杯",
+          "track": "芝1400",
+          "grade": "op",
+          "distance": 1400,
+          "trackCondition": "良",
+          "venue": "阪神",
+          "date": "2026/2/21",
+          "raceNumber": 11
+        },
+        "eval": "A",
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021100935/59",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialDate": "2026/2/21",
+          "source": "jra-official-history",
+          "officialFinish": 2,
+          "officialFieldSize": 18,
+          "verifiedAt": "2026-11-27T00:12:01.725Z"
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着でハイペースと開幕週の馬場が向き内を通れてハマったと明記。成長は評価するがAよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-25",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-f1ea4591063f",
+      "horseName": "ララマセラシオン",
+      "sourceIndex": 8,
+      "original": {
+        "track": "中山芝1600",
+        "name": "2勝クラス",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021100935/59",
+          "verifiedAt": "2026-11-27T00:12:01.725Z",
+          "officialDate": "2025/1/11",
+          "officialFieldSize": 10,
+          "officialFinish": 7
+        },
+        "raceRef": {
+          "date": "2025/1/11",
+          "venue": "中山",
+          "raceName": "4歳以上2勝クラス",
+          "raceNumber": 12,
+          "r": 12,
+          "grade": "2s",
+          "track": "芝1600",
+          "name": "4歳以上2勝クラス",
+          "trackCondition": "良",
+          "surface": "芝",
+          "distance": 1600,
+          "dayId": "day-2025-01-11"
+        },
+        "comment": "後方から伸びきれず7着。内前有利の展開が向いておらず4コーナーでごちゃついて仕掛け遅れたため見直し可能。スタート",
+        "eval": "D",
+        "raceId": "race_day-2025-01-11_%E4%B8%AD%E5%B1%B1_12"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "7着でも内前有利が向かずコーナーでごちゃつき仕掛け遅れて見直し可能と明記。実際スムーズの記載はなくA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-25",
+      "previousDecisions": []
+    }
+  ]
+}

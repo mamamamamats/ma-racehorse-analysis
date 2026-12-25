@@ -1,8 +1,8 @@
 {
-  "run": "20261224-1500",
-  "report": "maintenance/historical-review-links/daily-maintenance/20261224-1500/README.md",
-  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261224-1500/grade-candidates.json",
-  "pendingGradeCandidates": 160,
+  "run": "20261225-0900",
+  "report": "maintenance/historical-review-links/daily-maintenance/20261225-0900/README.md",
+  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261225-0900/grade-candidates.json",
+  "pendingGradeCandidates": 169,
   "newPreparedReviews": 0,
   "nextBatch": "batch-105",
   "dbReads": 0,
@@ -11,7 +11,7 @@
   "lastGradeApprovalReport": "maintenance/review-grade-audit/20261219-runners-approved/README.md",
   "lastApplyRun": "20261224-1630",
   "applyReport": "maintenance/historical-review-links/daily-maintenance/20261224-1630/README.md",
-  "nightlyReport": "maintenance/historical-review-links/daily-maintenance/20261224/README.md",
+  "nightlyReport": "maintenance/historical-review-links/daily-maintenance/20261225/README.md",
   "gradeCandidateFiles": [
     "maintenance/historical-review-links/daily-maintenance/20261208-0900/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261208-1100/grade-candidates.json",
@@ -82,16 +82,17 @@
     "maintenance/historical-review-links/daily-maintenance/20261224-0900/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261224-1100/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261224-1300/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261224-1500/grade-candidates.json"
+    "maintenance/historical-review-links/daily-maintenance/20261224-1500/grade-candidates.json",
+    "maintenance/historical-review-links/daily-maintenance/20261225-0900/grade-candidates.json"
   ],
-  "newGradeCandidates": 5,
-  "applyHandoff": "No eligible new links; old5 holds/2 horses unresolved offline. Sportsnavi238 staged originals held for coverage, discrepancies, source-aware pipeline.160 grades await approval; explicit5 remain saved. DB0. Next Dec25 09:00 use nextSportsnaviHorseQueue.",
+  "newGradeCandidates": 9,
+  "applyHandoff": "Sportsnavi3 profiles56 rows,49 reviews,3 saved-result checks (0 frame discrepancies). Staged15,cumulative253; apply-ready0. Old5 holds;169 grades await approval. Prior explicit5 grades remain saved. DB0.",
   "lastApplyResult": "no-applicable-confirmed-links",
   "lastApplyDbReads": 0,
   "lastApplyDbWrites": 0,
   "lastApplyCheckedAt": "2026-12-24T07:36:49.972173+00:00",
-  "pendingGradeCandidatesToday": 5,
-  "pendingGradeCandidatesCarried": 155,
+  "pendingGradeCandidatesToday": 9,
+  "pendingGradeCandidatesCarried": 160,
   "lastGradeApprovalAt": "2026-12-18T13:36:26.916557+00:00",
   "lastGradeApprovalSavedReviews": 32,
   "lastGradeApprovalTotalSavedReviews": 198,
@@ -105,7 +106,7 @@
   "cachedOfficialHistories": "maintenance/historical-review-links/batch-102/official-histories.json",
   "officialAcquisitionResumed": true,
   "officialAcquisitionAutomationUpdatedAt": "2026-12-09T15:37:17.018345+00:00",
-  "nextPreparationScheduledAt": "2026-12-25T09:00:00+09:00",
+  "nextPreparationScheduledAt": "2026-12-25T11:00:00+09:00",
   "lastApplyDbErrors": 0,
   "lastApplySavedReviews": 0,
   "lastManualApplyReport": "maintenance/historical-review-links/daily-maintenance/20261218-manual-dec19/README.md",
@@ -136,7 +137,8 @@
     "maintenance/historical-review-links/daily-maintenance/20261224-0900/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261224-1100/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261224-1300/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261224-1500/grade-candidates.json"
+    "maintenance/historical-review-links/daily-maintenance/20261224-1500/grade-candidates.json",
+    "maintenance/historical-review-links/daily-maintenance/20261225-0900/grade-candidates.json"
   ],
   "lastPublicScheduleRefresh": {
     "date": "2026/12/13",
@@ -186,8 +188,8 @@
   "latestSourceInvestigation": "maintenance/historical-review-links/daily-maintenance/20261220-source-investigation/README.md",
   "preferredHistorySource": "sportsnavi",
   "sourcePolicy": "スポーツナビ優先。取得可能な馬から準備し、取得元を区別。拒否時は同一サイトを反復しない。",
-  "sportsnaviPreparationReport": "maintenance/historical-review-links/daily-maintenance/20261224-1500/README.md",
-  "nextSportsnaviHorseQueue": "maintenance/historical-review-links/daily-maintenance/20261224-1500/next-horses.json",
+  "sportsnaviPreparationReport": "maintenance/historical-review-links/daily-maintenance/20261225-0900/README.md",
+  "nextSportsnaviHorseQueue": "maintenance/historical-review-links/daily-maintenance/20261225-0900/next-horses.json",
   "preparationAutomationSourcePolicyUpdated": true,
   "lastManualGradeApprovalReport": "maintenance/review-grade-audit/20261223-five-approved/README.md"
 }

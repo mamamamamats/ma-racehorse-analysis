@@ -43652,19 +43652,19 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261224-1500",
-    "finishedAtUTC": "2026-12-24T06:02:08.934577+00:00",
+    "run": "20261225-0900",
+    "finishedAtUTC": "2026-12-25T00:01:37.269637+00:00",
     "source": "sportsnavi",
-    "masterExportedAt": "2026-12-23T15:02:46.507Z",
+    "masterExportedAt": "2026-12-24T14:57:26.320Z",
     "httpRequests": 3,
     "fetchedHorseProfiles": 3,
-    "historyRows": 22,
-    "reviewsScreened": 20,
-    "stagedUnlinkedReviews": 18,
+    "historyRows": 56,
+    "reviewsScreened": 49,
+    "stagedUnlinkedReviews": 15,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 5,
-    "pendingGradeCandidates": 160,
-    "priorApprovedRespected": 0,
+    "newGradeCandidates": 9,
+    "pendingGradeCandidates": 169,
+    "priorApprovedRespected": 1,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
     "oldUnappliedLinks": 5,
@@ -43672,8 +43672,8 @@
     "dbWrites": 0,
     "dbErrors": 0,
     "resultCasesChecked": 3,
-    "resultCasesWithDiscrepancy": 1,
-    "stagedUnlinkedReviewsCumulative": 238,
+    "resultCasesWithDiscrepancy": 0,
+    "stagedUnlinkedReviewsCumulative": 253,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44764,6 +44764,17 @@
       ],
       "totalReviewsInSource": 20,
       "report": "maintenance/historical-review-links/daily-maintenance/20261224-1500/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261225-0900",
+      "horseNames": [
+        "ハワイアンティアレ",
+        "マイネルチケット",
+        "ララマセラシオン"
+      ],
+      "totalReviewsInSource": 49,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261225-0900/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],

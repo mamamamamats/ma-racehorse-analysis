@@ -1,0 +1,55 @@
+[
+  {
+    "horseName": "ハワイアンティアレ",
+    "original": {
+      "raceRef": {
+        "trackCondition": "重",
+        "name": "葉山特別",
+        "date": "2025/5/31",
+        "raceNumber": 10,
+        "raceName": "葉山特別",
+        "surface": "芝",
+        "grade": "op",
+        "distance": 1600,
+        "r": 10,
+        "track": "芝1600",
+        "dayId": "day-2025-05-31",
+        "venue": "東京"
+      },
+      "eval": "A",
+      "track": "東京芝1600重",
+      "name": "葉山特別",
+      "raceId": "race_day-2025-05-31_%E6%9D%B1%E4%BA%AC_10",
+      "comment": "中団後ろから伸びて3着。ロスなく立ち回って直線進路が完璧に開いた。タフな馬場走れた。スタートは課題。",
+      "linkVerification": {
+        "officialDate": "2025/5/31",
+        "officialFinish": 3,
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021105255/CD",
+        "verifiedAt": "2026-11-26T10:27:08.688Z",
+        "officialFieldSize": 16,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "going"
+        ]
+      }
+    },
+    "prior": [
+      {
+        "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/plan.json",
+        "id": "RG-bfceb95f91c2",
+        "status": "apply",
+        "approval": {
+          "type": "user-explicit",
+          "dateJST": "2026-12-16",
+          "scope": "着差以上に評価できないはB。非勝利で悲観不要はA、スムーズ記載ならB。非勝利Sは原則禁止。"
+        }
+      }
+    ],
+    "decision": "respect-prior-approval"
+  }
+]
