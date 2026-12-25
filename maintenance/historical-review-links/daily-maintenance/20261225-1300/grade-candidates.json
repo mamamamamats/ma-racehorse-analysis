@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-9cd290c2c340",
+      "horseName": "エレガンスアスク",
+      "sourceIndex": 4,
+      "original": {
+        "name": "新馬2026/2/10",
+        "track": "京都芝1600",
+        "eval": "S",
+        "comment": "行き足ついて先行して伸びて1着。スローペースの展開が向いてスムーズな競馬も外枠から位置取れて着差つけて快勝。加速ラップ。時計早くなってどうか"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "スローペースが向いたスムーズな勝利と明記。外枠からの位置取りと加速ラップは評価するが例外的Sの根拠としては不足しB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-25",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-9cd290c2c340",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-7b92cbd1f69c",
+      "horseName": "サンダーストラック",
+      "sourceIndex": 5,
+      "original": {
+        "comment": "中団内から伸びて1着。ロスなく走って完璧な競馬。マイルがあっているが早い上がり使えるか。",
+        "track": "京都芝1600",
+        "name": "シンザン記念",
+        "eval": "S"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "内をロスなく走った完璧な競馬と明記。早い上がりへの課題もあり、Sより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-25",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-7b92cbd1f69c",
+          "status": null,
+          "approval": null
+        }
+      ]
+    }
+  ]
+}

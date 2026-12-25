@@ -1,0 +1,384 @@
+{
+  "source": "sportsnavi",
+  "horseName": "サンダーストラック",
+  "title": "競馬 - サンダーストラック データベース - スポーツナビ",
+  "complete": false,
+  "status": "raw-extracted-requires-coverage-and-result-check",
+  "headers": [
+    {
+      "text": "日付",
+      "links": []
+    },
+    {
+      "text": "レース",
+      "links": []
+    },
+    {
+      "text": "着順",
+      "links": []
+    },
+    {
+      "text": "馬番",
+      "links": []
+    },
+    {
+      "text": "騎手(斤量)",
+      "links": []
+    },
+    {
+      "text": "人気(オッズ)",
+      "links": []
+    },
+    {
+      "text": "馬体重",
+      "links": []
+    },
+    {
+      "text": "タイム差",
+      "links": []
+    },
+    {
+      "text": "通過順位上3F",
+      "links": []
+    }
+  ],
+  "rows": [
+    [
+      {
+        "text": "2026/11/15",
+        "links": []
+      },
+      {
+        "text": "オーロ L 東京 芝1400m 18頭",
+        "links": [
+          "/keiba/race/index/2605050411"
+        ]
+      },
+      {
+        "text": "14",
+        "links": []
+      },
+      {
+        "text": "4",
+        "links": []
+      },
+      {
+        "text": "A.プーシャン(56.5)",
+        "links": [
+          "/keiba/directory/jockey/05678/"
+        ]
+      },
+      {
+        "text": "6(10.0)",
+        "links": []
+      },
+      {
+        "text": "530(+12)",
+        "links": []
+      },
+      {
+        "text": "1:21.6(+1.2)",
+        "links": []
+      },
+      {
+        "text": "08-0734.6",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/10/12",
+        "links": []
+      },
+      {
+        "text": "スワン GII 京都 芝1400m 18頭",
+        "links": [
+          "/keiba/race/index/2608040511"
+        ]
+      },
+      {
+        "text": "4",
+        "links": []
+      },
+      {
+        "text": "8",
+        "links": []
+      },
+      {
+        "text": "吉村 誠之助(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01216/"
+        ]
+      },
+      {
+        "text": "13(32.7)",
+        "links": []
+      },
+      {
+        "text": "518(-12)",
+        "links": []
+      },
+      {
+        "text": "1:19.4(+0.2)",
+        "links": []
+      },
+      {
+        "text": "06-0633.8",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/07/26",
+        "links": []
+      },
+      {
+        "text": "関屋記 GIII 新潟 芝1600m 14頭",
+        "links": [
+          "/keiba/race/index/2604020207"
+        ]
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "丸山 元気(54.0)",
+        "links": [
+          "/keiba/directory/jockey/01127/"
+        ]
+      },
+      {
+        "text": "9(14.3)",
+        "links": []
+      },
+      {
+        "text": "530(+2)",
+        "links": []
+      },
+      {
+        "text": "1:35.5(+3.1)",
+        "links": []
+      },
+      {
+        "text": "07-0736.9",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/05/10",
+        "links": []
+      },
+      {
+        "text": "NHK GI 東京 芝1600m 18頭",
+        "links": [
+          "/keiba/race/index/2605020611"
+        ]
+      },
+      {
+        "text": "7",
+        "links": []
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "C.ルメール(57.0)",
+        "links": [
+          "/keiba/directory/jockey/05339/"
+        ]
+      },
+      {
+        "text": "7(17.0)",
+        "links": []
+      },
+      {
+        "text": "528(+10)",
+        "links": []
+      },
+      {
+        "text": "1:32.1(+0.6)",
+        "links": []
+      },
+      {
+        "text": "06-0534.8",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/04/04",
+        "links": []
+      },
+      {
+        "text": "チャー GIII 阪神 芝1600m 14頭",
+        "links": [
+          "/keiba/race/index/2609020311"
+        ]
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "6",
+        "links": []
+      },
+      {
+        "text": "C.ルメール(57.0)",
+        "links": [
+          "/keiba/directory/jockey/05339/"
+        ]
+      },
+      {
+        "text": "1(2.8)",
+        "links": []
+      },
+      {
+        "text": "518(-6)",
+        "links": []
+      },
+      {
+        "text": "1:35.8(+1.7)",
+        "links": []
+      },
+      {
+        "text": "04-0835.1",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/01/12",
+        "links": []
+      },
+      {
+        "text": "シンザ GIII 京都 芝1600m 16頭",
+        "links": [
+          "/keiba/race/index/2608010511"
+        ]
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "3",
+        "links": []
+      },
+      {
+        "text": "T.ハマーハンセン(57.0)",
+        "links": [
+          "/keiba/directory/jockey/05676/"
+        ]
+      },
+      {
+        "text": "9(19.5)",
+        "links": []
+      },
+      {
+        "text": "524(+4)",
+        "links": []
+      },
+      {
+        "text": "1:33.4(-0.1)",
+        "links": []
+      },
+      {
+        "text": "05-0534.4",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/11/16",
+        "links": []
+      },
+      {
+        "text": "黄菊賞 京都 芝2000m 8頭",
+        "links": [
+          "/keiba/race/index/2508040409"
+        ]
+      },
+      {
+        "text": "5",
+        "links": []
+      },
+      {
+        "text": "3",
+        "links": []
+      },
+      {
+        "text": "C.ルメール(56.0)",
+        "links": [
+          "/keiba/directory/jockey/05339/"
+        ]
+      },
+      {
+        "text": "3(5.3)",
+        "links": []
+      },
+      {
+        "text": "520(0)",
+        "links": []
+      },
+      {
+        "text": "2:01.8(+0.5)",
+        "links": []
+      },
+      {
+        "text": "03-05-03-0335.1",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/09/15",
+        "links": []
+      },
+      {
+        "text": "新馬 中山 芝1600m 13頭",
+        "links": [
+          "/keiba/race/index/2506040505"
+        ]
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "7",
+        "links": []
+      },
+      {
+        "text": "C.ルメール(55.0)",
+        "links": [
+          "/keiba/directory/jockey/05339/"
+        ]
+      },
+      {
+        "text": "2(2.8)",
+        "links": []
+      },
+      {
+        "text": "520",
+        "links": []
+      },
+      {
+        "text": "1:36.9(-0.0)",
+        "links": []
+      },
+      {
+        "text": "08-07-0434.2",
+        "links": []
+      }
+    ]
+  ],
+  "rowCount": 8
+}

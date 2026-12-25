@@ -43652,18 +43652,18 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261225-1100",
-    "finishedAtUTC": "2026-12-25T02:05:58.476355+00:00",
+    "run": "20261225-1300",
+    "finishedAtUTC": "2026-12-25T03:58:54.415056+00:00",
     "source": "sportsnavi",
     "masterExportedAt": "2026-12-24T14:57:26.320Z",
     "httpRequests": 3,
     "fetchedHorseProfiles": 3,
-    "historyRows": 52,
-    "reviewsScreened": 33,
-    "stagedUnlinkedReviews": 16,
+    "historyRows": 20,
+    "reviewsScreened": 18,
+    "stagedUnlinkedReviews": 15,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 5,
-    "pendingGradeCandidates": 174,
+    "newGradeCandidates": 2,
+    "pendingGradeCandidates": 176,
     "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
@@ -43672,8 +43672,8 @@
     "dbWrites": 0,
     "dbErrors": 0,
     "resultCasesChecked": 3,
-    "resultCasesWithDiscrepancy": 1,
-    "stagedUnlinkedReviewsCumulative": 269,
+    "resultCasesWithDiscrepancy": 0,
+    "stagedUnlinkedReviewsCumulative": 284,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44786,6 +44786,17 @@
       ],
       "totalReviewsInSource": 33,
       "report": "maintenance/historical-review-links/daily-maintenance/20261225-1100/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261225-1300",
+      "horseNames": [
+        "エレガンスアスク",
+        "サンダーストラック",
+        "ザバルガド"
+      ],
+      "totalReviewsInSource": 18,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261225-1300/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],

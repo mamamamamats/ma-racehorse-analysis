@@ -1,0 +1,300 @@
+[
+  {
+    "horseName": "エレガンスアスク",
+    "sourceIndex": 0,
+    "original": {
+      "track": "阪神芝1600",
+      "comment": "スタートよく先行して伸びきれず6着。スローペースの展開が向いてスムーズな競馬で伸び負け。手応えよく抜け出しそうなところから止まった。上がり早すぎた？",
+      "eval": "C",
+      "name": "3歳以上1勝クラス"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "エレガンスアスク",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "スタートよく先行して伸びて2着。内をロスなく立ち回れて開幕週の馬場とスローペースの展開が向いた。力出し切った。休み明けプラス24キロ",
+      "name": "3歳以上1勝クラス",
+      "track": "阪神芝1600",
+      "eval": "B"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "エレガンスアスク",
+    "sourceIndex": 2,
+    "original": {
+      "eval": "D",
+      "comment": "スタート五分で中団後ろから伸びきれず8着。内でロスなく足をためて力だしきれた。現状上位には力負けで出直し。条件戦から。",
+      "track": "阪神芝1600",
+      "name": "桜花賞"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "エレガンスアスク",
+    "sourceIndex": 3,
+    "original": {
+      "track": "阪神芝1600",
+      "name": "チューリップ賞",
+      "comment": "スタート五分で中団前目から伸びきれず7着。内を走れたがどスローペースで折り合いかいた。大きくは止まっていないが折り合いついてどこまで",
+      "eval": "D"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "エレガンスアスク",
+    "sourceIndex": 4,
+    "original": {
+      "name": "新馬2026/2/10",
+      "track": "京都芝1600",
+      "eval": "S",
+      "comment": "行き足ついて先行して伸びて1着。スローペースの展開が向いてスムーズな競馬も外枠から位置取れて着差つけて快勝。加速ラップ。時計早くなってどうか"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-9cd290c2c340",
+    "reason": "スローペースが向いたスムーズな勝利と明記。外枠からの位置取りと加速ラップは評価するが例外的Sの根拠としては不足しB案。"
+  },
+  {
+    "horseName": "サンダーストラック",
+    "sourceIndex": 0,
+    "original": {
+      "name": "オーロカップ",
+      "track": "東京芝1400良",
+      "comment": "14着。4角7番手から上がり34.6秒。通過順位は8→7。勝ち馬と1.2秒差。差を詰めれずも内を走っていた",
+      "eval": "F",
+      "raceId": "race_day-2026-11-15_%E6%9D%B1%E4%BA%AC_11"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "サンダーストラック",
+    "sourceIndex": 1,
+    "original": {
+      "name": "スワンS",
+      "track": "京都芝1400",
+      "comment": "中団から伸びきれず4着。外目からスムーズに進出できたが外回して動くロスあった分上位に伸び負け。古馬相手に通用して立て直せた。京都得意かも",
+      "eval": "B"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "サンダーストラック",
+    "sourceIndex": 2,
+    "original": {
+      "raceId": "race_day-2026-07-26_%E6%96%B0%E6%BD%9F_7",
+      "name": "関屋記念",
+      "comment": "スタート五分で中団から伸びきれず9着。内をロスなく立ち回った馬が上位の展開も大きく離されてジリ足。馬場悪すぎたか。良馬場でどこまで",
+      "raceRef": {
+        "date": "2026/7/26",
+        "raceNumber": 7,
+        "track": "芝1600",
+        "name": "関屋記念",
+        "r": 7,
+        "surface": "芝",
+        "distance": 1600,
+        "dayId": "day-2026-07-26",
+        "raceName": "関屋記念",
+        "trackCondition": "不良",
+        "venue": "新潟",
+        "grade": "g3"
+      },
+      "eval": "D",
+      "linkVerification": {
+        "officialFieldSize": 14,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002023107053/94",
+        "source": "jra-official-history",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "going"
+        ],
+        "officialFinish": 9,
+        "officialDate": "2026/7/26",
+        "officialGoing": "不良",
+        "verifiedAt": "2026-11-27T06:26:44.394Z"
+      },
+      "track": "新潟芝1600不良"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "サンダーストラック",
+    "sourceIndex": 3,
+    "original": {
+      "comment": "スタートよく先行して伸びきれず7着。ハイペースの展開で差し有利の展開が向かず。スタート後折り合いかなり欠いていた。立て直せたが気性課題",
+      "name": "NHKマイルC",
+      "track": "東京芝1600",
+      "eval": "D"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "サンダーストラック",
+    "sourceIndex": 4,
+    "original": {
+      "name": "チャーチルダウンズC",
+      "eval": "F",
+      "track": "阪神芝1600稍重",
+      "comment": "行き足ついて中団前目から伸びきれず12着。全く折り合いつかず度外視可能。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "サンダーストラック",
+    "sourceIndex": 5,
+    "original": {
+      "comment": "中団内から伸びて1着。ロスなく走って完璧な競馬。マイルがあっているが早い上がり使えるか。",
+      "track": "京都芝1600",
+      "name": "シンザン記念",
+      "eval": "S"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-7b92cbd1f69c",
+    "reason": "内をロスなく走った完璧な競馬と明記。早い上がりへの課題もあり、Sより標準B案。"
+  },
+  {
+    "horseName": "サンダーストラック",
+    "sourceIndex": 6,
+    "original": {
+      "track": "京都芝2000",
+      "raceRef": {
+        "distance": 2000,
+        "raceNumber": 9,
+        "track": "芝2000",
+        "raceName": "黄菊賞",
+        "trackCondition": "良",
+        "r": 9,
+        "date": "2025/11/16",
+        "venue": "京都",
+        "grade": "g3",
+        "dayId": "day-2025-11-16",
+        "name": "黄菊賞",
+        "surface": "芝"
+      },
+      "comment": "先行して伸びきれず5着。スローペースの展開が向いて伸び負け。止まっているわけではないが伸び負けた。初距離。",
+      "name": "黄菊賞",
+      "raceId": "race_day-2025-11-16_%E4%BA%AC%E9%83%BD_9",
+      "linkVerification": {
+        "officialFieldSize": 8,
+        "source": "jra-official-history",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFinish": 5,
+        "officialGoing": "良",
+        "verifiedAt": "2026-11-27T06:26:44.394Z",
+        "officialDate": "2025/11/16",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002023107053/94"
+      },
+      "eval": "D"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "サンダーストラック",
+    "sourceIndex": 7,
+    "original": {
+      "comment": "中団から早めに仕掛けて伸びて1着。外回すロスがありながらスローペースの展開を加速ラップで差しきれた。ペース上がっても対応できれば。（2着馬未勝利）",
+      "eval": "S",
+      "track": "中山芝1600",
+      "name": "新馬2025/9/15"
+    },
+    "decision": "hold-mixed-positive-evidence",
+    "candidateId": null,
+    "reason": "外を回すロス、スローを差し切り、加速ラップの複合根拠があるためSの変更判断保留。"
+  },
+  {
+    "horseName": "ザバルガド",
+    "sourceIndex": 0,
+    "original": {
+      "name": "3歳以上1勝クラス",
+      "track": "新潟芝1400稍重",
+      "eval": "F",
+      "comment": "中団後ろから伸びきれず12着。内前残りの展開が向かず後ろはノーチャンスの展開。上がりも使えていないが休み明け"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ザバルガド",
+    "sourceIndex": 1,
+    "original": {
+      "eval": "D",
+      "track": "東京芝1400",
+      "name": "3歳1勝クラス",
+      "comment": "中団後ろから伸びきれず9着。スローペースで内前有利の展開が向かず位置悪かったが着差ある。スタート課題。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ザバルガド",
+    "sourceIndex": 2,
+    "original": {
+      "track": "東京芝1600",
+      "name": "クイーンC",
+      "comment": "出遅れて後方から伸びきれず10着。スローペースの展開が向かず後ろすぎた。休み明けプラス12キロ。G1好走馬も同じような位置で惨敗しているため大きく評価下げる必要はないか。",
+      "eval": "A"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ザバルガド",
+    "sourceIndex": 3,
+    "original": {
+      "eval": "A",
+      "track": "東京芝1400",
+      "name": "2歳未勝利",
+      "comment": "出遅れたが二の足で中団前目につけて伸びて1着。うまく位置取れて足ためれたがスタートで足使うロスありながらいい足使えて着差つけた。スタートかなり課題"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ザバルガド",
+    "sourceIndex": 4,
+    "original": {
+      "eval": "D",
+      "comment": "後方まま。",
+      "name": "新馬2025/7/26",
+      "track": "新潟芝1400"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  }
+]
