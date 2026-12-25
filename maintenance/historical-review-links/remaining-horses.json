@@ -43652,19 +43652,19 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261225-0900",
-    "finishedAtUTC": "2026-12-25T00:01:37.269637+00:00",
+    "run": "20261225-1100",
+    "finishedAtUTC": "2026-12-25T02:05:58.476355+00:00",
     "source": "sportsnavi",
     "masterExportedAt": "2026-12-24T14:57:26.320Z",
     "httpRequests": 3,
     "fetchedHorseProfiles": 3,
-    "historyRows": 56,
-    "reviewsScreened": 49,
-    "stagedUnlinkedReviews": 15,
+    "historyRows": 52,
+    "reviewsScreened": 33,
+    "stagedUnlinkedReviews": 16,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 9,
-    "pendingGradeCandidates": 169,
-    "priorApprovedRespected": 1,
+    "newGradeCandidates": 5,
+    "pendingGradeCandidates": 174,
+    "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
     "oldUnappliedLinks": 5,
@@ -43672,8 +43672,8 @@
     "dbWrites": 0,
     "dbErrors": 0,
     "resultCasesChecked": 3,
-    "resultCasesWithDiscrepancy": 0,
-    "stagedUnlinkedReviewsCumulative": 253,
+    "resultCasesWithDiscrepancy": 1,
+    "stagedUnlinkedReviewsCumulative": 269,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44775,6 +44775,17 @@
       ],
       "totalReviewsInSource": 49,
       "report": "maintenance/historical-review-links/daily-maintenance/20261225-0900/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261225-1100",
+      "horseNames": [
+        "ヴェロニカペルシカ",
+        "アイサンサン",
+        "ウインマーベル"
+      ],
+      "totalReviewsInSource": 33,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261225-1100/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],

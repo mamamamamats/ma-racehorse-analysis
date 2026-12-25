@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-c9ffce2aaa8a",
+      "horseName": "アイサンサン",
+      "sourceIndex": 9,
+      "original": {
+        "track": "中京芝1400",
+        "comment": "出遅れて後方まま。坂ダメ？負けすぎ。泥の塊が当たって戦意喪失したらしい。",
+        "linkVerification": {
+          "officialDate": "2025/1/18",
+          "verifiedAt": "2026-11-27T02:16:57.708Z",
+          "officialGoing": "良",
+          "officialFinish": 12,
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course"
+          ],
+          "officialFieldSize": 12,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022103875/C1"
+        },
+        "eval": "D",
+        "raceRef": {
+          "dayId": "day-2025-01-18",
+          "surface": "芝",
+          "track": "芝1400",
+          "grade": "g3",
+          "r": 10,
+          "distance": 1400,
+          "venue": "中京",
+          "trackCondition": "良",
+          "raceName": "紅梅S",
+          "name": "紅梅S",
+          "date": "2025/1/18",
+          "raceNumber": 10
+        },
+        "name": "紅梅S",
+        "raceId": "race_day-2025-01-18_%E4%B8%AD%E4%BA%AC_10"
+      },
+      "proposedGrade": "F",
+      "confidence": "高",
+      "reason": "泥の塊が当たり戦意喪失したとの回顧で能力を評価しにくい。敗戦能力のDではなくF案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-25",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-41498b192753",
+      "horseName": "アイサンサン",
+      "sourceIndex": 11,
+      "original": {
+        "eval": "A",
+        "comment": "スタートよく先行して直線伸びて2着。スムーズな競馬だったため素直に高評価はできないが上位と差はない。",
+        "track": "京都芝1600",
+        "name": "新馬2024/10/5"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着でスムーズな競馬のため素直に高評価できないと明記。Aより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-25",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-f51c8a75c052",
+      "horseName": "ウインマーベル",
+      "sourceIndex": 7,
+      "original": {
+        "eval": "S",
+        "raceId": "race_day-2024-05-11_%E6%9D%B1%E4%BA%AC_11",
+        "comment": "スタート行き足ついて先行して直線伸びて１着。ペースは早くなく前目有利の展開は向いていたが２着馬以外には完勝。外枠だったがスタートでれたのが大きい。1400では力上位。",
+        "track": "東京芝1400",
+        "raceRef": {
+          "distance": 1400,
+          "dayId": "day-2024-05-11",
+          "raceNumber": 11,
+          "grade": "op",
+          "otherConditions": {
+            "grade": "op",
+            "track": "芝1400",
+            "trackCondition": "良",
+            "surface": "芝"
+          },
+          "venue": "東京",
+          "name": "京王杯スプリングC",
+          "trackCondition": "良",
+          "r": 11,
+          "track": "芝1400",
+          "surface": "芝",
+          "date": "2024/5/11",
+          "raceName": "京王杯スプリングC"
+        },
+        "name": "京王杯スプリングC"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "早くないペースで前有利の展開が向いたと明記。外枠からスタートを決めた点は評価するが例外的SにせずB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-25",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-f51c8a75c052",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-44d842b3d01d",
+      "horseName": "ウインマーベル",
+      "sourceIndex": 9,
+      "original": {
+        "raceRef": {
+          "otherConditions": {
+            "grade": "op",
+            "surface": "芝",
+            "trackCondition": "重",
+            "track": "芝1400"
+          },
+          "track": "芝1400",
+          "raceNumber": 11,
+          "raceName": "阪急杯",
+          "dayId": "day-2024-02-25",
+          "r": 11,
+          "distance": 1400,
+          "name": "阪急杯",
+          "surface": "芝",
+          "grade": "op",
+          "venue": "阪神",
+          "date": "2024/2/25",
+          "trackCondition": "重"
+        },
+        "eval": "C",
+        "raceId": "race_day-2024-02-25_%E9%98%AA%E7%A5%9E_11",
+        "comment": "スタートよく先行して内から伸びて１着。開幕週の内前有利の馬場と展開が向いていたため素直に高評価はできない。苦手な重馬場でも勝ちきれた。ここに来て調教のタイムも良くなっており、スタートも良くなってきた。G1でどこまで。",
+        "name": "阪急杯",
+        "track": "阪神芝1400 重"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "内前有利の馬場と展開が向き高評価できないが、苦手な重馬場でも勝ち切ったと明記。抑制的な標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-25",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-b1dd17e81feb",
+      "horseName": "ヴェロニカペルシカ",
+      "sourceIndex": 5,
+      "original": {
+        "comment": "スタートよく逃げて粘りきれず4着。スローペースではあったが折り合いを欠きながらの逃げで評価を下げる必要はないが時計的には評価はできない。気性改善してどうか。",
+        "eval": "D",
+        "track": "東京芝1400稍重",
+        "name": "新馬2024/6/22"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "4着で折り合いを欠く逃げのため評価を下げる必要はないと記す一方、スローと時計面の留保もある。DよりB案としAへの引上げは保留。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-25",
+      "previousDecisions": []
+    }
+  ]
+}
