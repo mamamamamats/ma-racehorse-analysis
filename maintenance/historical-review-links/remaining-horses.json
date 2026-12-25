@@ -43652,18 +43652,18 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261225-1300",
-    "finishedAtUTC": "2026-12-25T03:58:54.415056+00:00",
+    "run": "20261225-1500",
+    "finishedAtUTC": "2026-12-25T06:04:23.418204+00:00",
     "source": "sportsnavi",
     "masterExportedAt": "2026-12-24T14:57:26.320Z",
     "httpRequests": 3,
     "fetchedHorseProfiles": 3,
-    "historyRows": 20,
-    "reviewsScreened": 18,
+    "historyRows": 22,
+    "reviewsScreened": 20,
     "stagedUnlinkedReviews": 15,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 2,
-    "pendingGradeCandidates": 176,
+    "newGradeCandidates": 7,
+    "pendingGradeCandidates": 183,
     "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
@@ -43673,7 +43673,7 @@
     "dbErrors": 0,
     "resultCasesChecked": 3,
     "resultCasesWithDiscrepancy": 0,
-    "stagedUnlinkedReviewsCumulative": 284,
+    "stagedUnlinkedReviewsCumulative": 299,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44797,6 +44797,17 @@
       ],
       "totalReviewsInSource": 18,
       "report": "maintenance/historical-review-links/daily-maintenance/20261225-1300/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261225-1500",
+      "horseNames": [
+        "ジョスラン",
+        "タイムレスキス",
+        "マルガ"
+      ],
+      "totalReviewsInSource": 20,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261225-1500/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],

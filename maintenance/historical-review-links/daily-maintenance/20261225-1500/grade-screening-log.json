@@ -1,0 +1,378 @@
+[
+  {
+    "horseName": "ジョスラン",
+    "sourceIndex": 0,
+    "original": {
+      "eval": "C",
+      "comment": "7着。4角6番手から上がり34.5秒。通過順位は8→8→7→6。勝ち馬と0.6秒差。スローペースで勝ち馬以外は先行馬。大きく止まってはいないが差を詰めれてはいない。良馬場",
+      "name": "エリザベス女王杯",
+      "raceId": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_11",
+      "track": "京都芝2200重"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ジョスラン",
+    "sourceIndex": 1,
+    "original": {
+      "eval": "A",
+      "name": "アイルランドT",
+      "track": "東京芝1800",
+      "comment": "中団から伸びて2着。早めに抜け出す形となり勝ち馬の目標になったが後ろと差をつけており自力見せた。休み明けで1800はベスト"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ジョスラン",
+    "sourceIndex": 2,
+    "original": {
+      "track": "東京芝1600",
+      "name": "ヴィクトリアマイル",
+      "eval": "C",
+      "comment": "スタート五分中団から伸びきれず8着。やや外回すロスもスムーズな競馬で伸び負け。時計、上がり共に早すぎた印象で現状はマイルでは出直し"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ジョスラン",
+    "sourceIndex": 3,
+    "original": {
+      "eval": "S",
+      "track": "小倉芝2000",
+      "name": "小倉牝馬S",
+      "comment": "中団から伸びて1着。外枠で終始外を回すロスも勝ちきれた。休み明けで折り合いもギリギリだったが自力見せた。メンバーレベルは疑問。"
+    },
+    "decision": "hold-mixed-positive-evidence",
+    "candidateId": null,
+    "reason": "外を回すロス、休養明け、折り合いの難しさを克服した勝利。相手水準の留保もありSの変更判断保留。"
+  },
+  {
+    "horseName": "ジョスラン",
+    "sourceIndex": 4,
+    "original": {
+      "track": "京都芝2000",
+      "raceRef": {
+        "trackCondition": "良",
+        "raceNumber": 11,
+        "r": 11,
+        "dayId": "day-2025-10-19",
+        "distance": 2000,
+        "venue": "京都",
+        "track": "芝2000",
+        "surface": "芝",
+        "date": "2025/10/19",
+        "grade": "g1",
+        "raceName": "秋華賞",
+        "name": "秋華賞"
+      },
+      "raceId": "race_day-2025-10-19_%E4%BA%AC%E9%83%BD_11",
+      "eval": "B",
+      "linkVerification": {
+        "source": "jra-official-history",
+        "officialDate": "2025/10/19",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022104767/6E",
+        "officialFinish": 4,
+        "verifiedAt": "2026-11-27T06:12:03.173Z",
+        "officialGoing": "良",
+        "officialFieldSize": 18,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ]
+      },
+      "comment": "スタート五分で中団から伸び切れず4着。折り合いイマイチでやや控えすぎてしまった印象で直線も進路切り替えるロス。上位と着差はあるがスムーズならもう少し争えた印象。評価下げず。",
+      "name": "秋華賞"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-8c1ce80c8bb3",
+    "reason": "4着でも折り合いの課題、控え過ぎ、進路切替のロスがあり評価下げずと明記。「スムーズなら」は仮定で実際のスムーズではないためA案。"
+  },
+  {
+    "horseName": "ジョスラン",
+    "sourceIndex": 5,
+    "original": {
+      "comment": "中団から伸びて2着。スムーズな競馬もスローペースで勝ち馬がマイペースすぎた。差はなく力負けしているわけではない。中山あっている。",
+      "eval": "C",
+      "linkVerification": {
+        "source": "jra-official-history",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFinish": 2,
+        "officialFieldSize": 13,
+        "officialGoing": "良",
+        "officialDate": "2025/9/7",
+        "verifiedAt": "2026-11-27T06:12:03.173Z",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022104767/6E"
+      },
+      "track": "中山芝2000",
+      "name": "紫苑S",
+      "raceRef": {
+        "raceName": "紫苑S",
+        "distance": 2000,
+        "raceNumber": 11,
+        "trackCondition": "良",
+        "r": 11,
+        "dayId": "day-2025-09-07",
+        "track": "芝2000",
+        "venue": "中山",
+        "surface": "芝",
+        "date": "2025/9/7",
+        "grade": "g3",
+        "name": "紫苑S"
+      },
+      "raceId": "race_day-2025-09-07_%E4%B8%AD%E5%B1%B1_11"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ジョスラン",
+    "sourceIndex": 6,
+    "original": {
+      "name": "カーネーションC",
+      "eval": "S",
+      "track": "東京芝1800",
+      "comment": "控えて中団後ろから伸びて1着。スムーズな競馬もいい足で差しきれた。時計も悪くはない。頭数は少ない。"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-029dfbd43e8f",
+    "reason": "スムーズな勝利で時計も悪くない程度、少頭数との留保がある。末脚は評価するが例外的Sの裏付け不足でA案。"
+  },
+  {
+    "horseName": "ジョスラン",
+    "sourceIndex": 7,
+    "original": {
+      "comment": "スタート五分で中団から伸びきれず4着。勝ち馬が完璧すぎたが後ろの馬にも刺されてはいる。休み明けで止まってはいない。メンバーレベルはどうか。",
+      "raceRef": {
+        "name": "フラワーC",
+        "surface": "芝",
+        "trackCondition": "良",
+        "raceNumber": 11,
+        "date": "2025/3/22",
+        "raceName": "フラワーC",
+        "r": 11,
+        "distance": 1800,
+        "grade": "op",
+        "dayId": "day-2025-03-22",
+        "track": "芝1800",
+        "venue": "中山"
+      },
+      "track": "中山芝1800",
+      "raceId": "race_day-2025-03-22_%E4%B8%AD%E5%B1%B1_11",
+      "linkVerification": {
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialGoing": "良",
+        "officialFieldSize": 16,
+        "source": "jra-official-history",
+        "officialDate": "2025/3/22",
+        "officialFinish": 4,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022104767/6E",
+        "verifiedAt": "2026-11-27T06:12:03.173Z"
+      },
+      "name": "フラワーC",
+      "eval": "A"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "ジョスラン",
+    "sourceIndex": 8,
+    "original": {
+      "name": "新馬2024/12/21",
+      "eval": "S",
+      "track": "中山芝1800",
+      "comment": "逃げて押し切って1着。前残り向いた。加速ラップ。絡まれてどうか"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-090425ead357",
+    "reason": "逃げ切りで前残りの展開が向いたと明記。加速ラップは評価するが絡まれた場合の課題もありSよりB案。"
+  },
+  {
+    "horseName": "タイムレスキス",
+    "sourceIndex": 0,
+    "original": {
+      "eval": "B",
+      "comment": "スタートよく先行して伸びて2着。逃げず少し控えて外を回すロスはあったが力出しきれた。勝ち馬がマイペースで大きな差はなく久々に自力見せた。京都ベスト",
+      "raceRef": {
+        "grade": "1s",
+        "date": "2026/10/31",
+        "name": "3歳以上1勝クラス",
+        "dayId": "day-2026-10-31",
+        "trackCondition": "良",
+        "otherConditions": {
+          "track": "芝1600",
+          "surface": "芝",
+          "grade": "1s",
+          "trackCondition": "良"
+        },
+        "raceName": "3歳以上1勝クラス",
+        "venue": "京都",
+        "r": 12,
+        "track": "芝1600",
+        "surface": "芝",
+        "distance": 1600,
+        "raceNumber": 12
+      },
+      "track": "京都芝1600",
+      "raceId": "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_12",
+      "name": "3歳以上1勝クラス",
+      "linkedAt": "2026-10-31T09:51:41.633Z"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "タイムレスキス",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "中団前目から伸びきれず7着。進路なくスムーズに追えず。止まっておらず参考外",
+      "eval": "F",
+      "name": "3歳以上1勝クラス",
+      "track": "京都芝1600"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "タイムレスキス",
+    "sourceIndex": 2,
+    "original": {
+      "eval": "D",
+      "track": "東京芝1600",
+      "comment": "スタートよく先行して伸びきれず。スローペースの展開が向いてジリ足。内からややぶつけられる不利も出直し。現状きれのいる東京は微妙か",
+      "name": "クイーンC"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "タイムレスキス",
+    "sourceIndex": 3,
+    "original": {
+      "name": "河津桜賞",
+      "track": "京都芝1600",
+      "eval": "A",
+      "comment": "3,4番手から伸びて2着。ロスなく走れたがかなりハイペースで勝ち馬に展開が向いた。自力は見せた。上がりはかかっている。京都以外どうか"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "タイムレスキス",
+    "sourceIndex": 4,
+    "original": {
+      "name": "2歳未勝利",
+      "comment": "4,5番手から伸びて1着。外出してから加速ラップで差しきれた。ここでは力上位だった。上がり早い競馬に対応できるか",
+      "track": "京都芝1600稍重",
+      "eval": "S"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-3b2f99c54064",
+    "reason": "外へ出して加速ラップで差し切った点は評価するが、早い上がりへの課題と相手関係の留保がある。例外的Sの追加根拠不足でA案。"
+  },
+  {
+    "horseName": "タイムレスキス",
+    "sourceIndex": 5,
+    "original": {
+      "comment": "先行して伸びて2着。スローペースの展開が向いた。やや抜け出し早かったか。後ろは離している。",
+      "eval": "A",
+      "track": "京都芝1600",
+      "name": "新馬2025/10/18"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-c15cd8e6cdf0",
+    "reason": "2着でスローペースの展開が向いたと明記。早い抜け出しと後続差は考慮しつつAよりB案。"
+  },
+  {
+    "horseName": "マルガ",
+    "sourceIndex": 0,
+    "original": {
+      "track": "中山芝1600",
+      "comment": "スタートイマイチで後方から伸びきれず7着。位置悪く前有利の展開が向かず。現状広いコースの方がいい。",
+      "name": "1勝クラス",
+      "eval": "D"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "マルガ",
+    "sourceIndex": 1,
+    "original": {
+      "eval": "D",
+      "track": "東京芝1600",
+      "name": "クイーンC",
+      "comment": "中団後ろから伸びきれず7着。内をロスなく走れたがスローペースの展開で前目の馬が上位。着差はあるため現状出直し。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "マルガ",
+    "sourceIndex": 2,
+    "original": {
+      "name": "つわぶき賞",
+      "track": "中京芝1400",
+      "eval": "A",
+      "comment": "後方から伸びて3着。いい足使えたがタフな展開は向いた。控えても走れており次走につながれば。スローペースでは後ろすぎる可能性あり。"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-121dee53cd7f",
+    "reason": "3着で良い脚を使ったがタフな展開が向いたと明記。控えた対応は評価するがAよりB案。"
+  },
+  {
+    "horseName": "マルガ",
+    "sourceIndex": 3,
+    "original": {
+      "eval": "B",
+      "track": "東京芝1600稍重",
+      "name": "アルテミスS",
+      "comment": "逃げて粘りきれず5着。スローペースでマイペースで走れたが伸び負け。馬場？キレる足は使えないか。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "マルガ",
+    "sourceIndex": 4,
+    "original": {
+      "eval": "S",
+      "comment": "逃げて押し切って1着。マイペースも悪くないペースで完勝。前残りの展開ではあった。レコード",
+      "name": "新馬2025/7/12",
+      "track": "函館芝1800"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-aea5e1c4c884",
+    "reason": "マイペースの逃げで前残りの展開が向いたと明記。レコードは評価するが例外的SではなくB案。"
+  }
+]
