@@ -43652,18 +43652,18 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261226-1300",
-    "finishedAtUTC": "2026-12-26T03:58:33.576238+00:00",
+    "run": "20261226-1500",
+    "finishedAtUTC": "2026-12-26T06:03:35.372749+00:00",
     "source": "sportsnavi",
     "masterExportedAt": "2026-12-25T14:39:53.457Z",
     "httpRequests": 3,
     "fetchedHorseProfiles": 3,
-    "historyRows": 34,
-    "reviewsScreened": 33,
+    "historyRows": 21,
+    "reviewsScreened": 18,
     "stagedUnlinkedReviews": 12,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 8,
-    "pendingGradeCandidates": 204,
+    "newGradeCandidates": 6,
+    "pendingGradeCandidates": 210,
     "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
@@ -43672,8 +43672,8 @@
     "dbWrites": 0,
     "dbErrors": 0,
     "resultCasesChecked": 3,
-    "resultCasesWithDiscrepancy": 1,
-    "stagedUnlinkedReviewsCumulative": 335,
+    "resultCasesWithDiscrepancy": 2,
+    "stagedUnlinkedReviewsCumulative": 347,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44841,6 +44841,17 @@
       ],
       "totalReviewsInSource": 33,
       "report": "maintenance/historical-review-links/daily-maintenance/20261226-1300/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261226-1500",
+      "horseNames": [
+        "エイユーサブリナ",
+        "カネラフィーナ",
+        "グレースジェンヌ"
+      ],
+      "totalReviewsInSource": 18,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261226-1500/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],

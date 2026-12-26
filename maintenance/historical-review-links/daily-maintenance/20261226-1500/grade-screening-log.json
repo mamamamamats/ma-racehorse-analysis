@@ -1,0 +1,423 @@
+[
+  {
+    "horseName": "エイユーサブリナ",
+    "sourceIndex": 0,
+    "original": {
+      "comment": "競走中止",
+      "name": "2歳未勝利",
+      "eval": "F",
+      "track": "京都ダ1800"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "エイユーサブリナ",
+    "sourceIndex": 1,
+    "original": {
+      "name": "2歳未勝利",
+      "eval": "D",
+      "track": "中京芝2000",
+      "comment": "逃げて失速。負けすぎ。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "エイユーサブリナ",
+    "sourceIndex": 2,
+    "original": {
+      "track": "中京芝1400",
+      "name": "2歳未勝利",
+      "eval": "F",
+      "comment": "先行したが伸びず11着。終始外を回すロスの多い競馬で流石に厳しかったため度外視可能。しかし上位とは着さある。"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "エイユーサブリナ",
+    "sourceIndex": 3,
+    "original": {
+      "name": "新馬2024/6/22",
+      "track": "東京芝1400稍重",
+      "comment": "スタートよく先行したが粘りきれず5着。スローペースで前有利の展開が向いていたため高評価はできない。やや伸びに欠ける。",
+      "eval": "C"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "カネラフィーナ",
+    "sourceIndex": 0,
+    "original": {
+      "eval": "B",
+      "comment": "出遅れて後方から伸びきれず4着。ハイペースの展開は向いたが位置後ろになりすぎた。上位は力ある馬たちで自力は見せた。中距離ベスト",
+      "name": "アイルランドT",
+      "track": "東京芝1800"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "カネラフィーナ",
+    "sourceIndex": 1,
+    "original": {
+      "raceId": "race_day-2026-08-16_%E4%B8%AD%E4%BA%AC_7",
+      "raceRef": {
+        "name": "中京記念",
+        "surface": "芝",
+        "grade": "g3",
+        "dayId": "day-2026-08-16",
+        "r": 7,
+        "distance": 1600,
+        "raceNumber": 7,
+        "date": "2026/8/16",
+        "raceName": "中京記念",
+        "trackCondition": "良",
+        "track": "芝1600",
+        "venue": "中京"
+      },
+      "name": "中京記念",
+      "linkVerification": {
+        "officialDate": "2026/8/16",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022104839/55",
+        "officialFinish": 8,
+        "officialFieldSize": 16,
+        "verifiedAt": "2026-11-27T05:15:33.466Z",
+        "officialGoing": "良"
+      },
+      "track": "中京芝1600",
+      "eval": "B",
+      "comment": "中団から伸びきれず8着。直線他馬にやや寄られる不利。最後まで止まっていないが時計流石に早かったか。プラス14キロ。1800以上で"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "カネラフィーナ",
+    "sourceIndex": 2,
+    "original": {
+      "comment": "中団から早めに仕掛けて伸びきれず7着。折り合いギリギリで終始大外を走るロス。壁作れず仕掛けも早かった。評価下げず。2000以上で",
+      "raceId": "race_day-2026-04-19_%E7%A6%8F%E5%B3%B6_11",
+      "raceRef": {
+        "surface": "芝",
+        "distance": 1800,
+        "name": "福島牝馬S",
+        "raceNumber": 11,
+        "r": 11,
+        "track": "芝1800",
+        "venue": "福島",
+        "raceName": "福島牝馬S",
+        "trackCondition": "良",
+        "grade": "g3",
+        "dayId": "day-2026-04-19",
+        "date": "2026/4/19"
+      },
+      "eval": "C",
+      "name": "福島牝馬S",
+      "linkVerification": {
+        "officialFinish": 7,
+        "officialGoing": "良",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022104839/55",
+        "officialFieldSize": 16,
+        "source": "jra-official-history",
+        "verifiedAt": "2026-11-27T05:15:33.466Z",
+        "officialDate": "2026/4/19"
+      },
+      "track": "福島芝1800"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-26bddee5ef38",
+    "reason": "7着でも折り合いが難しく終始大外、壁を作れず早仕掛けのロスがあり評価下げずと明記。実際スムーズの記載なくA案。"
+  },
+  {
+    "horseName": "カネラフィーナ",
+    "sourceIndex": 3,
+    "original": {
+      "track": "中山芝2000",
+      "eval": "C",
+      "comment": "スタート五分で中団やや後ろから伸びきれず4着。内で進路なく追い出し待たされるロス。最後足使えていた。",
+      "name": "中山金杯"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-e7c004f65821",
+    "reason": "4着で進路がなく追い出し待ちのロスがあり、最後は脚を使えたと明記。CよりA案とし承認待ち。"
+  },
+  {
+    "horseName": "カネラフィーナ",
+    "sourceIndex": 4,
+    "original": {
+      "eval": "A",
+      "track": "新潟芝2200稍重",
+      "comment": "スタート悪くなく4番手につけて伸びて1着。スローペースで馬場のいい外目走れた。斤量も軽かった。Lを勝てたが格上挑戦多くメンバーレベル疑問。ラップ失速していない。キレいる舞台でどうか。",
+      "name": "新潟牝馬S"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-dfd712192930",
+    "reason": "スローで良い馬場の外を走れ、斤量も軽く相手水準にも留保がある勝利。ラップは評価するがAよりB案。"
+  },
+  {
+    "horseName": "カネラフィーナ",
+    "sourceIndex": 5,
+    "original": {
+      "name": "洞爺湖特別",
+      "track": "函館芝2000",
+      "comment": "スタートよく先行して伸びて1着。スムーズな競馬で前残りの展開が向いた。軽斤量。",
+      "eval": "A",
+      "raceId": "race_day-2025-06-28_%E5%87%BD%E9%A4%A8_10",
+      "linkVerification": {
+        "officialGoing": "良",
+        "verifiedAt": "2026-11-27T05:15:33.466Z",
+        "officialDate": "2025/6/28",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFinish": 1,
+        "officialFieldSize": 16,
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022104839/55"
+      },
+      "raceRef": {
+        "dayId": "day-2025-06-28",
+        "grade": "op",
+        "raceName": "洞爺湖特別",
+        "raceNumber": 10,
+        "surface": "芝",
+        "date": "2025/6/28",
+        "trackCondition": "良",
+        "venue": "函館",
+        "track": "芝2000",
+        "distance": 2000,
+        "name": "洞爺湖特別",
+        "r": 10
+      }
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-b69a61f106d4",
+    "reason": "スムーズな先行で前残りの展開が向き軽斤量と明記。Aより標準B案。"
+  },
+  {
+    "horseName": "カネラフィーナ",
+    "sourceIndex": 6,
+    "original": {
+      "raceRef": {
+        "trackCondition": "良",
+        "r": 9,
+        "distance": 2000,
+        "name": "ミモザ賞",
+        "track": "芝2000",
+        "venue": "中山",
+        "raceNumber": 9,
+        "surface": "芝",
+        "date": "2025/3/30",
+        "dayId": "day-2025-03-30",
+        "grade": "g3",
+        "raceName": "ミモザ賞"
+      },
+      "raceId": "race_day-2025-03-30_%E4%B8%AD%E5%B1%B1_9",
+      "name": "ミモザ賞",
+      "track": "中山芝2000",
+      "comment": "先行して伸びて1着。スローペースの展開が向いた。中山も走れたが時計は平凡",
+      "linkVerification": {
+        "officialFieldSize": 7,
+        "officialDate": "2025/3/30",
+        "source": "jra-official-history",
+        "verifiedAt": "2026-11-27T05:15:33.466Z",
+        "officialFinish": 1,
+        "officialGoing": "良",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022104839/55",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ]
+      },
+      "eval": "A"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-ec1471b645a1",
+    "reason": "スローの展開が向き時計は平凡と明記。コース対応は評価するがAよりB案。"
+  },
+  {
+    "horseName": "カネラフィーナ",
+    "sourceIndex": 7,
+    "original": {
+      "raceRef": {
+        "trackCondition": "稍重",
+        "surface": "芝",
+        "raceName": "2歳未勝利",
+        "track": "芝1800",
+        "venue": "東京",
+        "name": "2歳未勝利",
+        "r": 4,
+        "raceNumber": 4,
+        "date": "2024/11/2",
+        "dayId": "day-2024-11-02",
+        "distance": 1800,
+        "grade": "un"
+      },
+      "track": "東京芝1800稍重",
+      "name": "2歳未勝利",
+      "eval": "A",
+      "linkVerification": {
+        "officialFinish": 1,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022104839/55",
+        "officialDate": "2024/11/2",
+        "officialFieldSize": 8,
+        "officialGoing": "稍重",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "going"
+        ],
+        "verifiedAt": "2026-11-27T05:15:33.466Z",
+        "source": "jra-official-history"
+      },
+      "comment": "スタートよく先行して伸びて1着。逃げ馬の展開を差しきれたのは評価できる。時計は早いわけではない。レベル上がってどうか。",
+      "raceId": "race_day-2024-11-02_%E6%9D%B1%E4%BA%AC_4"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "カネラフィーナ",
+    "sourceIndex": 8,
+    "original": {
+      "raceRef": {
+        "track": "芝1600",
+        "venue": "東京",
+        "distance": 1600,
+        "date": "2024/10/5",
+        "r": 1,
+        "grade": "un",
+        "raceNumber": 1,
+        "name": "2歳未勝利",
+        "dayId": "day-2024-10-05",
+        "raceName": "2歳未勝利",
+        "surface": "芝",
+        "trackCondition": "良"
+      },
+      "raceId": "race_day-2024-10-05_%E6%9D%B1%E4%BA%AC_1",
+      "linkVerification": {
+        "officialDate": "2024/10/5",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022104839/55",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFinish": 2,
+        "officialGoing": "良",
+        "verifiedAt": "2026-11-27T05:15:33.466Z",
+        "source": "jra-official-history",
+        "officialFieldSize": 9
+      },
+      "name": "2歳未勝利",
+      "track": "東京芝1600",
+      "comment": "スタート五分で中団から伸びて2着。直線進路なく追い出しが遅れるロスがあったため勝ち馬とは差はない。最後はよく伸びていた。ペース流れて展開は向いていた。",
+      "eval": "A"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "カネラフィーナ",
+    "sourceIndex": 9,
+    "original": {
+      "track": "新潟芝1600",
+      "name": "新馬2024/8/3",
+      "comment": "スタート悪くなく中団前目につけて直線伸びて2着。スムーズな競馬であったがスローペースで勝ち馬にさらに有利な展開であった。3着以下は離している。",
+      "eval": "B"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "グレースジェンヌ",
+    "sourceIndex": 0,
+    "original": {
+      "eval": "D",
+      "comment": "先行して伸びきれず5着。位置取れてスムーズな競馬で伸び負け。距離あっている？",
+      "track": "阪神芝1400稍重",
+      "name": "1勝クラス"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "グレースジェンヌ",
+    "sourceIndex": 1,
+    "original": {
+      "name": "チューリップ賞",
+      "track": "阪神芝1600",
+      "comment": "スタートよく先行して伸びず。内をロスなく走れてスローペースの展開が向いてジリ足。",
+      "eval": "D"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "グレースジェンヌ",
+    "sourceIndex": 2,
+    "original": {
+      "eval": "D",
+      "track": "京都芝1600",
+      "comment": "後ろから伸びきれず。ハイペース向いてジリ足。出直し",
+      "name": "河津桜賞"
+    },
+    "decision": "no-new-proposal",
+    "candidateId": null,
+    "reason": "本文点検。既承認を保持し、明確な新規変更案なし。自動変更しない。"
+  },
+  {
+    "horseName": "グレースジェンヌ",
+    "sourceIndex": 3,
+    "original": {
+      "name": "新馬2025/11/15",
+      "comment": "先行して伸びて1着。スムーズな競馬で前有利の展開が向いた。ペース早くなってどうか。",
+      "track": "京都芝1600",
+      "eval": "A"
+    },
+    "decision": "awaiting-user-approval",
+    "candidateId": "RG-45d1dbd19d0e",
+    "reason": "スムーズな先行で前有利の展開が向いたと明記。ペースが上がった場合の課題もありAよりB案。"
+  }
+]

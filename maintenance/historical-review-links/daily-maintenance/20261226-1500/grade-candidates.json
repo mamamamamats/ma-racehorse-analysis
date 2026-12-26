@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-26bddee5ef38",
+      "horseName": "カネラフィーナ",
+      "sourceIndex": 2,
+      "original": {
+        "comment": "中団から早めに仕掛けて伸びきれず7着。折り合いギリギリで終始大外を走るロス。壁作れず仕掛けも早かった。評価下げず。2000以上で",
+        "raceId": "race_day-2026-04-19_%E7%A6%8F%E5%B3%B6_11",
+        "raceRef": {
+          "surface": "芝",
+          "distance": 1800,
+          "name": "福島牝馬S",
+          "raceNumber": 11,
+          "r": 11,
+          "track": "芝1800",
+          "venue": "福島",
+          "raceName": "福島牝馬S",
+          "trackCondition": "良",
+          "grade": "g3",
+          "dayId": "day-2026-04-19",
+          "date": "2026/4/19"
+        },
+        "eval": "C",
+        "name": "福島牝馬S",
+        "linkVerification": {
+          "officialFinish": 7,
+          "officialGoing": "良",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022104839/55",
+          "officialFieldSize": 16,
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-27T05:15:33.466Z",
+          "officialDate": "2026/4/19"
+        },
+        "track": "福島芝1800"
+      },
+      "proposedGrade": "A",
+      "confidence": "高",
+      "reason": "7着でも折り合いが難しく終始大外、壁を作れず早仕掛けのロスがあり評価下げずと明記。実際スムーズの記載なくA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-e7c004f65821",
+      "horseName": "カネラフィーナ",
+      "sourceIndex": 3,
+      "original": {
+        "track": "中山芝2000",
+        "eval": "C",
+        "comment": "スタート五分で中団やや後ろから伸びきれず4着。内で進路なく追い出し待たされるロス。最後足使えていた。",
+        "name": "中山金杯"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "4着で進路がなく追い出し待ちのロスがあり、最後は脚を使えたと明記。CよりA案とし承認待ち。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-dfd712192930",
+      "horseName": "カネラフィーナ",
+      "sourceIndex": 4,
+      "original": {
+        "eval": "A",
+        "track": "新潟芝2200稍重",
+        "comment": "スタート悪くなく4番手につけて伸びて1着。スローペースで馬場のいい外目走れた。斤量も軽かった。Lを勝てたが格上挑戦多くメンバーレベル疑問。ラップ失速していない。キレいる舞台でどうか。",
+        "name": "新潟牝馬S"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "スローで良い馬場の外を走れ、斤量も軽く相手水準にも留保がある勝利。ラップは評価するがAよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-b69a61f106d4",
+      "horseName": "カネラフィーナ",
+      "sourceIndex": 5,
+      "original": {
+        "name": "洞爺湖特別",
+        "track": "函館芝2000",
+        "comment": "スタートよく先行して伸びて1着。スムーズな競馬で前残りの展開が向いた。軽斤量。",
+        "eval": "A",
+        "raceId": "race_day-2025-06-28_%E5%87%BD%E9%A4%A8_10",
+        "linkVerification": {
+          "officialGoing": "良",
+          "verifiedAt": "2026-11-27T05:15:33.466Z",
+          "officialDate": "2025/6/28",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 1,
+          "officialFieldSize": 16,
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022104839/55"
+        },
+        "raceRef": {
+          "dayId": "day-2025-06-28",
+          "grade": "op",
+          "raceName": "洞爺湖特別",
+          "raceNumber": 10,
+          "surface": "芝",
+          "date": "2025/6/28",
+          "trackCondition": "良",
+          "venue": "函館",
+          "track": "芝2000",
+          "distance": 2000,
+          "name": "洞爺湖特別",
+          "r": 10
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "スムーズな先行で前残りの展開が向き軽斤量と明記。Aより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-ec1471b645a1",
+      "horseName": "カネラフィーナ",
+      "sourceIndex": 6,
+      "original": {
+        "raceRef": {
+          "trackCondition": "良",
+          "r": 9,
+          "distance": 2000,
+          "name": "ミモザ賞",
+          "track": "芝2000",
+          "venue": "中山",
+          "raceNumber": 9,
+          "surface": "芝",
+          "date": "2025/3/30",
+          "dayId": "day-2025-03-30",
+          "grade": "g3",
+          "raceName": "ミモザ賞"
+        },
+        "raceId": "race_day-2025-03-30_%E4%B8%AD%E5%B1%B1_9",
+        "name": "ミモザ賞",
+        "track": "中山芝2000",
+        "comment": "先行して伸びて1着。スローペースの展開が向いた。中山も走れたが時計は平凡",
+        "linkVerification": {
+          "officialFieldSize": 7,
+          "officialDate": "2025/3/30",
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-27T05:15:33.466Z",
+          "officialFinish": 1,
+          "officialGoing": "良",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022104839/55",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        },
+        "eval": "A"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "スローの展開が向き時計は平凡と明記。コース対応は評価するがAよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-45d1dbd19d0e",
+      "horseName": "グレースジェンヌ",
+      "sourceIndex": 3,
+      "original": {
+        "name": "新馬2025/11/15",
+        "comment": "先行して伸びて1着。スムーズな競馬で前有利の展開が向いた。ペース早くなってどうか。",
+        "track": "京都芝1600",
+        "eval": "A"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "スムーズな先行で前有利の展開が向いたと明記。ペースが上がった場合の課題もありAよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    }
+  ]
+}
