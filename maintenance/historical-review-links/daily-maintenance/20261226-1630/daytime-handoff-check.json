@@ -1,0 +1,21 @@
+{
+  "runs": [
+    "maintenance/historical-review-links/daily-maintenance/20261226-0900",
+    "maintenance/historical-review-links/daily-maintenance/20261226-1100",
+    "maintenance/historical-review-links/daily-maintenance/20261226-1300",
+    "maintenance/historical-review-links/daily-maintenance/20261226-1500"
+  ],
+  "fetchedProfiles": 12,
+  "historyRows": 117,
+  "screenedReviews": 105,
+  "resultCasesChecked": 12,
+  "stagedUnlinkedReviews": 48,
+  "stagedCumulative": 347,
+  "newGradeCandidates": 27,
+  "pendingGrades": 210,
+  "applyReady": 0,
+  "prioritizedTodayRunners": 2,
+  "source": "sportsnavi",
+  "dbReads": 0,
+  "dbWrites": 0
+}
