@@ -43652,18 +43652,18 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261225-1500",
-    "finishedAtUTC": "2026-12-25T06:04:23.418204+00:00",
+    "run": "20261226-0900",
+    "finishedAtUTC": "2026-12-26T00:03:38.161508+00:00",
     "source": "sportsnavi",
-    "masterExportedAt": "2026-12-24T14:57:26.320Z",
+    "masterExportedAt": "2026-12-25T14:39:53.457Z",
     "httpRequests": 3,
     "fetchedHorseProfiles": 3,
-    "historyRows": 22,
-    "reviewsScreened": 20,
-    "stagedUnlinkedReviews": 15,
+    "historyRows": 33,
+    "reviewsScreened": 29,
+    "stagedUnlinkedReviews": 9,
     "newPreparedReviews": 0,
     "newGradeCandidates": 7,
-    "pendingGradeCandidates": 183,
+    "pendingGradeCandidates": 190,
     "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
@@ -43672,8 +43672,8 @@
     "dbWrites": 0,
     "dbErrors": 0,
     "resultCasesChecked": 3,
-    "resultCasesWithDiscrepancy": 0,
-    "stagedUnlinkedReviewsCumulative": 299,
+    "resultCasesWithDiscrepancy": 1,
+    "stagedUnlinkedReviewsCumulative": 308,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44808,6 +44808,17 @@
       ],
       "totalReviewsInSource": 20,
       "report": "maintenance/historical-review-links/daily-maintenance/20261225-1500/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261226-0900",
+      "horseNames": [
+        "グランドオーパス",
+        "ダイヤモンドノット",
+        "ミニトランザット"
+      ],
+      "totalReviewsInSource": 29,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261226-0900/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
