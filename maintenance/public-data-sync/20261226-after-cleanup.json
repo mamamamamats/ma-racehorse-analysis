@@ -1,0 +1,823 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-12-26T11:27:03.038Z",
+  "status": "success",
+  "firestoreWrites": 0,
+  "measurement": "Observed returned documents and requests; not billed reads. Empty queries/missing docs may cost a minimum read; index reads and other clients are excluded.",
+  "mode": "full",
+  "reason": "initialize or baseline changed",
+  "attemptedRequests": 91,
+  "collections": {
+    "horses": {
+      "before": 13472,
+      "after": 13472,
+      "received": 13472
+    },
+    "raceDays": {
+      "before": 331,
+      "after": 331,
+      "received": 331
+    },
+    "predictions": {
+      "before": 390,
+      "after": 390,
+      "received": 390
+    },
+    "raceResults": {
+      "before": 530,
+      "after": 530,
+      "received": 530
+    },
+    "raceReviews": {
+      "before": 9046,
+      "after": 9046,
+      "received": 9046
+    }
+  },
+  "masterChanged": true,
+  "archiveChanged": true,
+  "previousFullExportDocuments": 24103,
+  "reductionDocuments": 331,
+  "reductionPercent": 1.3732730365514667,
+  "minimumDocumentReadEstimate": 23773,
+  "archiveSummary": {
+    "unchanged": false,
+    "generation": "a55de6d948ca56669767b444c4595025834f9eae90dfd230a385d17949e61e66",
+    "counts": {
+      "predictions": 390,
+      "raceResults": 530,
+      "raceReviews": 9046,
+      "raceDays": 331,
+      "positionRecords": 29976
+    },
+    "files": 119,
+    "bytes": 54570668
+  },
+  "finishedAt": "2026-12-26T11:29:28.445Z",
+  "reads": {
+    "requests": 91,
+    "returnedDocuments": 23772,
+    "emptyQueries": 0,
+    "missingDocuments": 1,
+    "byCollection": {
+      "meta": {
+        "requests": 4,
+        "returnedDocuments": 3,
+        "emptyQueries": 0
+      },
+      "horses": {
+        "requests": 45,
+        "returnedDocuments": 13472,
+        "emptyQueries": 0
+      },
+      "raceDays": {
+        "requests": 3,
+        "returnedDocuments": 331,
+        "emptyQueries": 0
+      },
+      "predictions": {
+        "requests": 6,
+        "returnedDocuments": 390,
+        "emptyQueries": 0
+      },
+      "raceResults": {
+        "requests": 2,
+        "returnedDocuments": 530,
+        "emptyQueries": 0
+      },
+      "raceReviews": {
+        "requests": 31,
+        "returnedDocuments": 9046,
+        "emptyQueries": 0
+      }
+    }
+  },
+  "validation": {
+    "diff": {
+      "horses": {
+        "added": 0,
+        "updated": 149
+      },
+      "raceDays": {
+        "added": 0,
+        "updated": 0
+      }
+    },
+    "evaluationChanges": [
+      {
+        "horse": "アンダーザライト",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "アンダーザライト",
+        "before": "C",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "アンダーザライト",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "アンダーザライト",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "イブキ",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "イブキ",
+        "before": "C",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "インパクトシー",
+        "before": "D",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "インパクトシー",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "インパクトシー",
+        "before": "A",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "ウリズンベー",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "エーデルゼーレ",
+        "before": "S",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "カレンラップスター",
+        "before": "D",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "カレンラップスター",
+        "before": "C",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "クルミナーレ",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "クルミナーレ",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "クルミナーレ",
+        "before": "A",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "クルミナーレ",
+        "before": "C",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "コスモアンソロジー",
+        "before": "S",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "コスモアンソロジー",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "コスモアンソロジー",
+        "before": "C",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "コスモアンソロジー",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "コスモアンソロジー",
+        "before": "C",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "コートアリシアン",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "コートアリシアン",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "ゴッドエスパーダ",
+        "before": "A",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "サーディンラン",
+        "before": "A",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "サーディンラン",
+        "before": "A",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "サーディンラン",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "シカゴスティング",
+        "before": "D",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "シカゴスティング",
+        "before": "A",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "シカゴスティング",
+        "before": "C",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "シカゴスティング",
+        "before": "B",
+        "after": "D",
+        "tomorrow": true
+      },
+      {
+        "horse": "シカゴスティング",
+        "before": "C",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "シカゴスティング",
+        "before": "A",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "シカゴスティング",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "シゲルショウグン",
+        "before": "C",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "シゲルショウグン",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "ジャサルディア",
+        "before": "S",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "ジャサルディア",
+        "before": "S",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "ジュンヴァンケット",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "ジュンヴァンケット",
+        "before": "C",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "ジュンヴァンケット",
+        "before": "A",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "ジュンヴァンケット",
+        "before": "D",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "ジュンヴァンケット",
+        "before": "C",
+        "after": "D",
+        "tomorrow": true
+      },
+      {
+        "horse": "ジュンヴァンケット",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "ジュンヴァンケット",
+        "before": "A",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "ジョイエッロ",
+        "before": "C",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "スティンガーグラス",
+        "before": "B",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "タガノエルピーダ",
+        "before": "A",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "タガノエルピーダ",
+        "before": "C",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "タガノエルピーダ",
+        "before": "C",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "タガノエルピーダ",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "タガノエルピーダ",
+        "before": "D",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "トウカイマシェリ",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "ナイトスラッガー",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "ナイトスラッガー",
+        "before": "C",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "ナイトスラッガー",
+        "before": "C",
+        "after": "D",
+        "tomorrow": true
+      },
+      {
+        "horse": "ナイトスラッガー",
+        "before": "D",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "ナイトスラッガー",
+        "before": "C",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "ハグレジョー",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "ハグレジョー",
+        "before": "C",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "ハグレジョー",
+        "before": "C",
+        "after": "D",
+        "tomorrow": true
+      },
+      {
+        "horse": "ハグレジョー",
+        "before": "S",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "ハグレジョー",
+        "before": "C",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "バトゥーキ",
+        "before": "A",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "バトゥーキ",
+        "before": "D",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "バトゥーキ",
+        "before": "D",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "バートラガッツ",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "パフュームセント",
+        "before": "C",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "パフュームセント",
+        "before": "C",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "パフュームセント",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "ピックデムッシュ",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "ピックデムッシュ",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "ピックデムッシュ",
+        "before": "A",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "ヘデントール",
+        "before": "B",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "ホウオウザロイヤル",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "ホウオウタイタン",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "ホウオウタイタン",
+        "before": "D",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "ホーリーブラッサム",
+        "before": "B",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "ホーリーブラッサム",
+        "before": "S",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "ホーリーブラッサム",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "マクリール",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "マクリール",
+        "before": "A",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "マテンロウブラボー",
+        "before": "S",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "マテンロウブラボー",
+        "before": "S",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "ミュージシャン",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "ミュージシャン",
+        "before": "S",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "ミュージシャン",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "ミュージシャン",
+        "before": "C",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "メイショウミリオレ",
+        "before": "A",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "メイショウミリオレ",
+        "before": "C",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "メイショウミリオレ",
+        "before": "D",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "メイショウミリオレ",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "ヨリノレジェンド",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "ヨリノレジェンド",
+        "before": "D",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "ヨリノレジェンド",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "ヨリノレジェンド",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "リカントロポ",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "リカントロポ",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "リカントロポ",
+        "before": "C",
+        "after": "D",
+        "tomorrow": true
+      },
+      {
+        "horse": "リカントロポ",
+        "before": "C",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "リカントロポ",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "リカントロポ",
+        "before": "B",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "リカントロポ",
+        "before": "C",
+        "after": "D",
+        "tomorrow": true
+      },
+      {
+        "horse": "リカントロポ",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "リカントロポ",
+        "before": "D",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "リンクスティップ",
+        "before": "D",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "リンクスティップ",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "リンクスティップ",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "リンクスティップ",
+        "before": "D",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "リンクスティップ",
+        "before": "C",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "レッドフェルメール",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "ロンドボス",
+        "before": "D",
+        "after": "C",
+        "tomorrow": true
+      },
+      {
+        "horse": "ロードトライデント",
+        "before": "S",
+        "after": "A",
+        "tomorrow": true
+      },
+      {
+        "horse": "ワンダラー",
+        "before": "S",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "ヴァージル",
+        "before": "D",
+        "after": "F",
+        "tomorrow": true
+      },
+      {
+        "horse": "ヴァージル",
+        "before": "S",
+        "after": "B",
+        "tomorrow": true
+      },
+      {
+        "horse": "ヴァージル",
+        "before": "D",
+        "after": "A",
+        "tomorrow": true
+      }
+    ],
+    "tomorrowEvaluationChanges": 118,
+    "historyLengthChangedHorses": [
+      "スティンガーグラス"
+    ],
+    "files": 119,
+    "zipCRC": "passed"
+  }
+}
