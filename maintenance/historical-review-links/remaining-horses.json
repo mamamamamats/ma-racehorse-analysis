@@ -46549,11 +46549,20 @@
     "publicSource": "keiba-data.json.zip"
   },
   "lastManualGradeApproval": {
-    "report": "maintenance/review-grade-audit/20261223-five-approved/README.md",
-    "savedReviews": 5,
-    "remainingPendingGrades": 118,
-    "dbReads": 5,
-    "dbWrites": 5,
-    "dbErrors": 0
+    "approvedReviews": 210,
+    "savedReviews": 210,
+    "savedHorses": 108,
+    "approvedUnapplied": 0,
+    "dbReads": 108,
+    "dbReadAttempts": 108,
+    "dbWrites": 108,
+    "dbWriteAttempts": 108,
+    "dbErrors": 0,
+    "skipped": [],
+    "stopped": null,
+    "extraDbReads": 0,
+    "publicJsonGradesVerified": 210,
+    "nonEvalFieldsAndOrderUnchanged": true,
+    "report": "maintenance/review-grade-audit/20261226-pending-approved/README.md"
   }
 }

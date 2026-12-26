@@ -1,0 +1,21 @@
+[keiba] 公開JSON照合: JSON馬 1 頭 / ローカル 1 頭 / 更新 1 頭
+[keiba] 管理者キャッシュを公開データと照合: 1 頭 / 1 日
+✔ published horse corrects stale rating and recovers empty review cache (2.250371ms)
+✔ newer edits, verified DB reads, timestamps and snapshots survive older public export (0.276743ms)
+✔ repeated opening avoids writes, missing records restored and extra local horses retained (0.20846ms)
+✔ public startup repairs existing rows without Firestore calls and commits version after writes (6.573343ms)
+✔ review loader reads archive before Firebase gate; pending badges are not labeled unregistered (8.742193ms)
+✔ individual verified grade patches refresh only that horse and preserve later local edits (0.289616ms)
+✔ admin startup updates stale grades from public snapshot and preserves newer local edits without DB reads (5.058852ms)
+✔ only grade changes; latest links, comments, order and update precondition are retained (11.723198ms)
+✔ changed, ambiguous or conflicting records are skipped and pending decisions rejected (0.908797ms)
+✔ F requires explicit approval; approved F excludes the run without changing its text (4.920366ms)
+✔ D corrections require explicit approval and retain all other review fields (0.48827ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 424.950495

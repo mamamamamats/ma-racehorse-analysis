@@ -1,0 +1,668 @@
+{
+  "approvedReviews": 210,
+  "savedReviews": 210,
+  "savedHorses": 108,
+  "approvedUnapplied": 0,
+  "dbReads": 108,
+  "dbReadAttempts": 108,
+  "dbWrites": 108,
+  "dbWriteAttempts": 108,
+  "dbErrors": 0,
+  "skipped": [],
+  "stopped": null,
+  "extraDbReads": 0,
+  "publicJsonGradesVerified": 210,
+  "nonEvalFieldsAndOrderUnchanged": true,
+  "receipts": [
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%96%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%A9%E3%83%81%E3%82%A7%E3%83%83%E3%83%88.commit.json.gz",
+      "sha256": "83ea5adc0058073bcdb77140a3c93f931ae60f774b8f71658b46df0c606649e6",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:49.560022Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%A4%E3%83%9E%E3%83%8B%E3%83%B3%E3%82%A2%E3%82%B9%E3%83%88%E3%83%AD%E3%83%B3.commit.json.gz",
+      "sha256": "7544a816ed06190097bfb92c698289cc8b4dc29cd9c198cab99f519e11d13f7d",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:48.796574Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%A2%E3%83%BC%E3%83%88%E3%83%B3%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89.commit.json.gz",
+      "sha256": "a64fed9ba3a20d70eac6c074d3f97d281b74d8e5a31cfc0f9e035cd26272c30e",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:26:24.408426Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%AA%E3%83%95%E3%83%88%E3%83%AC%E3%82%A4%E3%83%AB.commit.json.gz",
+      "sha256": "161c51d330992049fbb9add8d733cdc0057a2cf11f041b2c81ceb57727d09309",
+      "reviews": 3,
+      "commitTime": "2026-12-26T10:26:04.111817Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%AA%E3%83%A9%E3%83%9C%E3%83%8B%E3%83%BC%E3%83%88.commit.json.gz",
+      "sha256": "4cbb4640d74274692ffa4b3774d9742984df683f0df52d46df12fef9f3cd8465",
+      "reviews": 4,
+      "commitTime": "2026-12-26T10:25:16.424210Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B8%E3%83%A7%E3%82%B9%E3%83%A9%E3%83%B3.commit.json.gz",
+      "sha256": "c313c0fc4e3ee3d26244e85486739c834f6d84c5d65984de057d44997d501d55",
+      "reviews": 3,
+      "commitTime": "2026-12-26T10:26:18.768757Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%A2%E3%83%B3%E3%83%87%E3%82%A3%E3%83%A0%E3%82%B8%E3%83%BC%E3%82%AF.commit.json.gz",
+      "sha256": "ecc0252ae962ed396edbc042c16090f674f9059d5978560c9877613003b30d09",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:26:26.592979Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%AC%E3%82%B6%E3%83%99%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3.commit.json.gz",
+      "sha256": "bd5818ca07f05f64c6880e5c995cbc47263f82852d886094863618a82d9e47b8",
+      "reviews": 4,
+      "commitTime": "2026-12-26T10:26:25.138536Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%AB%E3%83%A0%E3%83%8B%E3%83%A3%E3%83%83%E3%82%AF.commit.json.gz",
+      "sha256": "8a631fb3545523d7a0eba702579c1dd4809f11b0c9e3663b611e79e7924230a1",
+      "reviews": 3,
+      "commitTime": "2026-12-26T10:26:07.494949Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%87%E3%83%95%E3%82%A1%E3%82%A4.commit.json.gz",
+      "sha256": "6ae1ec02a53c1b8d2117b1ae8ec41e5944f426cc8279525ef834339d8e01e1f2",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:30.561120Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%A6%E3%82%A4%E3%83%B3%E3%83%9E%E3%83%BC%E3%83%99%E3%83%AB.commit.json.gz",
+      "sha256": "186d6b021d56c00d9e790adc1376a79ba5fb2c005e4a1797f4069f6bf1e07efe",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:26:15.628732Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B7%E3%83%A5%E3%82%BF%E3%83%BC%E3%83%AB%E3%83%B4%E3%82%A3%E3%83%B3%E3%83%88.commit.json.gz",
+      "sha256": "9adc75bd459a5e03a89c04a3148f79d996f560c286f40f21e8e45fe8fea3f5f2",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:18.304365Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%AA%E3%83%8B%E3%83%A3%E3%83%B3%E3%82%B3%E3%83%9D%E3%83%B3.commit.json.gz",
+      "sha256": "939f8916d047ea0153b376f244922163199c32253e03c71599bdc607a9bc8fff",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:31.359258Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%AF%E3%82%BF%E3%82%B7%E3%83%9E%E3%83%84%E3%83%AF.commit.json.gz",
+      "sha256": "57bb42f212fed6fba96a9b6671baae902d167f7007875227918c255151e54043",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:46.167118Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B5%E3%83%88%E3%83%8E%E3%82%AB%E3%83%AB%E3%83%8A%E3%83%90%E3%83%AB.commit.json.gz",
+      "sha256": "432f44131a2c7ac005c253e8ba8f039f5f82ed9365a9bd6f5385628215756d4b",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:53.081536Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%AB.commit.json.gz",
+      "sha256": "3112757e7560fb41019fd1df049cb25afd237b51a9e0dc17b2d6f6d1c5224bcc",
+      "reviews": 4,
+      "commitTime": "2026-12-26T10:25:38.791702Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%93%E3%82%A2%E3%83%B3%E3%82%AB%E3%83%8D%E3%83%BC%E3%83%B4%E3%82%A7.commit.json.gz",
+      "sha256": "ba08db58e1155669d77a2d4fe25db2ab086af52059a77731f1336ba9485095ad",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:59.108813Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%89%E3%83%AD%E3%83%83%E3%83%97%E3%82%AA%E3%83%96%E3%83%A9%E3%82%A4%E3%83%88.commit.json.gz",
+      "sha256": "985b9532ac9649b027a958126c9aaf127521478c825bfd1341f008cef5d16525",
+      "reviews": 3,
+      "commitTime": "2026-12-26T10:25:44.534117Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%8F%E3%83%94%E3%83%8D%E3%82%B9%E3%82%B5%E3%83%B3%E3%83%A9%E3%82%A4%E3%82%BA.commit.json.gz",
+      "sha256": "f03692f839421d8d0c73116148674d699ad4dc359816a37d0a1d7fadd0c2f762",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:24:53.957535Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%A9%E3%83%B3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%B4%E3%82%A1%E3%82%A6.commit.json.gz",
+      "sha256": "1371ac088df01e0b1a2eaf0e9fbabbed4e637623f9da766bb30af6e91004d7b8",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:40.341182Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%9E%E3%83%83%E3%82%AF%E3%82%A2%E3%83%AB%E3%82%A4%E3%83%BC%E3%83%B3.commit.json.gz",
+      "sha256": "24221e4151c86c771f87ad8c96c6b3723a5c3a949a71aaa4953f5a308ccb1988",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:12.461310Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%A1%E3%82%A4%E3%82%B7%E3%83%A7%E3%82%A6%E3%83%94%E3%83%AA%E3%82%AB.commit.json.gz",
+      "sha256": "c6bb90294fd14731b8672d8587addb24dbc3338306630915d91775d7b33701f5",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:35.479490Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%86%E3%83%AA%E3%82%AA%E3%82%B9%E3%82%BD%E3%83%A9.commit.json.gz",
+      "sha256": "32bee92e03b48a4b026691da95cbc6d551ccc1aa36d3d5b1fdcd07e057d24366",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:02.461946Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%AC%E3%82%A4%E3%82%AF%E3%82%AF%E3%83%AC%E3%82%BB%E3%83%B3%E3%83%88.commit.json.gz",
+      "sha256": "7d8dbcee3ba1ba8c4c82e03ee1dea159304fea4193b31f121c2ab7207c29e2d5",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:33.067684Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%A5%E3%82%BD%E3%83%AA%E3%83%86%E3%83%BC%E3%83%AB.commit.json.gz",
+      "sha256": "2b26bd4c662a2ea209574806eecbb5e350826ebba834ced444e0d43983b58da6",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:41.062166Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%96%E3%83%A9%E3%82%A4%E3%83%86%E3%82%A3%E3%82%A2%E3%83%80%E3%82%A4%E3%83%A4.commit.json.gz",
+      "sha256": "578e3688129b2247ef4e509e909f9200e7186e13efe3ee122ec71b8562ecae45",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:37.178434Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%88%E3%83%BC%E3%82%B1%E3%83%B3%E3%82%B5%E3%83%AF%E3%83%BC.commit.json.gz",
+      "sha256": "ec8596f844a1e74e4de1a74dc56203e710aa626bed2423046dd592570701b411",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:05.476489Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%8F%E3%83%AF%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E3%83%AC.commit.json.gz",
+      "sha256": "506df0d522cdd44b7bc7a5d05adbea709cf0cf25842d87320803d7bd6e182b62",
+      "reviews": 4,
+      "commitTime": "2026-12-26T10:26:12.233056Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%AD%E3%83%A7%E3%82%A6%E3%82%A8%E3%82%A4%E3%83%95%E3%83%AD%E3%82%A4%E3%83%87.commit.json.gz",
+      "sha256": "94f37e8f1e140de6d2fcf7317921e03a0dd66d598c086422d0effe1049f688d6",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:28.844068Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B0%E3%83%AC%E3%82%A4%E3%83%88%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3.commit.json.gz",
+      "sha256": "359e61693ed3c2df4fcf2a94b8853644a2b39424c5f46b1b46d28c206292f2a9",
+      "reviews": 3,
+      "commitTime": "2026-12-26T10:25:36.289974Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%A9%E3%83%A9%E3%83%9E%E3%82%BB%E3%83%A9%E3%82%B7%E3%82%AA%E3%83%B3.commit.json.gz",
+      "sha256": "6ea746fedad58468599db9f2fea03fae0e3a356242b3ac667d5009d39bd95d77",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:26:13.961496Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%BB%E3%82%AD%E3%83%88%E3%83%90%E3%82%A4%E3%83%BC%E3%82%B9%E3%83%88.commit.json.gz",
+      "sha256": "673daf159d8ed432687df48ebcf57fee5ff8608c45a647180337711e001f170e",
+      "reviews": 4,
+      "commitTime": "2026-12-26T10:26:05.739152Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%82%AA%E3%83%BC%E3%83%91%E3%82%B9.commit.json.gz",
+      "sha256": "3d80f30dff76570104976936e00e0716a66d38577078303d2f28bc8b560994dd",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:26:21.198281Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%A2%E3%82%B9%E3%82%AF%E3%82%B5%E3%83%B4%E3%82%A1%E3%82%A4%E3%83%90%E3%83%AB.commit.json.gz",
+      "sha256": "ff5885b64df60e3e854490cae64a9ad22136e3143aac60bd20fee84a379d5b01",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:26:01.657260Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%B3%E3%82%B9%E3%83%A2%E3%82%B9.commit.json.gz",
+      "sha256": "9b6e5b61664d12c1b99700bc4c9c3c062c69acca32f0b4196709f2de7bbc65d4",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:46.997057Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%AC%E3%82%A4%E3%81%B9%E3%83%AA%E3%83%B3%E3%82%B0.commit.json.gz",
+      "sha256": "a2e7db1d7fe878f0accc92f6c6bbef8ef035e5498f319c096153a26ee553cbee",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:01.618574Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%9E%E3%82%A4%E3%83%8D%E3%83%AB%E3%82%AA%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%B3.commit.json.gz",
+      "sha256": "905b57baacc4926fb06437268fa232a353ee0083aa106146d0c3ebbf6e023316",
+      "reviews": 6,
+      "commitTime": "2026-12-26T10:25:33.779725Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%BF%E3%82%A4%E3%82%BB%E3%82%A4%E3%83%96%E3%83%AD%E3%82%A6.commit.json.gz",
+      "sha256": "a9999a92ad839a724446d99ae88f17acee7610f52184d5f962d60cdd7e60bfef",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:21.887799Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%9F%E3%83%8B%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B6%E3%83%83%E3%83%88.commit.json.gz",
+      "sha256": "8fd14fb5cfed7fddf367d4d0d13e6fcd37b46d5d398816f148dd1bdeb680f831",
+      "reviews": 4,
+      "commitTime": "2026-12-26T10:26:22.753652Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B3%E3%82%B9%E3%83%A2%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF.commit.json.gz",
+      "sha256": "32e63899e8072faaf885142c6569569f2f68294470259be3ab949072b785df0a",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:24:50.324042Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AC%E3%82%B9%E3%82%AD%E3%82%B9.commit.json.gz",
+      "sha256": "e53fa4453b90385de0f484b2fb3cd38f9e2bf085a9f221c95b40112b03fd7686",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:26:19.547262Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B9%E3%83%8D%E3%83%BC%E3%83%95%E3%83%AA%E3%83%B3%E3%82%AC.commit.json.gz",
+      "sha256": "b368f8f0ca042306724d948ea24a1c482d9a120c68b1fe4614f57c678dbe4e3c",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:19.216747Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B7%E3%83%A7%E3%82%A6%E3%83%8A%E3%83%B3%E3%82%B6%E3%83%8A%E3%83%89%E3%82%A5.commit.json.gz",
+      "sha256": "af4be0390edb81d88b1bc4f97bfcad08b93f784ebe0b67217b964bb0438e11b0",
+      "reviews": 5,
+      "commitTime": "2026-12-26T10:26:04.941743Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B9%E3%83%8E%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88.commit.json.gz",
+      "sha256": "391ae7e3fe23a7c5844b100afbec66eda394ea234ba84f49da49177a5d2ba9a3",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:24:52.414260Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%BF%E3%82%A4%E3%82%BB%E3%82%A4%E3%83%9C%E3%83%BC%E3%82%B0.commit.json.gz",
+      "sha256": "aad6c1b858e865ba6e2859f91515a9eac893467219dac96a7d12954be97cfec4",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:47.857695Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%BF%E3%83%9E%E3%83%A2%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%B3.commit.json.gz",
+      "sha256": "b3cc09e0f6ab926ae7d84433af53b4829158e62c1d17d46c9db95b5706c5cfac",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:22.955894Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%B4%E3%82%A3%E3%83%B4%E3%82%A1%E3%83%B3.commit.json.gz",
+      "sha256": "f8a6ff0b3d2cbdc93bfa8957bc1fd5fcc57b80549f68b51a4943104ad3e7a531",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:57.461875Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B0%E3%83%AC%E3%83%BC%E3%82%B9%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%8C.commit.json.gz",
+      "sha256": "ee3c42051cf9e628d9813c6c35c5e1feaf9758420db1cceb016d3c855605306a",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:26:28.997551Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%BA%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF.commit.json.gz",
+      "sha256": "31cbd4eaf477f85ebab8be228b3b92fd0284834070301d2674288799259e678a",
+      "reviews": 3,
+      "commitTime": "2026-12-26T10:26:09.058886Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%9F%E3%82%A2%E3%83%8D%E3%83%BC%E3%83%AD.commit.json.gz",
+      "sha256": "4a91e507b3b5a7ae6251108084cb1bae62eab6dd9025cbc46245534fa485fa06",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:39.542983Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B5%E3%83%B3%E3%83%80%E3%83%BC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF.commit.json.gz",
+      "sha256": "27b71baef5506613111895a41e8939eec3ac914afe3854403a2cbb55f052cbaf",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:26:17.977304Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%95%E3%82%A7%E3%83%B4%E3%83%AA%E3%82%A8.commit.json.gz",
+      "sha256": "e03d57d139a0033225022d1bb16a38f56cb2c829b74ced88f134464930ab5bf1",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:07.722469Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%B4%E3%82%A7%E3%83%AD%E3%83%8B%E3%82%AB%E3%83%9A%E3%83%AB%E3%82%B7%E3%82%AB.commit.json.gz",
+      "sha256": "486d170a135e6d6fa0654e095bbdcd6a3f0a28cb06626048476d1c9d983746af",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:26:16.426257Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%83%8E%E3%83%83%E3%83%88.commit.json.gz",
+      "sha256": "f795c1a148b62d2753034e74120a46ebe43142ed76e0567448c6a466bb3c28b1",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:26:21.931998Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%91%E3%83%A9%E3%83%87%E3%82%A3.commit.json.gz",
+      "sha256": "72846499a6fd26208caa8fbff1f9d2e7d72aa40778c70578a1661a01a2331272",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:29.621739Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%AD%E3%82%BF%E3%83%8E%E3%82%A8%E3%83%BC%E3%82%B7%E3%83%B3.commit.json.gz",
+      "sha256": "0992da3d9b5ccc674bf0c2dc72c499bb0eefe0d6befd8114829e6954a597140d",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:26:02.449734Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%A4%E3%83%87%E3%82%A2%E3%82%A4%E3%82%B4%E3%83%83%E3%82%BD%E3%82%A6.commit.json.gz",
+      "sha256": "a435279e92f7899127b921184f57d094ed02916e3d9ee95d56b0988ff118c21f",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:26:27.402359Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%AC%E3%83%BC%E3%83%B4%E3%83%AC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%89.commit.json.gz",
+      "sha256": "abd2887476d8a68843d0e7d76a459c761a65d46c9539a129fa30817a7863329b",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:26:00.860676Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%9E%E3%83%BC%E3%82%B4%E3%83%83%E3%83%88%E3%82%B2%E3%82%A4%E3%83%B3.commit.json.gz",
+      "sha256": "4f99009f8a2be2f71cb32d5193049e7ac53df6710f527b88df8b2d2af651c0b9",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:56.555835Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%A1%E3%83%AA%E3%83%87%E3%82%A3%E3%82%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC.commit.json.gz",
+      "sha256": "0fcf54f8822098536b8393557b0a3d4ade96028c4f2e9b5a1f318eb408a42d42",
+      "reviews": 4,
+      "commitTime": "2026-12-26T10:25:58.290184Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%8B%E3%82%B7%E3%83%8E%E3%82%B5%E3%83%AA%E3%83%BC%E3%83%8A.commit.json.gz",
+      "sha256": "e0a11fee7c061c48d71e4ef44b90b39eba6d3bd8c1f81621b8be79b1cb509060",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:26:11.329265Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%A2%E3%83%AB%E3%83%99%E3%83%AA%E3%83%83%E3%82%AF.commit.json.gz",
+      "sha256": "0961ab88b0d96e398db681a418c5a534fe421e1161fd451d52a59a36409465a3",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:23.825718Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%9E%E3%82%A4%E3%83%8D%E3%83%AB%E3%83%81%E3%82%B1%E3%83%83%E3%83%88.commit.json.gz",
+      "sha256": "c473d0549262598db13a481289bb95bcd2eeb0972976efc3e3aa21c2729c5df4",
+      "reviews": 3,
+      "commitTime": "2026-12-26T10:26:13.116203Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%9D%E3%83%BC%E3%83%88%E3%82%AB%E3%83%AB%E3%82%BF%E3%83%98%E3%83%8A.commit.json.gz",
+      "sha256": "6ec77a9fbe48fc8dd3112a67d569c7e96bad956bc34c681141fdd64a1a36a22a",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:10.277547Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%82%AD%E3%83%83%E3%82%B9.commit.json.gz",
+      "sha256": "c8297999030228efc09fdf0a24aa9c247d814ecb47c328b5022bc1ac3eed653b",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:59.991065Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%80%E3%83%B3%E3%83%87%E3%83%8E%E3%83%B3.commit.json.gz",
+      "sha256": "a79b5b3dd97537ce44c3665cd46158c46fa016d855a59a9ca5df001e6010899f",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:26:10.574575Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%BB%E3%83%95%E3%82%A3%E3%83%AD.commit.json.gz",
+      "sha256": "01ad3450063183b0613230a4aa26b2d8309883bd1949b53c44cd15ab2df4ce9f",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:43.591460Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B9%E3%82%BA%E3%83%8F%E3%83%AD%E3%83%BC%E3%83%A0.commit.json.gz",
+      "sha256": "2c4cdf54cfc2e05a052491be0137f62e932e0133677a37f094b4588d7c5bf199",
+      "reviews": 4,
+      "commitTime": "2026-12-26T10:26:03.297232Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%96%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC.commit.json.gz",
+      "sha256": "463445ceac992ec70a85b2fe1dc655f03eecba02cf6dcc381d150f1b8e5ce73e",
+      "reviews": 5,
+      "commitTime": "2026-12-26T10:25:54.779710Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%9C%E3%83%BC%E3%82%B0.commit.json.gz",
+      "sha256": "5044221f8d9f8401fd6fd0cbeac511e93d3acd7db7841a50d913be1a63966bf9",
+      "reviews": 4,
+      "commitTime": "2026-12-26T10:26:08.321960Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%AB%E3%83%8D%E3%83%A9%E3%83%95%E3%82%A3%E3%83%BC%E3%83%8A.commit.json.gz",
+      "sha256": "5c5116dc68fbbb63e7a090a4a40afdc8dbcd1d9ad2f7c0324ac040baff5de6bf",
+      "reviews": 5,
+      "commitTime": "2026-12-26T10:26:28.159266Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%A2%E3%83%A9%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%AB.commit.json.gz",
+      "sha256": "c6c837c277c3fb705447bc826c543a1eedb865697080f7567a94b16fae8d3fc8",
+      "reviews": 4,
+      "commitTime": "2026-12-26T10:26:25.821499Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%A8%E3%83%AC%E3%82%AC%E3%83%B3%E3%82%B9%E3%82%A2%E3%82%B9%E3%82%AF.commit.json.gz",
+      "sha256": "109cb9e50008d62d1ded2180394c1ddd439403264777dfb3091b959c44dd347a",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:26:17.179061Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%A1%E3%82%A4%E3%82%B7%E3%83%A7%E3%82%A6%E3%82%BD%E3%83%A9%E3%83%95%E3%83%8D.commit.json.gz",
+      "sha256": "74f60bf435d3e7ec5cd991a72049a4c9e32656ee1803842e4f8eac08417cdb5e",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:26.214139Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%9E%E3%83%94%E3%83%A5%E3%83%BC%E3%82%B9.commit.json.gz",
+      "sha256": "38d27b547a9255c5b488f355124bdb44d085b446aeb84fe8f87b9d260a007ee3",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:45.358974Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%8B%E3%82%B7%E3%83%8E%E3%82%AF%E3%83%BC%E3%83%89%E3%82%AF%E3%83%BC%E3%83%AB.commit.json.gz",
+      "sha256": "84faaffb922a87ef7138bd71a6b1a068a09b1870c6310d46e2425bb06cc1de27",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:25.341028Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%A1%E3%83%83%E3%82%A8%E3%83%95%E3%82%A2%E3%83%91%E3%83%A9.commit.json.gz",
+      "sha256": "df5d42c7370e00733c48b725cc4c7b954e32ab9077bf0ab9170a29ee105ca638",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:20.986737Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B3%E3%82%A6%E3%82%BD%E3%82%AF%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%B4.commit.json.gz",
+      "sha256": "b27ff42f1f0136392b7579ba32e2e1990e8f540ff5a39ecf44b3b1bb37a19f9a",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:26:09.794353Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%9E%E3%82%A4%E3%83%8E%E3%83%AF%E3%83%BC%E3%83%AB.commit.json.gz",
+      "sha256": "9690fd181cab3d33910f122de916abb1375e52b094330de813d48293e7417f27",
+      "reviews": 4,
+      "commitTime": "2026-12-26T10:25:34.755766Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%A6%E3%82%A4%E3%83%B3%E3%83%88%E3%83%AF%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%88.commit.json.gz",
+      "sha256": "4a939d25e9102496dcdfe6d3b35c1501190157ae155da31dd258a650a587c2e3",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:42.755797Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%96%E3%83%AB%E3%83%BC%E3%83%B4%E3%83%B3%E3%82%A6%E3%82%A3%E3%83%8A%E3%83%BC.commit.json.gz",
+      "sha256": "41d478ea28f6b796202ff84714d0615f9daeff9e5c2b834c3b41a35947a20b24",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:00.299633Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%9B%E3%82%A6%E3%82%AA%E3%82%A6%E3%82%B7%E3%82%A7%E3%83%AA%E3%83%BC.commit.json.gz",
+      "sha256": "045b0e1c0ccb1f45e52a8a69003646e670540902cb94834f314cb4b6d3bee5ae",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:32.264240Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%9A%E3%82%A4%E3%82%B7%E3%83%A3%E3%82%B1%E3%82%A4%E3%83%97.commit.json.gz",
+      "sha256": "568712ae8ff2f1808b70311845f7372e1a96a9f1fad2f9be148350613e753404",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:55.665004Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88.commit.json.gz",
+      "sha256": "ca85454566e932322dd3643f5da55a142efa9a74207a5bfdc8b3d5adba100263",
+      "reviews": 3,
+      "commitTime": "2026-12-26T10:25:37.988635Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B9%E3%83%8A%E3%83%83%E3%83%94%E3%83%BC%E3%83%89%E3%83%AC%E3%83%83%E3%82%B5.commit.json.gz",
+      "sha256": "9b2d41782c5addebe859172889affa8a1adaae046191e76e121e98d1abc6e424",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:50.396584Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%AD%E3%83%83%E3%82%B7%E3%83%8B%E3%82%A2%E3%83%BC%E3%83%8A.commit.json.gz",
+      "sha256": "36a94b10125b712df5d79ac00bada7a3dcc49c15eebdc10ff86cacdef60627fd",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:13.884672Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%95%E3%82%A1%E3%83%BC%E3%82%B9%E3%83%88%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3.commit.json.gz",
+      "sha256": "02aa50b9b0f5a17f1d05b5ecce3a4154bca89be3c725521acbdbc1590633f7bc",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:24:59.138912Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%A8%E3%83%AA%E3%82%AB%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%97%E3%83%AC%E3%82%B9.commit.json.gz",
+      "sha256": "fa2e417f969e2ad0f0a85a8ef360317b43bd168b8b028382ca9f37c3dc31893e",
+      "reviews": 3,
+      "commitTime": "2026-12-26T10:25:41.896335Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%BA.commit.json.gz",
+      "sha256": "c42fcc2bdaa9f583eb5f683daa897afad1dd4ad657de2849c9cd97805e2ed051",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:11.614524Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%A2%E3%82%A4%E3%82%B5%E3%83%B3%E3%82%B5%E3%83%B3.commit.json.gz",
+      "sha256": "7de6c19bcd40ec8e343c6f9904d0f5b890c9a78ea650701c5778f240a69faae5",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:26:14.653955Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88.commit.json.gz",
+      "sha256": "7e15bc3598933fc73d0ceedc114282fd6467e8e260bf0c4a9f9f31dd4765ac3c",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:24:57.563808Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%82%B8%E3%83%A5%E3%83%AA%E3%82%A2%E3%82%B9.commit.json.gz",
+      "sha256": "079649a3a5c6c1219b513e43df82a21f54c03cf02ef088f16f6c455fffa5861c",
+      "reviews": 3,
+      "commitTime": "2026-12-26T10:25:52.271939Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%9E%E3%83%AB%E3%82%AC.commit.json.gz",
+      "sha256": "f19d371a656bf1c6af3bc9bee62297dbd950729c69a8374b12144eed60475ebf",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:26:20.342271Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%A9%E3%82%A4%E3%83%A9.commit.json.gz",
+      "sha256": "b780255d28e09aa6f144b14c02868553225aab2d432baca05d0ce37f01a7adb9",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:13.035262Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B5%E3%83%88%E3%83%8E%E3%83%9C%E3%83%A4%E3%83%BC%E3%82%B8%E3%83%A5.commit.json.gz",
+      "sha256": "8b3a65bfa9ef41370160e02175bcae223e6c4422386cc6e6c6135fde740a31d1",
+      "reviews": 4,
+      "commitTime": "2026-12-26T10:25:53.917372Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%A8%E3%83%B3%E3%83%9E.commit.json.gz",
+      "sha256": "e682b6300070e5f94954453517f4d88506f88dc992e779223fbccac6599ca6b8",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:15.341158Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%AC%E3%83%83%E3%82%BB%E3%83%91%E3%83%83%E3%82%BB.commit.json.gz",
+      "sha256": "5e514337aed5da063d3000a2ebadc321bf844a887a4eef59185f01b1643c681f",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:28.010096Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%86%E3%83%BC%E3%82%AA%E3%83%BC%E3%82%A8%E3%83%AB%E3%83%93%E3%82%B9.commit.json.gz",
+      "sha256": "7277f803ca8cd3ff10eccbee599b1a38a48394e57415abe5a24eb61288218be3",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:03.848682Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%87%E3%83%A5%E3%82%A2%E3%83%AB.commit.json.gz",
+      "sha256": "e2df780bd76b6354d39de4e3e4cf149b975624b3d89c3340424d0cbdffc7ce99",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:04.748745Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%90%E3%83%80%E3%82%B8%E3%82%A7%E3%83%95%E3%82%B9%E3%82%AB.commit.json.gz",
+      "sha256": "6d8a004aec65bb808b7624c643de3b3ed5f7aac9948f1d0847816e9607667837",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:06.802172Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%9F%E3%83%A9%E3%83%93%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF.commit.json.gz",
+      "sha256": "d0e2a6b06b64ca1df601afa16c03800de7c0d7b21c94b4e55e12302c76d683f4",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:26:23.588908Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%96%E3%83%A9%E3%83%BC%E3%83%B4%E3%82%B8%E3%83%A3%E3%83%B3.commit.json.gz",
+      "sha256": "5727fc6e452e8a15fda353ab04049115527bb6624d46ceaa3455914bdbe26a0e",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:24:55.485569Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%A2%E3%83%A9%E3%83%AC%E3%82%BF%E3%83%90%E3%82%B7%E3%83%AB.commit.json.gz",
+      "sha256": "fa7e220d94eef8897e1e232e6a84d7578101ac9248b3b11e59832c94d8a55031",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:27.007306Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%82%B1%E3%83%B3%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8%E3%82%B0%E3%83%AC%E3%82%A4.commit.json.gz",
+      "sha256": "699de8d9a4dc3fc90cd3d38749edf7274e0fbd4c6189192c8030b12921478f8a",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:24:48.065838Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%AF%E3%82%A4%E3%83%AF%E3%82%A4%E3%83%AC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%89.commit.json.gz",
+      "sha256": "be2e813d42cd3cb978f7d60eda800e7939e2457eccd67b1a3bba562dd94ff77a",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:25:51.460583Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%99%E3%82%A4%E3%83%93%E3%83%BC%E3%82%AD%E3%83%83%E3%82%B9.commit.json.gz",
+      "sha256": "d25a2a0efe58572c530cafa4a2dac96877424d4b742609a05518e65b5e7a1326",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:17.382128Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%A9%E3%83%B4%E3%82%A1%E3%83%B3%E3%83%80.commit.json.gz",
+      "sha256": "0c77080dc232542ea0e6ffdabe89f9bdfb7e3d619b826ba61d787887507fc2ae",
+      "reviews": 2,
+      "commitTime": "2026-12-26T10:26:06.672666Z"
+    },
+    {
+      "file": "maintenance/review-grade-audit/20261226-pending-approved/run-YsYJ71/%E3%83%95%E3%82%A9%E3%83%AB%E3%83%88%E3%83%AC%E3%82%B9.commit.json.gz",
+      "sha256": "c2c8a13f124c18c85f4ed6874aea1b1706e40712c1515af6ecc51eda415d389e",
+      "reviews": 1,
+      "commitTime": "2026-12-26T10:25:09.061228Z"
+    }
+  ],
+  "previousExplicitFiveVerifiedUnchanged": true,
+  "nonHorseCollectionsAndSnapshotsUnchanged": true
+}
