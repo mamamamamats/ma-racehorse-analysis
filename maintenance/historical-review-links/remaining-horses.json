@@ -43652,18 +43652,18 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261226-0900",
-    "finishedAtUTC": "2026-12-26T00:03:38.161508+00:00",
+    "run": "20261226-1100",
+    "finishedAtUTC": "2026-12-26T01:58:44.683237+00:00",
     "source": "sportsnavi",
     "masterExportedAt": "2026-12-25T14:39:53.457Z",
     "httpRequests": 3,
     "fetchedHorseProfiles": 3,
-    "historyRows": 33,
-    "reviewsScreened": 29,
-    "stagedUnlinkedReviews": 9,
+    "historyRows": 29,
+    "reviewsScreened": 25,
+    "stagedUnlinkedReviews": 15,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 7,
-    "pendingGradeCandidates": 190,
+    "newGradeCandidates": 6,
+    "pendingGradeCandidates": 196,
     "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
@@ -43672,8 +43672,8 @@
     "dbWrites": 0,
     "dbErrors": 0,
     "resultCasesChecked": 3,
-    "resultCasesWithDiscrepancy": 1,
-    "stagedUnlinkedReviewsCumulative": 308,
+    "resultCasesWithDiscrepancy": 0,
+    "stagedUnlinkedReviewsCumulative": 323,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44819,6 +44819,17 @@
       ],
       "totalReviewsInSource": 29,
       "report": "maintenance/historical-review-links/daily-maintenance/20261226-0900/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261226-1100",
+      "horseNames": [
+        "ミラビリスマジック",
+        "モートンアイランド",
+        "レザベーション"
+      ],
+      "totalReviewsInSource": 25,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261226-1100/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],

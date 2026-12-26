@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-365b718fc455",
+      "horseName": "ミラビリスマジック",
+      "sourceIndex": 5,
+      "original": {
+        "track": "東京芝1600",
+        "name": "2勝クラス",
+        "linkVerification": {
+          "verifiedAt": "2026-11-27T05:36:53.563Z",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialGoing": "良",
+          "officialFinish": 1,
+          "officialFieldSize": 14,
+          "source": "jra-official-history",
+          "officialDate": "2024/11/23",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021105105/4C"
+        },
+        "raceId": "race_day-2024-11-23_%E6%9D%B1%E4%BA%AC_12",
+        "raceRef": {
+          "raceNumber": 12,
+          "trackCondition": "良",
+          "raceName": "3歳以上2勝クラス",
+          "date": "2024/11/23",
+          "venue": "東京",
+          "grade": "2s",
+          "r": 12,
+          "track": "芝1600",
+          "surface": "芝",
+          "name": "3歳以上2勝クラス",
+          "distance": 1600,
+          "dayId": "day-2024-11-23"
+        },
+        "comment": "スタート悪くなく中団前目から伸びて1着。スムーズな競馬だった。じわじわ伸びており加速に時間かかるか。",
+        "eval": "A"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "スムーズな勝利と明記する一方で加速に時間がかかる課題を記載。Aより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-7b8927e3456b",
+      "horseName": "モートンアイランド",
+      "sourceIndex": 4,
+      "original": {
+        "name": "新馬2025/11/2",
+        "comment": "中団から伸びて1着。馬群をうまく捌けてやや差しの届く展開が向いたが時計優秀で加速ラップ。外回してどうか。",
+        "eval": "S",
+        "track": "東京芝1600"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "馬群を上手く捌いて差しの届く展開が向いたと明記。優秀な時計と加速ラップは評価するが例外的Sの根拠不足でB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-7b8927e3456b",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-d347e4f6780a",
+      "horseName": "レザベーション",
+      "sourceIndex": 0,
+      "original": {
+        "raceId": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_11",
+        "name": "マイルチャンピオンS",
+        "comment": "10着。4角13〜16番手の集団から上がり33.6秒。勝ち馬から0.6秒差。4角から着順を上げた。外回すロスあり内前走った馬が上位。評価下げずもG1の差しでは部が悪く先行した方が合いそう",
+        "track": "京都芝1600",
+        "eval": "C"
+      },
+      "proposedGrade": "A",
+      "confidence": "高",
+      "reason": "10着でも外を回すロスと内前有利が向かない中で評価下げずと明記。実際スムーズの記載なしでCからA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-190593f17932",
+      "horseName": "レザベーション",
+      "sourceIndex": 2,
+      "original": {
+        "eval": "F",
+        "comment": "スタートイマイチで後方から伸びきれず10着。着順ほど大きくは負けておらず末脚見せた。控えて競馬できるなら差し競馬でも？",
+        "track": "京都芝1400",
+        "name": "スワンS"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "出遅れはあるが着順ほど負けておらず末脚を見せたと評価可能な内容を記載。能力を評価しにくいFより標準B案。ただし敗因の確定はせず承認待ち。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-e195d6bb6ab6",
+      "horseName": "レザベーション",
+      "sourceIndex": 5,
+      "original": {
+        "track": "中山芝1600",
+        "eval": "A",
+        "comment": "スタートよく先行して伸びて1着。スムーズな競馬でスローペースの前有利の展開が向いた。若干タフなババもよかったかも。早い上がり使えるか。",
+        "name": "NZT"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "スムーズな先行でスローの前有利と馬場が向いた勝利と明記。AよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-cd55c05a0547",
+      "horseName": "レザベーション",
+      "sourceIndex": 6,
+      "original": {
+        "eval": "A",
+        "track": "阪神芝1600",
+        "name": "未勝利",
+        "comment": "スタート五分も行き足ついて先行して伸びて1着。スローペースの展開が向いてスムーズな競馬も着差つけて快勝。手応えは余裕あった。スタート安定すれば"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "スローの展開が向いたスムーズな先行勝利と明記。着差と余裕は評価するが標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    }
+  ]
+}
