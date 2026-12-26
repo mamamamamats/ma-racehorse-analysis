@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-12-26T11:23:05.275Z",
+  "status": "failed",
+  "firestoreWrites": 0,
+  "measurement": "Observed returned documents and requests; not billed reads. Empty queries/missing docs may cost a minimum read; index reads and other clients are excluded.",
+  "mode": "full",
+  "reason": "initialize or baseline changed",
+  "attemptedRequests": 91,
+  "collections": {
+    "horses": {
+      "before": 13472,
+      "after": 13472,
+      "received": 13472
+    },
+    "raceDays": {
+      "before": 331,
+      "after": 331,
+      "received": 331
+    },
+    "predictions": {
+      "before": 390,
+      "after": 390,
+      "received": 390
+    },
+    "raceResults": {
+      "before": 530,
+      "after": 530,
+      "received": 530
+    },
+    "raceReviews": {
+      "before": 9046,
+      "after": 9046,
+      "received": 9046
+    }
+  },
+  "error": "ENOSPC: no space left on device, mkdir '/workspace/work/.public-sync-FviGDl/prediction-data'",
+  "finishedAt": "2026-12-26T11:25:11.679Z",
+  "reads": {
+    "requests": 91,
+    "returnedDocuments": 23772,
+    "emptyQueries": 0,
+    "missingDocuments": 1,
+    "byCollection": {
+      "meta": {
+        "requests": 4,
+        "returnedDocuments": 3,
+        "emptyQueries": 0
+      },
+      "horses": {
+        "requests": 45,
+        "returnedDocuments": 13472,
+        "emptyQueries": 0
+      },
+      "raceDays": {
+        "requests": 3,
+        "returnedDocuments": 331,
+        "emptyQueries": 0
+      },
+      "predictions": {
+        "requests": 6,
+        "returnedDocuments": 390,
+        "emptyQueries": 0
+      },
+      "raceResults": {
+        "requests": 2,
+        "returnedDocuments": 530,
+        "emptyQueries": 0
+      },
+      "raceReviews": {
+        "requests": 31,
+        "returnedDocuments": 9046,
+        "emptyQueries": 0
+      }
+    }
+  }
+}
