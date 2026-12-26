@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-91920ee5e220",
+      "horseName": "アランカール",
+      "sourceIndex": 0,
+      "original": {
+        "comment": "中団後ろから伸びきれず8着。スローペースで折り合いギリギリかつ直線外には出せたが進路なく追い出し待たされるロス。最後まで止まってはいないが差を詰めきれず。展開待ちも中距離の方が良さそう。",
+        "track": "東京芝2400",
+        "eval": "D",
+        "name": "オークス"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "8着でも折り合いの課題と進路がなく追い出しを待つロスがあり最後まで止まっていないと記載。差を詰めきれない留保はあるがDからB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-b6137ad82eec",
+      "horseName": "アランカール",
+      "sourceIndex": 2,
+      "original": {
+        "name": "チューリップ賞",
+        "track": "阪神芝1600",
+        "comment": "スタート早くなく中団後ろから伸びて3着。どスローペースの展開が向かず位置悪かった。最後足使っているが展開待ち。揉まれて走れるのか？",
+        "eval": "C"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "3着でスローが向かず位置が悪い中でも最後脚を使ったと記載。能力否定のCよりA案。揉まれる課題は留保し承認待ち。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-e9d02a61f2d5",
+      "horseName": "アランカール",
+      "sourceIndex": 4,
+      "original": {
+        "comment": "出遅れて後方から伸びて1着。スローペースを差し切って着差つけて完勝。能力高いがスタート課題で小頭数。メンバーレベルもかなり疑問。",
+        "eval": "S",
+        "name": "野路菊S",
+        "track": "阪神芝1600"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "出遅れてスローを差し切る完勝は評価するが、少頭数と相手水準への強い留保あり。例外的SにせずA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-e9d02a61f2d5",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-4051b22c5156",
+      "horseName": "アランカール",
+      "sourceIndex": 5,
+      "original": {
+        "eval": "S",
+        "name": "新馬2025/7/5",
+        "comment": "出遅れて後方からまくっていって伸びて1着。楽な手応えで圧勝。小頭数のためスタート改善必須。",
+        "track": "福島芝1800稍重"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "出遅れて後方からまくって圧勝した点は評価するが、少頭数で時計・ラップ等の追加裏付け不足。例外的SではなくA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": [
+        {
+          "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+          "id": "RG-4051b22c5156",
+          "status": null,
+          "approval": null
+        }
+      ]
+    },
+    {
+      "id": "RG-e1dfc10fcc7b",
+      "horseName": "アンディムジーク",
+      "sourceIndex": 7,
+      "original": {
+        "eval": "A",
+        "track": "中京芝1600稍重",
+        "raceRef": {
+          "venue": "中京",
+          "track": "芝1600",
+          "date": "2025/12/20",
+          "raceNumber": 4,
+          "distance": 1600,
+          "r": 4,
+          "dayId": "day-2025-12-20",
+          "surface": "芝",
+          "grade": "un",
+          "name": "2歳未勝利",
+          "trackCondition": "稍重",
+          "raceName": "2歳未勝利"
+        },
+        "name": "2歳未勝利",
+        "raceId": "race_day-2025-12-20_%E4%B8%AD%E4%BA%AC_4",
+        "comment": "中断内から伸びて1着。内をロスなく走れてスムーズな競馬。馬場もあっていたかも？",
+        "linkVerification": {
+          "officialFieldSize": 16,
+          "officialDate": "2025/12/20",
+          "officialGoing": "稍重",
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023103797/22",
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "verifiedAt": "2026-11-27T05:15:33.467Z"
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "内をロスなく走るスムーズな勝利と明記。馬場も合った可能性を記載しAよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-538a08f31566",
+      "horseName": "アンディムジーク",
+      "sourceIndex": 10,
+      "original": {
+        "comment": "出遅れて二の足で中団後ろにつけたが伸びきれず5着。どスローペースの展開が向かず。足は使えており次走までは見直し。スタート",
+        "eval": "C",
+        "track": "阪神芝1600",
+        "name": "新馬2025/6/7"
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "5着で出遅れから位置が後ろとなりスローが向かず、脚は使い次走まで見直しと明記。実際スムーズの記載なくA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-1cbb92d078e6",
+      "horseName": "イデアイゴッソウ",
+      "sourceIndex": 4,
+      "original": {
+        "raceRef": {
+          "dayId": "day-2025-03-29",
+          "raceNumber": 12,
+          "trackCondition": "稍重",
+          "r": 12,
+          "distance": 1800,
+          "grade": "2s",
+          "surface": "ダート",
+          "date": "2025/3/29",
+          "track": "ダート1800",
+          "name": "4歳以上2勝クラス",
+          "venue": "中山",
+          "raceName": "4歳以上2勝クラス"
+        },
+        "raceId": "race_day-2025-03-29_%E4%B8%AD%E5%B1%B1_12",
+        "name": "2勝クラス",
+        "eval": "A",
+        "comment": "スタート悪くなく4,5番手につけて早めに仕掛けて伸びて1着。ロスなく立ち回れてスムーズな競馬も着差つけた。渋った馬場で早い足使う展開があっていたか。良馬場の1800でどうか",
+        "linkVerification": {
+          "officialFieldSize": 13,
+          "officialFinish": 1,
+          "officialGoing": "稍重",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021103096/40",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialDate": "2025/3/29",
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-29T05:06:24.623Z"
+        },
+        "track": "中山ダ1800稍重"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "ロスなく立ち回るスムーズな勝利で馬場や展開が合った可能性を明記。着差だけで高評価にせずAよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-787b191b61d7",
+      "horseName": "イデアイゴッソウ",
+      "sourceIndex": 13,
+      "original": {
+        "track": "中山芝2000",
+        "raceId": "race_day-2024-03-10_%E4%B8%AD%E5%B1%B1_5",
+        "eval": "D",
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialDate": "2024/3/10",
+          "officialGoing": "稍重",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021103096/40",
+          "verifiedAt": "2026-11-29T05:06:24.623Z",
+          "officialFinish": 8,
+          "source": "jra-official-history",
+          "officialFieldSize": 18
+        },
+        "comment": "出遅れて後方外から伸びきれず8着。ややタフな展開ではあったが内前有利の展開が向いておらず、かなりロスの多い競馬のため見直しは可能。スタートは課題。",
+        "name": "未勝利",
+        "raceRef": {
+          "distance": 2000,
+          "name": "3歳未勝利",
+          "surface": "芝",
+          "trackCondition": "稍重",
+          "raceName": "3歳未勝利",
+          "date": "2024/3/10",
+          "dayId": "day-2024-03-10",
+          "venue": "中山",
+          "raceNumber": 5,
+          "track": "芝2000",
+          "grade": "un",
+          "r": 5
+        }
+      },
+      "proposedGrade": "A",
+      "confidence": "中",
+      "reason": "8着でも内前有利が向かず外を回す多くのロスがあり見直し可能と明記。実際スムーズの記載はなくA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-26",
+      "previousDecisions": []
+    }
+  ]
+}
