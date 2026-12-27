@@ -1,0 +1,108 @@
+{
+  "targetPeriods": {
+    "10y": [
+      "2016-01-01",
+      "2025-12-31"
+    ],
+    "5y": [
+      "2021-01-01",
+      "2025-12-31"
+    ]
+  },
+  "coverageClaim": "observed collection; not a verified JRA census",
+  "recentInputRaces": 32069,
+  "recentInputRows": 449291,
+  "oldInputRaces": 18603,
+  "oldInputRows": 263401,
+  "recentHeldRaces": 0,
+  "oldHeldRaces": 0,
+  "sharedRunnerComparisons": 253089,
+  "conflictingRows": 0,
+  "conflictingRaces": 0,
+  "conflictingFields": {
+    "date": 0,
+    "venue": 0,
+    "surface": 0,
+    "distance": 0,
+    "going": 0,
+    "bracket": 0,
+    "finish_pos": 0,
+    "status": 0
+  },
+  "oldOnlyAddedRaces": 719,
+  "oldOnlyAddedRows": 10312,
+  "finalRaces": 32788,
+  "finalRows": 459603,
+  "starts": 457904,
+  "nonstarters": 1699,
+  "statuses": {
+    "finished": 456457,
+    "dnf": 1446,
+    "excluded": 974,
+    "scratch": 725,
+    "dq": 1
+  },
+  "fiveYearRaces": 16149,
+  "fiveYearStarts": 222778,
+  "venues": [
+    {
+      "venue": "中京",
+      "races": 3464,
+      "starts": 48498
+    },
+    {
+      "venue": "中山",
+      "races": 4651,
+      "starts": 68144
+    },
+    {
+      "venue": "京都",
+      "races": 3966,
+      "starts": 53450
+    },
+    {
+      "venue": "函館",
+      "races": 1440,
+      "starts": 17762
+    },
+    {
+      "venue": "小倉",
+      "races": 2534,
+      "starts": 36311
+    },
+    {
+      "venue": "新潟",
+      "races": 2974,
+      "starts": 43133
+    },
+    {
+      "venue": "札幌",
+      "races": 1584,
+      "starts": 19967
+    },
+    {
+      "venue": "東京",
+      "races": 5216,
+      "starts": 74730
+    },
+    {
+      "venue": "福島",
+      "races": 2097,
+      "starts": 30649
+    },
+    {
+      "venue": "阪神",
+      "races": 4862,
+      "starts": 65260
+    }
+  ],
+  "inputHashes": {
+    "recentSqlite": "2c388401d2be9af182f98d393fb1040b5d875e3fcff7fcc33a2dee2a0d303752",
+    "oldZip": "57a93e3f001f871e0256217c3cf933fe1d22b426fc02d416e8544d2b9a4a7b77"
+  },
+  "normalizedSha256": "886fa3c9359b84935df19b4b31d1580eaa84a2b63de0de7db21519062e7e77f7",
+  "dbReads": 0,
+  "dbWrites": 0,
+  "productionChanges": 0,
+  "weightsApplied": false
+}

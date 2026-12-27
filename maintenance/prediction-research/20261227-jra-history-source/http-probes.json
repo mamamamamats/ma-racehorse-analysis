@@ -1,0 +1,18 @@
+[
+  {
+    "name": "jra-report",
+    "url": "https://www.jra.go.jp/datafile/seiseki/report/",
+    "status": 403,
+    "fetchedAt": "2026-12-27T12:58:22.845574+00:00",
+    "sha256": "25431fb8356f68cd5d619a7c2759a3b5f5306597d0ab0b7dd61829d763e01371",
+    "contentType": null
+  },
+  {
+    "name": "kaggle-list",
+    "url": "https://www.kaggle.com/api/v1/datasets/list?search=japanese%20horse%20racing",
+    "status": 200,
+    "fetchedAt": "2026-12-27T12:58:23.062332+00:00",
+    "sha256": "334361216adb04e9a0f5feecfeabdb8dd39356b02883dfce468c4e18fc31aa08",
+    "contentType": null
+  }
+]

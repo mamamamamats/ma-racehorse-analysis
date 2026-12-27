@@ -1,0 +1,36 @@
+{
+  "tests": [
+    {
+      "split": "2016-2020_to_2021-2025",
+      "trainRaces": 16639,
+      "testRaces": 16149,
+      "marketCompleteOnly": true,
+      "baselineWinnerLogLoss": 1.9175776616539606,
+      "adjustedWinnerLogLoss": 1.9176014511501358,
+      "baselineWins": 5407,
+      "adjustedWins": 5410,
+      "baselineTop3": 10450,
+      "adjustedTop3": 10444,
+      "changedPicks": 132,
+      "interpretation": "exploratory final-market diagnostic; not application score validation"
+    },
+    {
+      "split": "2021-2023_to_2024-2025",
+      "trainRaces": 9684,
+      "testRaces": 6465,
+      "marketCompleteOnly": true,
+      "baselineWinnerLogLoss": 1.9059511700525056,
+      "adjustedWinnerLogLoss": 1.905990058863505,
+      "baselineWins": 2185,
+      "adjustedWins": 2178,
+      "baselineTop3": 4236,
+      "adjustedTop3": 4230,
+      "changedPicks": 46,
+      "interpretation": "exploratory final-market diagnostic; not application score validation"
+    }
+  ],
+  "adopted": false,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "scope": "final-odds diagnostic, no prediction logic changes"
+}
