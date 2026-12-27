@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-aa0264905773",
+      "horseName": "タイムレスラブ",
+      "sourceIndex": 1,
+      "original": {
+        "eval": "B",
+        "comment": "後方から伸び切れず12着。後ろすぎもじり足。",
+        "name": "2歳未勝利",
+        "track": "阪神ダ1400"
+      },
+      "proposedGrade": "D",
+      "confidence": "中",
+      "reason": "12着で後方から伸びず、位置だけでなくジリ足と記載。能力を評価できる伸びや具体的不利の根拠がなく標準BよりD案。短文のため確信度は中として承認待ち。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-27",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-35a76a894e63",
+      "horseName": "チェルビアット",
+      "sourceIndex": 9,
+      "original": {
+        "comment": "後方から伸びて2着。ハイペースの展開が向いた。スタート",
+        "name": "フィリーズレビュー",
+        "track": "阪神芝1400",
+        "eval": "A"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "2着でハイペースの展開が向いたと明記。スタート課題も残りAより標準B案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-27",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-fa2ba62689ca",
+      "horseName": "チェルビアット",
+      "sourceIndex": 13,
+      "original": {
+        "name": "新馬2024/10/6",
+        "comment": "スタート早くなく中断後ろから伸びて3着。直線時点で上位と離れすぎていたため悲観する必要はない。最後までよく伸びている。スタート改善必須。",
+        "track": "京都芝1400",
+        "eval": "B"
+      },
+      "proposedGrade": "A",
+      "confidence": "高",
+      "reason": "3着で直線時点の位置が後ろすぎ、悲観不要・最後までよく伸びたと明記。実際スムーズの記載なくBからA案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-27",
+      "previousDecisions": []
+    }
+  ]
+}

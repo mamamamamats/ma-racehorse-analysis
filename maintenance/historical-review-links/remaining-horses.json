@@ -43652,18 +43652,18 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261227-0900",
-    "finishedAtUTC": "2026-12-27T00:03:45.019934+00:00",
+    "run": "20261227-1100",
+    "finishedAtUTC": "2026-12-27T01:57:09.420091+00:00",
     "source": "sportsnavi",
     "masterExportedAt": "2026-12-26T15:03:49.280Z",
     "httpRequests": 3,
     "fetchedHorseProfiles": 3,
-    "historyRows": 30,
-    "reviewsScreened": 30,
+    "historyRows": 26,
+    "reviewsScreened": 22,
     "stagedUnlinkedReviews": 12,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 6,
-    "pendingGradeCandidates": 6,
+    "newGradeCandidates": 3,
+    "pendingGradeCandidates": 9,
     "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
@@ -43673,7 +43673,7 @@
     "dbErrors": 0,
     "resultCasesChecked": 3,
     "resultCasesWithDiscrepancy": 1,
-    "stagedUnlinkedReviewsCumulative": 359,
+    "stagedUnlinkedReviewsCumulative": 371,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44863,6 +44863,17 @@
       ],
       "totalReviewsInSource": 30,
       "report": "maintenance/historical-review-links/daily-maintenance/20261227-0900/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261227-1100",
+      "horseNames": [
+        "タイムレスラブ",
+        "チェルビアット",
+        "デアマトローナ"
+      ],
+      "totalReviewsInSource": 22,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261227-1100/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
