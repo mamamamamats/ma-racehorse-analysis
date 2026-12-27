@@ -1,0 +1,27 @@
+{
+  "allRows": 3637,
+  "allRaces": 298,
+  "winPayoutKnownRaces": 252,
+  "placePayoutKnownRaces": 252,
+  "currentV3Races": 101,
+  "knownRestRows": 933,
+  "knownRestCurrentV3": 1,
+  "knownRestLatestWeekend": 0,
+  "rest80pctKnownRaces": 6,
+  "allInputDates": [
+    "20261004",
+    "20261227"
+  ],
+  "engines": {
+    "custom-ai-v1": 46,
+    "shared-six-race-level-v3": 101,
+    "shared-six-v2": 151
+  },
+  "combinationCount": 27,
+  "trainTestSplit": false,
+  "fitEvaluationSameData": true,
+  "baselineOriginalFavoriteDifferences": 1,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "productionChanges": 0
+}

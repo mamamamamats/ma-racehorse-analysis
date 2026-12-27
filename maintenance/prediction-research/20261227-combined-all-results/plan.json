@@ -1,0 +1,52 @@
+{
+  "request": "Combine unknown-cohort race-level eligibility, condition-specific frames and genuine layoff; use all existing prediction/results without train/test split",
+  "evaluation": "Whole-sample exploratory fit and evaluation, no train/test split. One forecast per actual race; prefer matched-going standard snapshot, then custom; do not double-count duplicate saved versions. No predictions invented for races with only results. If no snapshot matches going, retain the existing forecast and use its intended going for correction; report this stratum separately.",
+  "levelRules": [
+    "baseline5",
+    "unknown50",
+    "unknown100"
+  ],
+  "frameRules": [
+    "none",
+    "historical10_raw",
+    "historical10_market"
+  ],
+  "restRules": [
+    "none",
+    "all_fit_win",
+    "all_fit_place"
+  ],
+  "combinations": 27,
+  "levelUnknown": "Below threshold excluded from average numerator AND denominator. No qualifying runs means level point null, no level term. Legacy forecasts without level scoring retain that component absent.",
+  "commonBaseline": "Stored score with current-engine race-level component reconstructed on the same public historical inputs for every variant. Original saved score and favorite reported separately; exact-match subset reported separately.",
+  "frame": "Previously frozen 2016–2025 same-track exact-distance/era hierarchy, no re-tuning: shrink60, coefficient2, cap±0.30, min200starts/20races per frame; no cross-track or cross-distance fallback",
+  "restSource": "Saved complete official JRA horse histories; exact horse name, unique official profile, new-race identity anchor when available, unique target date/course/result, actual preceding start only. Unknown stays unknown; no rest adjustment for unknown.",
+  "restBands": [
+    "under28",
+    "28to89_reference",
+    "90to179",
+    "180plus",
+    "unknown"
+  ],
+  "restFit": "Use all eligible outcome rows, separately for win and actual paid place. L2 logistic C=.1 with score within-race z, field, engine, venue/surface/distance-band/class and rest-known nuisance terms. Add non-reference known rest-band indicators; isolated rest logit effect converted to score units with fitted positive score coefficient; cap±0.30. Minimum20horses/5races per rest band. No age inference or last-review-date proxy.",
+  "restScoreSD": "Within-race saved score SD clipped to [0.5,3] for numerical score conversion only; no correction if fitted score coefficient<=.05",
+  "metrics": [
+    "favorite changed",
+    "win/place miss rescued",
+    "win/place hit lost",
+    "win/place ROI",
+    "return difference",
+    "largest-case contribution concentration"
+  ],
+  "stake": "Separate 100-yen win and place bets on favorite each race; actual paid settlement, not top3 proxy. Not actual user betting tickets.",
+  "strata": [
+    "all eligible races",
+    "current v3",
+    "exact saved-level reconstruction",
+    "latest weekend",
+    "known previous-start >=80% field coverage"
+  ],
+  "productionChanges": 0,
+  "dbReads": 0,
+  "dbWrites": 0
+}

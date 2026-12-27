@@ -1,0 +1,182 @@
+[
+  {
+    "path": "ALL-COMBINATIONS.md",
+    "bytes": 2262,
+    "sha256": "04682f12ff59e650d577ed2496fbf71601d7671a79583b7234efa3509fa41b27"
+  },
+  {
+    "path": "FAVORITE-RETURNS.md",
+    "bytes": 4186,
+    "sha256": "19971364f1d63ab72ccb70eae3b6393c25af0d8003943dde604af136db5faeb9"
+  },
+  {
+    "path": "README.md",
+    "bytes": 14525,
+    "sha256": "c7a54e1058bf1e491f89a10c9b6f38e3389feddeae2b179d349522534afff3c8"
+  },
+  {
+    "path": "all-horse-trials.csv.gz",
+    "bytes": 449577,
+    "sha256": "e1aa89038f699fce8557226c466773865b7541e977a1f01a7a3d79acc64d399b"
+  },
+  {
+    "path": "all-sample-leaderboard.json",
+    "bytes": 43825,
+    "sha256": "2d130396d4d90477afa1ef6fd67c6c152e9916e0b6266e679cbefbb82d079ee7"
+  },
+  {
+    "path": "analysis-inputs.json",
+    "bytes": 389,
+    "sha256": "108d93ea393698192779c567787e5e884d4d5c15d8e67dbd0411be4dcc30db5d"
+  },
+  {
+    "path": "build.cjs",
+    "bytes": 13796,
+    "sha256": "f99c237c03aa4b483fd8878d2b207a5ad87c9a0e92a140c5742d84447b170ab2"
+  },
+  {
+    "path": "changed-favorites.json.gz",
+    "bytes": 36020,
+    "sha256": "8087b8330679daf37c48f754fc9df86d955766268d2b8320ea7f62cb8658f1d2"
+  },
+  {
+    "path": "combination-roi.png",
+    "bytes": 168432,
+    "sha256": "fd196fc71f52c5fef9e0d7397c0203dbed298eb0bd5757b327eb8b498f5c3c8a"
+  },
+  {
+    "path": "condition-cohorts.json.gz",
+    "bytes": 29512,
+    "sha256": "6dfbdab5f3620f67bb257573f34aabdc3259b0adde82c78461ce41a22f440d0e"
+  },
+  {
+    "path": "environment.json",
+    "bytes": 257,
+    "sha256": "3cb8b41898205ecf10f7373e404ef00d441e3b9e7958eb9924982060710bdd0b"
+  },
+  {
+    "path": "frame-bonus-evidence.json.gz",
+    "bytes": 71544,
+    "sha256": "8332d4e38ede10f8ab93cc9fd14c910fd580ab0685fe5f85b4c22f502784af71"
+  },
+  {
+    "path": "held.json",
+    "bytes": 4790,
+    "sha256": "a9f5441391f5ed56416892291c9a6a67e5bd87ac67d0724fcb2bd92cc7c51783"
+  },
+  {
+    "path": "metrics.json",
+    "bytes": 128262,
+    "sha256": "4ad0ee96a70f660d7c654bdab1702a96d9410c914e1deb783e2b5fb53f1541fa"
+  },
+  {
+    "path": "model-rules.json",
+    "bytes": 3846,
+    "sha256": "bb3cc21d22fb747a86a0d68adaa6c485b21056d6d6adf4e6fcf3d104ca94446a"
+  },
+  {
+    "path": "pick-ledger.json.gz",
+    "bytes": 340110,
+    "sha256": "5a5f2fcde349c9ad14192e1e295e5bc395d252db4c6bf6156a6e69750869d7e2"
+  },
+  {
+    "path": "plan.json",
+    "bytes": 3025,
+    "sha256": "a459aa58a766ac7df2cee970030043e5f1f04b8158ef2e75ed579e600e803845"
+  },
+  {
+    "path": "provenance.json",
+    "bytes": 34325,
+    "sha256": "0093f78f5544b14e6209b6a6a270f36f3a544598f5841c6a543175b0f9a313c9"
+  },
+  {
+    "path": "reconstruction-drift.json",
+    "bytes": 37273,
+    "sha256": "8155c64e404cef21bac6d578cbde3441dc5e1cacb975a0d2af8a1c96defe128c"
+  },
+  {
+    "path": "rest-coverage-by-date.csv",
+    "bytes": 456,
+    "sha256": "8a1e04ce3049e05df6005536d7b107a20e8c738954fa2e5cdc7c655aa7435e1a"
+  },
+  {
+    "path": "rest-coverage.json",
+    "bytes": 259,
+    "sha256": "ce68a86cd6a4e2ec23f718a7c242f01d658db870f9f4bb6db0ffda0dfdc1ddcd"
+  },
+  {
+    "path": "rest-fitted-models.json",
+    "bytes": 2314,
+    "sha256": "2e443fe6232def05f7e5769980411ccb264e855a97ff35caf0e2f8bdd7bd3980"
+  },
+  {
+    "path": "rows-with-rest.json.gz",
+    "bytes": 237847,
+    "sha256": "72db8a16bafc817a6bcf8c6861cc943007f627c75c6467473f3eeb2c12e50b35"
+  },
+  {
+    "path": "rows.json.gz",
+    "bytes": 238935,
+    "sha256": "3ce772308d7eb247fc9d4c0e36e6a6522aea4a44235a9726201280d8874a6831"
+  },
+  {
+    "path": "run-evidence.json.gz",
+    "bytes": 174284,
+    "sha256": "9702dff8311661b0a7b190bf5a86d43f35fc44b7edc3f0927759fd0e8ab0d0d8"
+  },
+  {
+    "path": "saved-prefix-gaps.py",
+    "bytes": 6791,
+    "sha256": "eb0e92e7cdc4ba21041e01c9366c622b3720b90f5f85f03e6ae30b1fc51ce72c"
+  },
+  {
+    "path": "sportsnavi-adjacent-gaps.json",
+    "bytes": 2803,
+    "sha256": "2908e9e6929c0ad03b33ec7ab8178745376b122de3d969aeb250130c0857d9c3"
+  },
+  {
+    "path": "sportsnavi-gap-holds.json",
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  {
+    "path": "sportsnavi-gap-inputs.json",
+    "bytes": 565,
+    "sha256": "8347f3abf17b9323e34452a0bc42d6bf736e48c300f4f3d2c9548116234a4d67"
+  },
+  {
+    "path": "study.py",
+    "bytes": 11011,
+    "sha256": "1cfdc760202849931ab4f62ba559065913e573634686828d4c03119bab0e2293"
+  },
+  {
+    "path": "summary.json",
+    "bytes": 590,
+    "sha256": "71ff3e785b671d5cb97858841b767a655dd884a221716f54dee56c56bc7cbcfb"
+  },
+  {
+    "path": "targets.json",
+    "bytes": 124733,
+    "sha256": "806bae5d25e369cce374763ed8f57260bcca8bed5d75232d3659736f577fc884"
+  },
+  {
+    "path": "unmapped-predictions.json",
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  {
+    "path": "validate.py",
+    "bytes": 4778,
+    "sha256": "6c425c0da978f591d974d71db8f96d7465b57663c597dbf02f638e485a1ce404"
+  },
+  {
+    "path": "validation.json",
+    "bytes": 420,
+    "sha256": "fe6437d0e008984e30fee059aa794a5de0a02a6c9504ff6a2d4401b6d54abd0a"
+  },
+  {
+    "path": "write-report.py",
+    "bytes": 15772,
+    "sha256": "7f621ab526107e7fa1fe943be6880113e8a72f5b9dc2425f5b8972353555d973"
+  }
+]

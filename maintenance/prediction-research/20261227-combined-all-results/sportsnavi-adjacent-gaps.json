@@ -1,0 +1,78 @@
+[
+  {
+    "race_id": "race_day-2026-11-01_%E4%BA%AC%E9%83%BD_11",
+    "num": 9,
+    "name": "ムイ",
+    "previous_date": "20261011",
+    "gap_days": 21,
+    "source": "sportsnavi-adjacent-cached-rows",
+    "horseUrl": "https://sports.yahoo.co.jp/keiba/directory/horse/2022102408/",
+    "fetchedAt": "2026-12-27T06:03:13.846145+00:00",
+    "rawSha256": "6f3bfaeb7af0b5e3a1108dc1f4b68aac359b7a78d3baeaac16d6d7cd877e4a91",
+    "rawFile": "maintenance/historical-review-links/daily-maintenance/20261227-1500/horse-1.html.gz",
+    "parsedFile": "maintenance/historical-review-links/daily-maintenance/20261227-1500/horse-1.json",
+    "targetRow": 1,
+    "previousRow": 2,
+    "skippedRows": [],
+    "target": {
+      "date": "20261101",
+      "venue": "京都",
+      "surface": "芝",
+      "distance": 1600,
+      "finish": 8,
+      "status": "8",
+      "num": 9,
+      "url": "https://sports.yahoo.co.jp/keiba/race/index/2608041111"
+    },
+    "previous": {
+      "date": "20261011",
+      "venue": "東京",
+      "surface": "芝",
+      "distance": 1800,
+      "finish": 10,
+      "status": "10",
+      "num": 6,
+      "url": "https://sports.yahoo.co.jp/keiba/race/index/2605040411"
+    },
+    "lifetimeHistoryComplete": false,
+    "qualification": "Unique target date/course/horse-number/finish; immediate preceding starter inside the same unfiltered fetched table, not across a page boundary."
+  },
+  {
+    "race_id": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_11",
+    "num": 2,
+    "name": "ムイ",
+    "previous_date": "20261101",
+    "gap_days": 41,
+    "source": "sportsnavi-adjacent-cached-rows",
+    "horseUrl": "https://sports.yahoo.co.jp/keiba/directory/horse/2022102408/",
+    "fetchedAt": "2026-12-27T06:03:13.846145+00:00",
+    "rawSha256": "6f3bfaeb7af0b5e3a1108dc1f4b68aac359b7a78d3baeaac16d6d7cd877e4a91",
+    "rawFile": "maintenance/historical-review-links/daily-maintenance/20261227-1500/horse-1.html.gz",
+    "parsedFile": "maintenance/historical-review-links/daily-maintenance/20261227-1500/horse-1.json",
+    "targetRow": 0,
+    "previousRow": 1,
+    "skippedRows": [],
+    "target": {
+      "date": "20261212",
+      "venue": "阪神",
+      "surface": "芝",
+      "distance": 1600,
+      "finish": 10,
+      "status": "10",
+      "num": 2,
+      "url": "https://sports.yahoo.co.jp/keiba/race/index/2609050311"
+    },
+    "previous": {
+      "date": "20261101",
+      "venue": "京都",
+      "surface": "芝",
+      "distance": 1600,
+      "finish": 8,
+      "status": "8",
+      "num": 9,
+      "url": "https://sports.yahoo.co.jp/keiba/race/index/2608041111"
+    },
+    "lifetimeHistoryComplete": false,
+    "qualification": "Unique target date/course/horse-number/finish; immediate preceding starter inside the same unfiltered fetched table, not across a page boundary."
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "all_fit_win": {
+    "target": "win",
+    "fitRows": 3637,
+    "fitRaces": 298,
+    "split": "none; same entire dataset used for fitting and evaluation",
+    "rawLogitCoefficients": {
+      "score_z": 0.585666287396028,
+      "field_size": -0.08666682981688398,
+      "score_coverage": -0.9635447375075995,
+      "rest_known_numeric": -0.2911257605694333,
+      "rest_under28": 0.1325219319126736,
+      "rest_90to179": -0.012571959978099418,
+      "rest_180plus": -0.3895686516706806
+    },
+    "C": 0.1,
+    "scoreCoefficientPositive": true,
+    "bandSupport": [
+      {
+        "band": "under28",
+        "horses": 241,
+        "races": 103,
+        "distinctHorses": 225,
+        "eligible": true
+      },
+      {
+        "band": "90to179",
+        "horses": 141,
+        "races": 71,
+        "distinctHorses": 141,
+        "eligible": true
+      },
+      {
+        "band": "180plus",
+        "horses": 37,
+        "races": 31,
+        "distinctHorses": 37,
+        "eligible": true
+      }
+    ],
+    "meanAbsBonusKnown": 0.08818156069337872,
+    "maxAbsBonus": 0.3,
+    "referenceBand": "28to89_reference",
+    "unknownRestAdjustedRows": 0
+  },
+  "all_fit_place": {
+    "target": "place",
+    "fitRows": 3118,
+    "fitRaces": 252,
+    "split": "none; same entire dataset used for fitting and evaluation",
+    "rawLogitCoefficients": {
+      "score_z": 0.5449700192496707,
+      "field_size": -0.11142684606288307,
+      "score_coverage": -0.8716207786955015,
+      "rest_known_numeric": -0.020222907422236158,
+      "rest_under28": -0.2666808094589405,
+      "rest_90to179": -0.3155333575633611,
+      "rest_180plus": -0.2305346938221325
+    },
+    "C": 0.1,
+    "scoreCoefficientPositive": true,
+    "bandSupport": [
+      {
+        "band": "under28",
+        "horses": 241,
+        "races": 103,
+        "distinctHorses": 225,
+        "eligible": true
+      },
+      {
+        "band": "90to179",
+        "horses": 141,
+        "races": 71,
+        "distinctHorses": 141,
+        "eligible": true
+      },
+      {
+        "band": "180plus",
+        "horses": 37,
+        "races": 31,
+        "distinctHorses": 37,
+        "eligible": true
+      }
+    ],
+    "meanAbsBonusKnown": 0.1347266881028939,
+    "maxAbsBonus": 0.3,
+    "referenceBand": "28to89_reference",
+    "unknownRestAdjustedRows": 0
+  }
+}
