@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generation": "9c2e65af2ffc6023c8c9ff197f8aeab615c701c89c1275e1a176ef519f18f722",
-  "startedAt": "2026-12-26T15:04:02.944Z",
-  "exportedAt": "2026-12-26T15:04:04.042Z",
+  "generation": "18fd9e37c43773148ef6867192d110e5cccc3775e06ed568626bf0ced8e398f8",
+  "startedAt": "2026-12-27T15:07:10.831Z",
+  "exportedAt": "2026-12-27T15:07:13.009Z",
   "files": [
     {
       "collection": "predictions",
@@ -23,10 +23,10 @@
     {
       "collection": "predictions",
       "month": "2026-12",
-      "path": "predictions/2026-12-2112744e31c44fa2.json",
-      "sha256": "2112744e31c44fa20b908181b6b31c614c8b11d410ade2d417cbf12bed0ec4e9",
-      "count": 126,
-      "bytes": 6168449
+      "path": "predictions/2026-12-fa72c231f7a1b625.json",
+      "sha256": "fa72c231f7a1b625ed98ede6f763f9754cf9c687e4427addd4b7bf67f0f0822c",
+      "count": 150,
+      "bytes": 7440891
     },
     {
       "collection": "raceResults",
@@ -47,10 +47,10 @@
     {
       "collection": "raceResults",
       "month": "2026-12",
-      "path": "raceResults/2026-12-0acaa9d8c171457a.json",
-      "sha256": "0acaa9d8c171457a069d2279a09312cfd2a2b09a468fc09cdc47b0bb7fde31be",
-      "count": 210,
-      "bytes": 381158
+      "path": "raceResults/2026-12-1e87cba804ea2e77.json",
+      "sha256": "1e87cba804ea2e77e574a6ab20e9595459e6c4389b3b52c94c98020acea5bbf3",
+      "count": 256,
+      "bytes": 472733
     },
     {
       "collection": "raceReviews",
@@ -343,10 +343,10 @@
     {
       "collection": "raceReviews",
       "month": "2026-12",
-      "path": "raceReviews/2026-12-c5ba9bb36b9c1ea2.json",
-      "sha256": "c5ba9bb36b9c1ea2071c92937f62f2696d5b7f11c5e41ef30b9b2e99fb532bcc",
-      "count": 210,
-      "bytes": 510234
+      "path": "raceReviews/2026-12-ff1e05a882e310c6.json",
+      "sha256": "ff1e05a882e310c6fdd1c90b5c45f648ea86136f3e708f292a85126f8826a3a4",
+      "count": 256,
+      "bytes": 626118
     },
     {
       "collection": "raceDays",
@@ -639,10 +639,10 @@
     {
       "collection": "raceDays",
       "month": "2026-12",
-      "path": "raceDays/2026-12-6d3179c4470bc945.json",
-      "sha256": "6d3179c4470bc945dbe891bfaf7e1eff15ff2898839c1f2ef50d3dd33c2e86fc",
+      "path": "raceDays/2026-12-5919473927a6a008.json",
+      "sha256": "5919473927a6a0086439a2762050e5ad5dc0b15284cbea182b0927aafade5f43",
       "count": 8,
-      "bytes": 230451
+      "bytes": 230859
     },
     {
       "collection": "positionRecords",
@@ -655,8 +655,8 @@
     {
       "collection": "positionRecords",
       "month": "2024-01",
-      "path": "positionRecords/2024-01-9d577aca497c76cd.json",
-      "sha256": "9d577aca497c76cdf6f7fa9414eed1d81cac0ed9a072ede98537419cc016d4a5",
+      "path": "positionRecords/2024-01-443c36abcd8f32f2.json",
+      "sha256": "443c36abcd8f32f20864baeab1d293a8e87319680d93c01581b731edc426acd2",
       "count": 214,
       "bytes": 83864
     },
@@ -671,8 +671,8 @@
     {
       "collection": "positionRecords",
       "month": "2024-03",
-      "path": "positionRecords/2024-03-dc6adf14d1ed691a.json",
-      "sha256": "dc6adf14d1ed691a6c6119a34f7cb28540c5b17cad6f9dce31975dcf5601ef3e",
+      "path": "positionRecords/2024-03-03f13ccb0fe559f3.json",
+      "sha256": "03f13ccb0fe559f3408deb7aa87ac9aa8aaada5d903f5e152f62591fb7481626",
       "count": 329,
       "bytes": 128834
     },
@@ -687,8 +687,8 @@
     {
       "collection": "positionRecords",
       "month": "2024-05",
-      "path": "positionRecords/2024-05-1d2abb258cf917b5.json",
-      "sha256": "1d2abb258cf917b54b1c328fa65fca76590fd2cdb5a25270f6ad6174a924ee9f",
+      "path": "positionRecords/2024-05-ff141e4593d65cf3.json",
+      "sha256": "ff141e4593d65cf3e8f779d0e046abfcfa8c5890aaf97f9885e975155545926f",
       "count": 396,
       "bytes": 155361
     },
@@ -727,241 +727,241 @@
     {
       "collection": "positionRecords",
       "month": "2024-10",
-      "path": "positionRecords/2024-10-7a277bedc2a83657.json",
-      "sha256": "7a277bedc2a83657337f9f606a2ce687ff65998256d7fe59358551ef8fb2d02c",
+      "path": "positionRecords/2024-10-ad7c04ce9c4dd274.json",
+      "sha256": "ad7c04ce9c4dd274459453262a326f786957939a126e23302ea51a4d5d5f815c",
       "count": 816,
       "bytes": 320694
     },
     {
       "collection": "positionRecords",
       "month": "2024-11",
-      "path": "positionRecords/2024-11-5e3ad23f33b09d46.json",
-      "sha256": "5e3ad23f33b09d4625d848fb2c01d6e72f007ea56eb43d6d68029df002674d8d",
+      "path": "positionRecords/2024-11-1eca7500f1cc2ac0.json",
+      "sha256": "1eca7500f1cc2ac05d788022091b937255344c3730fc53659dadc3495a4e164e",
       "count": 918,
       "bytes": 360576
     },
     {
       "collection": "positionRecords",
       "month": "2024-12",
-      "path": "positionRecords/2024-12-e6f1eed1e21cbf4d.json",
-      "sha256": "e6f1eed1e21cbf4d551fca6cf219d201ad058f4d40ad9d6a62aa2f422113350d",
+      "path": "positionRecords/2024-12-2b7c263b4d1f96cc.json",
+      "sha256": "2b7c263b4d1f96cc7b0b4d1ddd32f5b7c10d773a3cf216e91d6b5f51c58253a4",
       "count": 755,
       "bytes": 296197
     },
     {
       "collection": "positionRecords",
       "month": "2025-01",
-      "path": "positionRecords/2025-01-595def21c4f7a0be.json",
-      "sha256": "595def21c4f7a0bea0715b1df2b13bc7d4293b9532633d0981a7aef485257068",
+      "path": "positionRecords/2025-01-478496706d28bad5.json",
+      "sha256": "478496706d28bad5a1d3e1f9751b1b37dcea05c32d2490900608db242cf6e105",
       "count": 844,
       "bytes": 331224
     },
     {
       "collection": "positionRecords",
       "month": "2025-02",
-      "path": "positionRecords/2025-02-abea62ddd4448324.json",
-      "sha256": "abea62ddd44483244afc22197b0416507c0151daa7df76b7b73918005e0e930c",
+      "path": "positionRecords/2025-02-91d99e6c0ee6b078.json",
+      "sha256": "91d99e6c0ee6b07893720e61670b6c49413145c7e4647ca085fe44b2ae95aa8e",
       "count": 1067,
       "bytes": 419967
     },
     {
       "collection": "positionRecords",
       "month": "2025-03",
-      "path": "positionRecords/2025-03-68dfb8825463ee9a.json",
-      "sha256": "68dfb8825463ee9afa386a7dd9d6e9830c3a4eb0e516f68baf1f1fe5309ed7e4",
+      "path": "positionRecords/2025-03-29bc2147cc6b0c2e.json",
+      "sha256": "29bc2147cc6b0c2e66e5ff8c2d47ddec7a29ff32cfc5bdd64374db850820dda9",
       "count": 1422,
       "bytes": 558387
     },
     {
       "collection": "positionRecords",
       "month": "2025-04",
-      "path": "positionRecords/2025-04-492c3c2ae4bfd9e0.json",
-      "sha256": "492c3c2ae4bfd9e0cfaead1ec50a6706e7190a85647e4a89b213f8253ccdfc72",
+      "path": "positionRecords/2025-04-73d5da2fcc654c22.json",
+      "sha256": "73d5da2fcc654c22418ff0ae907fce478659023683f4f684d22db92fe48d081f",
       "count": 1058,
       "bytes": 415448
     },
     {
       "collection": "positionRecords",
       "month": "2025-05",
-      "path": "positionRecords/2025-05-f0a31ff91910e57a.json",
-      "sha256": "f0a31ff91910e57a7df3ad6b16955221de2336df9b37bdb2570468cbe5ebabf5",
+      "path": "positionRecords/2025-05-857b78ec380c8f07.json",
+      "sha256": "857b78ec380c8f07fecb8c2da40bb6d5eae43ded638d7e091232b07c9731b681",
       "count": 924,
       "bytes": 362651
     },
     {
       "collection": "positionRecords",
       "month": "2025-06",
-      "path": "positionRecords/2025-06-e9b358d3b376fe3e.json",
-      "sha256": "e9b358d3b376fe3eb35fb6df8aa5ad86ccc1ccac8a3a13f9a3ca0a3a2d8c5b75",
+      "path": "positionRecords/2025-06-67e70c7a11e6eac0.json",
+      "sha256": "67e70c7a11e6eac090e01a590c18814a494a5fb2e58c0e13dd0f91bc1c48eb6c",
       "count": 792,
       "bytes": 311796
     },
     {
       "collection": "positionRecords",
       "month": "2025-07",
-      "path": "positionRecords/2025-07-1c5e5dcb4001037e.json",
-      "sha256": "1c5e5dcb4001037e9ce681bcf64107765f2260ff6f6fe6d01c97afbe514fbf20",
+      "path": "positionRecords/2025-07-194e41193b572e91.json",
+      "sha256": "194e41193b572e911d04005a214e51cfa9d0e30843031c68d29809a34b358b7f",
       "count": 728,
       "bytes": 286466
     },
     {
       "collection": "positionRecords",
       "month": "2025-08",
-      "path": "positionRecords/2025-08-d802898e9e19beca.json",
-      "sha256": "d802898e9e19beca8f6a7be0581a651ba34fef5366ef99583450711420eeba3b",
+      "path": "positionRecords/2025-08-738873a067837418.json",
+      "sha256": "738873a067837418e4724e95628ba31c35090781e4a4ac051aefa0cd456fe31f",
       "count": 1034,
       "bytes": 405949
     },
     {
       "collection": "positionRecords",
       "month": "2025-09",
-      "path": "positionRecords/2025-09-c31b2655ddbc66a0.json",
-      "sha256": "c31b2655ddbc66a0c440b346350921ef593dca74a50be4a3652d48e81bb59933",
+      "path": "positionRecords/2025-09-38ac1456747667f2.json",
+      "sha256": "38ac1456747667f251b39b4448fa94cdaba0355d3f999c4d5bbe6923d433fbd5",
       "count": 861,
       "bytes": 338251
     },
     {
       "collection": "positionRecords",
       "month": "2025-10",
-      "path": "positionRecords/2025-10-0226a4fca8feba76.json",
-      "sha256": "0226a4fca8feba76a264ac1f7b8fb51496518e3929d0cad986a6e141f7a53787",
+      "path": "positionRecords/2025-10-368930d66b100c9b.json",
+      "sha256": "368930d66b100c9b7395f03260c2828b0e0d4c7c8cf649e26b2d4b69d3ddee44",
       "count": 1074,
       "bytes": 422612
     },
     {
       "collection": "positionRecords",
       "month": "2025-11",
-      "path": "positionRecords/2025-11-65dc6622382cb893.json",
-      "sha256": "65dc6622382cb893e58ef652d39fcf8dc933b1212703092a822877e64be5125e",
+      "path": "positionRecords/2025-11-026e4c05c4bb887b.json",
+      "sha256": "026e4c05c4bb887be99d2af2e77f17a7f529e760a9935632857c64e824cf8b87",
       "count": 1335,
       "bytes": 524565
     },
     {
       "collection": "positionRecords",
       "month": "2025-12",
-      "path": "positionRecords/2025-12-49a966e992e60cf6.json",
-      "sha256": "49a966e992e60cf619dc3b3aab8433eeed685eb205dbdfad297ad8b69bf0793f",
+      "path": "positionRecords/2025-12-195aa9a590c80914.json",
+      "sha256": "195aa9a590c80914f025d68b29cb1eb9cbe048c4539070088f4baff07f2209f2",
       "count": 1028,
       "bytes": 404514
     },
     {
       "collection": "positionRecords",
       "month": "2026-01",
-      "path": "positionRecords/2026-01-d3aa851f5768bd76.json",
-      "sha256": "d3aa851f5768bd7675b2427ae6c625663e54f77623bd01a2f07c492ee72654ad",
+      "path": "positionRecords/2026-01-fc2bb50dce55003b.json",
+      "sha256": "fc2bb50dce55003b1266edb5f3a108c4e6c9874a56eef2ad3e3c2ee4198d625a",
       "count": 487,
       "bytes": 192031
     },
     {
       "collection": "positionRecords",
       "month": "2026-02",
-      "path": "positionRecords/2026-02-b5034b009b29fed1.json",
-      "sha256": "b5034b009b29fed19dff05fb39a5801891c2b2ef941f0e3a8b99146274079449",
+      "path": "positionRecords/2026-02-d0637733fa0814ac.json",
+      "sha256": "d0637733fa0814ac69ad755618d81ed827bb8912d347b77ce4557aae0f45f922",
       "count": 338,
       "bytes": 133137
     },
     {
       "collection": "positionRecords",
       "month": "2026-03",
-      "path": "positionRecords/2026-03-c534b86ec546cdbc.json",
-      "sha256": "c534b86ec546cdbc20c66f061273f143c82b370680cfa8cb8fe8152bbdfeb3bb",
+      "path": "positionRecords/2026-03-9bb79933404179e8.json",
+      "sha256": "9bb79933404179e88d1ac16147115433269d6f1a59a7c38a58b1cede7cf8f0df",
       "count": 583,
       "bytes": 230369
     },
     {
       "collection": "positionRecords",
       "month": "2026-04",
-      "path": "positionRecords/2026-04-2a563cac4e4bdb87.json",
-      "sha256": "2a563cac4e4bdb871a63d7bdac027cba9e67d5c86c7926dbc7e3ff7f12bf3a07",
+      "path": "positionRecords/2026-04-91874bc2db17a362.json",
+      "sha256": "91874bc2db17a3629f3da3485dd69018a142c82a6b6c14c3c0dde66a062be9ac",
       "count": 744,
       "bytes": 293886
     },
     {
       "collection": "positionRecords",
       "month": "2026-05",
-      "path": "positionRecords/2026-05-18fce66c7c30c788.json",
-      "sha256": "18fce66c7c30c7889f51b9f5d980eff919471c10dc12c3b82c76196dc5197655",
+      "path": "positionRecords/2026-05-5b899c2b2a2bf45b.json",
+      "sha256": "5b899c2b2a2bf45bffeea5c6c34676147d8044ace316f3f6a70e55ceab991097",
       "count": 1044,
       "bytes": 412272
     },
     {
       "collection": "positionRecords",
       "month": "2026-06",
-      "path": "positionRecords/2026-06-464fb1c65050900c.json",
-      "sha256": "464fb1c65050900c921063a9120c8217e9ba064b9990b1558440611e979f3987",
+      "path": "positionRecords/2026-06-04ad9578a6938ec7.json",
+      "sha256": "04ad9578a6938ec7a052ae7979ea3a6b63b39b6913550ea76a9d807c1bffc4c4",
       "count": 278,
       "bytes": 109950
     },
     {
       "collection": "positionRecords",
       "month": "2026-07",
-      "path": "positionRecords/2026-07-fe8554cfd32638ff.json",
-      "sha256": "fe8554cfd32638ff7334e7fb5660d2352fe7c3d4cf8e1d97f3310f7e71a82afc",
+      "path": "positionRecords/2026-07-9d8fda56571b61dc.json",
+      "sha256": "9d8fda56571b61dcad2512858e1ffcf429a6743af82c12935efe38c7cb31358c",
       "count": 665,
       "bytes": 261925
     },
     {
       "collection": "positionRecords",
       "month": "2026-08",
-      "path": "positionRecords/2026-08-f633c6e5e386b1da.json",
-      "sha256": "f633c6e5e386b1dadb2fd3102d6364b6ea7c5de297a7b4dff2e0a190d438f7a7",
+      "path": "positionRecords/2026-08-b19ab5fbdc2dec04.json",
+      "sha256": "b19ab5fbdc2dec04b402c8800899e611378fcc171481f8d56d8e14ee8b3ae9c7",
       "count": 1177,
       "bytes": 463096
     },
     {
       "collection": "positionRecords",
       "month": "2026-09",
-      "path": "positionRecords/2026-09-ec24af45c3d0dbca.json",
-      "sha256": "ec24af45c3d0dbca7a349af01c3248efc56ec8ac2fa29c3849ebad4de0d51c1f",
+      "path": "positionRecords/2026-09-0bd87613243580a0.json",
+      "sha256": "0bd87613243580a08ca00b72d871601249883941bd8aeefa50508ae2e9802fa7",
       "count": 769,
       "bytes": 303534
     },
     {
       "collection": "positionRecords",
       "month": "2026-10",
-      "path": "positionRecords/2026-10-d950a67890d72d36.json",
-      "sha256": "d950a67890d72d36d6be935dd946de8ef02f8bb9d1f1bdd968fec22678faf4e9",
+      "path": "positionRecords/2026-10-1e9838e975827654.json",
+      "sha256": "1e9838e9758276546f8d273c06600867c848c982a534e8cfad635e333e28165a",
       "count": 1253,
-      "bytes": 496400
+      "bytes": 496422
     },
     {
       "collection": "positionRecords",
       "month": "2026-11",
-      "path": "positionRecords/2026-11-e5d36593f7d21b44.json",
-      "sha256": "e5d36593f7d21b44363796f12a7aa707655ad6edab2438196500af85286ab2d5",
+      "path": "positionRecords/2026-11-8ba07c1cef529b7c.json",
+      "sha256": "8ba07c1cef529b7c61bb048f103c29710e246a70b961f3ea45f8d63022f77da0",
       "count": 2372,
       "bytes": 995361
     },
     {
       "collection": "positionRecords",
       "month": "2026-12",
-      "path": "positionRecords/2026-12-2d4b9cd8ac405c4d.json",
-      "sha256": "2d4b9cd8ac405c4d11599982b5467c27e6ee5ff170f50c315b26542672abb561",
-      "count": 1374,
-      "bytes": 580949
+      "path": "positionRecords/2026-12-bdcca33a085b9b07.json",
+      "sha256": "bdcca33a085b9b0717fc33dd50761da724fe7f60aaf502e7910f83e485103b6f",
+      "count": 1398,
+      "bytes": 591218
     },
     {
       "collection": "positionRecords",
       "month": "undated",
-      "path": "positionRecords/undated-d2fd551bd68a7375.json",
-      "sha256": "d2fd551bd68a73757a98edb8ac65309118379c3b7368e347dddc640e2fa020bf",
+      "path": "positionRecords/undated-2fe19e5610da8ab5.json",
+      "sha256": "2fe19e5610da8ab5bd4373daad6a0f2551d8525ae7fccd1e9d469e1180c69700",
       "count": 122,
       "bytes": 48209
     },
     {
       "collection": "meta",
       "month": "all",
-      "path": "meta/public-8185a0ea89774b60.json",
-      "sha256": "8185a0ea89774b60876f053af9579d54ba2887e015c38c3cb4bbb5aedca1342a",
+      "path": "meta/public-d1d516fcb41e7d1c.json",
+      "sha256": "d1d516fcb41e7d1c4e5f99d27c5ea04e085e9be15350c70775b7283dad9a6f52",
       "count": 3,
       "bytes": 24597
     }
   ],
   "counts": {
-    "predictions": 390,
-    "raceResults": 530,
-    "raceReviews": 9046,
+    "predictions": 414,
+    "raceResults": 576,
+    "raceReviews": 9092,
     "raceDays": 331,
-    "positionRecords": 29976
+    "positionRecords": 30000
   }
 }
