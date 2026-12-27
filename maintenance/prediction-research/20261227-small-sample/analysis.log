@@ -1,0 +1,507 @@
+{
+  "latest_available": {
+    "savedFavorite": {
+      "n": 37,
+      "wins": 6,
+      "places": 18,
+      "winPct": 16.216216216216218,
+      "placePct": 48.648648648648646,
+      "placeWilson95": [
+        33.446153327211036,
+        64.10536277401908
+      ],
+      "winRoi": 59.45945945945946,
+      "placeRoi": 100.8108108108108,
+      "winPayoutCoverage": 37,
+      "placePayoutCoverage": 37
+    },
+    "favoriteBySavedReviewTotal": {
+      "0": {
+        "n": 0,
+        "wins": 0,
+        "places": 0,
+        "winPct": null,
+        "placePct": null,
+        "placeWilson95": null,
+        "winRoi": null,
+        "placeRoi": null,
+        "winPayoutCoverage": 0,
+        "placePayoutCoverage": 0
+      },
+      "1": {
+        "n": 5,
+        "wins": 2,
+        "places": 2,
+        "winPct": 40.0,
+        "placePct": 40.0,
+        "placeWilson95": [
+          11.76182311592533,
+          76.9280067791163
+        ],
+        "winRoi": 238.0,
+        "placeRoi": 114.0,
+        "winPayoutCoverage": 5,
+        "placePayoutCoverage": 5
+      },
+      "2": {
+        "n": 0,
+        "wins": 0,
+        "places": 0,
+        "winPct": null,
+        "placePct": null,
+        "placeWilson95": null,
+        "winRoi": null,
+        "placeRoi": null,
+        "winPayoutCoverage": 0,
+        "placePayoutCoverage": 0
+      },
+      "3-5": {
+        "n": 10,
+        "wins": 1,
+        "places": 4,
+        "winPct": 10.0,
+        "placePct": 40.0,
+        "placeWilson95": [
+          16.817758120350966,
+          68.73304525498135
+        ],
+        "winRoi": 21.0,
+        "placeRoi": 83.0,
+        "winPayoutCoverage": 10,
+        "placePayoutCoverage": 10
+      },
+      "6+": {
+        "n": 22,
+        "wins": 3,
+        "places": 12,
+        "winPct": 13.636363636363637,
+        "placePct": 54.54545454545455,
+        "placeWilson95": [
+          34.65947328904156,
+          73.07998556799515
+        ],
+        "winRoi": 36.36363636363637,
+        "placeRoi": 105.9090909090909,
+        "winPayoutCoverage": 22,
+        "placePayoutCoverage": 22
+      },
+      "unknown": {
+        "n": 0,
+        "wins": 0,
+        "places": 0,
+        "winPct": null,
+        "placePct": null,
+        "placeWilson95": null,
+        "winRoi": null,
+        "placeRoi": null,
+        "winPayoutCoverage": 0,
+        "placePayoutCoverage": 0
+      }
+    },
+    "favoritesByLapCount": {
+      "0": {
+        "n": 5,
+        "wins": 3,
+        "places": 4,
+        "winPct": 60.0,
+        "placePct": 80.0,
+        "placeWilson95": [
+          37.55282641185388,
+          96.37768390302125
+        ],
+        "winRoi": 280.0,
+        "placeRoi": 204.0,
+        "winPayoutCoverage": 5,
+        "placePayoutCoverage": 5
+      },
+      "1": {
+        "n": 15,
+        "wins": 2,
+        "places": 4,
+        "winPct": 13.333333333333334,
+        "placePct": 26.666666666666668,
+        "placeWilson95": [
+          10.89727610318281,
+          51.95088965768675
+        ],
+        "winRoi": 32.0,
+        "placeRoi": 34.0,
+        "winPayoutCoverage": 15,
+        "placePayoutCoverage": 15
+      },
+      "2": {
+        "n": 4,
+        "wins": 0,
+        "places": 1,
+        "winPct": 0.0,
+        "placePct": 25.0,
+        "placeWilson95": [
+          4.558606264463622,
+          69.93639475573634
+        ],
+        "winRoi": 0.0,
+        "placeRoi": 110.0,
+        "winPayoutCoverage": 4,
+        "placePayoutCoverage": 4
+      },
+      "3-5": {
+        "n": 6,
+        "wins": 1,
+        "places": 4,
+        "winPct": 16.666666666666668,
+        "placePct": 66.66666666666667,
+        "placeWilson95": [
+          29.998832134152863,
+          90.3230667440783
+        ],
+        "winRoi": 53.333333333333336,
+        "placeRoi": 110.0,
+        "winPayoutCoverage": 6,
+        "placePayoutCoverage": 6
+      },
+      "6+": {
+        "n": 7,
+        "wins": 0,
+        "places": 5,
+        "winPct": 0.0,
+        "placePct": 71.42857142857143,
+        "placeWilson95": [
+          35.892909014821264,
+          91.77828342909844
+        ],
+        "winRoi": 0.0,
+        "placeRoi": 157.14285714285714,
+        "winPayoutCoverage": 7,
+        "placePayoutCoverage": 7
+      },
+      "unknown": {
+        "n": 0,
+        "wins": 0,
+        "places": 0,
+        "winPct": null,
+        "placePct": null,
+        "placeWilson95": null,
+        "winRoi": null,
+        "placeRoi": null,
+        "winPayoutCoverage": 0,
+        "placePayoutCoverage": 0
+      }
+    },
+    "counterfactuals": {
+      "scoreTop": {
+        "n": 37,
+        "wins": 6,
+        "places": 18,
+        "winPct": 16.216216216216218,
+        "placePct": 48.648648648648646,
+        "placeWilson95": [
+          33.446153327211036,
+          64.10536277401908
+        ],
+        "winRoi": 59.45945945945946,
+        "placeRoi": 100.8108108108108,
+        "winPayoutCoverage": 37,
+        "placePayoutCoverage": 37
+      },
+      "excludeTotal1": {
+        "n": 37,
+        "wins": 4,
+        "places": 18,
+        "winPct": 10.81081081081081,
+        "placePct": 48.648648648648646,
+        "placeWilson95": [
+          33.446153327211036,
+          64.10536277401908
+        ],
+        "winRoi": 27.2972972972973,
+        "placeRoi": 104.05405405405405,
+        "winPayoutCoverage": 37,
+        "placePayoutCoverage": 37
+      },
+      "shrinkTo3Prior3": {
+        "n": 37,
+        "wins": 6,
+        "places": 18,
+        "winPct": 16.216216216216218,
+        "placePct": 48.648648648648646,
+        "placeWilson95": [
+          33.446153327211036,
+          64.10536277401908
+        ],
+        "winRoi": 59.45945945945946,
+        "placeRoi": 103.51351351351352,
+        "winPayoutCoverage": 37,
+        "placePayoutCoverage": 37
+      },
+      "raceLevelShrinkCount3": {
+        "n": 37,
+        "wins": 5,
+        "places": 16,
+        "winPct": 13.513513513513514,
+        "placePct": 43.24324324324324,
+        "placeWilson95": [
+          28.671486840351314,
+          59.08609366579929
+        ],
+        "winRoi": 54.32432432432432,
+        "placeRoi": 88.10810810810811,
+        "winPayoutCoverage": 37,
+        "placePayoutCoverage": 37
+      }
+    }
+  },
+  "previous": {
+    "savedFavorite": {
+      "n": 40,
+      "wins": 10,
+      "places": 20,
+      "winPct": 25.0,
+      "placePct": 50.0,
+      "placeWilson95": [
+        35.19927879709975,
+        64.80072120290025
+      ],
+      "winRoi": 84.0,
+      "placeRoi": 85.25,
+      "winPayoutCoverage": 40,
+      "placePayoutCoverage": 40
+    },
+    "favoriteBySavedReviewTotal": {
+      "0": {
+        "n": 0,
+        "wins": 0,
+        "places": 0,
+        "winPct": null,
+        "placePct": null,
+        "placeWilson95": null,
+        "winRoi": null,
+        "placeRoi": null,
+        "winPayoutCoverage": 0,
+        "placePayoutCoverage": 0
+      },
+      "1": {
+        "n": 6,
+        "wins": 2,
+        "places": 2,
+        "winPct": 33.333333333333336,
+        "placePct": 33.333333333333336,
+        "placeWilson95": [
+          9.676933255921682,
+          70.00116786584712
+        ],
+        "winRoi": 75.0,
+        "placeRoi": 41.666666666666664,
+        "winPayoutCoverage": 6,
+        "placePayoutCoverage": 6
+      },
+      "2": {
+        "n": 3,
+        "wins": 0,
+        "places": 2,
+        "winPct": 0.0,
+        "placePct": 66.66666666666667,
+        "placeWilson95": [
+          20.76549551264879,
+          93.85096847238394
+        ],
+        "winRoi": 0.0,
+        "placeRoi": 100.0,
+        "winPayoutCoverage": 3,
+        "placePayoutCoverage": 3
+      },
+      "3-5": {
+        "n": 9,
+        "wins": 3,
+        "places": 8,
+        "winPct": 33.333333333333336,
+        "placePct": 88.88888888888889,
+        "placeWilson95": [
+          56.49937852319399,
+          98.01096286728695
+        ],
+        "winRoi": 128.88888888888889,
+        "placeRoi": 186.66666666666666,
+        "winPayoutCoverage": 9,
+        "placePayoutCoverage": 9
+      },
+      "6+": {
+        "n": 22,
+        "wins": 5,
+        "places": 8,
+        "winPct": 22.727272727272727,
+        "placePct": 36.36363636363637,
+        "placeWilson95": [
+          19.732972772607898,
+          57.04865065628195
+        ],
+        "winRoi": 79.54545454545455,
+        "placeRoi": 53.63636363636363,
+        "winPayoutCoverage": 22,
+        "placePayoutCoverage": 22
+      },
+      "unknown": {
+        "n": 0,
+        "wins": 0,
+        "places": 0,
+        "winPct": null,
+        "placePct": null,
+        "placeWilson95": null,
+        "winRoi": null,
+        "placeRoi": null,
+        "winPayoutCoverage": 0,
+        "placePayoutCoverage": 0
+      }
+    },
+    "favoritesByLapCount": {
+      "0": {
+        "n": 9,
+        "wins": 3,
+        "places": 4,
+        "winPct": 33.333333333333336,
+        "placePct": 44.44444444444444,
+        "placeWilson95": [
+          18.8775429471914,
+          73.33526542559703
+        ],
+        "winRoi": 74.44444444444444,
+        "placeRoi": 68.88888888888889,
+        "winPayoutCoverage": 9,
+        "placePayoutCoverage": 9
+      },
+      "1": {
+        "n": 6,
+        "wins": 2,
+        "places": 4,
+        "winPct": 33.333333333333336,
+        "placePct": 66.66666666666667,
+        "placeWilson95": [
+          29.998832134152863,
+          90.3230667440783
+        ],
+        "winRoi": 111.66666666666667,
+        "placeRoi": 103.33333333333333,
+        "winPayoutCoverage": 6,
+        "placePayoutCoverage": 6
+      },
+      "2": {
+        "n": 3,
+        "wins": 0,
+        "places": 3,
+        "winPct": 0.0,
+        "placePct": 100.0,
+        "placeWilson95": [
+          43.84939195509823,
+          100.0
+        ],
+        "winRoi": 0.0,
+        "placeRoi": 260.0,
+        "winPayoutCoverage": 3,
+        "placePayoutCoverage": 3
+      },
+      "3-5": {
+        "n": 14,
+        "wins": 3,
+        "places": 7,
+        "winPct": 21.428571428571427,
+        "placePct": 50.0,
+        "placeWilson95": [
+          26.798867919475278,
+          73.20113208052473
+        ],
+        "winRoi": 97.14285714285714,
+        "placeRoi": 75.0,
+        "winPayoutCoverage": 14,
+        "placePayoutCoverage": 14
+      },
+      "6+": {
+        "n": 8,
+        "wins": 2,
+        "places": 2,
+        "winPct": 25.0,
+        "placePct": 25.0,
+        "placeWilson95": [
+          7.147768885802764,
+          59.073012089741084
+        ],
+        "winRoi": 82.5,
+        "placeRoi": 42.5,
+        "winPayoutCoverage": 8,
+        "placePayoutCoverage": 8
+      },
+      "unknown": {
+        "n": 0,
+        "wins": 0,
+        "places": 0,
+        "winPct": null,
+        "placePct": null,
+        "placeWilson95": null,
+        "winRoi": null,
+        "placeRoi": null,
+        "winPayoutCoverage": 0,
+        "placePayoutCoverage": 0
+      }
+    },
+    "counterfactuals": {
+      "scoreTop": {
+        "n": 40,
+        "wins": 10,
+        "places": 20,
+        "winPct": 25.0,
+        "placePct": 50.0,
+        "placeWilson95": [
+          35.19927879709975,
+          64.80072120290025
+        ],
+        "winRoi": 84.0,
+        "placeRoi": 85.25,
+        "winPayoutCoverage": 40,
+        "placePayoutCoverage": 40
+      },
+      "excludeTotal1": {
+        "n": 40,
+        "wins": 9,
+        "places": 19,
+        "winPct": 22.5,
+        "placePct": 47.5,
+        "placeWilson95": [
+          32.935229550181695,
+          62.50289314607027
+        ],
+        "winRoi": 85.75,
+        "placeRoi": 83.5,
+        "winPayoutCoverage": 40,
+        "placePayoutCoverage": 40
+      },
+      "shrinkTo3Prior3": {
+        "n": 40,
+        "wins": 9,
+        "places": 20,
+        "winPct": 22.5,
+        "placePct": 50.0,
+        "placeWilson95": [
+          35.19927879709975,
+          64.80072120290025
+        ],
+        "winRoi": 85.0,
+        "placeRoi": 89.5,
+        "winPayoutCoverage": 40,
+        "placePayoutCoverage": 40
+      },
+      "raceLevelShrinkCount3": {
+        "n": 40,
+        "wins": 9,
+        "places": 19,
+        "winPct": 22.5,
+        "placePct": 47.5,
+        "placeWilson95": [
+          32.935229550181695,
+          62.50289314607027
+        ],
+        "winRoi": 79.25,
+        "placeRoi": 92.0,
+        "winPayoutCoverage": 40,
+        "placePayoutCoverage": 40
+      }
+    }
+  }
+}
