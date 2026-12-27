@@ -1,0 +1,19 @@
+{
+  "notionRowsCreated": 20,
+  "notionRowsReadBack": 20,
+  "originalsAndProposalsVerified": 20,
+  "allInitiallyUnchecked": true,
+  "testsPassed": 20,
+  "realFirestoreReads": 0,
+  "realFirestoreWrites": 0,
+  "realEndToEndDbUpdateTested": false,
+  "approvalAutomationEnabled": true,
+  "preparationAutomationSyncUpdated": true,
+  "protectedFilesSha256": {
+    "keiba-data.json.zip": "64e86dafb4aa8542b09480cab1a70c219f06f3eddf1ab55a643c1bc18b753818",
+    "verified-review-links.json": "6a9a429d1b98ca8960c68ccf82f02cc6539bfb8426e10830be6bd7fa8c1cd2a6",
+    "index.html": "53f828d50d5c2b067b678b3103a6f9a7eb3c39c7b217a1ca3643cad5d50a03e6",
+    "maintenance/historical-review-links/batches.json": "d92d805d91760a6a47589d3feae451a49ecacdafd88ce995e17f23cfd24c2326",
+    "maintenance/historical-review-links/db-write-pause.json": "3b38ac585c1893e47758ef6667ef31cf19861d87ad8e0fd57bb8bcaa04e928e5"
+  }
+}

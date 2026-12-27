@@ -199,5 +199,8 @@
   "preparationAutomationSourcePolicyUpdated": true,
   "lastManualGradeApprovalReport": "maintenance/review-grade-audit/20261226-pending-approved/README.md",
   "approvedUnappliedGradeFile": "maintenance/review-grade-audit/20261226-pending-approved/approved-unapplied.json",
-  "approvedUnappliedGrades": 0
+  "approvedUnappliedGrades": 0,
+  "notionGradeApprovalHome": "https://app.notion.com/p/443814ebf369813ebef4f36416bf2bff",
+  "notionGradeApprovalDataSource": "collection://443814eb-f369-81ad-b7c2-000b2dc60ad6",
+  "notionGradeApprovalWorkflow": "maintenance/review-grade-audit/notion-approvals/README.md"
 }

@@ -1,0 +1,28 @@
+✔ missing reviews do not shift alignment: each review matches its own official facts (9.385268ms)
+✔ two official starts remain ambiguous even if only one appears in app starting lists (0.598261ms)
+✔ same course alone or vague generic text does not authorize a link (0.728714ms)
+✔ incomplete official history, different horse identity, missing app cards and duplicate targets are held (1.421621ms)
+✔ first-sentence own placing supports kanji and ignores another horse and position numbers (0.379175ms)
+✔ course, explicit going, age restriction and obstacle type must agree (0.380902ms)
+✔ date-and-venue in a debut title can validate identity without assuming review chronology (1.200351ms)
+✔ all registered hashes agree with canonical originals (2.463071ms)
+✔ unchecked, completed, unknown, duplicated, and stale approvals cannot update (3.85706ms)
+✔ only grade changes, native Firestore fields and updateTime guard retained (2.706598ms)
+✔ manual link moves, edited comments and duplicates are held (0.851133ms)
+✔ scheduled link window protected (0.175543ms)
+✔ unchecked observation performs zero DB calls even with apply (22.720512ms)
+✔ successful conditional commit records approval, backup, receipt and skips repeat (18.138825ms)
+✔ first DB error stops all subsequent reads/writes and sets pause without retry (19.148606ms)
+✔ public receipt patch preserves unrelated horses, races and manual links; conflicts held (154.657266ms)
+✔ only grade changes; latest links, comments, order and update precondition are retained (4.732225ms)
+✔ changed, ambiguous or conflicting records are skipped and pending decisions rejected (0.597845ms)
+✔ F requires explicit approval; approved F excludes the run without changing its text (0.535402ms)
+✔ D corrections require explicit approval and retain all other review fields (0.478052ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 585.868482
