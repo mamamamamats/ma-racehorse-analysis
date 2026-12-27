@@ -1,0 +1,57 @@
+{
+  "all_oot": {
+    "penalty_count": {
+      "gainedPlace": 1,
+      "lostPlace": 1,
+      "changedPicks": 5,
+      "placeDiffPP": 0.0,
+      "dayBootstrap95PP": [
+        -2.3255813953488373,
+        2.272727272727273
+      ]
+    },
+    "penalty_missing": {
+      "gainedPlace": 3,
+      "lostPlace": 1,
+      "changedPicks": 8,
+      "placeDiffPP": 1.4814814814814816,
+      "dayBootstrap95PP": [
+        -1.574803149606299,
+        4.093567251461988
+      ]
+    },
+    "penalty_both": {
+      "gainedPlace": 3,
+      "lostPlace": 1,
+      "changedPicks": 10,
+      "placeDiffPP": 1.4814814814814816,
+      "dayBootstrap95PP": [
+        -1.574803149606299,
+        4.093567251461988
+      ]
+    }
+  },
+  "latest_weekend_frozen": {
+    "penalty_count": {
+      "gainedPlace": 0,
+      "lostPlace": 0,
+      "changedPicks": 1,
+      "placeDiffPP": 0.0,
+      "dayBootstrap95PP": null
+    },
+    "penalty_missing": {
+      "gainedPlace": 0,
+      "lostPlace": 0,
+      "changedPicks": 0,
+      "placeDiffPP": 0.0,
+      "dayBootstrap95PP": null
+    },
+    "penalty_both": {
+      "gainedPlace": 0,
+      "lostPlace": 0,
+      "changedPicks": 1,
+      "placeDiffPP": 0.0,
+      "dayBootstrap95PP": null
+    }
+  }
+}

@@ -1,0 +1,1048 @@
+{
+  "metrics": {
+    "all_oot": {
+      "score": {
+        "observations": 135,
+        "races": 135,
+        "wins": 21,
+        "places": 54,
+        "placePct": 40.0,
+        "placeWilson95": [
+          32.12303901255117,
+          48.430339801867575
+        ],
+        "winPayoutRaces": 135,
+        "winROI": 65.77777777777777,
+        "placePayoutRaces": 135,
+        "placeROI": 101.48148148148148
+      },
+      "penalty_count": {
+        "observations": 135,
+        "races": 135,
+        "wins": 22,
+        "places": 54,
+        "placePct": 40.0,
+        "placeWilson95": [
+          32.12303901255117,
+          48.430339801867575
+        ],
+        "winPayoutRaces": 135,
+        "winROI": 68.37037037037037,
+        "placePayoutRaces": 135,
+        "placeROI": 101.48148148148148
+      },
+      "penalty_missing": {
+        "observations": 135,
+        "races": 135,
+        "wins": 23,
+        "places": 56,
+        "placePct": 41.48148148148148,
+        "placeWilson95": [
+          33.518393096474085,
+          49.91596663432707
+        ],
+        "winPayoutRaces": 135,
+        "winROI": 72.81481481481481,
+        "placePayoutRaces": 135,
+        "placeROI": 104.88888888888889
+      },
+      "penalty_both": {
+        "observations": 135,
+        "races": 135,
+        "wins": 24,
+        "places": 56,
+        "placePct": 41.48148148148148,
+        "placeWilson95": [
+          33.518393096474085,
+          49.91596663432707
+        ],
+        "winPayoutRaces": 135,
+        "winROI": 76.81481481481481,
+        "placePayoutRaces": 135,
+        "placeROI": 104.5925925925926
+      },
+      "context_counts_baseline": {
+        "observations": 135,
+        "races": 135,
+        "wins": 16,
+        "places": 51,
+        "placePct": 37.77777777777778,
+        "placeWilson95": [
+          30.044184814962243,
+          46.18772262488288
+        ],
+        "winPayoutRaces": 135,
+        "winROI": 40.592592592592595,
+        "placePayoutRaces": 135,
+        "placeROI": 80.66666666666667,
+        "rowLogLoss": 0.5032695022979206,
+        "rowBrier": 0.16209180538178905
+      },
+      "plus_post_position": {
+        "observations": 135,
+        "races": 135,
+        "wins": 16,
+        "places": 52,
+        "placePct": 38.51851851851852,
+        "placeWilson95": [
+          30.735221805583347,
+          46.93717609245298
+        ],
+        "winPayoutRaces": 135,
+        "winROI": 39.55555555555556,
+        "placePayoutRaces": 135,
+        "placeROI": 80.44444444444444,
+        "rowLogLoss": 0.5046249386610007,
+        "rowBrier": 0.16252746426608713
+      },
+      "plus_layoff": {
+        "observations": 135,
+        "races": 135,
+        "wins": 17,
+        "places": 52,
+        "placePct": 38.51851851851852,
+        "placeWilson95": [
+          30.735221805583347,
+          46.93717609245298
+        ],
+        "winPayoutRaces": 135,
+        "winROI": 44.44444444444444,
+        "placePayoutRaces": 135,
+        "placeROI": 84.14814814814815,
+        "rowLogLoss": 0.5037731427299181,
+        "rowBrier": 0.1623361656415092
+      },
+      "plus_both": {
+        "observations": 135,
+        "races": 135,
+        "wins": 19,
+        "places": 50,
+        "placePct": 37.03703703703704,
+        "placeWilson95": [
+          29.35508959407811,
+          45.4363273875758
+        ],
+        "winPayoutRaces": 135,
+        "winROI": 50.074074074074076,
+        "placePayoutRaces": 135,
+        "placeROI": 76.74074074074075,
+        "rowLogLoss": 0.5051959314061234,
+        "rowBrier": 0.16279791782484573
+      },
+      "paired": {
+        "plus_post_position": {
+          "gainedPlace": 7,
+          "lostPlace": 6,
+          "placeDifferencePP": 0.7407407407407408,
+          "dayBootstrap95PP": [
+            -5.036883536648942,
+            7.695652173913025
+          ],
+          "testDates": 14
+        },
+        "plus_layoff": {
+          "gainedPlace": 3,
+          "lostPlace": 2,
+          "placeDifferencePP": 0.7407407407407408,
+          "dayBootstrap95PP": [
+            -1.6003225806451613,
+            3.1852237465294766
+          ],
+          "testDates": 14
+        },
+        "plus_both": {
+          "gainedPlace": 6,
+          "lostPlace": 7,
+          "placeDifferencePP": -0.7407407407407408,
+          "dayBootstrap95PP": [
+            -6.383404255319149,
+            5.738890394255514
+          ],
+          "testDates": 14
+        }
+      }
+    },
+    "before_latest_weekend": {
+      "score": {
+        "observations": 111,
+        "races": 111,
+        "wins": 16,
+        "places": 43,
+        "placePct": 38.73873873873874,
+        "placeWilson95": [
+          30.19759641051255,
+          48.03328856496671
+        ],
+        "winPayoutRaces": 111,
+        "winROI": 62.612612612612615,
+        "placePayoutRaces": 111,
+        "placeROI": 101.8018018018018
+      },
+      "penalty_count": {
+        "observations": 111,
+        "races": 111,
+        "wins": 17,
+        "places": 43,
+        "placePct": 38.73873873873874,
+        "placeWilson95": [
+          30.19759641051255,
+          48.03328856496671
+        ],
+        "winPayoutRaces": 111,
+        "winROI": 65.76576576576576,
+        "placePayoutRaces": 111,
+        "placeROI": 101.8018018018018
+      },
+      "penalty_missing": {
+        "observations": 111,
+        "races": 111,
+        "wins": 18,
+        "places": 45,
+        "placePct": 40.54054054054054,
+        "placeWilson95": [
+          31.871700779864366,
+          49.842242599538224
+        ],
+        "winPayoutRaces": 111,
+        "winROI": 71.17117117117117,
+        "placePayoutRaces": 111,
+        "placeROI": 105.94594594594595
+      },
+      "penalty_both": {
+        "observations": 111,
+        "races": 111,
+        "wins": 19,
+        "places": 45,
+        "placePct": 40.54054054054054,
+        "placeWilson95": [
+          31.871700779864366,
+          49.842242599538224
+        ],
+        "winPayoutRaces": 111,
+        "winROI": 76.03603603603604,
+        "placePayoutRaces": 111,
+        "placeROI": 105.58558558558559
+      },
+      "context_counts_baseline": {
+        "observations": 111,
+        "races": 111,
+        "wins": 12,
+        "places": 41,
+        "placePct": 36.93693693693694,
+        "placeWilson95": [
+          28.53587441928346,
+          46.211952152272495
+        ],
+        "winPayoutRaces": 111,
+        "winROI": 40.810810810810814,
+        "placePayoutRaces": 111,
+        "placeROI": 80.990990990991,
+        "rowLogLoss": 0.5048514534327139,
+        "rowBrier": 0.16293064307423694
+      },
+      "plus_post_position": {
+        "observations": 111,
+        "races": 111,
+        "wins": 12,
+        "places": 43,
+        "placePct": 38.73873873873874,
+        "placeWilson95": [
+          30.19759641051255,
+          48.03328856496671
+        ],
+        "winPayoutRaces": 111,
+        "winROI": 39.549549549549546,
+        "placePayoutRaces": 111,
+        "placeROI": 82.70270270270271,
+        "rowLogLoss": 0.506019279803882,
+        "rowBrier": 0.16333567523166892
+      },
+      "plus_layoff": {
+        "observations": 111,
+        "races": 111,
+        "wins": 13,
+        "places": 42,
+        "placePct": 37.83783783783784,
+        "placeWilson95": [
+          29.365167964777406,
+          47.1241878087402
+        ],
+        "winPayoutRaces": 111,
+        "winROI": 45.4954954954955,
+        "placePayoutRaces": 111,
+        "placeROI": 85.22522522522523,
+        "rowLogLoss": 0.5054184944204627,
+        "rowBrier": 0.16321372806850956
+      },
+      "plus_both": {
+        "observations": 111,
+        "races": 111,
+        "wins": 15,
+        "places": 41,
+        "placePct": 36.93693693693694,
+        "placeWilson95": [
+          28.53587441928346,
+          46.211952152272495
+        ],
+        "winPayoutRaces": 111,
+        "winROI": 52.34234234234234,
+        "placePayoutRaces": 111,
+        "placeROI": 78.1981981981982,
+        "rowLogLoss": 0.5066447487716361,
+        "rowBrier": 0.1636424622193827
+      },
+      "paired": {
+        "plus_post_position": {
+          "gainedPlace": 7,
+          "lostPlace": 5,
+          "placeDifferencePP": 1.8018018018018018,
+          "dayBootstrap95PP": [
+            -5.075860507246377,
+            9.259736540664374
+          ],
+          "testDates": 12
+        },
+        "plus_layoff": {
+          "gainedPlace": 3,
+          "lostPlace": 2,
+          "placeDifferencePP": 0.9009009009009009,
+          "dayBootstrap95PP": [
+            -2.083333333333333,
+            3.7383177570093453
+          ],
+          "testDates": 12
+        },
+        "plus_both": {
+          "gainedPlace": 6,
+          "lostPlace": 6,
+          "placeDifferencePP": 0.0,
+          "dayBootstrap95PP": [
+            -6.796116504854369,
+            7.6923076923076925
+          ],
+          "testDates": 12
+        }
+      }
+    },
+    "latest_weekend_rolling": {
+      "score": {
+        "observations": 24,
+        "races": 24,
+        "wins": 5,
+        "places": 11,
+        "placePct": 45.833333333333336,
+        "placeWilson95": [
+          27.891058351681426,
+          64.92544644689337
+        ],
+        "winPayoutRaces": 24,
+        "winROI": 80.41666666666667,
+        "placePayoutRaces": 24,
+        "placeROI": 100.0
+      },
+      "penalty_count": {
+        "observations": 24,
+        "races": 24,
+        "wins": 5,
+        "places": 11,
+        "placePct": 45.833333333333336,
+        "placeWilson95": [
+          27.891058351681426,
+          64.92544644689337
+        ],
+        "winPayoutRaces": 24,
+        "winROI": 80.41666666666667,
+        "placePayoutRaces": 24,
+        "placeROI": 100.0
+      },
+      "penalty_missing": {
+        "observations": 24,
+        "races": 24,
+        "wins": 5,
+        "places": 11,
+        "placePct": 45.833333333333336,
+        "placeWilson95": [
+          27.891058351681426,
+          64.92544644689337
+        ],
+        "winPayoutRaces": 24,
+        "winROI": 80.41666666666667,
+        "placePayoutRaces": 24,
+        "placeROI": 100.0
+      },
+      "penalty_both": {
+        "observations": 24,
+        "races": 24,
+        "wins": 5,
+        "places": 11,
+        "placePct": 45.833333333333336,
+        "placeWilson95": [
+          27.891058351681426,
+          64.92544644689337
+        ],
+        "winPayoutRaces": 24,
+        "winROI": 80.41666666666667,
+        "placePayoutRaces": 24,
+        "placeROI": 100.0
+      },
+      "context_counts_baseline": {
+        "observations": 24,
+        "races": 24,
+        "wins": 4,
+        "places": 10,
+        "placePct": 41.666666666666664,
+        "placeWilson95": [
+          24.467347246538232,
+          61.16566235061137
+        ],
+        "winPayoutRaces": 24,
+        "winROI": 39.583333333333336,
+        "placePayoutRaces": 24,
+        "placeROI": 79.16666666666667,
+        "rowLogLoss": 0.49644614680086,
+        "rowBrier": 0.15847368617821858
+      },
+      "plus_post_position": {
+        "observations": 24,
+        "races": 24,
+        "wins": 4,
+        "places": 9,
+        "placePct": 37.5,
+        "placeWilson95": [
+          21.159133433631457,
+          57.29038096209293
+        ],
+        "winPayoutRaces": 24,
+        "winROI": 39.583333333333336,
+        "placePayoutRaces": 24,
+        "placeROI": 70.0,
+        "rowLogLoss": 0.498610792526645,
+        "rowBrier": 0.15904144588442112
+      },
+      "plus_layoff": {
+        "observations": 24,
+        "races": 24,
+        "wins": 4,
+        "places": 10,
+        "placePct": 41.666666666666664,
+        "placeWilson95": [
+          24.467347246538232,
+          61.16566235061137
+        ],
+        "winPayoutRaces": 24,
+        "winROI": 39.583333333333336,
+        "placePayoutRaces": 24,
+        "placeROI": 79.16666666666667,
+        "rowLogLoss": 0.49667632459479816,
+        "rowBrier": 0.15855101685998968
+      },
+      "plus_both": {
+        "observations": 24,
+        "races": 24,
+        "wins": 4,
+        "places": 9,
+        "placePct": 37.5,
+        "placeWilson95": [
+          21.159133433631457,
+          57.29038096209293
+        ],
+        "winPayoutRaces": 24,
+        "winROI": 39.583333333333336,
+        "placePayoutRaces": 24,
+        "placeROI": 70.0,
+        "rowLogLoss": 0.4989468155404182,
+        "rowBrier": 0.15915518417130076
+      },
+      "paired": {
+        "plus_post_position": {
+          "gainedPlace": 0,
+          "lostPlace": 1,
+          "placeDifferencePP": -4.166666666666666,
+          "dayBootstrap95PP": null,
+          "testDates": 2
+        },
+        "plus_layoff": {
+          "gainedPlace": 0,
+          "lostPlace": 0,
+          "placeDifferencePP": 0.0,
+          "dayBootstrap95PP": null,
+          "testDates": 2
+        },
+        "plus_both": {
+          "gainedPlace": 0,
+          "lostPlace": 1,
+          "placeDifferencePP": -4.166666666666666,
+          "dayBootstrap95PP": null,
+          "testDates": 2
+        }
+      }
+    },
+    "latest_weekend_frozen": {
+      "score": {
+        "observations": 24,
+        "races": 24,
+        "wins": 5,
+        "places": 11,
+        "placePct": 45.833333333333336,
+        "placeWilson95": [
+          27.891058351681426,
+          64.92544644689337
+        ],
+        "winPayoutRaces": 24,
+        "winROI": 80.41666666666667,
+        "placePayoutRaces": 24,
+        "placeROI": 100.0
+      },
+      "penalty_count": {
+        "observations": 24,
+        "races": 24,
+        "wins": 5,
+        "places": 11,
+        "placePct": 45.833333333333336,
+        "placeWilson95": [
+          27.891058351681426,
+          64.92544644689337
+        ],
+        "winPayoutRaces": 24,
+        "winROI": 80.41666666666667,
+        "placePayoutRaces": 24,
+        "placeROI": 100.0
+      },
+      "penalty_missing": {
+        "observations": 24,
+        "races": 24,
+        "wins": 5,
+        "places": 11,
+        "placePct": 45.833333333333336,
+        "placeWilson95": [
+          27.891058351681426,
+          64.92544644689337
+        ],
+        "winPayoutRaces": 24,
+        "winROI": 80.41666666666667,
+        "placePayoutRaces": 24,
+        "placeROI": 100.0
+      },
+      "penalty_both": {
+        "observations": 24,
+        "races": 24,
+        "wins": 5,
+        "places": 11,
+        "placePct": 45.833333333333336,
+        "placeWilson95": [
+          27.891058351681426,
+          64.92544644689337
+        ],
+        "winPayoutRaces": 24,
+        "winROI": 80.41666666666667,
+        "placePayoutRaces": 24,
+        "placeROI": 100.0
+      },
+      "context_counts_baseline": {
+        "observations": 24,
+        "races": 24,
+        "wins": 4,
+        "places": 9,
+        "placePct": 37.5,
+        "placeWilson95": [
+          21.159133433631457,
+          57.29038096209293
+        ],
+        "winPayoutRaces": 24,
+        "winROI": 39.583333333333336,
+        "placePayoutRaces": 24,
+        "placeROI": 60.833333333333336,
+        "rowLogLoss": 0.49541019131226677,
+        "rowBrier": 0.1580669693507687
+      },
+      "plus_post_position": {
+        "observations": 24,
+        "races": 24,
+        "wins": 4,
+        "places": 8,
+        "placePct": 33.333333333333336,
+        "placeWilson95": [
+          17.971978688379643,
+          53.29404050591954
+        ],
+        "winPayoutRaces": 24,
+        "winROI": 39.583333333333336,
+        "placePayoutRaces": 24,
+        "placeROI": 51.666666666666664,
+        "rowLogLoss": 0.4976070373976319,
+        "rowBrier": 0.15858933148679547
+      },
+      "plus_layoff": {
+        "observations": 24,
+        "races": 24,
+        "wins": 3,
+        "places": 8,
+        "placePct": 33.333333333333336,
+        "placeWilson95": [
+          17.971978688379643,
+          53.29404050591954
+        ],
+        "winPayoutRaces": 24,
+        "winROI": 30.0,
+        "placePayoutRaces": 24,
+        "placeROI": 54.166666666666664,
+        "rowLogLoss": 0.49553790703459255,
+        "rowBrier": 0.1581107688050768
+      },
+      "plus_both": {
+        "observations": 24,
+        "races": 24,
+        "wins": 4,
+        "places": 8,
+        "placePct": 33.333333333333336,
+        "placeWilson95": [
+          17.971978688379643,
+          53.29404050591954
+        ],
+        "winPayoutRaces": 24,
+        "winROI": 39.583333333333336,
+        "placePayoutRaces": 24,
+        "placeROI": 51.666666666666664,
+        "rowLogLoss": 0.4978123320797239,
+        "rowBrier": 0.15866317538776667
+      },
+      "paired": {
+        "plus_post_position": {
+          "gainedPlace": 0,
+          "lostPlace": 1,
+          "placeDifferencePP": -4.166666666666666,
+          "dayBootstrap95PP": null,
+          "testDates": 2
+        },
+        "plus_layoff": {
+          "gainedPlace": 0,
+          "lostPlace": 1,
+          "placeDifferencePP": -4.166666666666666,
+          "dayBootstrap95PP": null,
+          "testDates": 2
+        },
+        "plus_both": {
+          "gainedPlace": 0,
+          "lostPlace": 1,
+          "placeDifferencePP": -4.166666666666666,
+          "dayBootstrap95PP": null,
+          "testDates": 2
+        }
+      }
+    }
+  },
+  "associations": {
+    "post": {
+      "inner": {
+        "allScored": {
+          "observations": 637,
+          "races": 135,
+          "wins": 46,
+          "places": 135,
+          "placePct": 21.19309262166405,
+          "placeWilson95": [
+            18.19689863715579,
+            24.534659364072592
+          ],
+          "winPayoutRaces": 637,
+          "winROI": 63.437990580847725,
+          "placePayoutRaces": 637,
+          "placeROI": 66.20094191522763
+        },
+        "standardTop": {
+          "observations": 53,
+          "races": 53,
+          "wins": 6,
+          "places": 21,
+          "placePct": 39.62264150943396,
+          "placeWilson95": [
+            27.589211919038938,
+            53.05876421111926
+          ],
+          "winPayoutRaces": 53,
+          "winROI": 42.83018867924528,
+          "placePayoutRaces": 53,
+          "placeROI": 73.01886792452831
+        },
+        "distinctRacesWithMembers": 135
+      },
+      "middle": {
+        "allScored": {
+          "observations": 553,
+          "races": 135,
+          "wins": 37,
+          "places": 110,
+          "placePct": 19.89150090415913,
+          "placeWilson95": [
+            16.77710762378836,
+            23.42132582658604
+          ],
+          "winPayoutRaces": 553,
+          "winROI": 48.67992766726944,
+          "placePayoutRaces": 553,
+          "placeROI": 70.99457504520795
+        },
+        "standardTop": {
+          "observations": 42,
+          "races": 42,
+          "wins": 6,
+          "places": 12,
+          "placePct": 28.571428571428573,
+          "placeWilson95": [
+            17.16685874457567,
+            43.567496077245565
+          ],
+          "winPayoutRaces": 42,
+          "winROI": 83.57142857142857,
+          "placePayoutRaces": 42,
+          "placeROI": 54.04761904761905
+        },
+        "distinctRacesWithMembers": 135
+      },
+      "outer": {
+        "allScored": {
+          "observations": 574,
+          "races": 135,
+          "wins": 46,
+          "places": 134,
+          "placePct": 23.34494773519164,
+          "placeWilson95": [
+            20.06840530929733,
+            26.975905796029803
+          ],
+          "winPayoutRaces": 574,
+          "winROI": 71.602787456446,
+          "placePayoutRaces": 574,
+          "placeROI": 78.90243902439025
+        },
+        "standardTop": {
+          "observations": 40,
+          "races": 40,
+          "wins": 9,
+          "places": 21,
+          "placePct": 52.5,
+          "placeWilson95": [
+            37.497106853929736,
+            67.06477044981831
+          ],
+          "winPayoutRaces": 40,
+          "winROI": 77.5,
+          "placePayoutRaces": 40,
+          "placeROI": 189.0
+        },
+        "distinctRacesWithMembers": 135
+      }
+    },
+    "layoff": {
+      "under28days": {
+        "allScored": {
+          "observations": 78,
+          "races": 36,
+          "wins": 5,
+          "places": 15,
+          "placePct": 19.23076923076923,
+          "placeWilson95": [
+            12.015101048823745,
+            29.33501918342978
+          ],
+          "winPayoutRaces": 78,
+          "winROI": 46.794871794871796,
+          "placePayoutRaces": 78,
+          "placeROI": 48.205128205128204
+        },
+        "standardTop": {
+          "observations": 9,
+          "races": 9,
+          "wins": 0,
+          "places": 3,
+          "placePct": 33.333333333333336,
+          "placeWilson95": [
+            12.058159868274293,
+            64.58026525009102
+          ],
+          "winPayoutRaces": 9,
+          "winROI": 0.0,
+          "placePayoutRaces": 9,
+          "placeROI": 53.333333333333336
+        },
+        "distinctRacesWithMembers": 36
+      },
+      "28days-under3months": {
+        "allScored": {
+          "observations": 214,
+          "races": 46,
+          "wins": 11,
+          "places": 44,
+          "placePct": 20.560747663551403,
+          "placeWilson95": [
+            15.687962658275067,
+            26.471845202115237
+          ],
+          "winPayoutRaces": 214,
+          "winROI": 68.73831775700934,
+          "placePayoutRaces": 214,
+          "placeROI": 59.48598130841121
+        },
+        "standardTop": {
+          "observations": 11,
+          "races": 11,
+          "wins": 1,
+          "places": 3,
+          "placePct": 27.272727272727273,
+          "placeWilson95": [
+            9.745880573921466,
+            56.56502930102463
+          ],
+          "winPayoutRaces": 11,
+          "winROI": 34.54545454545455,
+          "placePayoutRaces": 11,
+          "placeROI": 44.54545454545455
+        },
+        "distinctRacesWithMembers": 46
+      },
+      "3-6months": {
+        "allScored": {
+          "observations": 43,
+          "races": 22,
+          "wins": 2,
+          "places": 6,
+          "placePct": 13.953488372093023,
+          "placeWilson95": [
+            6.555634267713946,
+            27.26387659442569
+          ],
+          "winPayoutRaces": 43,
+          "winROI": 45.348837209302324,
+          "placePayoutRaces": 43,
+          "placeROI": 46.74418604651163
+        },
+        "standardTop": {
+          "observations": 3,
+          "races": 3,
+          "wins": 0,
+          "places": 0,
+          "placePct": 0.0,
+          "placeWilson95": [
+            0.0,
+            56.15060804490177
+          ],
+          "winPayoutRaces": 3,
+          "winROI": 0.0,
+          "placePayoutRaces": 3,
+          "placeROI": 0.0
+        },
+        "distinctRacesWithMembers": 22
+      },
+      "6+months": {
+        "allScored": {
+          "observations": 8,
+          "races": 7,
+          "wins": 0,
+          "places": 1,
+          "placePct": 12.5,
+          "placeWilson95": [
+            2.241690886329617,
+            47.08948057698615
+          ],
+          "winPayoutRaces": 8,
+          "winROI": 0.0,
+          "placePayoutRaces": 8,
+          "placeROI": 23.75
+        },
+        "standardTop": {
+          "observations": 1,
+          "races": 1,
+          "wins": 0,
+          "places": 0,
+          "placePct": 0.0,
+          "placeWilson95": [
+            0.0,
+            79.34567085261071
+          ],
+          "winPayoutRaces": 1,
+          "winROI": 0.0,
+          "placePayoutRaces": 1,
+          "placeROI": 0.0
+        },
+        "distinctRacesWithMembers": 7
+      },
+      "unknown": {
+        "allScored": {
+          "observations": 1421,
+          "races": 135,
+          "wins": 111,
+          "places": 313,
+          "placePct": 22.02674173117523,
+          "placeWilson95": [
+            19.948947439664114,
+            24.255376746266446
+          ],
+          "winPayoutRaces": 1421,
+          "winROI": 62.01266713581985,
+          "placePayoutRaces": 1421,
+          "placeROI": 76.02392681210415
+        },
+        "standardTop": {
+          "observations": 111,
+          "races": 111,
+          "wins": 20,
+          "places": 48,
+          "placePct": 43.24324324324324,
+          "placeWilson95": [
+            34.40548366745577,
+            52.533047317831794
+          ],
+          "winPayoutRaces": 111,
+          "winROI": 76.57657657657657,
+          "placePayoutRaces": 111,
+          "placeROI": 114.68468468468468
+        },
+        "distinctRacesWithMembers": 135
+      }
+    }
+  },
+  "savedForecastPenalties": {
+    "previous": {
+      "score": {
+        "observations": 40,
+        "races": 40,
+        "wins": 10,
+        "places": 20,
+        "placePct": 50.0,
+        "placeWilson95": [
+          35.19927879709975,
+          64.80072120290025
+        ],
+        "winPayoutRaces": 40,
+        "winROI": 84.0,
+        "placePayoutRaces": 40,
+        "placeROI": 85.25
+      },
+      "penalty_count": {
+        "observations": 40,
+        "races": 40,
+        "wins": 10,
+        "places": 20,
+        "placePct": 50.0,
+        "placeWilson95": [
+          35.19927879709975,
+          64.80072120290025
+        ],
+        "winPayoutRaces": 40,
+        "winROI": 84.0,
+        "placePayoutRaces": 40,
+        "placeROI": 85.25
+      },
+      "penalty_missing": {
+        "observations": 40,
+        "races": 40,
+        "wins": 10,
+        "places": 20,
+        "placePct": 50.0,
+        "placeWilson95": [
+          35.19927879709975,
+          64.80072120290025
+        ],
+        "winPayoutRaces": 40,
+        "winROI": 84.0,
+        "placePayoutRaces": 40,
+        "placeROI": 85.25
+      },
+      "penalty_both": {
+        "observations": 40,
+        "races": 40,
+        "wins": 10,
+        "places": 20,
+        "placePct": 50.0,
+        "placeWilson95": [
+          35.19927879709975,
+          64.80072120290025
+        ],
+        "winPayoutRaces": 40,
+        "winROI": 84.0,
+        "placePayoutRaces": 40,
+        "placeROI": 85.25
+      }
+    },
+    "latest": {
+      "score": {
+        "observations": 37,
+        "races": 37,
+        "wins": 6,
+        "places": 18,
+        "placePct": 48.648648648648646,
+        "placeWilson95": [
+          33.446153327211036,
+          64.10536277401908
+        ],
+        "winPayoutRaces": 37,
+        "winROI": 59.45945945945946,
+        "placePayoutRaces": 37,
+        "placeROI": 100.8108108108108
+      },
+      "penalty_count": {
+        "observations": 37,
+        "races": 37,
+        "wins": 5,
+        "places": 18,
+        "placePct": 48.648648648648646,
+        "placeWilson95": [
+          33.446153327211036,
+          64.10536277401908
+        ],
+        "winPayoutRaces": 37,
+        "winROI": 49.45945945945946,
+        "placePayoutRaces": 37,
+        "placeROI": 107.02702702702703
+      },
+      "penalty_missing": {
+        "observations": 37,
+        "races": 37,
+        "wins": 7,
+        "places": 19,
+        "placePct": 51.351351351351354,
+        "placeWilson95": [
+          35.894637225980915,
+          66.55384667278896
+        ],
+        "winPayoutRaces": 37,
+        "winROI": 71.89189189189189,
+        "placePayoutRaces": 37,
+        "placeROI": 105.67567567567568
+      },
+      "penalty_both": {
+        "observations": 37,
+        "races": 37,
+        "wins": 6,
+        "places": 19,
+        "placePct": 51.351351351351354,
+        "placeWilson95": [
+          35.894637225980915,
+          66.55384667278896
+        ],
+        "winPayoutRaces": 37,
+        "winROI": 61.891891891891895,
+        "placePayoutRaces": 37,
+        "placeROI": 111.89189189189189
+      }
+    }
+  },
+  "coverage": {
+    "allRows": 2244,
+    "allRaces": 174,
+    "outOfTimeRows": 1764,
+    "outOfTimeRaces": 135,
+    "truePreviousStartKnownRows": 664,
+    "outOfTimePreviousStartKnownRows": 343,
+    "latestWeekendPreviousStartKnownRows": 0,
+    "ootRacesAtLeast80pctGapKnown": 7,
+    "frameAuditedPairs": 55,
+    "frameDiscrepancies": 17,
+    "frameFeatureUsed": "declared-field-normalized horse number, not unverified stored frame",
+    "currentWeekResultsAdded": 0,
+    "latestResultDates": [
+      "20261219",
+      "20261220"
+    ]
+  }
+}

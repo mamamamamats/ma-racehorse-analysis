@@ -1,0 +1,132 @@
+{
+  "turf": {
+    "races": 64,
+    "meetsDescriptive20RThreshold": true,
+    "methods": {
+      "context_counts_baseline": {
+        "races": 64,
+        "wins": 5,
+        "places": 20
+      },
+      "plus_post_position": {
+        "races": 64,
+        "wins": 8,
+        "places": 22
+      },
+      "plus_layoff": {
+        "races": 64,
+        "wins": 6,
+        "places": 21
+      },
+      "plus_both": {
+        "races": 64,
+        "wins": 9,
+        "places": 21
+      }
+    }
+  },
+  "dirt": {
+    "races": 71,
+    "meetsDescriptive20RThreshold": true,
+    "methods": {
+      "context_counts_baseline": {
+        "races": 71,
+        "wins": 11,
+        "places": 31
+      },
+      "plus_post_position": {
+        "races": 71,
+        "wins": 8,
+        "places": 30
+      },
+      "plus_layoff": {
+        "races": 71,
+        "wins": 11,
+        "places": 31
+      },
+      "plus_both": {
+        "races": 71,
+        "wins": 10,
+        "places": 29
+      }
+    }
+  },
+  "sprint_le1400": {
+    "races": 47,
+    "meetsDescriptive20RThreshold": true,
+    "methods": {
+      "context_counts_baseline": {
+        "races": 47,
+        "wins": 6,
+        "places": 18
+      },
+      "plus_post_position": {
+        "races": 47,
+        "wins": 4,
+        "places": 15
+      },
+      "plus_layoff": {
+        "races": 47,
+        "wins": 7,
+        "places": 20
+      },
+      "plus_both": {
+        "races": 47,
+        "wins": 6,
+        "places": 16
+      }
+    }
+  },
+  "mile_1500_1900": {
+    "races": 57,
+    "meetsDescriptive20RThreshold": true,
+    "methods": {
+      "context_counts_baseline": {
+        "races": 57,
+        "wins": 7,
+        "places": 23
+      },
+      "plus_post_position": {
+        "races": 57,
+        "wins": 8,
+        "places": 25
+      },
+      "plus_layoff": {
+        "races": 57,
+        "wins": 7,
+        "places": 22
+      },
+      "plus_both": {
+        "races": 57,
+        "wins": 8,
+        "places": 23
+      }
+    }
+  },
+  "long_ge2000": {
+    "races": 31,
+    "meetsDescriptive20RThreshold": true,
+    "methods": {
+      "context_counts_baseline": {
+        "races": 31,
+        "wins": 3,
+        "places": 10
+      },
+      "plus_post_position": {
+        "races": 31,
+        "wins": 4,
+        "places": 12
+      },
+      "plus_layoff": {
+        "races": 31,
+        "wins": 3,
+        "places": 10
+      },
+      "plus_both": {
+        "races": 31,
+        "wins": 5,
+        "places": 11
+      }
+    }
+  }
+}

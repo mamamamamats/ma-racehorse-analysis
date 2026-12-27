@@ -1,0 +1,59 @@
+{
+  "startedAtUTC": "2026-12-27T09:37:06.633471+00:00",
+  "request": "スコアを若干制限・枠・休み明けを検証",
+  "input": "maintenance/prediction-research/20261227-small-sample/dataset.json.gz",
+  "sha256": "cb2488600fb7094f7bdcfe29f7915fcbf87c077679e67de76668a670a4eb1999",
+  "productionChanges": false,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "classification": "exploratory historical temporal validation; latest weekend already inspected, not fresh holdout",
+  "gentlePenalties": {
+    "count_one_minus025_two_minus010": {
+      "one": 0.25,
+      "two": 0.1
+    },
+    "factor_missing_minus005": {
+      "perMissingOfSix": 0.05,
+      "max": 0.25
+    },
+    "combined": "sum of the above; no exclusion or hard score ceiling"
+  },
+  "frame": "audit raw frame against hash-verified saved result rows; model gate position=(num-1)/(declaredField-1), not unverified frame number",
+  "rest": "true previous_date from prior complete official-history matching; log1p days, 3/6 calendar months; unknown remains missing",
+  "models": [
+    "context_counts_baseline",
+    "plus_post_position",
+    "plus_layoff",
+    "plus_both"
+  ],
+  "baselineFactors": [
+    "overall",
+    "venue_factor",
+    "distance_factor",
+    "going_factor",
+    "form",
+    "lap",
+    "bonus",
+    "race_level_bonus",
+    "overall_count",
+    "venue_count",
+    "distance_count",
+    "going_count",
+    "form_count",
+    "lap_count",
+    "distance",
+    "field"
+  ],
+  "categorical": [
+    "venue",
+    "surface",
+    "going",
+    "grade"
+  ],
+  "logisticC": 0.1,
+  "minTrainRaces": 36,
+  "minTrainDates": 3,
+  "split": "strict previous dates, expanding; last weekend separately fit only through Dec13",
+  "minimumSubgroupRaces": 20,
+  "randomSeed": 17
+}

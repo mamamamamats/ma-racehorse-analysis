@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checks": [
+    "same race cohorts135/24 and40/37",
+    "strict prior-date features/train folds",
+    "bounded subtractive penalties only",
+    "unknown layoff flags remain missing",
+    "normalized posts in0..1",
+    "models frozen throughDec20; replay agreement asserted in study",
+    "17 saved-frame conflicts kept separate",
+    "production and prior frozen models unchanged"
+  ],
+  "publicArchiveExportedAt": "2026-12-26T15:04:04.042Z",
+  "sourceInputSha256": "cb2488600fb7094f7bdcfe29f7915fcbf87c077679e67de76668a670a4eb1999",
+  "protectedFiles": {
+    "index.html": "53f828d50d5c2b067b678b3103a6f9a7eb3c39c7b217a1ca3643cad5d50a03e6",
+    "keiba-data.json.zip": "db46e9d829c627bf4e61f1401ac4c73baa0a4f85117c495736e4c7f13bac1176",
+    "shared-prediction-engine.js": "301758f080d90dd794dd2fe433ec151c41e822c7d2e69479cc2d18f26ea9dbd2",
+    "shared-prediction-runtime.js": "fe8b74eaa8c4ad2b8d7e8fffb30138fe12828e60a8083850c0f5b4cef28648cc",
+    "race-lap-ranking.js": "73d91c1d2884840f678c73f8c6aeec50ee6c5f356d74e294392261caf2f48acf",
+    "prediction-data/manifest.json": "eb66ef24aa0e18efe64b6a0e2e8befc6e67c6f71d38d83105d212131b93395f0",
+    "verified-review-links.json": "6a9a429d1b98ca8960c68ccf82f02cc6539bfb8426e10830be6bd7fa8c1cd2a6",
+    "maintenance/prediction-research/20261221/fitted-models-for-next-week.json": "3b34158ac7162387592bf87db0b0d88f76eebde728e93ab68b979fba781e685f"
+  },
+  "dbReads": 0,
+  "dbWrites": 0,
+  "productionChanges": 0,
+  "validatedAtUTC": "2026-12-27T09:44:49.029820+00:00"
+}
