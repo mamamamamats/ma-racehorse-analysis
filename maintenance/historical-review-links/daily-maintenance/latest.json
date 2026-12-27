@@ -202,5 +202,6 @@
   "approvedUnappliedGrades": 0,
   "notionGradeApprovalHome": "https://app.notion.com/p/443814ebf369813ebef4f36416bf2bff",
   "notionGradeApprovalDataSource": "collection://443814eb-f369-81ad-b7c2-000b2dc60ad6",
-  "notionGradeApprovalWorkflow": "maintenance/review-grade-audit/notion-approvals/README.md"
+  "notionGradeApprovalWorkflow": "maintenance/review-grade-audit/notion-approvals/README.md",
+  "notionGradeApprovalCadence": "Every 12 hours, 07:05 and 19:05 Asia/Tokyo"
 }
