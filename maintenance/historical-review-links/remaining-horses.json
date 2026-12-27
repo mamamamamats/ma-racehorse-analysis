@@ -43652,18 +43652,18 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261227-1100",
-    "finishedAtUTC": "2026-12-27T01:57:09.420091+00:00",
+    "run": "20261227-1300",
+    "finishedAtUTC": "2026-12-27T04:04:14.443522+00:00",
     "source": "sportsnavi",
     "masterExportedAt": "2026-12-26T15:03:49.280Z",
     "httpRequests": 3,
     "fetchedHorseProfiles": 3,
-    "historyRows": 26,
-    "reviewsScreened": 22,
+    "historyRows": 47,
+    "reviewsScreened": 32,
     "stagedUnlinkedReviews": 12,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 3,
-    "pendingGradeCandidates": 9,
+    "newGradeCandidates": 9,
+    "pendingGradeCandidates": 18,
     "priorApprovedRespected": 0,
     "carriedCandidatesChanged": 0,
     "savedLinksCumulative": 25625,
@@ -43673,7 +43673,7 @@
     "dbErrors": 0,
     "resultCasesChecked": 3,
     "resultCasesWithDiscrepancy": 1,
-    "stagedUnlinkedReviewsCumulative": 371,
+    "stagedUnlinkedReviewsCumulative": 383,
     "newFullyVerifiedLinks": 0
   },
   "recordCollisionHolds": [
@@ -44874,6 +44874,17 @@
       ],
       "totalReviewsInSource": 22,
       "report": "maintenance/historical-review-links/daily-maintenance/20261227-1100/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261227-1300",
+      "horseNames": [
+        "ナックカイザー",
+        "ニシノティアモ",
+        "ニシノライコウ"
+      ],
+      "totalReviewsInSource": 32,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261227-1300/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
