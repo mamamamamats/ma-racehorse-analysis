@@ -1,0 +1,17 @@
+{
+  "userCorrection": "比較件数不足は0点評価ではなく不明。平均の分子・分母から除外する。3着内率より◎の外れ回避/的中喪失と回収率・払戻寄与を優先する。",
+  "methods": [
+    "min50_exclude",
+    "min100_exclude"
+  ],
+  "unknownSemantics": {
+    "lowNRun": "unknown; excluded from numerator and denominator",
+    "noEligibleRuns": "raceLevelPoint=null, computedBonus=null, display unavailable; no race-level term in total score; keep other score components",
+    "scoreIncrease": "A higher mean among remaining eligible runs is valid, not classified as an error or adverse side effect."
+  },
+  "evaluation": "Actual confirmed win/place settlement; one 100 yen bet per race per bet type evaluated separately. Do not substitute finish<=3 for a paid place ticket.",
+  "sourceResearch": "20261227-race-level-min-cohort",
+  "productionChanges": 0,
+  "dbReads": 0,
+  "dbWrites": 0
+}

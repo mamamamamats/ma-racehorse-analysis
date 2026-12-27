@@ -1,0 +1,606 @@
+[
+  {
+    "period": "strict_saved",
+    "method": "min50_exclude",
+    "races": 60,
+    "changedFavorites": 11,
+    "perBetStakeYen": 100,
+    "sameRacesAndInvestment": true,
+    "win": {
+      "baselineHits": 7,
+      "trialHits": 6,
+      "rescuedMisses": 0,
+      "lostHits": 1,
+      "bothHitAndChanged": 0,
+      "investmentYen": 6000,
+      "baselineReturnYen": 2840,
+      "trialReturnYen": 2020,
+      "returnDifferenceYen": -820,
+      "baselineNetYen": -3160,
+      "trialNetYen": -3980,
+      "baselineROI": 47.333333333333336,
+      "trialROI": 33.666666666666664,
+      "roiDifferencePP": -13.666666666666666,
+      "positiveContributionYen": 0,
+      "negativeContributionYen": -820,
+      "largestPositiveCase": null,
+      "largestNegativeCase": {
+        "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_3",
+        "date": "20261220",
+        "venue": "中京",
+        "race_name": "3歳以上1勝クラス",
+        "winDelta": -820
+      },
+      "deltaExcludingLargestPositive": -820,
+      "dateBootstrap95ROIDifferencePP": [
+        -40.32786885245902,
+        0.0
+      ]
+    },
+    "place": {
+      "baselineHits": 23,
+      "trialHits": 23,
+      "rescuedMisses": 3,
+      "lostHits": 3,
+      "bothHitAndChanged": 1,
+      "investmentYen": 6000,
+      "baselineReturnYen": 4220,
+      "trialReturnYen": 5770,
+      "returnDifferenceYen": 1550,
+      "baselineNetYen": -1780,
+      "trialNetYen": -230,
+      "baselineROI": 70.33333333333334,
+      "trialROI": 96.16666666666667,
+      "roiDifferencePP": 25.833333333333336,
+      "positiveContributionYen": 2120,
+      "negativeContributionYen": -570,
+      "largestPositiveCase": {
+        "race_id": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_12",
+        "date": "20261226",
+        "venue": "中山",
+        "race_name": "グレイトフルS",
+        "placeDelta": 1570
+      },
+      "largestNegativeCase": {
+        "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_3",
+        "date": "20261220",
+        "venue": "中京",
+        "race_name": "3歳以上1勝クラス",
+        "placeDelta": -230
+      },
+      "deltaExcludingLargestPositive": -20,
+      "dateBootstrap95ROIDifferencePP": [
+        -4.067796610169491,
+        72.1311475409836
+      ]
+    }
+  },
+  {
+    "period": "strict_saved",
+    "method": "min100_exclude",
+    "races": 60,
+    "changedFavorites": 18,
+    "perBetStakeYen": 100,
+    "sameRacesAndInvestment": true,
+    "win": {
+      "baselineHits": 7,
+      "trialHits": 6,
+      "rescuedMisses": 2,
+      "lostHits": 3,
+      "bothHitAndChanged": 0,
+      "investmentYen": 6000,
+      "baselineReturnYen": 2840,
+      "trialReturnYen": 2030,
+      "returnDifferenceYen": -810,
+      "baselineNetYen": -3160,
+      "trialNetYen": -3970,
+      "baselineROI": 47.333333333333336,
+      "trialROI": 33.83333333333333,
+      "roiDifferencePP": -13.5,
+      "positiveContributionYen": 600,
+      "negativeContributionYen": -1410,
+      "largestPositiveCase": {
+        "race_id": "race_day-2026-12-27_%E9%98%AA%E7%A5%9E_9",
+        "date": "20261227",
+        "venue": "阪神",
+        "race_name": "フォーチュンカップ",
+        "winDelta": 380
+      },
+      "largestNegativeCase": {
+        "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_3",
+        "date": "20261220",
+        "venue": "中京",
+        "race_name": "3歳以上1勝クラス",
+        "winDelta": -820
+      },
+      "deltaExcludingLargestPositive": -1190,
+      "dateBootstrap95ROIDifferencePP": [
+        -46.333333333333336,
+        15.522388059701493
+      ]
+    },
+    "place": {
+      "baselineHits": 23,
+      "trialHits": 24,
+      "rescuedMisses": 5,
+      "lostHits": 4,
+      "bothHitAndChanged": 2,
+      "investmentYen": 6000,
+      "baselineReturnYen": 4220,
+      "trialReturnYen": 6020,
+      "returnDifferenceYen": 1800,
+      "baselineNetYen": -1780,
+      "trialNetYen": 20,
+      "baselineROI": 70.33333333333334,
+      "trialROI": 100.33333333333334,
+      "roiDifferencePP": 30.0,
+      "positiveContributionYen": 2510,
+      "negativeContributionYen": -710,
+      "largestPositiveCase": {
+        "race_id": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_12",
+        "date": "20261226",
+        "venue": "中山",
+        "race_name": "グレイトフルS",
+        "placeDelta": 1570
+      },
+      "largestNegativeCase": {
+        "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_3",
+        "date": "20261220",
+        "venue": "中京",
+        "race_name": "3歳以上1勝クラス",
+        "placeDelta": -230
+      },
+      "deltaExcludingLargestPositive": 230,
+      "dateBootstrap95ROIDifferencePP": [
+        -5.833333333333333,
+        77.76119402985074
+      ]
+    }
+  },
+  {
+    "period": "strict_latest_weekend",
+    "method": "min50_exclude",
+    "races": 24,
+    "changedFavorites": 6,
+    "perBetStakeYen": 100,
+    "sameRacesAndInvestment": true,
+    "win": {
+      "baselineHits": 2,
+      "trialHits": 2,
+      "rescuedMisses": 0,
+      "lostHits": 0,
+      "bothHitAndChanged": 0,
+      "investmentYen": 2400,
+      "baselineReturnYen": 760,
+      "trialReturnYen": 760,
+      "returnDifferenceYen": 0,
+      "baselineNetYen": -1640,
+      "trialNetYen": -1640,
+      "baselineROI": 31.666666666666664,
+      "trialROI": 31.666666666666664,
+      "roiDifferencePP": 0.0,
+      "positiveContributionYen": 0,
+      "negativeContributionYen": 0,
+      "largestPositiveCase": null,
+      "largestNegativeCase": null,
+      "deltaExcludingLargestPositive": 0
+    },
+    "place": {
+      "baselineHits": 7,
+      "trialHits": 7,
+      "rescuedMisses": 1,
+      "lostHits": 1,
+      "bothHitAndChanged": 1,
+      "investmentYen": 2400,
+      "baselineReturnYen": 1330,
+      "trialReturnYen": 2710,
+      "returnDifferenceYen": 1380,
+      "baselineNetYen": -1070,
+      "trialNetYen": 310,
+      "baselineROI": 55.41666666666667,
+      "trialROI": 112.91666666666667,
+      "roiDifferencePP": 57.49999999999999,
+      "positiveContributionYen": 1590,
+      "negativeContributionYen": -210,
+      "largestPositiveCase": {
+        "race_id": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_12",
+        "date": "20261226",
+        "venue": "中山",
+        "race_name": "グレイトフルS",
+        "placeDelta": 1570
+      },
+      "largestNegativeCase": {
+        "race_id": "race_day-2026-12-26_%E9%98%AA%E7%A5%9E_12",
+        "date": "20261226",
+        "venue": "阪神",
+        "race_name": "3歳以上1勝クラス",
+        "placeDelta": -210
+      },
+      "deltaExcludingLargestPositive": -190
+    }
+  },
+  {
+    "period": "strict_latest_weekend",
+    "method": "min100_exclude",
+    "races": 24,
+    "changedFavorites": 9,
+    "perBetStakeYen": 100,
+    "sameRacesAndInvestment": true,
+    "win": {
+      "baselineHits": 2,
+      "trialHits": 4,
+      "rescuedMisses": 2,
+      "lostHits": 0,
+      "bothHitAndChanged": 0,
+      "investmentYen": 2400,
+      "baselineReturnYen": 760,
+      "trialReturnYen": 1360,
+      "returnDifferenceYen": 600,
+      "baselineNetYen": -1640,
+      "trialNetYen": -1040,
+      "baselineROI": 31.666666666666664,
+      "trialROI": 56.666666666666664,
+      "roiDifferencePP": 25.0,
+      "positiveContributionYen": 600,
+      "negativeContributionYen": 0,
+      "largestPositiveCase": {
+        "race_id": "race_day-2026-12-27_%E9%98%AA%E7%A5%9E_9",
+        "date": "20261227",
+        "venue": "阪神",
+        "race_name": "フォーチュンカップ",
+        "winDelta": 380
+      },
+      "largestNegativeCase": null,
+      "deltaExcludingLargestPositive": 220
+    },
+    "place": {
+      "baselineHits": 7,
+      "trialHits": 10,
+      "rescuedMisses": 4,
+      "lostHits": 1,
+      "bothHitAndChanged": 1,
+      "investmentYen": 2400,
+      "baselineReturnYen": 1330,
+      "trialReturnYen": 3270,
+      "returnDifferenceYen": 1940,
+      "baselineNetYen": -1070,
+      "trialNetYen": 870,
+      "baselineROI": 55.41666666666667,
+      "trialROI": 136.25,
+      "roiDifferencePP": 80.83333333333333,
+      "positiveContributionYen": 2150,
+      "negativeContributionYen": -210,
+      "largestPositiveCase": {
+        "race_id": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_12",
+        "date": "20261226",
+        "venue": "中山",
+        "race_name": "グレイトフルS",
+        "placeDelta": 1570
+      },
+      "largestNegativeCase": {
+        "race_id": "race_day-2026-12-26_%E9%98%AA%E7%A5%9E_12",
+        "date": "20261226",
+        "venue": "阪神",
+        "race_name": "3歳以上1勝クラス",
+        "placeDelta": -210
+      },
+      "deltaExcludingLargestPositive": 370
+    }
+  },
+  {
+    "period": "strict_older_weekends",
+    "method": "min50_exclude",
+    "races": 36,
+    "changedFavorites": 5,
+    "perBetStakeYen": 100,
+    "sameRacesAndInvestment": true,
+    "win": {
+      "baselineHits": 5,
+      "trialHits": 4,
+      "rescuedMisses": 0,
+      "lostHits": 1,
+      "bothHitAndChanged": 0,
+      "investmentYen": 3600,
+      "baselineReturnYen": 2080,
+      "trialReturnYen": 1260,
+      "returnDifferenceYen": -820,
+      "baselineNetYen": -1520,
+      "trialNetYen": -2340,
+      "baselineROI": 57.77777777777777,
+      "trialROI": 35.0,
+      "roiDifferencePP": -22.77777777777778,
+      "positiveContributionYen": 0,
+      "negativeContributionYen": -820,
+      "largestPositiveCase": null,
+      "largestNegativeCase": {
+        "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_3",
+        "date": "20261220",
+        "venue": "中京",
+        "race_name": "3歳以上1勝クラス",
+        "winDelta": -820
+      },
+      "deltaExcludingLargestPositive": -820,
+      "dateBootstrap95ROIDifferencePP": [
+        -60.0,
+        0.0
+      ]
+    },
+    "place": {
+      "baselineHits": 16,
+      "trialHits": 16,
+      "rescuedMisses": 2,
+      "lostHits": 2,
+      "bothHitAndChanged": 0,
+      "investmentYen": 3600,
+      "baselineReturnYen": 2890,
+      "trialReturnYen": 3060,
+      "returnDifferenceYen": 170,
+      "baselineNetYen": -710,
+      "trialNetYen": -540,
+      "baselineROI": 80.27777777777779,
+      "trialROI": 85.0,
+      "roiDifferencePP": 4.722222222222222,
+      "positiveContributionYen": 530,
+      "negativeContributionYen": -360,
+      "largestPositiveCase": {
+        "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_9",
+        "date": "20261220",
+        "venue": "中京",
+        "race_name": "寒椿賞",
+        "placeDelta": 310
+      },
+      "largestNegativeCase": {
+        "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_3",
+        "date": "20261220",
+        "venue": "中京",
+        "race_name": "3歳以上1勝クラス",
+        "placeDelta": -230
+      },
+      "deltaExcludingLargestPositive": -140,
+      "dateBootstrap95ROIDifferencePP": [
+        -8.297872340425531,
+        21.951219512195124
+      ]
+    }
+  },
+  {
+    "period": "strict_older_weekends",
+    "method": "min100_exclude",
+    "races": 36,
+    "changedFavorites": 9,
+    "perBetStakeYen": 100,
+    "sameRacesAndInvestment": true,
+    "win": {
+      "baselineHits": 5,
+      "trialHits": 2,
+      "rescuedMisses": 0,
+      "lostHits": 3,
+      "bothHitAndChanged": 0,
+      "investmentYen": 3600,
+      "baselineReturnYen": 2080,
+      "trialReturnYen": 670,
+      "returnDifferenceYen": -1410,
+      "baselineNetYen": -1520,
+      "trialNetYen": -2930,
+      "baselineROI": 57.77777777777777,
+      "trialROI": 18.61111111111111,
+      "roiDifferencePP": -39.166666666666664,
+      "positiveContributionYen": 0,
+      "negativeContributionYen": -1410,
+      "largestPositiveCase": null,
+      "largestNegativeCase": {
+        "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_3",
+        "date": "20261220",
+        "venue": "中京",
+        "race_name": "3歳以上1勝クラス",
+        "winDelta": -820
+      },
+      "deltaExcludingLargestPositive": -1410,
+      "dateBootstrap95ROIDifferencePP": [
+        -66.48648648648648,
+        -13.5
+      ]
+    },
+    "place": {
+      "baselineHits": 16,
+      "trialHits": 14,
+      "rescuedMisses": 1,
+      "lostHits": 3,
+      "bothHitAndChanged": 1,
+      "investmentYen": 3600,
+      "baselineReturnYen": 2890,
+      "trialReturnYen": 2750,
+      "returnDifferenceYen": -140,
+      "baselineNetYen": -710,
+      "trialNetYen": -850,
+      "baselineROI": 80.27777777777779,
+      "trialROI": 76.38888888888889,
+      "roiDifferencePP": -3.888888888888889,
+      "positiveContributionYen": 360,
+      "negativeContributionYen": -500,
+      "largestPositiveCase": {
+        "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_9",
+        "date": "20261220",
+        "venue": "中京",
+        "race_name": "寒椿賞",
+        "placeDelta": 310
+      },
+      "largestNegativeCase": {
+        "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_3",
+        "date": "20261220",
+        "venue": "中京",
+        "race_name": "3歳以上1勝クラス",
+        "placeDelta": -230
+      },
+      "deltaExcludingLargestPositive": -450,
+      "dateBootstrap95ROIDifferencePP": [
+        -13.513513513513514,
+        5.333333333333333
+      ]
+    }
+  },
+  {
+    "period": "all_level_replay",
+    "method": "min50_exclude",
+    "races": 101,
+    "changedFavorites": 16,
+    "perBetStakeYen": 100,
+    "sameRacesAndInvestment": true,
+    "win": {
+      "baselineHits": 19,
+      "trialHits": 18,
+      "rescuedMisses": 1,
+      "lostHits": 2,
+      "bothHitAndChanged": 0,
+      "investmentYen": 10100,
+      "baselineReturnYen": 6560,
+      "trialReturnYen": 6570,
+      "returnDifferenceYen": 10,
+      "baselineNetYen": -3540,
+      "trialNetYen": -3530,
+      "baselineROI": 64.95049504950495,
+      "trialROI": 65.04950495049505,
+      "roiDifferencePP": 0.09900990099009901,
+      "positiveContributionYen": 1020,
+      "negativeContributionYen": -1010,
+      "largestPositiveCase": {
+        "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_12",
+        "date": "20261220",
+        "venue": "中京",
+        "race_name": "尾張特別",
+        "winDelta": 1020
+      },
+      "largestNegativeCase": {
+        "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_3",
+        "date": "20261220",
+        "venue": "中京",
+        "race_name": "3歳以上1勝クラス",
+        "winDelta": -820
+      },
+      "deltaExcludingLargestPositive": -1010,
+      "dateBootstrap95ROIDifferencePP": [
+        -5.092014742014742,
+        5.555555555555555
+      ]
+    },
+    "place": {
+      "baselineHits": 45,
+      "trialHits": 44,
+      "rescuedMisses": 5,
+      "lostHits": 6,
+      "bothHitAndChanged": 1,
+      "investmentYen": 10100,
+      "baselineReturnYen": 8130,
+      "trialReturnYen": 9730,
+      "returnDifferenceYen": 1600,
+      "baselineNetYen": -1970,
+      "trialNetYen": -370,
+      "baselineROI": 80.4950495049505,
+      "trialROI": 96.33663366336633,
+      "roiDifferencePP": 15.841584158415841,
+      "positiveContributionYen": 2660,
+      "negativeContributionYen": -1060,
+      "largestPositiveCase": {
+        "race_id": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_12",
+        "date": "20261226",
+        "venue": "中山",
+        "race_name": "グレイトフルS",
+        "placeDelta": 1570
+      },
+      "largestNegativeCase": {
+        "race_id": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_6",
+        "date": "20261212",
+        "venue": "中京",
+        "race_name": "3歳以上1勝クラス",
+        "placeDelta": -260
+      },
+      "deltaExcludingLargestPositive": 30,
+      "dateBootstrap95ROIDifferencePP": [
+        -7.610619469026549,
+        53.69565217391305
+      ]
+    }
+  },
+  {
+    "period": "all_level_replay",
+    "method": "min100_exclude",
+    "races": 101,
+    "changedFavorites": 29,
+    "perBetStakeYen": 100,
+    "sameRacesAndInvestment": true,
+    "win": {
+      "baselineHits": 19,
+      "trialHits": 16,
+      "rescuedMisses": 2,
+      "lostHits": 5,
+      "bothHitAndChanged": 0,
+      "investmentYen": 10100,
+      "baselineReturnYen": 6560,
+      "trialReturnYen": 5320,
+      "returnDifferenceYen": -1240,
+      "baselineNetYen": -3540,
+      "trialNetYen": -4780,
+      "baselineROI": 64.95049504950495,
+      "trialROI": 52.67326732673268,
+      "roiDifferencePP": -12.277227722772277,
+      "positiveContributionYen": 600,
+      "negativeContributionYen": -1840,
+      "largestPositiveCase": {
+        "race_id": "race_day-2026-12-27_%E9%98%AA%E7%A5%9E_9",
+        "date": "20261227",
+        "venue": "阪神",
+        "race_name": "フォーチュンカップ",
+        "winDelta": 380
+      },
+      "largestNegativeCase": {
+        "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_3",
+        "date": "20261220",
+        "venue": "中京",
+        "race_name": "3歳以上1勝クラス",
+        "winDelta": -820
+      },
+      "deltaExcludingLargestPositive": -1620,
+      "dateBootstrap95ROIDifferencePP": [
+        -28.47457627118644,
+        8.38561678463099
+      ]
+    },
+    "place": {
+      "baselineHits": 45,
+      "trialHits": 40,
+      "rescuedMisses": 6,
+      "lostHits": 11,
+      "bothHitAndChanged": 2,
+      "investmentYen": 10100,
+      "baselineReturnYen": 8130,
+      "trialReturnYen": 8420,
+      "returnDifferenceYen": 290,
+      "baselineNetYen": -1970,
+      "trialNetYen": -1680,
+      "baselineROI": 80.4950495049505,
+      "trialROI": 83.36633663366337,
+      "roiDifferencePP": 2.8712871287128716,
+      "positiveContributionYen": 2720,
+      "negativeContributionYen": -2430,
+      "largestPositiveCase": {
+        "race_id": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_12",
+        "date": "20261226",
+        "venue": "中山",
+        "race_name": "グレイトフルS",
+        "placeDelta": 1570
+      },
+      "largestNegativeCase": {
+        "race_id": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_10",
+        "date": "20261220",
+        "venue": "阪神",
+        "race_name": "ベテルギウスS",
+        "placeDelta": -500
+      },
+      "deltaExcludingLargestPositive": -1280,
+      "dateBootstrap95ROIDifferencePP": [
+        -28.181818181818183,
+        51.60493827160494
+      ]
+    }
+  }
+]
