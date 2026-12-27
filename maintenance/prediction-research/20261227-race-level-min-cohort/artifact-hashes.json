@@ -1,0 +1,142 @@
+[
+  {
+    "path": "CHANGES.md",
+    "sha256": "c8c14bc29c10de9073aa38a6324f9e608e0c0e1a1434501ffba38045e8b570a7",
+    "bytes": 20412
+  },
+  {
+    "path": "README.md",
+    "sha256": "8485c902b9fd5580b645b2ffa40d2596ad93a9ee0d2101ce3f6d97c46662dd47",
+    "bytes": 13695
+  },
+  {
+    "path": "bonus-coverage.json",
+    "sha256": "be0909ffd78a518f20012014ff57c39e72df37eb816fb3f599fb35c429ad8601",
+    "bytes": 5173
+  },
+  {
+    "path": "build.cjs",
+    "sha256": "2a653f95376324db7f381eb2e2f8bd523fbc3bc0801faba7eeec8a437acdd955",
+    "bytes": 9552
+  },
+  {
+    "path": "changed-favorites.json",
+    "sha256": "baed8f23f4ea45d2b573cf1788fe512bec03202fc2b71719fe00aa73a89a2667",
+    "bytes": 243495
+  },
+  {
+    "path": "cohort-summary.json",
+    "sha256": "b4f9502b6a6c10a34d6380b8809b5bd859ef27e3faad14ec30df942035d9e94b",
+    "bytes": 309
+  },
+  {
+    "path": "condition-cohorts.json",
+    "sha256": "54dd1dbc4c11d5a1470a58197694114ff2e1c4c744a296d20db197a1cc98ad0b",
+    "bytes": 683295
+  },
+  {
+    "path": "environment.json",
+    "sha256": "dbdbd4ade3f081389112bc076f5f69bebe901ce27fee9fbf7e4de7a5807c343b",
+    "bytes": 166
+  },
+  {
+    "path": "expected-value-candidates.json",
+    "sha256": "e143ad798eb8cb1ca82df48be31086cadd381fa9460ab10257daefd51c5e87ee",
+    "bytes": 3370
+  },
+  {
+    "path": "expected-value-data-audit.json",
+    "sha256": "a7451fa8d51bfd9a94c55db1b933c1bb5284227f1f54a23507a1ba07eb807559",
+    "bytes": 309
+  },
+  {
+    "path": "freshness.json",
+    "sha256": "b4e1fbd3f64d2d00b91b9be10c6c1164a9ff9f15e92025d44f18826629a95fe4",
+    "bytes": 297
+  },
+  {
+    "path": "held.json",
+    "sha256": "2b11cd38e759ffe1821a457c0b1cea8993938e77444b8fdc61ee5baaaf8a39ab",
+    "bytes": 210
+  },
+  {
+    "path": "horse-trials.csv.gz",
+    "sha256": "c0ba878416a242f3eb5b011649dffc057e657f44fcae2098250db6229bebb9f7",
+    "bytes": 82896
+  },
+  {
+    "path": "metrics.json",
+    "sha256": "05a64a6ecf435f908724b86b3a052abdf48ba38b3d625f8c22520e1f59cb347e",
+    "bytes": 14275
+  },
+  {
+    "path": "observed-manifest.json",
+    "sha256": "7d2eabfd37ab8de1ae57f0de7b57b4b3c5fa061df684936e7e51f26244acb8d4",
+    "bytes": 31175
+  },
+  {
+    "path": "pick-ledger.json",
+    "sha256": "234626872888594836e7659ee82daea40751b727ac503cbe833a87b86912c5fc",
+    "bytes": 825701
+  },
+  {
+    "path": "plan.json",
+    "sha256": "25570ce8233e8cb848a7c38e2e1c965d6c9cde27cf30c35956bf10bca3f2e3f9",
+    "bytes": 2000
+  },
+  {
+    "path": "provenance.json",
+    "sha256": "6307d5980c869bcb14a67a16c9e5f76ac48aeed9b7192e5eb196c0bfecb7265f",
+    "bytes": 15129
+  },
+  {
+    "path": "reconstruction-drift.json",
+    "sha256": "8155c64e404cef21bac6d578cbde3441dc5e1cacb975a0d2af8a1c96defe128c",
+    "bytes": 37273
+  },
+  {
+    "path": "reference-count-bands.csv",
+    "sha256": "e98c8b18311a3e99bac658a607a0d4100b606d4d545b275a1f637018166222c8",
+    "bytes": 306
+  },
+  {
+    "path": "rows.json",
+    "sha256": "a39c294eccd6fdaaafc276b862a4d620db0d38b2c2c650ac848be458c4b5e854",
+    "bytes": 1562587
+  },
+  {
+    "path": "run-evidence.json.gz",
+    "sha256": "9702dff8311661b0a7b190bf5a86d43f35fc44b7edc3f0927759fd0e8ab0d0d8",
+    "bytes": 174284
+  },
+  {
+    "path": "small-cohort-S-examples.json",
+    "sha256": "4bbed68665517bb1fd4cfdc7948bac7ed81c345f6476728456b5435f06dde42b",
+    "bytes": 19449
+  },
+  {
+    "path": "study.py",
+    "sha256": "b659996fc12660d279b3f4b9e0406bd36ec003075a28c1d5d8abdd91a040ce0d",
+    "bytes": 6267
+  },
+  {
+    "path": "targets.json",
+    "sha256": "567334517b68159e73fc311119b0228406ed58f75376115604eb5b8e0c6b0f3e",
+    "bytes": 44044
+  },
+  {
+    "path": "validate.py",
+    "sha256": "772b807f2faaadb14790ea66d28431cfe815ddf8c66d741b5caef2ee07190d53",
+    "bytes": 2948
+  },
+  {
+    "path": "validation.json",
+    "sha256": "dd14c0fb73aa78692021b4ecb3fd4f7793b26bb70a45fdc488ae229008b162a6",
+    "bytes": 333
+  },
+  {
+    "path": "write-report.py",
+    "sha256": "daae3a5a8a2a6d0e3625b9780a780dd9d884e5e6e65dabf573743f040066bd41",
+    "bytes": 13915
+  }
+]

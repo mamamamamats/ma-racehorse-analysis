@@ -1,0 +1,370 @@
+{
+  "gitCommit": "60321e6cb2bb4a23b2bd16e7384a7192746dd711",
+  "exportedAt": "2026-12-27T15:07:13.009Z",
+  "masterExportedAt": "2026-12-27T15:04:48.975Z",
+  "inputs": [
+    {
+      "path": "prediction-data/predictions/2026-10-07f5b388b00b150b.json",
+      "sha256": "07f5b388b00b150b0b9b233887eaf62bac9d0272b4748c7e9065b4fe0df8863b"
+    },
+    {
+      "path": "prediction-data/predictions/2026-11-90f8488af7b56892.json",
+      "sha256": "90f8488af7b56892607a8603d660724d416b0b2ca704dd8355d19c06f5d6966e"
+    },
+    {
+      "path": "prediction-data/predictions/2026-12-fa72c231f7a1b625.json",
+      "sha256": "fa72c231f7a1b625ed98ede6f763f9754cf9c687e4427addd4b7bf67f0f0822c"
+    },
+    {
+      "path": "prediction-data/raceResults/2026-10-257540e56a28f828.json",
+      "sha256": "257540e56a28f828c760f916b7c8ae0814dedb28cbe6bc9b3acfa44a4ef42d90"
+    },
+    {
+      "path": "prediction-data/raceResults/2026-11-781e439621a7eeb9.json",
+      "sha256": "781e439621a7eeb9730964ee8527f94d8850ba273a3c745e1cf1440c2282c466"
+    },
+    {
+      "path": "prediction-data/raceResults/2026-12-1e87cba804ea2e77.json",
+      "sha256": "1e87cba804ea2e77e574a6ab20e9595459e6c4389b3b52c94c98020acea5bbf3"
+    },
+    {
+      "path": "prediction-data/raceReviews/2023-12-4713ff5781d72b26.json",
+      "sha256": "4713ff5781d72b2620935c024c85f1795b94dbca0d1d5a589245cbdc7d47293a"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-01-f4ef567c643f27c3.json",
+      "sha256": "f4ef567c643f27c3cb76f59c4600767f2d5a582d3c788906722c03f782437f21"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-02-5ee11eff2d41633d.json",
+      "sha256": "5ee11eff2d41633df5edb9faf4de83160d202b6c1b5b8af59299539717f7b5c0"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-03-c8e0a6b35aeda613.json",
+      "sha256": "c8e0a6b35aeda6133807d1b1168b73e9a92754abcf87f3c2305a73d812fdafd7"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-04-2019d5621b48e05c.json",
+      "sha256": "2019d5621b48e05c2b1b0fade2115065d12b71ef7765accbb1330bb4a20a6be4"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-05-8cd505cd767b3843.json",
+      "sha256": "8cd505cd767b3843849659ec5abdda15ec0059a54030793c3b6359e7f06e24a6"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-06-878ebf5b47f70a2b.json",
+      "sha256": "878ebf5b47f70a2bdcb0078423c6356b4e0adfe32443165c2c16374e05b0b898"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-07-8aadc85d9bc8a2e8.json",
+      "sha256": "8aadc85d9bc8a2e8c601ba58380576a8df8dd1136d3c17cf89b432ccc7db5bff"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-08-374c6f8d93e51743.json",
+      "sha256": "374c6f8d93e51743d2aae3912660dedb8958837c8b1440fec007f29999331af9"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-09-837db21ed774c2de.json",
+      "sha256": "837db21ed774c2de4044cd760791504c3ba06f861a6ad64aed6c307cc0c5ed1d"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-10-eba559a0d79eeebb.json",
+      "sha256": "eba559a0d79eeebb5546869db10e2a915ca8046f280327bc407570bf7bc45cf3"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-11-3684121bad56b258.json",
+      "sha256": "3684121bad56b2580bb4971a2bbbfd2f111c0ce23ff238d31552bf30a42cc853"
+    },
+    {
+      "path": "prediction-data/raceReviews/2024-12-7335f6b6906fab57.json",
+      "sha256": "7335f6b6906fab57bf982f0f2a87407e92139dd54fd90401e8d356f4721b61ec"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-01-8fca285262e8daf0.json",
+      "sha256": "8fca285262e8daf0bb0e013396f320c024f716b30f4cd2e6f16eb6f26fdc388a"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-02-a730fcab569804ab.json",
+      "sha256": "a730fcab569804ab66457d981fd1aa88720d2852bf49f967a0fffd1d6123de51"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-03-adfbf77ebc3cf5c8.json",
+      "sha256": "adfbf77ebc3cf5c8f0988f09f6a5521aaa9a6e4886812814d1897643cd6d4e40"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-04-ed8d3e612418e947.json",
+      "sha256": "ed8d3e612418e947745f8d43dec9edbceedaf323db5b21a4ab130284d2489dc0"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-05-50e00769ff2bfaa0.json",
+      "sha256": "50e00769ff2bfaa073e18ae9063e4ab442f9dcad005b7c3593da48d82c948020"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-06-fefa26d0e1411579.json",
+      "sha256": "fefa26d0e14115798280df46cd92580c66c727d00de13e1174a3e333e41cc950"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-07-00e6cbbd1a641075.json",
+      "sha256": "00e6cbbd1a641075fb40f289eddd94a80609d51c8e191ec0fee2518a7c599a76"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-08-20ab58a983de5228.json",
+      "sha256": "20ab58a983de522891766f9a978ca0296259f4c558e945b955d7894b2f0ce378"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-09-fd89691141ffd75f.json",
+      "sha256": "fd89691141ffd75f2b2a8b45c628382446aea30845f3f50c17e9e363cd53a7c4"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-10-462d41c9c96b1947.json",
+      "sha256": "462d41c9c96b1947c3d2da27286e592c489038f233c657c6c71c518a76cd6f41"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-11-756b876b3f318940.json",
+      "sha256": "756b876b3f318940b5030a601e78d6079dec1f8c98d3e5cefbcb983ab1e8177f"
+    },
+    {
+      "path": "prediction-data/raceReviews/2025-12-e90c7cf78879c4aa.json",
+      "sha256": "e90c7cf78879c4aa736cf4a7beec9a7a79831fedc191f07436a9066e157bf91f"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-01-5c594402caf670ee.json",
+      "sha256": "5c594402caf670ee4daab848e3ff2e37c1ead18c40982b77957ba36219815cc1"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-02-d02d1f144f03f34c.json",
+      "sha256": "d02d1f144f03f34c6e8928c166d497df12d5394c3fb9308dff7cfa3014bedfb1"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-03-7f26a1c30e922202.json",
+      "sha256": "7f26a1c30e922202f9f913455249b037dad7511f0111b560960bd4f98649c416"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-04-11864c8f351032ef.json",
+      "sha256": "11864c8f351032ef42fa3309f01970ed2ff0c3b1068997bfcf05fb7da526db5f"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-05-ff2f3aeb416f142c.json",
+      "sha256": "ff2f3aeb416f142c0ea1c8ddd5cc40f588c3859c8098c3aaae3a5328285452af"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-06-d2fd45940db1e76d.json",
+      "sha256": "d2fd45940db1e76dc79551fc5f2121c0977bbc7af814176dc909c282f979113a"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-07-14c5bc7328faf369.json",
+      "sha256": "14c5bc7328faf369d0331332ef6888b6016bfcd026ad5c491ece04ef663492a1"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-08-07cedde0c6d98fff.json",
+      "sha256": "07cedde0c6d98fff369fd5f5a09463aecd1a2c221b78fa107b705c9a76e67912"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-09-5ebde4401a7974a1.json",
+      "sha256": "5ebde4401a7974a14661cf1f9a8294d44ab80481b7283bf8554fd993f7f3083b"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-10-8d20d62ad42b15ea.json",
+      "sha256": "8d20d62ad42b15eab581f27a3b6eb459d526d135df72e285b8a7b243b488ae83"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-11-44e649cb23e42356.json",
+      "sha256": "44e649cb23e42356336ff0c11e09ddf7df65665c86fa5911a4f64779dd748ea2"
+    },
+    {
+      "path": "prediction-data/raceReviews/2026-12-ff1e05a882e310c6.json",
+      "sha256": "ff1e05a882e310c6fdd1c90b5c45f648ea86136f3e708f292a85126f8826a3a4"
+    },
+    {
+      "path": "prediction-data/raceDays/2023-12-6dc6b7819aa0f054.json",
+      "sha256": "6dc6b7819aa0f0541239d5bcb47a9a7ee646edb106378909dec184d8c1ed813e"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-01-9ccd2de2c8271c9a.json",
+      "sha256": "9ccd2de2c8271c9af3ed965f00d759322da024590758104c2d1261902a59408d"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-02-cf4ebda596292df8.json",
+      "sha256": "cf4ebda596292df8f30135b3788136139df4445ba9da3b86a2364bedba8d47e5"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-03-bb204b08ec88f04a.json",
+      "sha256": "bb204b08ec88f04a2c37accd34c1de8c9307987895bf53d4bad993fa4409a6c8"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-04-52db4d8bac069521.json",
+      "sha256": "52db4d8bac069521cfa967f583446f3ebf9fc79eef8a1ff8d33364d3cdc9a193"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-05-01c29fc9c21e4e3b.json",
+      "sha256": "01c29fc9c21e4e3bd3611037eac5b661b3ec115766dc4ed5d10d7e3b028627e5"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-06-4686d6278f0f32eb.json",
+      "sha256": "4686d6278f0f32ebdf86c57c0676f0ad75f3b5a668bc6446cdc689de196e329c"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-07-4b96ae0a64d93b63.json",
+      "sha256": "4b96ae0a64d93b631162b951329a1feb213e616e1e11edf6dd39d992e02340a4"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-08-9d8b92d4c92196ca.json",
+      "sha256": "9d8b92d4c92196ca855f9ad08a5ed7eb86fedcf001a8471af941a3f794706a91"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-09-6257b55736986ee6.json",
+      "sha256": "6257b55736986ee622427c6739b7ed7181cf3c5881024e230819c0706bd361ad"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-10-5a732cb729c2fb83.json",
+      "sha256": "5a732cb729c2fb836e568d118a6ec5d3e792cd0f3fdcede3d3651a0bc29eaff8"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-11-1883f00d34a9ca8e.json",
+      "sha256": "1883f00d34a9ca8e3a067394f4427ae89a69a0fc22c3d46884e6293244eefb02"
+    },
+    {
+      "path": "prediction-data/raceDays/2024-12-53eb153b25d13ccb.json",
+      "sha256": "53eb153b25d13ccbb8b3c8b2543a67cf54e566a3c9a2bac2084c87487e3dff75"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-01-65acdbe7627b9b78.json",
+      "sha256": "65acdbe7627b9b78bf80da497825ea12ee96baeae99efa1f8d890fce0650e856"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-02-ef36845bf055eb27.json",
+      "sha256": "ef36845bf055eb2789df398997407f3c35449ea4b9cdb74fc3c040c858538b8b"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-03-21b68c3b1bd1f162.json",
+      "sha256": "21b68c3b1bd1f162168c38c9cb320cb74315dab8f556fbc351c2519a62beacd6"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-04-5ca3b4d109f10359.json",
+      "sha256": "5ca3b4d109f10359df651e23d8e6c302ff59df78b4a9af6fd78ed8d4eb9b1b11"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-05-d40e1399efc3c302.json",
+      "sha256": "d40e1399efc3c3022e898a4dce6ffc9212c12b64be1356745902716e2b2351fc"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-06-1551ea82e598f370.json",
+      "sha256": "1551ea82e598f370ff6df112828734d7132b201953a8d727d180d7606512752c"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-07-6e2285956207e347.json",
+      "sha256": "6e2285956207e347fd39adeeb940785b94a59c93abcefd24b5bbf3d56089e79c"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-08-63301658a7d4364c.json",
+      "sha256": "63301658a7d4364c4e065984d759728b11816b6d5dd8ad7dfd1e008bd633e2d0"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-09-22acd4c2c8f2671d.json",
+      "sha256": "22acd4c2c8f2671dfcec4e0d375adc206388747bfbe220f26aefa8a6fdc8f81a"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-10-52840508f85e00d9.json",
+      "sha256": "52840508f85e00d9690f66fb249e470102748d303a9702118a47e224fe5d8438"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-11-e6fe3f595ed5b39a.json",
+      "sha256": "e6fe3f595ed5b39a79f5662ff1c598234679a740bec386b9a107ea000309c1c1"
+    },
+    {
+      "path": "prediction-data/raceDays/2025-12-84e16fd32d097406.json",
+      "sha256": "84e16fd32d097406996470352035c5c85f1d1dec9fe61e9faf41b52fba1815c4"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-01-e67f7d566e857d19.json",
+      "sha256": "e67f7d566e857d19926cef7ee44bb87e0afe3b5eaea76ef04b8377b30a00f0f7"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-02-b5aeeda628c1d685.json",
+      "sha256": "b5aeeda628c1d685c28f123d6176f458f753a9dd5fec6aad038121be932431a5"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-03-c2ea547f5e09e1ef.json",
+      "sha256": "c2ea547f5e09e1ef18a2511c1e14bae1d2a7f3f8408ea3be682a0af514a0a0c2"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-04-ffa9bde920148a96.json",
+      "sha256": "ffa9bde920148a960e83b824c3f4f3011987007b36a377fa4fba47ca98a5fdc7"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-05-3c7dcf1f1104d9c0.json",
+      "sha256": "3c7dcf1f1104d9c03cb2ef7edfb9ad8aff2606a681740f91f1ecc86690606091"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-06-b7f60cf6fab5493a.json",
+      "sha256": "b7f60cf6fab5493a95ef3e1ba2ae11779f772571194a2edd924880e4f49a74c9"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-07-2b25a4f48f38398d.json",
+      "sha256": "2b25a4f48f38398dc618e0a17b0b5a23b0f56778f633e662ee289f949d35a754"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-08-e93a46779f951102.json",
+      "sha256": "e93a46779f95110261f10a767d3aaa495f8403cfc9d2638e0b5543db4d3e4947"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-09-e256bd394dc0618b.json",
+      "sha256": "e256bd394dc0618bb6b65be9942a21b1cd441e5980b0512f21513c1ed9a79047"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-10-922f62339168424c.json",
+      "sha256": "922f62339168424ca81cf1dfd731baca4698f5a6eca1abf4d10038b072efd9e1"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-11-dde0f2ab357b0a4a.json",
+      "sha256": "dde0f2ab357b0a4a3acffe4ae157d27f68a4dd0e0d83afe1a0e5fb557f904a3c"
+    },
+    {
+      "path": "prediction-data/raceDays/2026-12-5919473927a6a008.json",
+      "sha256": "5919473927a6a0086439a2762050e5ad5dc0b15284cbea182b0927aafade5f43"
+    },
+    {
+      "path": "keiba-data.json.zip",
+      "sha256": "13777c2d696a1a976ae15c0da351a12edd094de317692a146ddaa3dd44ab08de"
+    },
+    {
+      "path": "prediction-data/manifest.json",
+      "sha256": "7d2eabfd37ab8de1ae57f0de7b57b4b3c5fa061df684936e7e51f26244acb8d4"
+    },
+    {
+      "path": "verified-review-links.json",
+      "sha256": "6a9a429d1b98ca8960c68ccf82f02cc6539bfb8426e10830be6bd7fa8c1cd2a6"
+    },
+    {
+      "path": "race-lap-ranking.js",
+      "sha256": "73d91c1d2884840f678c73f8c6aeec50ee6c5f356d74e294392261caf2f48acf"
+    },
+    {
+      "path": "horse-review-link.js",
+      "sha256": "0510907ca1c415870ebc25b9ee9f5cfaf04e7f727f5d0d5ae6c6fd57a03cffc8"
+    },
+    {
+      "path": "review-going-model.js",
+      "sha256": "9db9446971ed93a22b14f148cc596b3905c3b6761be934b68cc1fc45fc08ab61"
+    },
+    {
+      "path": "shared-prediction-engine.js",
+      "sha256": "301758f080d90dd794dd2fe433ec151c41e822c7d2e69479cc2d18f26ea9dbd2"
+    },
+    {
+      "path": "shared-prediction-runtime.js",
+      "sha256": "fe8b74eaa8c4ad2b8d7e8fffb30138fe12828e60a8083850c0f5b4cef28648cc"
+    }
+  ],
+  "totalCurrentEngineDocuments": 104,
+  "selectedStandard": 103,
+  "eligibleRaces": 101,
+  "strictMatchedRaces": 60,
+  "scoredHorses": 1288,
+  "horseBonusMatches": 1191,
+  "reconstructionMismatchHorses": 97,
+  "heldRaces": 2,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "productionChanges": 0
+}

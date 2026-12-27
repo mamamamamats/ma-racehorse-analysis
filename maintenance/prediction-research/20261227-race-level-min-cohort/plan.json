@@ -1,0 +1,22 @@
+{
+  "question":"Exclude race-level bonuses whose same-condition ranking cohort has fewer than 50 or 100 races; this N is not the horse's review count",
+  "baselineMinimum":5,
+  "variants":[
+    {"name":"baseline","minimum":5,"denominator":"eligible"},
+    {"name":"min50_exclude","minimum":50,"denominator":"eligible"},
+    {"name":"min100_exclude","minimum":100,"denominator":"eligible"},
+    {"name":"min50_zero","minimum":50,"denominator":"baseline"},
+    {"name":"min100_zero","minimum":100,"denominator":"baseline"},
+    {"name":"no_race_level","minimum":null,"denominator":"baseline"}
+  ],
+  "rankingCondition":["venue","surface","distance","trackCondition"],
+  "rankingDateCutoff":"raceRef.date strictly before target race date; unique identity date+venue+race number; preserve production ranking tie rule",
+  "cohort":"Latest public standard shared-six-race-level-v3 forecasts, targetGoing equals result card, latest standardRevision then earliest createdAt; one per race; original favorite nonstarter excluded",
+  "savedScoreComparison":"Use only races in which every scored horse's original raceLevelBonus AND raceLevelCount can be reproduced from public historical material; other score components remain original",
+  "reconstructionMismatch":"Hold from strict saved comparison; report separately. No invented original per-run counts.",
+  "secondaryReplay":"For all eligible saved races, use original base score plus aptitude bonus and reconstructed baseline level bonus; compare identical reconstructed cohorts. This is explicitly current-grade retrospective replay, not original saved performance.",
+  "metrics":["wins","top3","winROI","placeROI","changedFavorites","bonusCoverage","bonusIncreaseAfterExclusion"],
+  "uncertainty":"paired target-date bootstrap, seed17,4000 replicates; exploratory",
+  "selection":"Descending trial total score, original scoreRank/rank, horse number; reproduce saved favorite at zero change or hold it",
+  "dbReads":0,"dbWrites":0,"productionChanges":0
+}

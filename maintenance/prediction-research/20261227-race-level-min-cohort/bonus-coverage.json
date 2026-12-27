@@ -1,0 +1,200 @@
+[
+  {
+    "period": "all_eligible",
+    "method": "baseline",
+    "horses": 1288,
+    "positiveBonusHorses": 1000,
+    "zeroedFromPositive": 0,
+    "bonusIncreasedHorses": 0,
+    "meanBonus": 0.8216016032399102,
+    "maxBonus": 3.6000000000000005,
+    "meanScoredPastRuns": 5.181677018633541
+  },
+  {
+    "period": "all_eligible",
+    "method": "min50_exclude",
+    "horses": 1288,
+    "positiveBonusHorses": 886,
+    "zeroedFromPositive": 114,
+    "bonusIncreasedHorses": 312,
+    "meanBonus": 0.7326097064985162,
+    "maxBonus": 4.050000000000001,
+    "meanScoredPastRuns": 3.5504658385093166
+  },
+  {
+    "period": "all_eligible",
+    "method": "min100_exclude",
+    "horses": 1288,
+    "positiveBonusHorses": 721,
+    "zeroedFromPositive": 279,
+    "bonusIncreasedHorses": 329,
+    "meanBonus": 0.6285246669738129,
+    "maxBonus": 4.5,
+    "meanScoredPastRuns": 2.1498447204968945
+  },
+  {
+    "period": "all_eligible",
+    "method": "min50_zero",
+    "horses": 1288,
+    "positiveBonusHorses": 886,
+    "zeroedFromPositive": 114,
+    "bonusIncreasedHorses": 0,
+    "meanBonus": 0.5540749182478116,
+    "maxBonus": 3.6000000000000005,
+    "meanScoredPastRuns": 3.5504658385093166
+  },
+  {
+    "period": "all_eligible",
+    "method": "min100_zero",
+    "horses": 1288,
+    "positiveBonusHorses": 721,
+    "zeroedFromPositive": 279,
+    "bonusIncreasedHorses": 0,
+    "meanBonus": 0.3428987085629927,
+    "maxBonus": 2.6999999999999997,
+    "meanScoredPastRuns": 2.1498447204968945
+  },
+  {
+    "period": "all_eligible",
+    "method": "no_race_level",
+    "horses": 1288,
+    "positiveBonusHorses": 0,
+    "zeroedFromPositive": 1000,
+    "bonusIncreasedHorses": 0,
+    "meanBonus": 0.0,
+    "maxBonus": 0.0,
+    "meanScoredPastRuns": 0.0
+  },
+  {
+    "period": "strict_saved",
+    "method": "baseline",
+    "horses": 772,
+    "positiveBonusHorses": 559,
+    "zeroedFromPositive": 0,
+    "bonusIncreasedHorses": 0,
+    "meanBonus": 0.7595075053873244,
+    "maxBonus": 3.6000000000000005,
+    "meanScoredPastRuns": 4.389896373056994
+  },
+  {
+    "period": "strict_saved",
+    "method": "min50_exclude",
+    "horses": 772,
+    "positiveBonusHorses": 486,
+    "zeroedFromPositive": 73,
+    "bonusIncreasedHorses": 153,
+    "meanBonus": 0.6580094529568776,
+    "maxBonus": 2.9,
+    "meanScoredPastRuns": 3.0142487046632125
+  },
+  {
+    "period": "strict_saved",
+    "method": "min100_exclude",
+    "horses": 772,
+    "positiveBonusHorses": 394,
+    "zeroedFromPositive": 165,
+    "bonusIncreasedHorses": 169,
+    "meanBonus": 0.5532163200573175,
+    "maxBonus": 2.9,
+    "meanScoredPastRuns": 1.8380829015544042
+  },
+  {
+    "period": "strict_saved",
+    "method": "min50_zero",
+    "horses": 772,
+    "positiveBonusHorses": 486,
+    "zeroedFromPositive": 73,
+    "bonusIncreasedHorses": 0,
+    "meanBonus": 0.5212331453778648,
+    "maxBonus": 2.6999999999999997,
+    "meanScoredPastRuns": 3.0142487046632125
+  },
+  {
+    "period": "strict_saved",
+    "method": "min100_zero",
+    "horses": 772,
+    "positiveBonusHorses": 394,
+    "zeroedFromPositive": 165,
+    "bonusIncreasedHorses": 0,
+    "meanBonus": 0.3323002574537102,
+    "maxBonus": 2.6999999999999997,
+    "meanScoredPastRuns": 1.8380829015544042
+  },
+  {
+    "period": "strict_saved",
+    "method": "no_race_level",
+    "horses": 772,
+    "positiveBonusHorses": 0,
+    "zeroedFromPositive": 559,
+    "bonusIncreasedHorses": 0,
+    "meanBonus": 0.0,
+    "maxBonus": 0.0,
+    "meanScoredPastRuns": 0.0
+  },
+  {
+    "period": "latest_weekend",
+    "method": "baseline",
+    "horses": 308,
+    "positiveBonusHorses": 248,
+    "zeroedFromPositive": 0,
+    "bonusIncreasedHorses": 0,
+    "meanBonus": 0.956013610330454,
+    "maxBonus": 3.0,
+    "meanScoredPastRuns": 5.327922077922078
+  },
+  {
+    "period": "latest_weekend",
+    "method": "min50_exclude",
+    "horses": 308,
+    "positiveBonusHorses": 219,
+    "zeroedFromPositive": 29,
+    "bonusIncreasedHorses": 67,
+    "meanBonus": 0.8367690660975136,
+    "maxBonus": 2.9,
+    "meanScoredPastRuns": 3.574675324675325
+  },
+  {
+    "period": "latest_weekend",
+    "method": "min100_exclude",
+    "horses": 308,
+    "positiveBonusHorses": 185,
+    "zeroedFromPositive": 63,
+    "bonusIncreasedHorses": 70,
+    "meanBonus": 0.7153324056895486,
+    "maxBonus": 2.9,
+    "meanScoredPastRuns": 2.051948051948052
+  },
+  {
+    "period": "latest_weekend",
+    "method": "min50_zero",
+    "horses": 308,
+    "positiveBonusHorses": 219,
+    "zeroedFromPositive": 29,
+    "bonusIncreasedHorses": 0,
+    "meanBonus": 0.6603865311202107,
+    "maxBonus": 2.6999999999999997,
+    "meanScoredPastRuns": 3.574675324675325
+  },
+  {
+    "period": "latest_weekend",
+    "method": "min100_zero",
+    "horses": 308,
+    "positiveBonusHorses": 185,
+    "zeroedFromPositive": 63,
+    "bonusIncreasedHorses": 0,
+    "meanBonus": 0.41497627947103494,
+    "maxBonus": 2.6999999999999997,
+    "meanScoredPastRuns": 2.051948051948052
+  },
+  {
+    "period": "latest_weekend",
+    "method": "no_race_level",
+    "horses": 308,
+    "positiveBonusHorses": 0,
+    "zeroedFromPositive": 248,
+    "bonusIncreasedHorses": 0,
+    "meanBonus": 0.0,
+    "maxBonus": 0.0,
+    "meanScoredPastRuns": 0.0
+  }
+]
