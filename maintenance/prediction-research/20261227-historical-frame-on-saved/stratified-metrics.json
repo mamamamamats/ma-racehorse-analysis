@@ -1,0 +1,818 @@
+[
+  {
+    "period": "current_engine_v3",
+    "method": "baseline",
+    "races": 77,
+    "wins": 16,
+    "top3": 38,
+    "top3Pct": 49.35064935064935,
+    "winROI": 72.20779220779221,
+    "placeROI": 92.72727272727273,
+    "changedFavorites": 0,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "current_engine_v3",
+    "method": "10y_raw_weak",
+    "races": 77,
+    "wins": 16,
+    "top3": 38,
+    "top3Pct": 49.35064935064935,
+    "winROI": 72.20779220779221,
+    "placeROI": 92.72727272727273,
+    "changedFavorites": 1,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "current_engine_v3",
+    "method": "10y_raw_standard",
+    "races": 77,
+    "wins": 16,
+    "top3": 38,
+    "top3Pct": 49.35064935064935,
+    "winROI": 72.20779220779221,
+    "placeROI": 92.72727272727273,
+    "changedFavorites": 1,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "current_engine_v3",
+    "method": "10y_raw_strong",
+    "races": 77,
+    "wins": 16,
+    "top3": 37,
+    "top3Pct": 48.05194805194805,
+    "winROI": 72.20779220779221,
+    "placeROI": 89.35064935064935,
+    "changedFavorites": 2,
+    "gainedTop3": 0,
+    "lostTop3": 1,
+    "dateBootstrap95PP": [
+      -3.79746835443038,
+      0.0
+    ]
+  },
+  {
+    "period": "current_engine_v3",
+    "method": "5y_raw_standard",
+    "races": 77,
+    "wins": 15,
+    "top3": 38,
+    "top3Pct": 49.35064935064935,
+    "winROI": 68.05194805194805,
+    "placeROI": 93.37662337662337,
+    "changedFavorites": 2,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "current_engine_v3",
+    "method": "10y_market_standard",
+    "races": 77,
+    "wins": 16,
+    "top3": 39,
+    "top3Pct": 50.649350649350644,
+    "winROI": 72.20779220779221,
+    "placeROI": 96.75324675324676,
+    "changedFavorites": 1,
+    "gainedTop3": 1,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      3.896103896103896
+    ]
+  },
+  {
+    "period": "older_engine_v2",
+    "method": "baseline",
+    "races": 151,
+    "wins": 23,
+    "top3": 53,
+    "top3Pct": 35.099337748344375,
+    "winROI": 77.94701986754967,
+    "placeROI": 65.76158940397352,
+    "changedFavorites": 0,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "older_engine_v2",
+    "method": "10y_raw_weak",
+    "races": 151,
+    "wins": 25,
+    "top3": 54,
+    "top3Pct": 35.76158940397351,
+    "winROI": 83.90728476821192,
+    "placeROI": 68.34437086092716,
+    "changedFavorites": 8,
+    "gainedTop3": 3,
+    "lostTop3": 2,
+    "dateBootstrap95PP": [
+      -2.3814285714285712,
+      3.2679738562091507
+    ]
+  },
+  {
+    "period": "older_engine_v2",
+    "method": "10y_raw_standard",
+    "races": 151,
+    "wins": 26,
+    "top3": 54,
+    "top3Pct": 35.76158940397351,
+    "winROI": 85.76158940397352,
+    "placeROI": 68.67549668874172,
+    "changedFavorites": 12,
+    "gainedTop3": 4,
+    "lostTop3": 3,
+    "dateBootstrap95PP": [
+      -3.126240079365079,
+      3.7503360215053774
+    ]
+  },
+  {
+    "period": "older_engine_v2",
+    "method": "10y_raw_strong",
+    "races": 151,
+    "wins": 25,
+    "top3": 54,
+    "top3Pct": 35.76158940397351,
+    "winROI": 84.17218543046357,
+    "placeROI": 68.80794701986756,
+    "changedFavorites": 13,
+    "gainedTop3": 4,
+    "lostTop3": 3,
+    "dateBootstrap95PP": [
+      -3.126240079365079,
+      3.7503360215053774
+    ]
+  },
+  {
+    "period": "older_engine_v2",
+    "method": "5y_raw_standard",
+    "races": 151,
+    "wins": 25,
+    "top3": 55,
+    "top3Pct": 36.423841059602644,
+    "winROI": 84.23841059602648,
+    "placeROI": 68.67549668874172,
+    "changedFavorites": 9,
+    "gainedTop3": 4,
+    "lostTop3": 2,
+    "dateBootstrap95PP": [
+      -2.128039513677811,
+      4.022988505747127
+    ]
+  },
+  {
+    "period": "older_engine_v2",
+    "method": "10y_market_standard",
+    "races": 151,
+    "wins": 24,
+    "top3": 54,
+    "top3Pct": 35.76158940397351,
+    "winROI": 82.31788079470199,
+    "placeROI": 68.47682119205298,
+    "changedFavorites": 11,
+    "gainedTop3": 3,
+    "lostTop3": 2,
+    "dateBootstrap95PP": [
+      -2.3814285714285712,
+      3.2679738562091507
+    ]
+  },
+  {
+    "period": "中京",
+    "method": "baseline",
+    "races": 51,
+    "wins": 7,
+    "top3": 23,
+    "top3Pct": 45.09803921568628,
+    "winROI": 92.3529411764706,
+    "placeROI": 90.3921568627451,
+    "changedFavorites": 0,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "中京",
+    "method": "10y_raw_weak",
+    "races": 51,
+    "wins": 7,
+    "top3": 23,
+    "top3Pct": 45.09803921568628,
+    "winROI": 92.3529411764706,
+    "placeROI": 90.3921568627451,
+    "changedFavorites": 1,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "中京",
+    "method": "10y_raw_standard",
+    "races": 51,
+    "wins": 8,
+    "top3": 24,
+    "top3Pct": 47.05882352941176,
+    "winROI": 97.84313725490196,
+    "placeROI": 94.11764705882354,
+    "changedFavorites": 2,
+    "gainedTop3": 1,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      5.769230769230769
+    ]
+  },
+  {
+    "period": "中京",
+    "method": "10y_raw_strong",
+    "races": 51,
+    "wins": 7,
+    "top3": 23,
+    "top3Pct": 45.09803921568628,
+    "winROI": 93.13725490196079,
+    "placeROI": 89.41176470588235,
+    "changedFavorites": 4,
+    "gainedTop3": 1,
+    "lostTop3": 1,
+    "dateBootstrap95PP": [
+      -6.0,
+      5.660377358490567
+    ]
+  },
+  {
+    "period": "中京",
+    "method": "5y_raw_standard",
+    "races": 51,
+    "wins": 8,
+    "top3": 24,
+    "top3Pct": 47.05882352941176,
+    "winROI": 97.84313725490196,
+    "placeROI": 94.11764705882354,
+    "changedFavorites": 2,
+    "gainedTop3": 1,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      5.769230769230769
+    ]
+  },
+  {
+    "period": "中京",
+    "method": "10y_market_standard",
+    "races": 51,
+    "wins": 6,
+    "top3": 24,
+    "top3Pct": 47.05882352941176,
+    "winROI": 87.6470588235294,
+    "placeROI": 96.86274509803921,
+    "changedFavorites": 2,
+    "gainedTop3": 1,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      5.769230769230769
+    ]
+  },
+  {
+    "period": "中山",
+    "method": "baseline",
+    "races": 32,
+    "wins": 11,
+    "top3": 16,
+    "top3Pct": 50.0,
+    "winROI": 90.0,
+    "placeROI": 90.0,
+    "changedFavorites": 0,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "中山",
+    "method": "10y_raw_weak",
+    "races": 32,
+    "wins": 11,
+    "top3": 16,
+    "top3Pct": 50.0,
+    "winROI": 90.0,
+    "placeROI": 90.0,
+    "changedFavorites": 0,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "中山",
+    "method": "10y_raw_standard",
+    "races": 32,
+    "wins": 11,
+    "top3": 16,
+    "top3Pct": 50.0,
+    "winROI": 90.0,
+    "placeROI": 90.0,
+    "changedFavorites": 1,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "中山",
+    "method": "10y_raw_strong",
+    "races": 32,
+    "wins": 11,
+    "top3": 16,
+    "top3Pct": 50.0,
+    "winROI": 90.0,
+    "placeROI": 90.0,
+    "changedFavorites": 1,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "中山",
+    "method": "5y_raw_standard",
+    "races": 32,
+    "wins": 11,
+    "top3": 16,
+    "top3Pct": 50.0,
+    "winROI": 90.0,
+    "placeROI": 90.0,
+    "changedFavorites": 0,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "中山",
+    "method": "10y_market_standard",
+    "races": 32,
+    "wins": 11,
+    "top3": 16,
+    "top3Pct": 50.0,
+    "winROI": 90.0,
+    "placeROI": 90.0,
+    "changedFavorites": 1,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "京都",
+    "method": "baseline",
+    "races": 38,
+    "wins": 7,
+    "top3": 16,
+    "top3Pct": 42.10526315789473,
+    "winROI": 131.8421052631579,
+    "placeROI": 81.05263157894737,
+    "changedFavorites": 0,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "京都",
+    "method": "10y_raw_weak",
+    "races": 38,
+    "wins": 7,
+    "top3": 16,
+    "top3Pct": 42.10526315789473,
+    "winROI": 131.8421052631579,
+    "placeROI": 80.26315789473684,
+    "changedFavorites": 1,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "京都",
+    "method": "10y_raw_standard",
+    "races": 38,
+    "wins": 7,
+    "top3": 16,
+    "top3Pct": 42.10526315789473,
+    "winROI": 131.8421052631579,
+    "placeROI": 80.26315789473684,
+    "changedFavorites": 2,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "京都",
+    "method": "10y_raw_strong",
+    "races": 38,
+    "wins": 7,
+    "top3": 16,
+    "top3Pct": 42.10526315789473,
+    "winROI": 131.8421052631579,
+    "placeROI": 80.26315789473684,
+    "changedFavorites": 2,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "京都",
+    "method": "5y_raw_standard",
+    "races": 38,
+    "wins": 7,
+    "top3": 16,
+    "top3Pct": 42.10526315789473,
+    "winROI": 131.8421052631579,
+    "placeROI": 80.26315789473684,
+    "changedFavorites": 2,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "京都",
+    "method": "10y_market_standard",
+    "races": 38,
+    "wins": 7,
+    "top3": 16,
+    "top3Pct": 42.10526315789473,
+    "winROI": 131.8421052631579,
+    "placeROI": 80.26315789473684,
+    "changedFavorites": 2,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "東京",
+    "method": "baseline",
+    "races": 42,
+    "wins": 5,
+    "top3": 15,
+    "top3Pct": 35.714285714285715,
+    "winROI": 33.57142857142857,
+    "placeROI": 67.61904761904762,
+    "changedFavorites": 0,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "東京",
+    "method": "10y_raw_weak",
+    "races": 42,
+    "wins": 5,
+    "top3": 15,
+    "top3Pct": 35.714285714285715,
+    "winROI": 33.57142857142857,
+    "placeROI": 68.33333333333333,
+    "changedFavorites": 5,
+    "gainedTop3": 2,
+    "lostTop3": 2,
+    "dateBootstrap95PP": [
+      -9.75609756097561,
+      9.090909090909092
+    ]
+  },
+  {
+    "period": "東京",
+    "method": "10y_raw_standard",
+    "races": 42,
+    "wins": 5,
+    "top3": 15,
+    "top3Pct": 35.714285714285715,
+    "winROI": 33.57142857142857,
+    "placeROI": 68.33333333333333,
+    "changedFavorites": 5,
+    "gainedTop3": 2,
+    "lostTop3": 2,
+    "dateBootstrap95PP": [
+      -9.75609756097561,
+      9.090909090909092
+    ]
+  },
+  {
+    "period": "東京",
+    "method": "10y_raw_strong",
+    "races": 42,
+    "wins": 5,
+    "top3": 15,
+    "top3Pct": 35.714285714285715,
+    "winROI": 33.57142857142857,
+    "placeROI": 68.33333333333333,
+    "changedFavorites": 5,
+    "gainedTop3": 2,
+    "lostTop3": 2,
+    "dateBootstrap95PP": [
+      -9.75609756097561,
+      9.090909090909092
+    ]
+  },
+  {
+    "period": "東京",
+    "method": "5y_raw_standard",
+    "races": 42,
+    "wins": 5,
+    "top3": 15,
+    "top3Pct": 35.714285714285715,
+    "winROI": 33.57142857142857,
+    "placeROI": 68.33333333333333,
+    "changedFavorites": 5,
+    "gainedTop3": 2,
+    "lostTop3": 2,
+    "dateBootstrap95PP": [
+      -9.75609756097561,
+      9.090909090909092
+    ]
+  },
+  {
+    "period": "東京",
+    "method": "10y_market_standard",
+    "races": 42,
+    "wins": 5,
+    "top3": 15,
+    "top3Pct": 35.714285714285715,
+    "winROI": 33.57142857142857,
+    "placeROI": 68.33333333333333,
+    "changedFavorites": 5,
+    "gainedTop3": 2,
+    "lostTop3": 2,
+    "dateBootstrap95PP": [
+      -9.75609756097561,
+      9.090909090909092
+    ]
+  },
+  {
+    "period": "福島",
+    "method": "baseline",
+    "races": 30,
+    "wins": 2,
+    "top3": 5,
+    "top3Pct": 16.666666666666664,
+    "winROI": 43.666666666666664,
+    "placeROI": 29.333333333333332,
+    "changedFavorites": 0,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "福島",
+    "method": "10y_raw_weak",
+    "races": 30,
+    "wins": 3,
+    "top3": 6,
+    "top3Pct": 20.0,
+    "winROI": 66.0,
+    "placeROI": 37.666666666666664,
+    "changedFavorites": 1,
+    "gainedTop3": 1,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      9.67741935483871
+    ]
+  },
+  {
+    "period": "福島",
+    "method": "10y_raw_standard",
+    "races": 30,
+    "wins": 3,
+    "top3": 5,
+    "top3Pct": 16.666666666666664,
+    "winROI": 66.0,
+    "placeROI": 33.0,
+    "changedFavorites": 2,
+    "gainedTop3": 1,
+    "lostTop3": 1,
+    "dateBootstrap95PP": [
+      -10.344827586206897,
+      9.375
+    ]
+  },
+  {
+    "period": "福島",
+    "method": "10y_raw_strong",
+    "races": 30,
+    "wins": 3,
+    "top3": 5,
+    "top3Pct": 16.666666666666664,
+    "winROI": 66.0,
+    "placeROI": 33.0,
+    "changedFavorites": 2,
+    "gainedTop3": 1,
+    "lostTop3": 1,
+    "dateBootstrap95PP": [
+      -10.344827586206897,
+      9.375
+    ]
+  },
+  {
+    "period": "福島",
+    "method": "5y_raw_standard",
+    "races": 30,
+    "wins": 3,
+    "top3": 6,
+    "top3Pct": 20.0,
+    "winROI": 66.0,
+    "placeROI": 37.666666666666664,
+    "changedFavorites": 1,
+    "gainedTop3": 1,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      9.67741935483871
+    ]
+  },
+  {
+    "period": "福島",
+    "method": "10y_market_standard",
+    "races": 30,
+    "wins": 3,
+    "top3": 6,
+    "top3Pct": 20.0,
+    "winROI": 66.0,
+    "placeROI": 37.666666666666664,
+    "changedFavorites": 1,
+    "gainedTop3": 1,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      9.67741935483871
+    ]
+  },
+  {
+    "period": "阪神",
+    "method": "baseline",
+    "races": 35,
+    "wins": 7,
+    "top3": 16,
+    "top3Pct": 45.714285714285715,
+    "winROI": 57.42857142857143,
+    "placeROI": 79.42857142857143,
+    "changedFavorites": 0,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "阪神",
+    "method": "10y_raw_weak",
+    "races": 35,
+    "wins": 8,
+    "top3": 16,
+    "top3Pct": 45.714285714285715,
+    "winROI": 64.0,
+    "placeROI": 83.42857142857143,
+    "changedFavorites": 1,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "阪神",
+    "method": "10y_raw_standard",
+    "races": 35,
+    "wins": 8,
+    "top3": 16,
+    "top3Pct": 45.714285714285715,
+    "winROI": 64.0,
+    "placeROI": 83.42857142857143,
+    "changedFavorites": 1,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "阪神",
+    "method": "10y_raw_strong",
+    "races": 35,
+    "wins": 8,
+    "top3": 16,
+    "top3Pct": 45.714285714285715,
+    "winROI": 64.0,
+    "placeROI": 83.42857142857143,
+    "changedFavorites": 1,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "阪神",
+    "method": "5y_raw_standard",
+    "races": 35,
+    "wins": 6,
+    "top3": 16,
+    "top3Pct": 45.714285714285715,
+    "winROI": 48.285714285714285,
+    "placeROI": 80.85714285714286,
+    "changedFavorites": 1,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "period": "阪神",
+    "method": "10y_market_standard",
+    "races": 35,
+    "wins": 8,
+    "top3": 16,
+    "top3Pct": 45.714285714285715,
+    "winROI": 64.0,
+    "placeROI": 83.42857142857143,
+    "changedFavorites": 1,
+    "gainedTop3": 0,
+    "lostTop3": 0,
+    "dateBootstrap95PP": [
+      0.0,
+      0.0
+    ]
+  }
+]

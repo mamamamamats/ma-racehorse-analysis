@@ -1,0 +1,33 @@
+{
+  "purpose": "Offline additive frame correction of existing standard saved forecasts; do not alter original scores or production",
+  "historicalTraining": {"10y": [2016,2025], "5y": [2021,2025]},
+  "evaluation": "All available one-per-race standard saved forecasts whose target going matches the card, retaining snapshot version; verify complete results, runner names and supplied frame numbers; exclude cancelled original favorites",
+  "primary": "10y_raw_standard",
+  "methods": [
+    {"name":"10y_raw_weak","startYear":2016,"expectation":"uniform_top3","strength":0.5},
+    {"name":"10y_raw_standard","startYear":2016,"expectation":"uniform_top3","strength":1.0},
+    {"name":"10y_raw_strong","startYear":2016,"expectation":"uniform_top3","strength":2.0},
+    {"name":"5y_raw_standard","startYear":2021,"expectation":"uniform_top3","strength":1.0},
+    {"name":"10y_market_standard","startYear":2016,"expectation":"plackett_luce_top3_final_odds","strength":1.0}
+  ],
+  "additiveFormula": "clip(strength * 2 * ((actualTop3 - expectedTop3)/(frameStarts+60) - (conditionActualTop3-conditionExpectedTop3)/(conditionStarts+60)), -0.30, +0.30)",
+  "minFrameStarts": 200,
+  "minFrameRaces": 20,
+  "shrinkRunnerEquivalent": 60,
+  "coefficient": 2,
+  "capPoints": 0.3,
+  "hierarchy": [
+    ["venue","surface","distance","course_era","race_class","going","field_bin"],
+    ["venue","surface","distance","course_era","going","field_bin"],
+    ["venue","surface","distance","course_era","field_bin"],
+    ["venue","surface","distance","course_era","going"],
+    ["venue","surface","distance","course_era"]
+  ],
+  "noEligibleGroup": "zero correction; no borrowing across tracks or distances",
+  "fieldBands": ["2-7","8-11","12-15","16-18"],
+  "tieBreak": "descending trial score, original saved rank, horse number",
+  "secondaryPeriods": {"previousWeekend":["20261212","20261213"],"latestAvailableWeekend":["20261219","20261220"]},
+  "uncertainty": "paired bootstrap by target date, seed17, 4000 replicates; exploratory, not selection of a best model",
+  "limitations": ["Third-party historical collection not certified JRA census", "Existing snapshots include after-result and unverified-preoff saves", "Historical final odds used for nuisance expectation only, never target race odds", "Test outcomes have been inspected in prior research; exploratory, not pristine holdout", "All 10 training venues available but present saved forecast test covers fewer venues"],
+  "productionChanges":0,"dbReads":0,"dbWrites":0
+}

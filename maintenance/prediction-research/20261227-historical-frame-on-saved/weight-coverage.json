@@ -1,0 +1,76 @@
+[
+  {
+    "method": "10y_market_standard",
+    "runners": 2810,
+    "supported": 2540,
+    "zeroForInsufficientSupport": 270,
+    "meanAbsBonus": 0.023534457688166532,
+    "maxAbsBonus": 0.14447377122983895,
+    "levels": {
+      "0": 174,
+      "1": 795,
+      "2": 913,
+      "3": 395,
+      "4": 263
+    }
+  },
+  {
+    "method": "10y_raw_standard",
+    "runners": 2810,
+    "supported": 2540,
+    "zeroForInsufficientSupport": 270,
+    "meanAbsBonus": 0.0300211197017719,
+    "maxAbsBonus": 0.16239529701068164,
+    "levels": {
+      "0": 174,
+      "1": 795,
+      "2": 913,
+      "3": 395,
+      "4": 263
+    }
+  },
+  {
+    "method": "10y_raw_strong",
+    "runners": 2810,
+    "supported": 2540,
+    "zeroForInsufficientSupport": 270,
+    "meanAbsBonus": 0.06000695030173403,
+    "maxAbsBonus": 0.3,
+    "levels": {
+      "0": 174,
+      "1": 795,
+      "2": 913,
+      "3": 395,
+      "4": 263
+    }
+  },
+  {
+    "method": "10y_raw_weak",
+    "runners": 2810,
+    "supported": 2540,
+    "zeroForInsufficientSupport": 270,
+    "meanAbsBonus": 0.01501055985088595,
+    "maxAbsBonus": 0.08119764850534082,
+    "levels": {
+      "0": 174,
+      "1": 795,
+      "2": 913,
+      "3": 395,
+      "4": 263
+    }
+  },
+  {
+    "method": "5y_raw_standard",
+    "runners": 2810,
+    "supported": 2387,
+    "zeroForInsufficientSupport": 423,
+    "meanAbsBonus": 0.03004184445215778,
+    "maxAbsBonus": 0.1482430371003323,
+    "levels": {
+      "1": 536,
+      "2": 702,
+      "3": 577,
+      "4": 572
+    }
+  }
+]

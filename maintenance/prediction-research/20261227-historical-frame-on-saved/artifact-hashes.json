@@ -1,0 +1,142 @@
+[
+  {
+    "path": "CHANGES.md",
+    "sha256": "fca17f1eec13bb178ed7a6498391f1e278d6d8f7dd58e491dca675d2acb05c65",
+    "bytes": 12144
+  },
+  {
+    "path": "README.md",
+    "sha256": "8cad15a5a4a5fe93f0e9a45e0b08ea1aa3ac477ecc0374e3aac6911a11d4af76",
+    "bytes": 11766
+  },
+  {
+    "path": "all-scored-trials.csv.gz",
+    "sha256": "0cb99b14a1b6f9448f2dffa5107379e1916ec85557a07f2da955d0baedf6d8de",
+    "bytes": 208229
+  },
+  {
+    "path": "bonus-provenance.json.gz",
+    "sha256": "544df0e4dd500212d23170f725b858f86ff2961d3d2dc56209a87973a4670593",
+    "bytes": 573440
+  },
+  {
+    "path": "build-saved.py",
+    "sha256": "df433b853cb755dc9bf0b2f7cfdcfa285dc57a874497e3be698375a465609481",
+    "bytes": 7530
+  },
+  {
+    "path": "changed-favorites-with-margins.json",
+    "sha256": "0ece6ba608ff4256c5e911c5af221ddff8fb7d7a67d65601d0b11eb7fc0506a2",
+    "bytes": 48899
+  },
+  {
+    "path": "changed-favorites.json",
+    "sha256": "fd23761c5ccdf085a490549647f008689566d7f587e45da268c7399fc11e6c6d",
+    "bytes": 39709
+  },
+  {
+    "path": "environment.json",
+    "sha256": "a9b0ef0b71098ae2a99a90ebc060796f219edaa7a56ebdb78bbe953e8d05c931",
+    "bytes": 288
+  },
+  {
+    "path": "frame-audit.json",
+    "sha256": "fe481b696b813773a0dc752b3cb9f28a646ed1b4b3d7c161560aa9caac39aed7",
+    "bytes": 548804
+  },
+  {
+    "path": "freshness.json",
+    "sha256": "2fed718cac8dc11ccb21c4cf22b7e306d03fae748d80d591ed39c4eec12ae136",
+    "bytes": 299
+  },
+  {
+    "path": "held-races.json",
+    "sha256": "7e55c628ef9b8be78bede5ed63504ed85647798b9371e0a84bc9ac88bab435be",
+    "bytes": 770
+  },
+  {
+    "path": "historical-expectations.csv.gz",
+    "sha256": "b6c2b85142ae6a0f51103b2771718e7a99666df1c0a028b723a77d93bf47f928",
+    "bytes": 5974398
+  },
+  {
+    "path": "historical-frame-weights.csv.gz",
+    "sha256": "0d3d465169ea5f7a72f28ccd0f0789e6d019cc87b8a13186a148862a42c7c727",
+    "bytes": 2726926
+  },
+  {
+    "path": "input-provenance.json",
+    "sha256": "7c17f0434149532244421c33ed4f713361c5778d4fdc20ff230de250e15e7de0",
+    "bytes": 8618
+  },
+  {
+    "path": "metrics.json",
+    "sha256": "258860bd67b75d847a193427f8f1b736836bc6b0a48c67323625187999d38f92",
+    "bytes": 10482
+  },
+  {
+    "path": "pick-ledger.json",
+    "sha256": "13e27d5d60e4b218a6744ca5ec9bf647f42b704eca0049b09cb089db5da4597e",
+    "bytes": 1369693
+  },
+  {
+    "path": "plan.json",
+    "sha256": "1bad7069278c589eb8d3ba719f9f726a621b1bb0d6e2110bc96eaffb7defb4c8",
+    "bytes": 2510
+  },
+  {
+    "path": "public-manifest-observed.json",
+    "sha256": "eb66ef24aa0e18efe64b6a0e2e8befc6e67c6f71d38d83105d212131b93395f0",
+    "bytes": 31175
+  },
+  {
+    "path": "run-summary.json",
+    "sha256": "b12d1227654bd8d45f578544d6316fa88376c6c527e9865c8b0ab012d2014fba",
+    "bytes": 573
+  },
+  {
+    "path": "saved-races.json",
+    "sha256": "1f99d131e639a30d33e7e2702860b5783160d675daec769d57dcb4835bd16025",
+    "bytes": 91944
+  },
+  {
+    "path": "saved-runners.json",
+    "sha256": "ca64711d689f3291b228d64f1fa356cdcee1c7d9018c4183405b84e68787527d",
+    "bytes": 2399483
+  },
+  {
+    "path": "stratified-metrics.json",
+    "sha256": "1ae245444bfc5313e73e779ac287267a0b9bb343ca1c2133653fed5e6a24cb95",
+    "bytes": 16326
+  },
+  {
+    "path": "study.py",
+    "sha256": "4b0da7144a1009f5faa8fe67aa9aa25620ac86eccbe6ce72546fd45eb5b821c3",
+    "bytes": 9348
+  },
+  {
+    "path": "summarize.py",
+    "sha256": "595080469f61e76c95230bf4452e97f0b7a8fd3d9c0aa4903701527102d31aa7",
+    "bytes": 3214
+  },
+  {
+    "path": "validate.py",
+    "sha256": "568a7753ce963122a0f559f85400d2f3a0514f1f1952a66d40b74c5e50ffea40",
+    "bytes": 4591
+  },
+  {
+    "path": "validation.json",
+    "sha256": "4e7ed304347cbf1f00a320a3d076a392aa746f9bd852dcd248c9fceddda3d33e",
+    "bytes": 349
+  },
+  {
+    "path": "weight-coverage.json",
+    "sha256": "41af65d4a9de79312797590350256750b06a78dbdf6c7e95b37b74e14abfbbad",
+    "bytes": 1506
+  },
+  {
+    "path": "write-report.py",
+    "sha256": "5a9ee0f4ab709d55aa6722e0ed83b8b3e3ed5a45d775f1b7dea8a69ad88de38c",
+    "bytes": 11722
+  }
+]

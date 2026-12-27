@@ -1,0 +1,967 @@
+{
+  "schemaVersion": 1,
+  "generation": "9c2e65af2ffc6023c8c9ff197f8aeab615c701c89c1275e1a176ef519f18f722",
+  "startedAt": "2026-12-26T15:04:02.944Z",
+  "exportedAt": "2026-12-26T15:04:04.042Z",
+  "files": [
+    {
+      "collection": "predictions",
+      "month": "2026-10",
+      "path": "predictions/2026-10-07f5b388b00b150b.json",
+      "sha256": "07f5b388b00b150b0b9b233887eaf62bac9d0272b4748c7e9065b4fe0df8863b",
+      "count": 64,
+      "bytes": 939365
+    },
+    {
+      "collection": "predictions",
+      "month": "2026-11",
+      "path": "predictions/2026-11-90f8488af7b56892.json",
+      "sha256": "90f8488af7b56892607a8603d660724d416b0b2ca704dd8355d19c06f5d6966e",
+      "count": 200,
+      "bytes": 4695955
+    },
+    {
+      "collection": "predictions",
+      "month": "2026-12",
+      "path": "predictions/2026-12-2112744e31c44fa2.json",
+      "sha256": "2112744e31c44fa20b908181b6b31c614c8b11d410ade2d417cbf12bed0ec4e9",
+      "count": 126,
+      "bytes": 6168449
+    },
+    {
+      "collection": "raceResults",
+      "month": "2026-10",
+      "path": "raceResults/2026-10-257540e56a28f828.json",
+      "sha256": "257540e56a28f828c760f916b7c8ae0814dedb28cbe6bc9b3acfa44a4ef42d90",
+      "count": 39,
+      "bytes": 27108
+    },
+    {
+      "collection": "raceResults",
+      "month": "2026-11",
+      "path": "raceResults/2026-11-781e439621a7eeb9.json",
+      "sha256": "781e439621a7eeb9730964ee8527f94d8850ba273a3c745e1cf1440c2282c466",
+      "count": 281,
+      "bytes": 380562
+    },
+    {
+      "collection": "raceResults",
+      "month": "2026-12",
+      "path": "raceResults/2026-12-0acaa9d8c171457a.json",
+      "sha256": "0acaa9d8c171457a069d2279a09312cfd2a2b09a468fc09cdc47b0bb7fde31be",
+      "count": 210,
+      "bytes": 381158
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2023-12",
+      "path": "raceReviews/2023-12-4713ff5781d72b26.json",
+      "sha256": "4713ff5781d72b2620935c024c85f1795b94dbca0d1d5a589245cbdc7d47293a",
+      "count": 272,
+      "bytes": 675771
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2024-01",
+      "path": "raceReviews/2024-01-f4ef567c643f27c3.json",
+      "sha256": "f4ef567c643f27c3cb76f59c4600767f2d5a582d3c788906722c03f782437f21",
+      "count": 285,
+      "bytes": 781567
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2024-02",
+      "path": "raceReviews/2024-02-5ee11eff2d41633d.json",
+      "sha256": "5ee11eff2d41633df5edb9faf4de83160d202b6c1b5b8af59299539717f7b5c0",
+      "count": 286,
+      "bytes": 783781
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2024-03",
+      "path": "raceReviews/2024-03-c8e0a6b35aeda613.json",
+      "sha256": "c8e0a6b35aeda6133807d1b1168b73e9a92754abcf87f3c2305a73d812fdafd7",
+      "count": 247,
+      "bytes": 674438
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2024-04",
+      "path": "raceReviews/2024-04-2019d5621b48e05c.json",
+      "sha256": "2019d5621b48e05c2b1b0fade2115065d12b71ef7765accbb1330bb4a20a6be4",
+      "count": 169,
+      "bytes": 473803
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2024-05",
+      "path": "raceReviews/2024-05-8cd505cd767b3843.json",
+      "sha256": "8cd505cd767b3843849659ec5abdda15ec0059a54030793c3b6359e7f06e24a6",
+      "count": 156,
+      "bytes": 432148
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2024-06",
+      "path": "raceReviews/2024-06-878ebf5b47f70a2b.json",
+      "sha256": "878ebf5b47f70a2bdcb0078423c6356b4e0adfe32443165c2c16374e05b0b898",
+      "count": 295,
+      "bytes": 813640
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2024-07",
+      "path": "raceReviews/2024-07-8aadc85d9bc8a2e8.json",
+      "sha256": "8aadc85d9bc8a2e8c601ba58380576a8df8dd1136d3c17cf89b432ccc7db5bff",
+      "count": 232,
+      "bytes": 642918
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2024-08",
+      "path": "raceReviews/2024-08-374c6f8d93e51743.json",
+      "sha256": "374c6f8d93e51743d2aae3912660dedb8958837c8b1440fec007f29999331af9",
+      "count": 273,
+      "bytes": 755884
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2024-09",
+      "path": "raceReviews/2024-09-837db21ed774c2de.json",
+      "sha256": "837db21ed774c2de4044cd760791504c3ba06f861a6ad64aed6c307cc0c5ed1d",
+      "count": 228,
+      "bytes": 620834
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2024-10",
+      "path": "raceReviews/2024-10-eba559a0d79eeebb.json",
+      "sha256": "eba559a0d79eeebb5546869db10e2a915ca8046f280327bc407570bf7bc45cf3",
+      "count": 266,
+      "bytes": 721348
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2024-11",
+      "path": "raceReviews/2024-11-3684121bad56b258.json",
+      "sha256": "3684121bad56b2580bb4971a2bbbfd2f111c0ce23ff238d31552bf30a42cc853",
+      "count": 271,
+      "bytes": 742085
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2024-12",
+      "path": "raceReviews/2024-12-7335f6b6906fab57.json",
+      "sha256": "7335f6b6906fab57bf982f0f2a87407e92139dd54fd90401e8d356f4721b61ec",
+      "count": 240,
+      "bytes": 662303
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2025-01",
+      "path": "raceReviews/2025-01-8fca285262e8daf0.json",
+      "sha256": "8fca285262e8daf0bb0e013396f320c024f716b30f4cd2e6f16eb6f26fdc388a",
+      "count": 225,
+      "bytes": 622726
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2025-02",
+      "path": "raceReviews/2025-02-a730fcab569804ab.json",
+      "sha256": "a730fcab569804ab66457d981fd1aa88720d2852bf49f967a0fffd1d6123de51",
+      "count": 259,
+      "bytes": 718612
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2025-03",
+      "path": "raceReviews/2025-03-adfbf77ebc3cf5c8.json",
+      "sha256": "adfbf77ebc3cf5c8f0988f09f6a5521aaa9a6e4886812814d1897643cd6d4e40",
+      "count": 322,
+      "bytes": 883326
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2025-04",
+      "path": "raceReviews/2025-04-ed8d3e612418e947.json",
+      "sha256": "ed8d3e612418e947745f8d43dec9edbceedaf323db5b21a4ab130284d2489dc0",
+      "count": 253,
+      "bytes": 707350
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2025-05",
+      "path": "raceReviews/2025-05-50e00769ff2bfaa0.json",
+      "sha256": "50e00769ff2bfaa073e18ae9063e4ab442f9dcad005b7c3593da48d82c948020",
+      "count": 290,
+      "bytes": 785532
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2025-06",
+      "path": "raceReviews/2025-06-fefa26d0e1411579.json",
+      "sha256": "fefa26d0e14115798280df46cd92580c66c727d00de13e1174a3e333e41cc950",
+      "count": 276,
+      "bytes": 761471
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2025-07",
+      "path": "raceReviews/2025-07-00e6cbbd1a641075.json",
+      "sha256": "00e6cbbd1a641075fb40f289eddd94a80609d51c8e191ec0fee2518a7c599a76",
+      "count": 277,
+      "bytes": 765070
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2025-08",
+      "path": "raceReviews/2025-08-20ab58a983de5228.json",
+      "sha256": "20ab58a983de522891766f9a978ca0296259f4c558e945b955d7894b2f0ce378",
+      "count": 347,
+      "bytes": 958812
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2025-09",
+      "path": "raceReviews/2025-09-fd89691141ffd75f.json",
+      "sha256": "fd89691141ffd75f2b2a8b45c628382446aea30845f3f50c17e9e363cd53a7c4",
+      "count": 231,
+      "bytes": 634527
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2025-10",
+      "path": "raceReviews/2025-10-462d41c9c96b1947.json",
+      "sha256": "462d41c9c96b1947c3d2da27286e592c489038f233c657c6c71c518a76cd6f41",
+      "count": 254,
+      "bytes": 691129
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2025-11",
+      "path": "raceReviews/2025-11-756b876b3f318940.json",
+      "sha256": "756b876b3f318940b5030a601e78d6079dec1f8c98d3e5cefbcb983ab1e8177f",
+      "count": 298,
+      "bytes": 823252
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2025-12",
+      "path": "raceReviews/2025-12-e90c7cf78879c4aa.json",
+      "sha256": "e90c7cf78879c4aa736cf4a7beec9a7a79831fedc191f07436a9066e157bf91f",
+      "count": 255,
+      "bytes": 695192
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2026-01",
+      "path": "raceReviews/2026-01-5c594402caf670ee.json",
+      "sha256": "5c594402caf670ee4daab848e3ff2e37c1ead18c40982b77957ba36219815cc1",
+      "count": 189,
+      "bytes": 517731
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2026-02",
+      "path": "raceReviews/2026-02-d02d1f144f03f34c.json",
+      "sha256": "d02d1f144f03f34c6e8928c166d497df12d5394c3fb9308dff7cfa3014bedfb1",
+      "count": 145,
+      "bytes": 397850
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2026-03",
+      "path": "raceReviews/2026-03-7f26a1c30e922202.json",
+      "sha256": "7f26a1c30e922202f9f913455249b037dad7511f0111b560960bd4f98649c416",
+      "count": 229,
+      "bytes": 626854
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2026-04",
+      "path": "raceReviews/2026-04-11864c8f351032ef.json",
+      "sha256": "11864c8f351032ef42fa3309f01970ed2ff0c3b1068997bfcf05fb7da526db5f",
+      "count": 227,
+      "bytes": 630960
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2026-05",
+      "path": "raceReviews/2026-05-ff2f3aeb416f142c.json",
+      "sha256": "ff2f3aeb416f142c0ea1c8ddd5cc40f588c3859c8098c3aaae3a5328285452af",
+      "count": 263,
+      "bytes": 722767
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2026-06",
+      "path": "raceReviews/2026-06-d2fd45940db1e76d.json",
+      "sha256": "d2fd45940db1e76dc79551fc5f2121c0977bbc7af814176dc909c282f979113a",
+      "count": 191,
+      "bytes": 515040
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2026-07",
+      "path": "raceReviews/2026-07-14c5bc7328faf369.json",
+      "sha256": "14c5bc7328faf369d0331332ef6888b6016bfcd026ad5c491ece04ef663492a1",
+      "count": 197,
+      "bytes": 536476
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2026-08",
+      "path": "raceReviews/2026-08-07cedde0c6d98fff.json",
+      "sha256": "07cedde0c6d98fff369fd5f5a09463aecd1a2c221b78fa107b705c9a76e67912",
+      "count": 332,
+      "bytes": 917363
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2026-09",
+      "path": "raceReviews/2026-09-5ebde4401a7974a1.json",
+      "sha256": "5ebde4401a7974a14661cf1f9a8294d44ab80481b7283bf8554fd993f7f3083b",
+      "count": 162,
+      "bytes": 433235
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2026-10",
+      "path": "raceReviews/2026-10-8d20d62ad42b15ea.json",
+      "sha256": "8d20d62ad42b15eab581f27a3b6eb459d526d135df72e285b8a7b243b488ae83",
+      "count": 123,
+      "bytes": 275938
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2026-11",
+      "path": "raceReviews/2026-11-44e649cb23e42356.json",
+      "sha256": "44e649cb23e42356336ff0c11e09ddf7df65665c86fa5911a4f64779dd748ea2",
+      "count": 271,
+      "bytes": 676611
+    },
+    {
+      "collection": "raceReviews",
+      "month": "2026-12",
+      "path": "raceReviews/2026-12-c5ba9bb36b9c1ea2.json",
+      "sha256": "c5ba9bb36b9c1ea2071c92937f62f2696d5b7f11c5e41ef30b9b2e99fb532bcc",
+      "count": 210,
+      "bytes": 510234
+    },
+    {
+      "collection": "raceDays",
+      "month": "2023-12",
+      "path": "raceDays/2023-12-6dc6b7819aa0f054.json",
+      "sha256": "6dc6b7819aa0f0541239d5bcb47a9a7ee646edb106378909dec184d8c1ed813e",
+      "count": 9,
+      "bytes": 97450
+    },
+    {
+      "collection": "raceDays",
+      "month": "2024-01",
+      "path": "raceDays/2024-01-9ccd2de2c8271c9a.json",
+      "sha256": "9ccd2de2c8271c9af3ed965f00d759322da024590758104c2d1261902a59408d",
+      "count": 9,
+      "bytes": 107565
+    },
+    {
+      "collection": "raceDays",
+      "month": "2024-02",
+      "path": "raceDays/2024-02-cf4ebda596292df8.json",
+      "sha256": "cf4ebda596292df8f30135b3788136139df4445ba9da3b86a2364bedba8d47e5",
+      "count": 8,
+      "bytes": 96527
+    },
+    {
+      "collection": "raceDays",
+      "month": "2024-03",
+      "path": "raceDays/2024-03-bb204b08ec88f04a.json",
+      "sha256": "bb204b08ec88f04a2c37accd34c1de8c9307987895bf53d4bad993fa4409a6c8",
+      "count": 10,
+      "bytes": 107698
+    },
+    {
+      "collection": "raceDays",
+      "month": "2024-04",
+      "path": "raceDays/2024-04-52db4d8bac069521.json",
+      "sha256": "52db4d8bac069521cfa967f583446f3ebf9fc79eef8a1ff8d33364d3cdc9a193",
+      "count": 8,
+      "bytes": 89085
+    },
+    {
+      "collection": "raceDays",
+      "month": "2024-05",
+      "path": "raceDays/2024-05-01c29fc9c21e4e3b.json",
+      "sha256": "01c29fc9c21e4e3bd3611037eac5b661b3ec115766dc4ed5d10d7e3b028627e5",
+      "count": 8,
+      "bytes": 84994
+    },
+    {
+      "collection": "raceDays",
+      "month": "2024-06",
+      "path": "raceDays/2024-06-4686d6278f0f32eb.json",
+      "sha256": "4686d6278f0f32ebdf86c57c0676f0ad75f3b5a668bc6446cdc689de196e329c",
+      "count": 11,
+      "bytes": 145353
+    },
+    {
+      "collection": "raceDays",
+      "month": "2024-07",
+      "path": "raceDays/2024-07-4b96ae0a64d93b63.json",
+      "sha256": "4b96ae0a64d93b631162b951329a1feb213e616e1e11edf6dd39d992e02340a4",
+      "count": 8,
+      "bytes": 113617
+    },
+    {
+      "collection": "raceDays",
+      "month": "2024-08",
+      "path": "raceDays/2024-08-9d8b92d4c92196ca.json",
+      "sha256": "9d8b92d4c92196ca855f9ad08a5ed7eb86fedcf001a8471af941a3f794706a91",
+      "count": 9,
+      "bytes": 146472
+    },
+    {
+      "collection": "raceDays",
+      "month": "2024-09",
+      "path": "raceDays/2024-09-6257b55736986ee6.json",
+      "sha256": "6257b55736986ee622427c6739b7ed7181cf3c5881024e230819c0706bd361ad",
+      "count": 10,
+      "bytes": 127007
+    },
+    {
+      "collection": "raceDays",
+      "month": "2024-10",
+      "path": "raceDays/2024-10-5a732cb729c2fb83.json",
+      "sha256": "5a732cb729c2fb836e568d118a6ec5d3e792cd0f3fdcede3d3651a0bc29eaff8",
+      "count": 9,
+      "bytes": 152256
+    },
+    {
+      "collection": "raceDays",
+      "month": "2024-11",
+      "path": "raceDays/2024-11-1883f00d34a9ca8e.json",
+      "sha256": "1883f00d34a9ca8e3a067394f4427ae89a69a0fc22c3d46884e6293244eefb02",
+      "count": 10,
+      "bytes": 171491
+    },
+    {
+      "collection": "raceDays",
+      "month": "2024-12",
+      "path": "raceDays/2024-12-53eb153b25d13ccb.json",
+      "sha256": "53eb153b25d13ccbb8b3c8b2543a67cf54e566a3c9a2bac2084c87487e3dff75",
+      "count": 8,
+      "bytes": 156803
+    },
+    {
+      "collection": "raceDays",
+      "month": "2025-01",
+      "path": "raceDays/2025-01-65acdbe7627b9b78.json",
+      "sha256": "65acdbe7627b9b78bf80da497825ea12ee96baeae99efa1f8d890fce0650e856",
+      "count": 9,
+      "bytes": 157845
+    },
+    {
+      "collection": "raceDays",
+      "month": "2025-02",
+      "path": "raceDays/2025-02-ef36845bf055eb27.json",
+      "sha256": "ef36845bf055eb2789df398997407f3c35449ea4b9cdb74fc3c040c858538b8b",
+      "count": 8,
+      "bytes": 179122
+    },
+    {
+      "collection": "raceDays",
+      "month": "2025-03",
+      "path": "raceDays/2025-03-21b68c3b1bd1f162.json",
+      "sha256": "21b68c3b1bd1f162168c38c9cb320cb74315dab8f556fbc351c2519a62beacd6",
+      "count": 10,
+      "bytes": 219399
+    },
+    {
+      "collection": "raceDays",
+      "month": "2025-04",
+      "path": "raceDays/2025-04-5ca3b4d109f10359.json",
+      "sha256": "5ca3b4d109f10359df651e23d8e6c302ff59df78b4a9af6fd78ed8d4eb9b1b11",
+      "count": 8,
+      "bytes": 172200
+    },
+    {
+      "collection": "raceDays",
+      "month": "2025-05",
+      "path": "raceDays/2025-05-d40e1399efc3c302.json",
+      "sha256": "d40e1399efc3c3022e898a4dce6ffc9212c12b64be1356745902716e2b2351fc",
+      "count": 9,
+      "bytes": 195594
+    },
+    {
+      "collection": "raceDays",
+      "month": "2025-06",
+      "path": "raceDays/2025-06-1551ea82e598f370.json",
+      "sha256": "1551ea82e598f370ff6df112828734d7132b201953a8d727d180d7606512752c",
+      "count": 9,
+      "bytes": 151135
+    },
+    {
+      "collection": "raceDays",
+      "month": "2025-07",
+      "path": "raceDays/2025-07-6e2285956207e347.json",
+      "sha256": "6e2285956207e347fd39adeeb940785b94a59c93abcefd24b5bbf3d56089e79c",
+      "count": 8,
+      "bytes": 118311
+    },
+    {
+      "collection": "raceDays",
+      "month": "2025-08",
+      "path": "raceDays/2025-08-63301658a7d4364c.json",
+      "sha256": "63301658a7d4364c4e065984d759728b11816b6d5dd8ad7dfd1e008bd633e2d0",
+      "count": 10,
+      "bytes": 167215
+    },
+    {
+      "collection": "raceDays",
+      "month": "2025-09",
+      "path": "raceDays/2025-09-22acd4c2c8f2671d.json",
+      "sha256": "22acd4c2c8f2671dfcec4e0d375adc206388747bfbe220f26aefa8a6fdc8f81a",
+      "count": 9,
+      "bytes": 142632
+    },
+    {
+      "collection": "raceDays",
+      "month": "2025-10",
+      "path": "raceDays/2025-10-52840508f85e00d9.json",
+      "sha256": "52840508f85e00d9690f66fb249e470102748d303a9702118a47e224fe5d8438",
+      "count": 9,
+      "bytes": 180147
+    },
+    {
+      "collection": "raceDays",
+      "month": "2025-11",
+      "path": "raceDays/2025-11-e6fe3f595ed5b39a.json",
+      "sha256": "e6fe3f595ed5b39a79f5662ff1c598234679a740bec386b9a107ea000309c1c1",
+      "count": 11,
+      "bytes": 222255
+    },
+    {
+      "collection": "raceDays",
+      "month": "2025-12",
+      "path": "raceDays/2025-12-84e16fd32d097406.json",
+      "sha256": "84e16fd32d097406996470352035c5c85f1d1dec9fe61e9faf41b52fba1815c4",
+      "count": 8,
+      "bytes": 185821
+    },
+    {
+      "collection": "raceDays",
+      "month": "2026-01",
+      "path": "raceDays/2026-01-e67f7d566e857d19.json",
+      "sha256": "e67f7d566e857d19926cef7ee44bb87e0afe3b5eaea76ef04b8377b30a00f0f7",
+      "count": 8,
+      "bytes": 82536
+    },
+    {
+      "collection": "raceDays",
+      "month": "2026-02",
+      "path": "raceDays/2026-02-b5aeeda628c1d685.json",
+      "sha256": "b5aeeda628c1d685c28f123d6176f458f753a9dd5fec6aad038121be932431a5",
+      "count": 8,
+      "bytes": 104434
+    },
+    {
+      "collection": "raceDays",
+      "month": "2026-03",
+      "path": "raceDays/2026-03-c2ea547f5e09e1ef.json",
+      "sha256": "c2ea547f5e09e1ef18a2511c1e14bae1d2a7f3f8408ea3be682a0af514a0a0c2",
+      "count": 9,
+      "bytes": 126971
+    },
+    {
+      "collection": "raceDays",
+      "month": "2026-04",
+      "path": "raceDays/2026-04-ffa9bde920148a96.json",
+      "sha256": "ffa9bde920148a960e83b824c3f4f3011987007b36a377fa4fba47ca98a5fdc7",
+      "count": 8,
+      "bytes": 116305
+    },
+    {
+      "collection": "raceDays",
+      "month": "2026-05",
+      "path": "raceDays/2026-05-3c7dcf1f1104d9c0.json",
+      "sha256": "3c7dcf1f1104d9c03cb2ef7edfb9ad8aff2606a681740f91f1ecc86690606091",
+      "count": 9,
+      "bytes": 137763
+    },
+    {
+      "collection": "raceDays",
+      "month": "2026-06",
+      "path": "raceDays/2026-06-b7f60cf6fab5493a.json",
+      "sha256": "b7f60cf6fab5493a95ef3e1ba2ae11779f772571194a2edd924880e4f49a74c9",
+      "count": 8,
+      "bytes": 104818
+    },
+    {
+      "collection": "raceDays",
+      "month": "2026-07",
+      "path": "raceDays/2026-07-2b25a4f48f38398d.json",
+      "sha256": "2b25a4f48f38398dc618e0a17b0b5a23b0f56778f633e662ee289f949d35a754",
+      "count": 7,
+      "bytes": 118785
+    },
+    {
+      "collection": "raceDays",
+      "month": "2026-08",
+      "path": "raceDays/2026-08-e93a46779f951102.json",
+      "sha256": "e93a46779f95110261f10a767d3aaa495f8403cfc9d2638e0b5543db4d3e4947",
+      "count": 10,
+      "bytes": 209298
+    },
+    {
+      "collection": "raceDays",
+      "month": "2026-09",
+      "path": "raceDays/2026-09-e256bd394dc0618b.json",
+      "sha256": "e256bd394dc0618bb6b65be9942a21b1cd441e5980b0512f21513c1ed9a79047",
+      "count": 10,
+      "bytes": 131309
+    },
+    {
+      "collection": "raceDays",
+      "month": "2026-10",
+      "path": "raceDays/2026-10-922f62339168424c.json",
+      "sha256": "922f62339168424ca81cf1dfd731baca4698f5a6eca1abf4d10038b072efd9e1",
+      "count": 10,
+      "bytes": 166351
+    },
+    {
+      "collection": "raceDays",
+      "month": "2026-11",
+      "path": "raceDays/2026-11-dde0f2ab357b0a4a.json",
+      "sha256": "dde0f2ab357b0a4a3acffe4ae157d27f68a4dd0e0d83afe1a0e5fb557f904a3c",
+      "count": 11,
+      "bytes": 252703
+    },
+    {
+      "collection": "raceDays",
+      "month": "2026-12",
+      "path": "raceDays/2026-12-6d3179c4470bc945.json",
+      "sha256": "6d3179c4470bc945dbe891bfaf7e1eff15ff2898839c1f2ef50d3dd33c2e86fc",
+      "count": 8,
+      "bytes": 230451
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2023-12",
+      "path": "positionRecords/2023-12-eed76b237c3a50c7.json",
+      "sha256": "eed76b237c3a50c7b303176433e63ee50991862879da9c29541093e19aebfc92",
+      "count": 190,
+      "bytes": 74750
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2024-01",
+      "path": "positionRecords/2024-01-9d577aca497c76cd.json",
+      "sha256": "9d577aca497c76cdf6f7fa9414eed1d81cac0ed9a072ede98537419cc016d4a5",
+      "count": 214,
+      "bytes": 83864
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2024-02",
+      "path": "positionRecords/2024-02-5263ad9151255277.json",
+      "sha256": "5263ad9151255277b1bb290100a6a54b774e4db8245b3de222676ab6b2de3729",
+      "count": 194,
+      "bytes": 75928
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2024-03",
+      "path": "positionRecords/2024-03-dc6adf14d1ed691a.json",
+      "sha256": "dc6adf14d1ed691a6c6119a34f7cb28540c5b17cad6f9dce31975dcf5601ef3e",
+      "count": 329,
+      "bytes": 128834
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2024-04",
+      "path": "positionRecords/2024-04-0b60c800f1b5b41b.json",
+      "sha256": "0b60c800f1b5b41b46a8f9fcee26fbb77f6ca759c63a81cb38dfb3c1fcfcdfba",
+      "count": 344,
+      "bytes": 134813
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2024-05",
+      "path": "positionRecords/2024-05-1d2abb258cf917b5.json",
+      "sha256": "1d2abb258cf917b54b1c328fa65fca76590fd2cdb5a25270f6ad6174a924ee9f",
+      "count": 396,
+      "bytes": 155361
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2024-06",
+      "path": "positionRecords/2024-06-0ee28fc6af39bbf7.json",
+      "sha256": "0ee28fc6af39bbf7e7293b8850f399b9039c38694efaf62116d2edec2f2de624",
+      "count": 607,
+      "bytes": 238325
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2024-07",
+      "path": "positionRecords/2024-07-6a6d77df6d976801.json",
+      "sha256": "6a6d77df6d97680128f08e1304d2bac30b45a06eac92e6fa3d21b872500829e8",
+      "count": 465,
+      "bytes": 182808
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2024-08",
+      "path": "positionRecords/2024-08-6cf8d5d26c631f90.json",
+      "sha256": "6cf8d5d26c631f90a6e29329dea2ab14060384a7565ea61bb9ce2ab7d2dac5c8",
+      "count": 675,
+      "bytes": 265331
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2024-09",
+      "path": "positionRecords/2024-09-e5f67fa0a4edbe92.json",
+      "sha256": "e5f67fa0a4edbe9207d4d10a0279b2c0446209351a136f5fcbd245183d415a27",
+      "count": 700,
+      "bytes": 274748
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2024-10",
+      "path": "positionRecords/2024-10-7a277bedc2a83657.json",
+      "sha256": "7a277bedc2a83657337f9f606a2ce687ff65998256d7fe59358551ef8fb2d02c",
+      "count": 816,
+      "bytes": 320694
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2024-11",
+      "path": "positionRecords/2024-11-5e3ad23f33b09d46.json",
+      "sha256": "5e3ad23f33b09d4625d848fb2c01d6e72f007ea56eb43d6d68029df002674d8d",
+      "count": 918,
+      "bytes": 360576
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2024-12",
+      "path": "positionRecords/2024-12-e6f1eed1e21cbf4d.json",
+      "sha256": "e6f1eed1e21cbf4d551fca6cf219d201ad058f4d40ad9d6a62aa2f422113350d",
+      "count": 755,
+      "bytes": 296197
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2025-01",
+      "path": "positionRecords/2025-01-595def21c4f7a0be.json",
+      "sha256": "595def21c4f7a0bea0715b1df2b13bc7d4293b9532633d0981a7aef485257068",
+      "count": 844,
+      "bytes": 331224
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2025-02",
+      "path": "positionRecords/2025-02-abea62ddd4448324.json",
+      "sha256": "abea62ddd44483244afc22197b0416507c0151daa7df76b7b73918005e0e930c",
+      "count": 1067,
+      "bytes": 419967
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2025-03",
+      "path": "positionRecords/2025-03-68dfb8825463ee9a.json",
+      "sha256": "68dfb8825463ee9afa386a7dd9d6e9830c3a4eb0e516f68baf1f1fe5309ed7e4",
+      "count": 1422,
+      "bytes": 558387
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2025-04",
+      "path": "positionRecords/2025-04-492c3c2ae4bfd9e0.json",
+      "sha256": "492c3c2ae4bfd9e0cfaead1ec50a6706e7190a85647e4a89b213f8253ccdfc72",
+      "count": 1058,
+      "bytes": 415448
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2025-05",
+      "path": "positionRecords/2025-05-f0a31ff91910e57a.json",
+      "sha256": "f0a31ff91910e57a7df3ad6b16955221de2336df9b37bdb2570468cbe5ebabf5",
+      "count": 924,
+      "bytes": 362651
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2025-06",
+      "path": "positionRecords/2025-06-e9b358d3b376fe3e.json",
+      "sha256": "e9b358d3b376fe3eb35fb6df8aa5ad86ccc1ccac8a3a13f9a3ca0a3a2d8c5b75",
+      "count": 792,
+      "bytes": 311796
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2025-07",
+      "path": "positionRecords/2025-07-1c5e5dcb4001037e.json",
+      "sha256": "1c5e5dcb4001037e9ce681bcf64107765f2260ff6f6fe6d01c97afbe514fbf20",
+      "count": 728,
+      "bytes": 286466
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2025-08",
+      "path": "positionRecords/2025-08-d802898e9e19beca.json",
+      "sha256": "d802898e9e19beca8f6a7be0581a651ba34fef5366ef99583450711420eeba3b",
+      "count": 1034,
+      "bytes": 405949
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2025-09",
+      "path": "positionRecords/2025-09-c31b2655ddbc66a0.json",
+      "sha256": "c31b2655ddbc66a0c440b346350921ef593dca74a50be4a3652d48e81bb59933",
+      "count": 861,
+      "bytes": 338251
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2025-10",
+      "path": "positionRecords/2025-10-0226a4fca8feba76.json",
+      "sha256": "0226a4fca8feba76a264ac1f7b8fb51496518e3929d0cad986a6e141f7a53787",
+      "count": 1074,
+      "bytes": 422612
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2025-11",
+      "path": "positionRecords/2025-11-65dc6622382cb893.json",
+      "sha256": "65dc6622382cb893e58ef652d39fcf8dc933b1212703092a822877e64be5125e",
+      "count": 1335,
+      "bytes": 524565
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2025-12",
+      "path": "positionRecords/2025-12-49a966e992e60cf6.json",
+      "sha256": "49a966e992e60cf619dc3b3aab8433eeed685eb205dbdfad297ad8b69bf0793f",
+      "count": 1028,
+      "bytes": 404514
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2026-01",
+      "path": "positionRecords/2026-01-d3aa851f5768bd76.json",
+      "sha256": "d3aa851f5768bd7675b2427ae6c625663e54f77623bd01a2f07c492ee72654ad",
+      "count": 487,
+      "bytes": 192031
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2026-02",
+      "path": "positionRecords/2026-02-b5034b009b29fed1.json",
+      "sha256": "b5034b009b29fed19dff05fb39a5801891c2b2ef941f0e3a8b99146274079449",
+      "count": 338,
+      "bytes": 133137
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2026-03",
+      "path": "positionRecords/2026-03-c534b86ec546cdbc.json",
+      "sha256": "c534b86ec546cdbc20c66f061273f143c82b370680cfa8cb8fe8152bbdfeb3bb",
+      "count": 583,
+      "bytes": 230369
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2026-04",
+      "path": "positionRecords/2026-04-2a563cac4e4bdb87.json",
+      "sha256": "2a563cac4e4bdb871a63d7bdac027cba9e67d5c86c7926dbc7e3ff7f12bf3a07",
+      "count": 744,
+      "bytes": 293886
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2026-05",
+      "path": "positionRecords/2026-05-18fce66c7c30c788.json",
+      "sha256": "18fce66c7c30c7889f51b9f5d980eff919471c10dc12c3b82c76196dc5197655",
+      "count": 1044,
+      "bytes": 412272
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2026-06",
+      "path": "positionRecords/2026-06-464fb1c65050900c.json",
+      "sha256": "464fb1c65050900c921063a9120c8217e9ba064b9990b1558440611e979f3987",
+      "count": 278,
+      "bytes": 109950
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2026-07",
+      "path": "positionRecords/2026-07-fe8554cfd32638ff.json",
+      "sha256": "fe8554cfd32638ff7334e7fb5660d2352fe7c3d4cf8e1d97f3310f7e71a82afc",
+      "count": 665,
+      "bytes": 261925
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2026-08",
+      "path": "positionRecords/2026-08-f633c6e5e386b1da.json",
+      "sha256": "f633c6e5e386b1dadb2fd3102d6364b6ea7c5de297a7b4dff2e0a190d438f7a7",
+      "count": 1177,
+      "bytes": 463096
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2026-09",
+      "path": "positionRecords/2026-09-ec24af45c3d0dbca.json",
+      "sha256": "ec24af45c3d0dbca7a349af01c3248efc56ec8ac2fa29c3849ebad4de0d51c1f",
+      "count": 769,
+      "bytes": 303534
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2026-10",
+      "path": "positionRecords/2026-10-d950a67890d72d36.json",
+      "sha256": "d950a67890d72d36d6be935dd946de8ef02f8bb9d1f1bdd968fec22678faf4e9",
+      "count": 1253,
+      "bytes": 496400
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2026-11",
+      "path": "positionRecords/2026-11-e5d36593f7d21b44.json",
+      "sha256": "e5d36593f7d21b44363796f12a7aa707655ad6edab2438196500af85286ab2d5",
+      "count": 2372,
+      "bytes": 995361
+    },
+    {
+      "collection": "positionRecords",
+      "month": "2026-12",
+      "path": "positionRecords/2026-12-2d4b9cd8ac405c4d.json",
+      "sha256": "2d4b9cd8ac405c4d11599982b5467c27e6ee5ff170f50c315b26542672abb561",
+      "count": 1374,
+      "bytes": 580949
+    },
+    {
+      "collection": "positionRecords",
+      "month": "undated",
+      "path": "positionRecords/undated-d2fd551bd68a7375.json",
+      "sha256": "d2fd551bd68a73757a98edb8ac65309118379c3b7368e347dddc640e2fa020bf",
+      "count": 122,
+      "bytes": 48209
+    },
+    {
+      "collection": "meta",
+      "month": "all",
+      "path": "meta/public-8185a0ea89774b60.json",
+      "sha256": "8185a0ea89774b60876f053af9579d54ba2887e015c38c3cb4bbb5aedca1342a",
+      "count": 3,
+      "bytes": 24597
+    }
+  ],
+  "counts": {
+    "predictions": 390,
+    "raceResults": 530,
+    "raceReviews": 9046,
+    "raceDays": 331,
+    "positionRecords": 29976
+  }
+}
