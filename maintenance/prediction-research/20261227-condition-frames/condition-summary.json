@@ -1,0 +1,4745 @@
+[
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中京",
+      "surface": "ダート",
+      "distance": 1200
+    },
+    "races": 6,
+    "groups": {
+      "inner_1_2": {
+        "horses": 16,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.0625
+      },
+      "middle_3_6": {
+        "horses": 43,
+        "wins": 4,
+        "places": 11,
+        "placeRate": 0.2558139534883721
+      },
+      "outer_7_8": {
+        "horses": 24,
+        "wins": 2,
+        "places": 6,
+        "placeRate": 0.25
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中京",
+      "surface": "ダート",
+      "distance": 1400
+    },
+    "races": 13,
+    "groups": {
+      "inner_1_2": {
+        "horses": 48,
+        "wins": 1,
+        "places": 8,
+        "placeRate": 0.16666666666666666
+      },
+      "middle_3_6": {
+        "horses": 102,
+        "wins": 9,
+        "places": 22,
+        "placeRate": 0.21568627450980393
+      },
+      "outer_7_8": {
+        "horses": 52,
+        "wins": 3,
+        "places": 9,
+        "placeRate": 0.17307692307692307
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中京",
+      "surface": "ダート",
+      "distance": 1800
+    },
+    "races": 18,
+    "groups": {
+      "inner_1_2": {
+        "horses": 47,
+        "wins": 6,
+        "places": 12,
+        "placeRate": 0.2553191489361702
+      },
+      "middle_3_6": {
+        "horses": 120,
+        "wins": 7,
+        "places": 31,
+        "placeRate": 0.25833333333333336
+      },
+      "outer_7_8": {
+        "horses": 70,
+        "wins": 5,
+        "places": 11,
+        "placeRate": 0.15714285714285714
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中京",
+      "surface": "ダート",
+      "distance": 1900
+    },
+    "races": 3,
+    "groups": {
+      "inner_1_2": {
+        "horses": 8,
+        "wins": 2,
+        "places": 2,
+        "placeRate": 0.25
+      },
+      "middle_3_6": {
+        "horses": 21,
+        "wins": 0,
+        "places": 4,
+        "placeRate": 0.19047619047619047
+      },
+      "outer_7_8": {
+        "horses": 12,
+        "wins": 1,
+        "places": 3,
+        "placeRate": 0.25
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中京",
+      "surface": "芝",
+      "distance": 1200
+    },
+    "races": 4,
+    "groups": {
+      "inner_1_2": {
+        "horses": 12,
+        "wins": 1,
+        "places": 3,
+        "placeRate": 0.25
+      },
+      "middle_3_6": {
+        "horses": 26,
+        "wins": 1,
+        "places": 7,
+        "placeRate": 0.2692307692307692
+      },
+      "outer_7_8": {
+        "horses": 20,
+        "wins": 2,
+        "places": 2,
+        "placeRate": 0.1
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中京",
+      "surface": "芝",
+      "distance": 1400
+    },
+    "races": 6,
+    "groups": {
+      "inner_1_2": {
+        "horses": 21,
+        "wins": 2,
+        "places": 5,
+        "placeRate": 0.23809523809523808
+      },
+      "middle_3_6": {
+        "horses": 44,
+        "wins": 2,
+        "places": 5,
+        "placeRate": 0.11363636363636363
+      },
+      "outer_7_8": {
+        "horses": 30,
+        "wins": 2,
+        "places": 8,
+        "placeRate": 0.26666666666666666
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中京",
+      "surface": "芝",
+      "distance": 1600
+    },
+    "races": 10,
+    "groups": {
+      "inner_1_2": {
+        "horses": 29,
+        "wins": 1,
+        "places": 6,
+        "placeRate": 0.20689655172413793
+      },
+      "middle_3_6": {
+        "horses": 66,
+        "wins": 5,
+        "places": 12,
+        "placeRate": 0.18181818181818182
+      },
+      "outer_7_8": {
+        "horses": 37,
+        "wins": 4,
+        "places": 12,
+        "placeRate": 0.32432432432432434
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中京",
+      "surface": "芝",
+      "distance": 2000
+    },
+    "races": 9,
+    "groups": {
+      "inner_1_2": {
+        "horses": 32,
+        "wins": 3,
+        "places": 10,
+        "placeRate": 0.3125
+      },
+      "middle_3_6": {
+        "horses": 69,
+        "wins": 4,
+        "places": 12,
+        "placeRate": 0.17391304347826086
+      },
+      "outer_7_8": {
+        "horses": 46,
+        "wins": 2,
+        "places": 5,
+        "placeRate": 0.10869565217391304
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中京",
+      "surface": "芝",
+      "distance": 2200
+    },
+    "races": 3,
+    "groups": {
+      "inner_1_2": {
+        "horses": 10,
+        "wins": 0,
+        "places": 2,
+        "placeRate": 0.2
+      },
+      "middle_3_6": {
+        "horses": 23,
+        "wins": 1,
+        "places": 5,
+        "placeRate": 0.21739130434782608
+      },
+      "outer_7_8": {
+        "horses": 16,
+        "wins": 2,
+        "places": 2,
+        "placeRate": 0.125
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中山",
+      "surface": "ダート",
+      "distance": 1200
+    },
+    "races": 17,
+    "groups": {
+      "inner_1_2": {
+        "horses": 59,
+        "wins": 1,
+        "places": 6,
+        "placeRate": 0.1016949152542373
+      },
+      "middle_3_6": {
+        "horses": 128,
+        "wins": 11,
+        "places": 31,
+        "placeRate": 0.2421875
+      },
+      "outer_7_8": {
+        "horses": 68,
+        "wins": 5,
+        "places": 14,
+        "placeRate": 0.20588235294117646
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中山",
+      "surface": "ダート",
+      "distance": 1800
+    },
+    "races": 19,
+    "groups": {
+      "inner_1_2": {
+        "horses": 58,
+        "wins": 9,
+        "places": 12,
+        "placeRate": 0.20689655172413793
+      },
+      "middle_3_6": {
+        "horses": 131,
+        "wins": 4,
+        "places": 26,
+        "placeRate": 0.1984732824427481
+      },
+      "outer_7_8": {
+        "horses": 75,
+        "wins": 6,
+        "places": 19,
+        "placeRate": 0.25333333333333335
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中山",
+      "surface": "ダート",
+      "distance": 2400
+    },
+    "races": 1,
+    "groups": {
+      "inner_1_2": {
+        "horses": 2,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.5
+      },
+      "middle_3_6": {
+        "horses": 4,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      },
+      "outer_7_8": {
+        "horses": 3,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 0.6666666666666666
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中山",
+      "surface": "ダート",
+      "distance": 2500
+    },
+    "races": 1,
+    "groups": {
+      "inner_1_2": {
+        "horses": 2,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      },
+      "middle_3_6": {
+        "horses": 7,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 0.2857142857142857
+      },
+      "outer_7_8": {
+        "horses": 4,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.25
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中山",
+      "surface": "芝",
+      "distance": 1200
+    },
+    "races": 6,
+    "groups": {
+      "inner_1_2": {
+        "horses": 18,
+        "wins": 3,
+        "places": 7,
+        "placeRate": 0.3888888888888889
+      },
+      "middle_3_6": {
+        "horses": 41,
+        "wins": 2,
+        "places": 8,
+        "placeRate": 0.1951219512195122
+      },
+      "outer_7_8": {
+        "horses": 24,
+        "wins": 1,
+        "places": 3,
+        "placeRate": 0.125
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中山",
+      "surface": "芝",
+      "distance": 1600
+    },
+    "races": 8,
+    "groups": {
+      "inner_1_2": {
+        "horses": 27,
+        "wins": 0,
+        "places": 7,
+        "placeRate": 0.25925925925925924
+      },
+      "middle_3_6": {
+        "horses": 60,
+        "wins": 6,
+        "places": 14,
+        "placeRate": 0.23333333333333334
+      },
+      "outer_7_8": {
+        "horses": 30,
+        "wins": 2,
+        "places": 4,
+        "placeRate": 0.13333333333333333
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中山",
+      "surface": "芝",
+      "distance": 1800
+    },
+    "races": 9,
+    "groups": {
+      "inner_1_2": {
+        "horses": 33,
+        "wins": 3,
+        "places": 7,
+        "placeRate": 0.21212121212121213
+      },
+      "middle_3_6": {
+        "horses": 72,
+        "wins": 4,
+        "places": 17,
+        "placeRate": 0.2361111111111111
+      },
+      "outer_7_8": {
+        "horses": 35,
+        "wins": 2,
+        "places": 3,
+        "placeRate": 0.08571428571428572
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中山",
+      "surface": "芝",
+      "distance": 2000
+    },
+    "races": 5,
+    "groups": {
+      "inner_1_2": {
+        "horses": 15,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 0.13333333333333333
+      },
+      "middle_3_6": {
+        "horses": 32,
+        "wins": 2,
+        "places": 9,
+        "placeRate": 0.28125
+      },
+      "outer_7_8": {
+        "horses": 23,
+        "wins": 2,
+        "places": 4,
+        "placeRate": 0.17391304347826086
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中山",
+      "surface": "芝",
+      "distance": 2500
+    },
+    "races": 1,
+    "groups": {
+      "inner_1_2": {
+        "horses": 2,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      },
+      "middle_3_6": {
+        "horses": 4,
+        "wins": 1,
+        "places": 3,
+        "placeRate": 0.75
+      },
+      "outer_7_8": {
+        "horses": 2,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "中山",
+      "surface": "芝",
+      "distance": 3600
+    },
+    "races": 1,
+    "groups": {
+      "inner_1_2": {
+        "horses": 3,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      },
+      "middle_3_6": {
+        "horses": 8,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 0.25
+      },
+      "outer_7_8": {
+        "horses": 4,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.25
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "京都",
+      "surface": "ダート",
+      "distance": 1200
+    },
+    "races": 9,
+    "groups": {
+      "inner_1_2": {
+        "horses": 25,
+        "wins": 2,
+        "places": 6,
+        "placeRate": 0.24
+      },
+      "middle_3_6": {
+        "horses": 63,
+        "wins": 5,
+        "places": 13,
+        "placeRate": 0.20634920634920634
+      },
+      "outer_7_8": {
+        "horses": 32,
+        "wins": 2,
+        "places": 8,
+        "placeRate": 0.25
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "京都",
+      "surface": "ダート",
+      "distance": 1400
+    },
+    "races": 12,
+    "groups": {
+      "inner_1_2": {
+        "horses": 34,
+        "wins": 0,
+        "places": 4,
+        "placeRate": 0.11764705882352941
+      },
+      "middle_3_6": {
+        "horses": 90,
+        "wins": 4,
+        "places": 18,
+        "placeRate": 0.2
+      },
+      "outer_7_8": {
+        "horses": 48,
+        "wins": 8,
+        "places": 14,
+        "placeRate": 0.2916666666666667
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "京都",
+      "surface": "ダート",
+      "distance": 1800
+    },
+    "races": 24,
+    "groups": {
+      "inner_1_2": {
+        "horses": 57,
+        "wins": 6,
+        "places": 17,
+        "placeRate": 0.2982456140350877
+      },
+      "middle_3_6": {
+        "horses": 144,
+        "wins": 9,
+        "places": 31,
+        "placeRate": 0.2152777777777778
+      },
+      "outer_7_8": {
+        "horses": 91,
+        "wins": 9,
+        "places": 22,
+        "placeRate": 0.24175824175824176
+      }
+    },
+    "bonusesByFrame": [
+      -0.01868439099776768,
+      0.08761963658459238,
+      -0.055405616290632634,
+      -0.08415449404852017,
+      -0.06205382311371939,
+      0.15658352030411732,
+      -0.05007035057041326,
+      0.053412497360886504
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "京都",
+      "surface": "ダート",
+      "distance": 1900
+    },
+    "races": 2,
+    "groups": {
+      "inner_1_2": {
+        "horses": 8,
+        "wins": 1,
+        "places": 1,
+        "placeRate": 0.125
+      },
+      "middle_3_6": {
+        "horses": 16,
+        "wins": 1,
+        "places": 5,
+        "placeRate": 0.3125
+      },
+      "outer_7_8": {
+        "horses": 7,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "京都",
+      "surface": "芝",
+      "distance": 1200
+    },
+    "races": 6,
+    "groups": {
+      "inner_1_2": {
+        "horses": 20,
+        "wins": 1,
+        "places": 5,
+        "placeRate": 0.25
+      },
+      "middle_3_6": {
+        "horses": 45,
+        "wins": 1,
+        "places": 6,
+        "placeRate": 0.13333333333333333
+      },
+      "outer_7_8": {
+        "horses": 31,
+        "wins": 4,
+        "places": 7,
+        "placeRate": 0.22580645161290322
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "京都",
+      "surface": "芝",
+      "distance": 1400
+    },
+    "races": 6,
+    "groups": {
+      "inner_1_2": {
+        "horses": 17,
+        "wins": 1,
+        "places": 3,
+        "placeRate": 0.17647058823529413
+      },
+      "middle_3_6": {
+        "horses": 39,
+        "wins": 3,
+        "places": 9,
+        "placeRate": 0.23076923076923078
+      },
+      "outer_7_8": {
+        "horses": 25,
+        "wins": 2,
+        "places": 6,
+        "placeRate": 0.24
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "京都",
+      "surface": "芝",
+      "distance": 1600
+    },
+    "races": 14,
+    "groups": {
+      "inner_1_2": {
+        "horses": 40,
+        "wins": 3,
+        "places": 7,
+        "placeRate": 0.175
+      },
+      "middle_3_6": {
+        "horses": 95,
+        "wins": 8,
+        "places": 20,
+        "placeRate": 0.21052631578947367
+      },
+      "outer_7_8": {
+        "horses": 62,
+        "wins": 3,
+        "places": 15,
+        "placeRate": 0.24193548387096775
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "京都",
+      "surface": "芝",
+      "distance": 1800
+    },
+    "races": 9,
+    "groups": {
+      "inner_1_2": {
+        "horses": 21,
+        "wins": 1,
+        "places": 6,
+        "placeRate": 0.2857142857142857
+      },
+      "middle_3_6": {
+        "horses": 51,
+        "wins": 3,
+        "places": 10,
+        "placeRate": 0.19607843137254902
+      },
+      "outer_7_8": {
+        "horses": 34,
+        "wins": 5,
+        "places": 11,
+        "placeRate": 0.3235294117647059
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "京都",
+      "surface": "芝",
+      "distance": 2000
+    },
+    "races": 11,
+    "groups": {
+      "inner_1_2": {
+        "horses": 26,
+        "wins": 2,
+        "places": 9,
+        "placeRate": 0.34615384615384615
+      },
+      "middle_3_6": {
+        "horses": 65,
+        "wins": 6,
+        "places": 13,
+        "placeRate": 0.2
+      },
+      "outer_7_8": {
+        "horses": 44,
+        "wins": 3,
+        "places": 11,
+        "placeRate": 0.25
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "京都",
+      "surface": "芝",
+      "distance": 2200
+    },
+    "races": 3,
+    "groups": {
+      "inner_1_2": {
+        "horses": 8,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      },
+      "middle_3_6": {
+        "horses": 23,
+        "wins": 2,
+        "places": 5,
+        "placeRate": 0.21739130434782608
+      },
+      "outer_7_8": {
+        "horses": 14,
+        "wins": 1,
+        "places": 4,
+        "placeRate": 0.2857142857142857
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "京都",
+      "surface": "芝",
+      "distance": 2400
+    },
+    "races": 4,
+    "groups": {
+      "inner_1_2": {
+        "horses": 13,
+        "wins": 0,
+        "places": 2,
+        "placeRate": 0.15384615384615385
+      },
+      "middle_3_6": {
+        "horses": 28,
+        "wins": 3,
+        "places": 9,
+        "placeRate": 0.32142857142857145
+      },
+      "outer_7_8": {
+        "horses": 19,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 0.10526315789473684
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "京都",
+      "surface": "芝",
+      "distance": 3000
+    },
+    "races": 1,
+    "groups": {
+      "inner_1_2": {
+        "horses": 2,
+        "wins": 1,
+        "places": 1,
+        "placeRate": 0.5
+      },
+      "middle_3_6": {
+        "horses": 4,
+        "wins": 0,
+        "places": 2,
+        "placeRate": 0.5
+      },
+      "outer_7_8": {
+        "horses": 3,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "新潟",
+      "surface": "ダート",
+      "distance": 1200
+    },
+    "races": 3,
+    "groups": {
+      "inner_1_2": {
+        "horses": 7,
+        "wins": 0,
+        "places": 2,
+        "placeRate": 0.2857142857142857
+      },
+      "middle_3_6": {
+        "horses": 21,
+        "wins": 3,
+        "places": 6,
+        "placeRate": 0.2857142857142857
+      },
+      "outer_7_8": {
+        "horses": 12,
+        "wins": 0,
+        "places": 2,
+        "placeRate": 0.16666666666666666
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "新潟",
+      "surface": "ダート",
+      "distance": 1800
+    },
+    "races": 2,
+    "groups": {
+      "inner_1_2": {
+        "horses": 5,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.2
+      },
+      "middle_3_6": {
+        "horses": 13,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 0.15384615384615385
+      },
+      "outer_7_8": {
+        "horses": 8,
+        "wins": 1,
+        "places": 3,
+        "placeRate": 0.375
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "新潟",
+      "surface": "ダート",
+      "distance": 2500
+    },
+    "races": 1,
+    "groups": {
+      "inner_1_2": {
+        "horses": 2,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      },
+      "middle_3_6": {
+        "horses": 8,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.125
+      },
+      "outer_7_8": {
+        "horses": 4,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 0.5
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "新潟",
+      "surface": "芝",
+      "distance": 1000
+    },
+    "races": 2,
+    "groups": {
+      "inner_1_2": {
+        "horses": 8,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      },
+      "middle_3_6": {
+        "horses": 16,
+        "wins": 1,
+        "places": 4,
+        "placeRate": 0.25
+      },
+      "outer_7_8": {
+        "horses": 11,
+        "wins": 1,
+        "places": 3,
+        "placeRate": 0.2727272727272727
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "新潟",
+      "surface": "芝",
+      "distance": 1200
+    },
+    "races": 1,
+    "groups": {
+      "inner_1_2": {
+        "horses": 4,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      },
+      "middle_3_6": {
+        "horses": 8,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 0.25
+      },
+      "outer_7_8": {
+        "horses": 6,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.16666666666666666
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "新潟",
+      "surface": "芝",
+      "distance": 1600
+    },
+    "races": 1,
+    "groups": {
+      "inner_1_2": {
+        "horses": 2,
+        "wins": 1,
+        "places": 1,
+        "placeRate": 0.5
+      },
+      "middle_3_6": {
+        "horses": 8,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.125
+      },
+      "outer_7_8": {
+        "horses": 4,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.25
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "新潟",
+      "surface": "芝",
+      "distance": 2000
+    },
+    "races": 3,
+    "groups": {
+      "inner_1_2": {
+        "horses": 6,
+        "wins": 2,
+        "places": 2,
+        "placeRate": 0.3333333333333333
+      },
+      "middle_3_6": {
+        "horses": 22,
+        "wins": 1,
+        "places": 6,
+        "placeRate": 0.2727272727272727
+      },
+      "outer_7_8": {
+        "horses": 12,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.08333333333333333
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "新潟",
+      "surface": "芝",
+      "distance": 2200
+    },
+    "races": 1,
+    "groups": {
+      "inner_1_2": {
+        "horses": 2,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.5
+      },
+      "middle_3_6": {
+        "horses": 4,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 0.5
+      },
+      "outer_7_8": {
+        "horses": 4,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "東京",
+      "surface": "ダート",
+      "distance": 1300
+    },
+    "races": 4,
+    "groups": {
+      "inner_1_2": {
+        "horses": 13,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      },
+      "middle_3_6": {
+        "horses": 32,
+        "wins": 4,
+        "places": 9,
+        "placeRate": 0.28125
+      },
+      "outer_7_8": {
+        "horses": 16,
+        "wins": 0,
+        "places": 3,
+        "placeRate": 0.1875
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "東京",
+      "surface": "ダート",
+      "distance": 1400
+    },
+    "races": 22,
+    "groups": {
+      "inner_1_2": {
+        "horses": 74,
+        "wins": 3,
+        "places": 10,
+        "placeRate": 0.13513513513513514
+      },
+      "middle_3_6": {
+        "horses": 167,
+        "wins": 14,
+        "places": 34,
+        "placeRate": 0.20359281437125748
+      },
+      "outer_7_8": {
+        "horses": 87,
+        "wins": 5,
+        "places": 22,
+        "placeRate": 0.25287356321839083
+      }
+    },
+    "bonusesByFrame": [
+      -0.01300012601853976,
+      -0.09188802614320239,
+      -0.02464312735831883,
+      0.012194703801959604,
+      0.04782470786648214,
+      -0.02719799414376037,
+      0.08559565974494072,
+      -0.003993218501907814
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "東京",
+      "surface": "ダート",
+      "distance": 1600
+    },
+    "races": 24,
+    "groups": {
+      "inner_1_2": {
+        "horses": 72,
+        "wins": 3,
+        "places": 10,
+        "placeRate": 0.1388888888888889
+      },
+      "middle_3_6": {
+        "horses": 173,
+        "wins": 11,
+        "places": 41,
+        "placeRate": 0.23699421965317918
+      },
+      "outer_7_8": {
+        "horses": 93,
+        "wins": 10,
+        "places": 21,
+        "placeRate": 0.22580645161290322
+      }
+    },
+    "bonusesByFrame": [
+      -0.056552500741953,
+      -0.055680323709677855,
+      0.02260615521110531,
+      0.11787353455447956,
+      0.006377324415811822,
+      -0.06468524292516649,
+      0.0565534851832023,
+      -0.03150294170114595
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "東京",
+      "surface": "ダート",
+      "distance": 2100
+    },
+    "races": 7,
+    "groups": {
+      "inner_1_2": {
+        "horses": 23,
+        "wins": 0,
+        "places": 2,
+        "placeRate": 0.08695652173913043
+      },
+      "middle_3_6": {
+        "horses": 54,
+        "wins": 3,
+        "places": 10,
+        "placeRate": 0.18518518518518517
+      },
+      "outer_7_8": {
+        "horses": 27,
+        "wins": 4,
+        "places": 9,
+        "placeRate": 0.3333333333333333
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "東京",
+      "surface": "芝",
+      "distance": 1400
+    },
+    "races": 12,
+    "groups": {
+      "inner_1_2": {
+        "horses": 37,
+        "wins": 2,
+        "places": 4,
+        "placeRate": 0.10810810810810811
+      },
+      "middle_3_6": {
+        "horses": 79,
+        "wins": 8,
+        "places": 20,
+        "placeRate": 0.25316455696202533
+      },
+      "outer_7_8": {
+        "horses": 53,
+        "wins": 2,
+        "places": 10,
+        "placeRate": 0.18867924528301888
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "東京",
+      "surface": "芝",
+      "distance": 1600
+    },
+    "races": 19,
+    "groups": {
+      "inner_1_2": {
+        "horses": 52,
+        "wins": 5,
+        "places": 9,
+        "placeRate": 0.17307692307692307
+      },
+      "middle_3_6": {
+        "horses": 132,
+        "wins": 7,
+        "places": 27,
+        "placeRate": 0.20454545454545456
+      },
+      "outer_7_8": {
+        "horses": 82,
+        "wins": 7,
+        "places": 21,
+        "placeRate": 0.25609756097560976
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "東京",
+      "surface": "芝",
+      "distance": 1800
+    },
+    "races": 8,
+    "groups": {
+      "inner_1_2": {
+        "horses": 22,
+        "wins": 0,
+        "places": 3,
+        "placeRate": 0.13636363636363635
+      },
+      "middle_3_6": {
+        "horses": 52,
+        "wins": 4,
+        "places": 10,
+        "placeRate": 0.19230769230769232
+      },
+      "outer_7_8": {
+        "horses": 36,
+        "wins": 4,
+        "places": 11,
+        "placeRate": 0.3055555555555556
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "東京",
+      "surface": "芝",
+      "distance": 2000
+    },
+    "races": 12,
+    "groups": {
+      "inner_1_2": {
+        "horses": 30,
+        "wins": 3,
+        "places": 11,
+        "placeRate": 0.36666666666666664
+      },
+      "middle_3_6": {
+        "horses": 73,
+        "wins": 4,
+        "places": 14,
+        "placeRate": 0.1917808219178082
+      },
+      "outer_7_8": {
+        "horses": 50,
+        "wins": 5,
+        "places": 11,
+        "placeRate": 0.22
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "東京",
+      "surface": "芝",
+      "distance": 2400
+    },
+    "races": 6,
+    "groups": {
+      "inner_1_2": {
+        "horses": 18,
+        "wins": 1,
+        "places": 4,
+        "placeRate": 0.2222222222222222
+      },
+      "middle_3_6": {
+        "horses": 39,
+        "wins": 3,
+        "places": 8,
+        "placeRate": 0.20512820512820512
+      },
+      "outer_7_8": {
+        "horses": 27,
+        "wins": 2,
+        "places": 6,
+        "placeRate": 0.2222222222222222
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "東京",
+      "surface": "芝",
+      "distance": 2500
+    },
+    "races": 1,
+    "groups": {
+      "inner_1_2": {
+        "horses": 4,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      },
+      "middle_3_6": {
+        "horses": 8,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 0.25
+      },
+      "outer_7_8": {
+        "horses": 6,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.16666666666666666
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "福島",
+      "surface": "ダート",
+      "distance": 1150
+    },
+    "races": 9,
+    "groups": {
+      "inner_1_2": {
+        "horses": 35,
+        "wins": 2,
+        "places": 6,
+        "placeRate": 0.17142857142857143
+      },
+      "middle_3_6": {
+        "horses": 72,
+        "wins": 6,
+        "places": 15,
+        "placeRate": 0.20833333333333334
+      },
+      "outer_7_8": {
+        "horses": 36,
+        "wins": 1,
+        "places": 6,
+        "placeRate": 0.16666666666666666
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "福島",
+      "surface": "ダート",
+      "distance": 1700
+    },
+    "races": 13,
+    "groups": {
+      "inner_1_2": {
+        "horses": 38,
+        "wins": 2,
+        "places": 6,
+        "placeRate": 0.15789473684210525
+      },
+      "middle_3_6": {
+        "horses": 100,
+        "wins": 7,
+        "places": 24,
+        "placeRate": 0.24
+      },
+      "outer_7_8": {
+        "horses": 52,
+        "wins": 4,
+        "places": 9,
+        "placeRate": 0.17307692307692307
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "福島",
+      "surface": "ダート",
+      "distance": 2400
+    },
+    "races": 1,
+    "groups": {
+      "inner_1_2": {
+        "horses": 4,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      },
+      "middle_3_6": {
+        "horses": 8,
+        "wins": 0,
+        "places": 2,
+        "placeRate": 0.25
+      },
+      "outer_7_8": {
+        "horses": 4,
+        "wins": 1,
+        "places": 1,
+        "placeRate": 0.25
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "福島",
+      "surface": "芝",
+      "distance": 1200
+    },
+    "races": 12,
+    "groups": {
+      "inner_1_2": {
+        "horses": 45,
+        "wins": 3,
+        "places": 6,
+        "placeRate": 0.13333333333333333
+      },
+      "middle_3_6": {
+        "horses": 94,
+        "wins": 4,
+        "places": 17,
+        "placeRate": 0.18085106382978725
+      },
+      "outer_7_8": {
+        "horses": 48,
+        "wins": 5,
+        "places": 13,
+        "placeRate": 0.2708333333333333
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "福島",
+      "surface": "芝",
+      "distance": 1800
+    },
+    "races": 5,
+    "groups": {
+      "inner_1_2": {
+        "horses": 19,
+        "wins": 0,
+        "places": 6,
+        "placeRate": 0.3157894736842105
+      },
+      "middle_3_6": {
+        "horses": 40,
+        "wins": 2,
+        "places": 3,
+        "placeRate": 0.075
+      },
+      "outer_7_8": {
+        "horses": 20,
+        "wins": 3,
+        "places": 6,
+        "placeRate": 0.3
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "福島",
+      "surface": "芝",
+      "distance": 2000
+    },
+    "races": 8,
+    "groups": {
+      "inner_1_2": {
+        "horses": 32,
+        "wins": 1,
+        "places": 10,
+        "placeRate": 0.3125
+      },
+      "middle_3_6": {
+        "horses": 63,
+        "wins": 3,
+        "places": 9,
+        "placeRate": 0.14285714285714285
+      },
+      "outer_7_8": {
+        "horses": 32,
+        "wins": 4,
+        "places": 5,
+        "placeRate": 0.15625
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "福島",
+      "surface": "芝",
+      "distance": 2600
+    },
+    "races": 4,
+    "groups": {
+      "inner_1_2": {
+        "horses": 16,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.0625
+      },
+      "middle_3_6": {
+        "horses": 32,
+        "wins": 4,
+        "places": 7,
+        "placeRate": 0.21875
+      },
+      "outer_7_8": {
+        "horses": 16,
+        "wins": 0,
+        "places": 4,
+        "placeRate": 0.25
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "阪神",
+      "surface": "ダート",
+      "distance": 1200
+    },
+    "races": 9,
+    "groups": {
+      "inner_1_2": {
+        "horses": 27,
+        "wins": 1,
+        "places": 7,
+        "placeRate": 0.25925925925925924
+      },
+      "middle_3_6": {
+        "horses": 59,
+        "wins": 6,
+        "places": 17,
+        "placeRate": 0.288135593220339
+      },
+      "outer_7_8": {
+        "horses": 32,
+        "wins": 2,
+        "places": 3,
+        "placeRate": 0.09375
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "阪神",
+      "surface": "ダート",
+      "distance": 1400
+    },
+    "races": 6,
+    "groups": {
+      "inner_1_2": {
+        "horses": 14,
+        "wins": 2,
+        "places": 3,
+        "placeRate": 0.21428571428571427
+      },
+      "middle_3_6": {
+        "horses": 36,
+        "wins": 3,
+        "places": 9,
+        "placeRate": 0.25
+      },
+      "outer_7_8": {
+        "horses": 24,
+        "wins": 1,
+        "places": 6,
+        "placeRate": 0.25
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "阪神",
+      "surface": "ダート",
+      "distance": 1800
+    },
+    "races": 17,
+    "groups": {
+      "inner_1_2": {
+        "horses": 37,
+        "wins": 2,
+        "places": 9,
+        "placeRate": 0.24324324324324326
+      },
+      "middle_3_6": {
+        "horses": 94,
+        "wins": 9,
+        "places": 20,
+        "placeRate": 0.2127659574468085
+      },
+      "outer_7_8": {
+        "horses": 67,
+        "wins": 6,
+        "places": 22,
+        "placeRate": 0.3283582089552239
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "阪神",
+      "surface": "ダート",
+      "distance": 2000
+    },
+    "races": 2,
+    "groups": {
+      "inner_1_2": {
+        "horses": 4,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      },
+      "middle_3_6": {
+        "horses": 10,
+        "wins": 1,
+        "places": 4,
+        "placeRate": 0.4
+      },
+      "outer_7_8": {
+        "horses": 8,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 0.25
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "阪神",
+      "surface": "芝",
+      "distance": 1200
+    },
+    "races": 5,
+    "groups": {
+      "inner_1_2": {
+        "horses": 16,
+        "wins": 1,
+        "places": 6,
+        "placeRate": 0.375
+      },
+      "middle_3_6": {
+        "horses": 36,
+        "wins": 3,
+        "places": 6,
+        "placeRate": 0.16666666666666666
+      },
+      "outer_7_8": {
+        "horses": 17,
+        "wins": 1,
+        "places": 3,
+        "placeRate": 0.17647058823529413
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "阪神",
+      "surface": "芝",
+      "distance": 1400
+    },
+    "races": 5,
+    "groups": {
+      "inner_1_2": {
+        "horses": 19,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.05263157894736842
+      },
+      "middle_3_6": {
+        "horses": 40,
+        "wins": 5,
+        "places": 10,
+        "placeRate": 0.25
+      },
+      "outer_7_8": {
+        "horses": 25,
+        "wins": 0,
+        "places": 5,
+        "placeRate": 0.2
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "阪神",
+      "surface": "芝",
+      "distance": 1600
+    },
+    "races": 9,
+    "groups": {
+      "inner_1_2": {
+        "horses": 28,
+        "wins": 3,
+        "places": 5,
+        "placeRate": 0.17857142857142858
+      },
+      "middle_3_6": {
+        "horses": 65,
+        "wins": 4,
+        "places": 15,
+        "placeRate": 0.23076923076923078
+      },
+      "outer_7_8": {
+        "horses": 43,
+        "wins": 2,
+        "places": 7,
+        "placeRate": 0.16279069767441862
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "阪神",
+      "surface": "芝",
+      "distance": 1800
+    },
+    "races": 9,
+    "groups": {
+      "inner_1_2": {
+        "horses": 22,
+        "wins": 1,
+        "places": 7,
+        "placeRate": 0.3181818181818182
+      },
+      "middle_3_6": {
+        "horses": 52,
+        "wins": 4,
+        "places": 11,
+        "placeRate": 0.21153846153846154
+      },
+      "outer_7_8": {
+        "horses": 35,
+        "wins": 4,
+        "places": 9,
+        "placeRate": 0.2571428571428571
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "阪神",
+      "surface": "芝",
+      "distance": 2000
+    },
+    "races": 5,
+    "groups": {
+      "inner_1_2": {
+        "horses": 10,
+        "wins": 1,
+        "places": 3,
+        "placeRate": 0.3
+      },
+      "middle_3_6": {
+        "horses": 27,
+        "wins": 3,
+        "places": 8,
+        "placeRate": 0.2962962962962963
+      },
+      "outer_7_8": {
+        "horses": 18,
+        "wins": 1,
+        "places": 4,
+        "placeRate": 0.2222222222222222
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "阪神",
+      "surface": "芝",
+      "distance": 2200
+    },
+    "races": 2,
+    "groups": {
+      "inner_1_2": {
+        "horses": 6,
+        "wins": 0,
+        "places": 3,
+        "placeRate": 0.5
+      },
+      "middle_3_6": {
+        "horses": 12,
+        "wins": 2,
+        "places": 3,
+        "placeRate": 0.25
+      },
+      "outer_7_8": {
+        "horses": 9,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_exact_distance",
+    "condition": {
+      "venue": "阪神",
+      "surface": "芝",
+      "distance": 2400
+    },
+    "races": 1,
+    "groups": {
+      "inner_1_2": {
+        "horses": 2,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 1.0
+      },
+      "middle_3_6": {
+        "horses": 4,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.25
+      },
+      "outer_7_8": {
+        "horses": 3,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "中京",
+      "surface": "ダート",
+      "band": "1500-1900"
+    },
+    "races": 21,
+    "groups": {
+      "inner_1_2": {
+        "horses": 55,
+        "wins": 8,
+        "places": 14,
+        "placeRate": 0.2545454545454545
+      },
+      "middle_3_6": {
+        "horses": 141,
+        "wins": 7,
+        "places": 35,
+        "placeRate": 0.24822695035460993
+      },
+      "outer_7_8": {
+        "horses": 82,
+        "wins": 6,
+        "places": 14,
+        "placeRate": 0.17073170731707318
+      }
+    },
+    "bonusesByFrame": [
+      0.02132351934661435,
+      0.007051964134521526,
+      0.01769436829454841,
+      -0.03359172157841895,
+      0.07288457997373554,
+      -0.0053900169851587715,
+      -0.07183454153211408,
+      -0.03167721342839791
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "中京",
+      "surface": "ダート",
+      "band": "<=1400"
+    },
+    "races": 19,
+    "groups": {
+      "inner_1_2": {
+        "horses": 64,
+        "wins": 1,
+        "places": 9,
+        "placeRate": 0.140625
+      },
+      "middle_3_6": {
+        "horses": 145,
+        "wins": 13,
+        "places": 33,
+        "placeRate": 0.22758620689655173
+      },
+      "outer_7_8": {
+        "horses": 76,
+        "wins": 5,
+        "places": 15,
+        "placeRate": 0.19736842105263158
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "中京",
+      "surface": "芝",
+      "band": "1500-1900"
+    },
+    "races": 10,
+    "groups": {
+      "inner_1_2": {
+        "horses": 29,
+        "wins": 1,
+        "places": 6,
+        "placeRate": 0.20689655172413793
+      },
+      "middle_3_6": {
+        "horses": 66,
+        "wins": 5,
+        "places": 12,
+        "placeRate": 0.18181818181818182
+      },
+      "outer_7_8": {
+        "horses": 37,
+        "wins": 4,
+        "places": 12,
+        "placeRate": 0.32432432432432434
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "中京",
+      "surface": "芝",
+      "band": "<=1400"
+    },
+    "races": 10,
+    "groups": {
+      "inner_1_2": {
+        "horses": 33,
+        "wins": 3,
+        "places": 8,
+        "placeRate": 0.24242424242424243
+      },
+      "middle_3_6": {
+        "horses": 70,
+        "wins": 3,
+        "places": 12,
+        "placeRate": 0.17142857142857143
+      },
+      "outer_7_8": {
+        "horses": 50,
+        "wins": 4,
+        "places": 10,
+        "placeRate": 0.2
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "中京",
+      "surface": "芝",
+      "band": ">=2000"
+    },
+    "races": 12,
+    "groups": {
+      "inner_1_2": {
+        "horses": 42,
+        "wins": 3,
+        "places": 12,
+        "placeRate": 0.2857142857142857
+      },
+      "middle_3_6": {
+        "horses": 92,
+        "wins": 5,
+        "places": 17,
+        "placeRate": 0.18478260869565216
+      },
+      "outer_7_8": {
+        "horses": 62,
+        "wins": 4,
+        "places": 7,
+        "placeRate": 0.11290322580645161
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "中山",
+      "surface": "ダート",
+      "band": "1500-1900"
+    },
+    "races": 19,
+    "groups": {
+      "inner_1_2": {
+        "horses": 58,
+        "wins": 9,
+        "places": 12,
+        "placeRate": 0.20689655172413793
+      },
+      "middle_3_6": {
+        "horses": 131,
+        "wins": 4,
+        "places": 26,
+        "placeRate": 0.1984732824427481
+      },
+      "outer_7_8": {
+        "horses": 75,
+        "wins": 6,
+        "places": 19,
+        "placeRate": 0.25333333333333335
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "中山",
+      "surface": "ダート",
+      "band": "<=1400"
+    },
+    "races": 17,
+    "groups": {
+      "inner_1_2": {
+        "horses": 59,
+        "wins": 1,
+        "places": 6,
+        "placeRate": 0.1016949152542373
+      },
+      "middle_3_6": {
+        "horses": 128,
+        "wins": 11,
+        "places": 31,
+        "placeRate": 0.2421875
+      },
+      "outer_7_8": {
+        "horses": 68,
+        "wins": 5,
+        "places": 14,
+        "placeRate": 0.20588235294117646
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "中山",
+      "surface": "ダート",
+      "band": ">=2000"
+    },
+    "races": 2,
+    "groups": {
+      "inner_1_2": {
+        "horses": 4,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.25
+      },
+      "middle_3_6": {
+        "horses": 11,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 0.18181818181818182
+      },
+      "outer_7_8": {
+        "horses": 7,
+        "wins": 1,
+        "places": 3,
+        "placeRate": 0.42857142857142855
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "中山",
+      "surface": "芝",
+      "band": "1500-1900"
+    },
+    "races": 17,
+    "groups": {
+      "inner_1_2": {
+        "horses": 60,
+        "wins": 3,
+        "places": 14,
+        "placeRate": 0.23333333333333334
+      },
+      "middle_3_6": {
+        "horses": 132,
+        "wins": 10,
+        "places": 31,
+        "placeRate": 0.23484848484848486
+      },
+      "outer_7_8": {
+        "horses": 65,
+        "wins": 4,
+        "places": 7,
+        "placeRate": 0.1076923076923077
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "中山",
+      "surface": "芝",
+      "band": "<=1400"
+    },
+    "races": 6,
+    "groups": {
+      "inner_1_2": {
+        "horses": 18,
+        "wins": 3,
+        "places": 7,
+        "placeRate": 0.3888888888888889
+      },
+      "middle_3_6": {
+        "horses": 41,
+        "wins": 2,
+        "places": 8,
+        "placeRate": 0.1951219512195122
+      },
+      "outer_7_8": {
+        "horses": 24,
+        "wins": 1,
+        "places": 3,
+        "placeRate": 0.125
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "中山",
+      "surface": "芝",
+      "band": ">=2000"
+    },
+    "races": 7,
+    "groups": {
+      "inner_1_2": {
+        "horses": 20,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 0.1
+      },
+      "middle_3_6": {
+        "horses": 44,
+        "wins": 4,
+        "places": 14,
+        "placeRate": 0.3181818181818182
+      },
+      "outer_7_8": {
+        "horses": 29,
+        "wins": 2,
+        "places": 5,
+        "placeRate": 0.1724137931034483
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "京都",
+      "surface": "ダート",
+      "band": "1500-1900"
+    },
+    "races": 26,
+    "groups": {
+      "inner_1_2": {
+        "horses": 65,
+        "wins": 7,
+        "places": 18,
+        "placeRate": 0.27692307692307694
+      },
+      "middle_3_6": {
+        "horses": 160,
+        "wins": 10,
+        "places": 36,
+        "placeRate": 0.225
+      },
+      "outer_7_8": {
+        "horses": 98,
+        "wins": 9,
+        "places": 22,
+        "placeRate": 0.22448979591836735
+      }
+    },
+    "bonusesByFrame": [
+      -0.03577644160344012,
+      0.08761991420640262,
+      -0.07062011187351656,
+      -0.09755463697136112,
+      -0.01807751454354799,
+      0.1731007643113681,
+      -0.06370195492341425,
+      0.03986316205245588
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "京都",
+      "surface": "ダート",
+      "band": "<=1400"
+    },
+    "races": 21,
+    "groups": {
+      "inner_1_2": {
+        "horses": 59,
+        "wins": 2,
+        "places": 10,
+        "placeRate": 0.1694915254237288
+      },
+      "middle_3_6": {
+        "horses": 153,
+        "wins": 9,
+        "places": 31,
+        "placeRate": 0.20261437908496732
+      },
+      "outer_7_8": {
+        "horses": 80,
+        "wins": 10,
+        "places": 22,
+        "placeRate": 0.275
+      }
+    },
+    "bonusesByFrame": [
+      -0.03999926169211513,
+      -0.017671650353486706,
+      -0.051259673088865164,
+      0.033765588725132904,
+      -0.031196037126695907,
+      0.008700440312662372,
+      0.10524926625621206,
+      -0.0071842677479916125
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "京都",
+      "surface": "芝",
+      "band": "1500-1900"
+    },
+    "races": 23,
+    "groups": {
+      "inner_1_2": {
+        "horses": 61,
+        "wins": 4,
+        "places": 13,
+        "placeRate": 0.21311475409836064
+      },
+      "middle_3_6": {
+        "horses": 146,
+        "wins": 11,
+        "places": 30,
+        "placeRate": 0.2054794520547945
+      },
+      "outer_7_8": {
+        "horses": 96,
+        "wins": 8,
+        "places": 26,
+        "placeRate": 0.2708333333333333
+      }
+    },
+    "bonusesByFrame": [
+      -0.03412279334327458,
+      0.024727951601210666,
+      -0.06279365789229722,
+      0.022312723327652186,
+      0.02727250932794101,
+      -0.06281501834201934,
+      0.04724779652685307,
+      0.0337481502810473
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "京都",
+      "surface": "芝",
+      "band": "<=1400"
+    },
+    "races": 12,
+    "groups": {
+      "inner_1_2": {
+        "horses": 37,
+        "wins": 2,
+        "places": 8,
+        "placeRate": 0.21621621621621623
+      },
+      "middle_3_6": {
+        "horses": 84,
+        "wins": 4,
+        "places": 15,
+        "placeRate": 0.17857142857142858
+      },
+      "outer_7_8": {
+        "horses": 56,
+        "wins": 6,
+        "places": 13,
+        "placeRate": 0.23214285714285715
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "京都",
+      "surface": "芝",
+      "band": ">=2000"
+    },
+    "races": 19,
+    "groups": {
+      "inner_1_2": {
+        "horses": 49,
+        "wins": 3,
+        "places": 12,
+        "placeRate": 0.24489795918367346
+      },
+      "middle_3_6": {
+        "horses": 120,
+        "wins": 11,
+        "places": 29,
+        "placeRate": 0.24166666666666667
+      },
+      "outer_7_8": {
+        "horses": 80,
+        "wins": 5,
+        "places": 17,
+        "placeRate": 0.2125
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "新潟",
+      "surface": "ダート",
+      "band": "1500-1900"
+    },
+    "races": 2,
+    "groups": {
+      "inner_1_2": {
+        "horses": 5,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.2
+      },
+      "middle_3_6": {
+        "horses": 13,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 0.15384615384615385
+      },
+      "outer_7_8": {
+        "horses": 8,
+        "wins": 1,
+        "places": 3,
+        "placeRate": 0.375
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "新潟",
+      "surface": "ダート",
+      "band": "<=1400"
+    },
+    "races": 3,
+    "groups": {
+      "inner_1_2": {
+        "horses": 7,
+        "wins": 0,
+        "places": 2,
+        "placeRate": 0.2857142857142857
+      },
+      "middle_3_6": {
+        "horses": 21,
+        "wins": 3,
+        "places": 6,
+        "placeRate": 0.2857142857142857
+      },
+      "outer_7_8": {
+        "horses": 12,
+        "wins": 0,
+        "places": 2,
+        "placeRate": 0.16666666666666666
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "新潟",
+      "surface": "ダート",
+      "band": ">=2000"
+    },
+    "races": 1,
+    "groups": {
+      "inner_1_2": {
+        "horses": 2,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      },
+      "middle_3_6": {
+        "horses": 8,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.125
+      },
+      "outer_7_8": {
+        "horses": 4,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 0.5
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "新潟",
+      "surface": "芝",
+      "band": "1500-1900"
+    },
+    "races": 1,
+    "groups": {
+      "inner_1_2": {
+        "horses": 2,
+        "wins": 1,
+        "places": 1,
+        "placeRate": 0.5
+      },
+      "middle_3_6": {
+        "horses": 8,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.125
+      },
+      "outer_7_8": {
+        "horses": 4,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.25
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "新潟",
+      "surface": "芝",
+      "band": "<=1400"
+    },
+    "races": 3,
+    "groups": {
+      "inner_1_2": {
+        "horses": 12,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      },
+      "middle_3_6": {
+        "horses": 24,
+        "wins": 2,
+        "places": 6,
+        "placeRate": 0.25
+      },
+      "outer_7_8": {
+        "horses": 17,
+        "wins": 1,
+        "places": 4,
+        "placeRate": 0.23529411764705882
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "新潟",
+      "surface": "芝",
+      "band": ">=2000"
+    },
+    "races": 4,
+    "groups": {
+      "inner_1_2": {
+        "horses": 8,
+        "wins": 2,
+        "places": 3,
+        "placeRate": 0.375
+      },
+      "middle_3_6": {
+        "horses": 26,
+        "wins": 2,
+        "places": 8,
+        "placeRate": 0.3076923076923077
+      },
+      "outer_7_8": {
+        "horses": 16,
+        "wins": 0,
+        "places": 1,
+        "placeRate": 0.0625
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "東京",
+      "surface": "ダート",
+      "band": "1500-1900"
+    },
+    "races": 24,
+    "groups": {
+      "inner_1_2": {
+        "horses": 72,
+        "wins": 3,
+        "places": 10,
+        "placeRate": 0.1388888888888889
+      },
+      "middle_3_6": {
+        "horses": 173,
+        "wins": 11,
+        "places": 41,
+        "placeRate": 0.23699421965317918
+      },
+      "outer_7_8": {
+        "horses": 93,
+        "wins": 10,
+        "places": 21,
+        "placeRate": 0.22580645161290322
+      }
+    },
+    "bonusesByFrame": [
+      -0.056552500741953,
+      -0.055680323709677855,
+      0.02260615521110531,
+      0.11787353455447956,
+      0.006377324415811822,
+      -0.06468524292516649,
+      0.0565534851832023,
+      -0.03150294170114595
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "東京",
+      "surface": "ダート",
+      "band": "<=1400"
+    },
+    "races": 26,
+    "groups": {
+      "inner_1_2": {
+        "horses": 87,
+        "wins": 3,
+        "places": 10,
+        "placeRate": 0.11494252873563218
+      },
+      "middle_3_6": {
+        "horses": 199,
+        "wins": 18,
+        "places": 43,
+        "placeRate": 0.21608040201005024
+      },
+      "outer_7_8": {
+        "horses": 103,
+        "wins": 5,
+        "places": 25,
+        "placeRate": 0.24271844660194175
+      }
+    },
+    "bonusesByFrame": [
+      -0.036816536540686395,
+      -0.11355012707949073,
+      -0.033526832516205064,
+      0.056208221752951454,
+      0.07053172957160882,
+      -0.034958049403663656,
+      0.08674384003127292,
+      -0.012757750722621055
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "東京",
+      "surface": "ダート",
+      "band": ">=2000"
+    },
+    "races": 7,
+    "groups": {
+      "inner_1_2": {
+        "horses": 23,
+        "wins": 0,
+        "places": 2,
+        "placeRate": 0.08695652173913043
+      },
+      "middle_3_6": {
+        "horses": 54,
+        "wins": 3,
+        "places": 10,
+        "placeRate": 0.18518518518518517
+      },
+      "outer_7_8": {
+        "horses": 27,
+        "wins": 4,
+        "places": 9,
+        "placeRate": 0.3333333333333333
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "東京",
+      "surface": "芝",
+      "band": "1500-1900"
+    },
+    "races": 27,
+    "groups": {
+      "inner_1_2": {
+        "horses": 74,
+        "wins": 5,
+        "places": 12,
+        "placeRate": 0.16216216216216217
+      },
+      "middle_3_6": {
+        "horses": 184,
+        "wins": 11,
+        "places": 37,
+        "placeRate": 0.20108695652173914
+      },
+      "outer_7_8": {
+        "horses": 118,
+        "wins": 11,
+        "places": 32,
+        "placeRate": 0.2711864406779661
+      }
+    },
+    "bonusesByFrame": [
+      -0.03533296568237309,
+      -0.03665230970929153,
+      -0.016532016146612014,
+      0.04556979649232526,
+      -0.06280402403944865,
+      -0.016193443268428677,
+      0.028596326790393468,
+      0.0821992710893581
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "東京",
+      "surface": "芝",
+      "band": "<=1400"
+    },
+    "races": 12,
+    "groups": {
+      "inner_1_2": {
+        "horses": 37,
+        "wins": 2,
+        "places": 4,
+        "placeRate": 0.10810810810810811
+      },
+      "middle_3_6": {
+        "horses": 79,
+        "wins": 8,
+        "places": 20,
+        "placeRate": 0.25316455696202533
+      },
+      "outer_7_8": {
+        "horses": 53,
+        "wins": 2,
+        "places": 10,
+        "placeRate": 0.18867924528301888
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "東京",
+      "surface": "芝",
+      "band": ">=2000"
+    },
+    "races": 19,
+    "groups": {
+      "inner_1_2": {
+        "horses": 52,
+        "wins": 4,
+        "places": 15,
+        "placeRate": 0.28846153846153844
+      },
+      "middle_3_6": {
+        "horses": 120,
+        "wins": 8,
+        "places": 24,
+        "placeRate": 0.2
+      },
+      "outer_7_8": {
+        "horses": 83,
+        "wins": 7,
+        "places": 18,
+        "placeRate": 0.21686746987951808
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "福島",
+      "surface": "ダート",
+      "band": "1500-1900"
+    },
+    "races": 13,
+    "groups": {
+      "inner_1_2": {
+        "horses": 38,
+        "wins": 2,
+        "places": 6,
+        "placeRate": 0.15789473684210525
+      },
+      "middle_3_6": {
+        "horses": 100,
+        "wins": 7,
+        "places": 24,
+        "placeRate": 0.24
+      },
+      "outer_7_8": {
+        "horses": 52,
+        "wins": 4,
+        "places": 9,
+        "placeRate": 0.17307692307692307
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "福島",
+      "surface": "ダート",
+      "band": "<=1400"
+    },
+    "races": 9,
+    "groups": {
+      "inner_1_2": {
+        "horses": 35,
+        "wins": 2,
+        "places": 6,
+        "placeRate": 0.17142857142857143
+      },
+      "middle_3_6": {
+        "horses": 72,
+        "wins": 6,
+        "places": 15,
+        "placeRate": 0.20833333333333334
+      },
+      "outer_7_8": {
+        "horses": 36,
+        "wins": 1,
+        "places": 6,
+        "placeRate": 0.16666666666666666
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "福島",
+      "surface": "ダート",
+      "band": ">=2000"
+    },
+    "races": 1,
+    "groups": {
+      "inner_1_2": {
+        "horses": 4,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      },
+      "middle_3_6": {
+        "horses": 8,
+        "wins": 0,
+        "places": 2,
+        "placeRate": 0.25
+      },
+      "outer_7_8": {
+        "horses": 4,
+        "wins": 1,
+        "places": 1,
+        "placeRate": 0.25
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "福島",
+      "surface": "芝",
+      "band": "1500-1900"
+    },
+    "races": 5,
+    "groups": {
+      "inner_1_2": {
+        "horses": 19,
+        "wins": 0,
+        "places": 6,
+        "placeRate": 0.3157894736842105
+      },
+      "middle_3_6": {
+        "horses": 40,
+        "wins": 2,
+        "places": 3,
+        "placeRate": 0.075
+      },
+      "outer_7_8": {
+        "horses": 20,
+        "wins": 3,
+        "places": 6,
+        "placeRate": 0.3
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "福島",
+      "surface": "芝",
+      "band": "<=1400"
+    },
+    "races": 12,
+    "groups": {
+      "inner_1_2": {
+        "horses": 45,
+        "wins": 3,
+        "places": 6,
+        "placeRate": 0.13333333333333333
+      },
+      "middle_3_6": {
+        "horses": 94,
+        "wins": 4,
+        "places": 17,
+        "placeRate": 0.18085106382978725
+      },
+      "outer_7_8": {
+        "horses": 48,
+        "wins": 5,
+        "places": 13,
+        "placeRate": 0.2708333333333333
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "福島",
+      "surface": "芝",
+      "band": ">=2000"
+    },
+    "races": 12,
+    "groups": {
+      "inner_1_2": {
+        "horses": 48,
+        "wins": 1,
+        "places": 11,
+        "placeRate": 0.22916666666666666
+      },
+      "middle_3_6": {
+        "horses": 95,
+        "wins": 7,
+        "places": 16,
+        "placeRate": 0.16842105263157894
+      },
+      "outer_7_8": {
+        "horses": 48,
+        "wins": 4,
+        "places": 9,
+        "placeRate": 0.1875
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "阪神",
+      "surface": "ダート",
+      "band": "1500-1900"
+    },
+    "races": 17,
+    "groups": {
+      "inner_1_2": {
+        "horses": 37,
+        "wins": 2,
+        "places": 9,
+        "placeRate": 0.24324324324324326
+      },
+      "middle_3_6": {
+        "horses": 94,
+        "wins": 9,
+        "places": 20,
+        "placeRate": 0.2127659574468085
+      },
+      "outer_7_8": {
+        "horses": 67,
+        "wins": 6,
+        "places": 22,
+        "placeRate": 0.3283582089552239
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "阪神",
+      "surface": "ダート",
+      "band": "<=1400"
+    },
+    "races": 15,
+    "groups": {
+      "inner_1_2": {
+        "horses": 41,
+        "wins": 3,
+        "places": 10,
+        "placeRate": 0.24390243902439024
+      },
+      "middle_3_6": {
+        "horses": 95,
+        "wins": 9,
+        "places": 26,
+        "placeRate": 0.2736842105263158
+      },
+      "outer_7_8": {
+        "horses": 56,
+        "wins": 3,
+        "places": 9,
+        "placeRate": 0.16071428571428573
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "阪神",
+      "surface": "ダート",
+      "band": ">=2000"
+    },
+    "races": 2,
+    "groups": {
+      "inner_1_2": {
+        "horses": 4,
+        "wins": 0,
+        "places": 0,
+        "placeRate": 0.0
+      },
+      "middle_3_6": {
+        "horses": 10,
+        "wins": 1,
+        "places": 4,
+        "placeRate": 0.4
+      },
+      "outer_7_8": {
+        "horses": 8,
+        "wins": 1,
+        "places": 2,
+        "placeRate": 0.25
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "阪神",
+      "surface": "芝",
+      "band": "1500-1900"
+    },
+    "races": 18,
+    "groups": {
+      "inner_1_2": {
+        "horses": 50,
+        "wins": 4,
+        "places": 12,
+        "placeRate": 0.24
+      },
+      "middle_3_6": {
+        "horses": 117,
+        "wins": 8,
+        "places": 26,
+        "placeRate": 0.2222222222222222
+      },
+      "outer_7_8": {
+        "horses": 78,
+        "wins": 6,
+        "places": 16,
+        "placeRate": 0.20512820512820512
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "阪神",
+      "surface": "芝",
+      "band": "<=1400"
+    },
+    "races": 10,
+    "groups": {
+      "inner_1_2": {
+        "horses": 35,
+        "wins": 1,
+        "places": 7,
+        "placeRate": 0.2
+      },
+      "middle_3_6": {
+        "horses": 76,
+        "wins": 8,
+        "places": 16,
+        "placeRate": 0.21052631578947367
+      },
+      "outer_7_8": {
+        "horses": 42,
+        "wins": 1,
+        "places": 8,
+        "placeRate": 0.19047619047619047
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "venue_surface_distance_band",
+    "condition": {
+      "venue": "阪神",
+      "surface": "芝",
+      "band": ">=2000"
+    },
+    "races": 8,
+    "groups": {
+      "inner_1_2": {
+        "horses": 18,
+        "wins": 2,
+        "places": 8,
+        "placeRate": 0.4444444444444444
+      },
+      "middle_3_6": {
+        "horses": 43,
+        "wins": 5,
+        "places": 12,
+        "placeRate": 0.27906976744186046
+      },
+      "outer_7_8": {
+        "horses": 30,
+        "wins": 1,
+        "places": 4,
+        "placeRate": 0.13333333333333333
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "surface_distance_band",
+    "condition": {
+      "surface": "ダート",
+      "band": "1500-1900"
+    },
+    "races": 122,
+    "groups": {
+      "inner_1_2": {
+        "horses": 330,
+        "wins": 31,
+        "places": 70,
+        "placeRate": 0.21212121212121213
+      },
+      "middle_3_6": {
+        "horses": 812,
+        "wins": 49,
+        "places": 184,
+        "placeRate": 0.22660098522167488
+      },
+      "outer_7_8": {
+        "horses": 475,
+        "wins": 42,
+        "places": 110,
+        "placeRate": 0.23157894736842105
+      }
+    },
+    "bonusesByFrame": [
+      -0.06416603993073008,
+      0.02097843744989623,
+      -0.011316427470341818,
+      -0.02025144931346611,
+      0.01372894468200198,
+      0.047799217077670896,
+      -0.01650681375592355,
+      0.01923566387024307
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tier": "surface_distance_band",
+    "condition": {
+      "surface": "ダート",
+      "band": "<=1400"
+    },
+    "races": 110,
+    "groups": {
+      "inner_1_2": {
+        "horses": 352,
+        "wins": 12,
+        "places": 53,
+        "placeRate": 0.15056818181818182
+      },
+      "middle_3_6": {
+        "horses": 813,
+        "wins": 69,
+        "places": 185,
+        "placeRate": 0.22755227552275523
+      },
+      "outer_7_8": {
+        "horses": 431,
+        "wins": 29,
+        "places": 93,
+        "placeRate": 0.21577726218097448
+      }
+    },
+    "bonusesByFrame": [
+      -0.1090145283866074,
+      -0.05339366394689222,
+      -0.022284821454403244,
+      0.10823924532906712,
+      0.013466384531194071,
+      0.022875468079208237,
+      0.05889730434648503,
+      -0.042696316495449034
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tier": "surface_distance_band",
+    "condition": {
+      "surface": "ダート",
+      "band": ">=2000"
+    },
+    "races": 13,
+    "groups": {
+      "inner_1_2": {
+        "horses": 37,
+        "wins": 0,
+        "places": 3,
+        "placeRate": 0.08108108108108109
+      },
+      "middle_3_6": {
+        "horses": 91,
+        "wins": 5,
+        "places": 19,
+        "placeRate": 0.2087912087912088
+      },
+      "outer_7_8": {
+        "horses": 50,
+        "wins": 8,
+        "places": 17,
+        "placeRate": 0.34
+      }
+    },
+    "bonusesByFrame": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supportedFrames": []
+  },
+  {
+    "tier": "surface_distance_band",
+    "condition": {
+      "surface": "芝",
+      "band": "1500-1900"
+    },
+    "races": 101,
+    "groups": {
+      "inner_1_2": {
+        "horses": 295,
+        "wins": 18,
+        "places": 64,
+        "placeRate": 0.21694915254237288
+      },
+      "middle_3_6": {
+        "horses": 693,
+        "wins": 47,
+        "places": 140,
+        "placeRate": 0.20202020202020202
+      },
+      "outer_7_8": {
+        "horses": 418,
+        "wins": 36,
+        "places": 100,
+        "placeRate": 0.23923444976076555
+      }
+    },
+    "bonusesByFrame": [
+      0.01865059845899197,
+      -0.007079970081978251,
+      -0.06255915119857065,
+      0.03388475516882528,
+      0.014157844085088484,
+      -0.0703434425251288,
+      0.004825746681636015,
+      0.06685141221439968
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tier": "surface_distance_band",
+    "condition": {
+      "surface": "芝",
+      "band": "<=1400"
+    },
+    "races": 65,
+    "groups": {
+      "inner_1_2": {
+        "horses": 217,
+        "wins": 14,
+        "places": 40,
+        "placeRate": 0.18433179723502305
+      },
+      "middle_3_6": {
+        "horses": 468,
+        "wins": 31,
+        "places": 94,
+        "placeRate": 0.20085470085470086
+      },
+      "outer_7_8": {
+        "horses": 290,
+        "wins": 20,
+        "places": 61,
+        "placeRate": 0.2103448275862069
+      }
+    },
+    "bonusesByFrame": [
+      0.005766250021468005,
+      -0.04649491971617199,
+      0.009539930483553043,
+      -0.02739729069479619,
+      0.005699875220001,
+      0.002583968152949012,
+      0.036754429382438975,
+      -0.006681263577224358
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tier": "surface_distance_band",
+    "condition": {
+      "surface": "芝",
+      "band": ">=2000"
+    },
+    "races": 81,
+    "groups": {
+      "inner_1_2": {
+        "horses": 237,
+        "wins": 16,
+        "places": 63,
+        "placeRate": 0.26582278481012656
+      },
+      "middle_3_6": {
+        "horses": 540,
+        "wins": 42,
+        "places": 120,
+        "placeRate": 0.2222222222222222
+      },
+      "outer_7_8": {
+        "horses": 348,
+        "wins": 23,
+        "places": 61,
+        "placeRate": 0.1752873563218391
+      }
+    },
+    "bonusesByFrame": [
+      0.07793892995787616,
+      0.06114755873664585,
+      0.040988368115630364,
+      -0.0346578697753236,
+      0.04313130735650103,
+      -0.018902190144550603,
+      -0.007611143190549635,
+      -0.11988720814649784
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tier": "surface",
+    "condition": {
+      "surface": "ダート"
+    },
+    "races": 245,
+    "groups": {
+      "inner_1_2": {
+        "horses": 719,
+        "wins": 43,
+        "places": 126,
+        "placeRate": 0.17524339360222532
+      },
+      "middle_3_6": {
+        "horses": 1716,
+        "wins": 123,
+        "places": 388,
+        "placeRate": 0.2261072261072261
+      },
+      "outer_7_8": {
+        "horses": 956,
+        "wins": 79,
+        "places": 220,
+        "placeRate": 0.2301255230125523
+      }
+    },
+    "bonusesByFrame": [
+      -0.10029234391743992,
+      -0.035903070290285895,
+      -0.01870495611738053,
+      0.04523562924544233,
+      0.016458003092002405,
+      0.03670698880965482,
+      0.028706595431317258,
+      0.0008931013700769338
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "tier": "surface",
+    "condition": {
+      "surface": "芝"
+    },
+    "races": 247,
+    "groups": {
+      "inner_1_2": {
+        "horses": 749,
+        "wins": 48,
+        "places": 167,
+        "placeRate": 0.22296395193591456
+      },
+      "middle_3_6": {
+        "horses": 1701,
+        "wins": 120,
+        "places": 354,
+        "placeRate": 0.20811287477954143
+      },
+      "outer_7_8": {
+        "horses": 1056,
+        "wins": 79,
+        "places": 222,
+        "placeRate": 0.21022727272727273
+      }
+    },
+    "bonusesByFrame": [
+      0.043772191063854014,
+      0.003903544343571345,
+      -0.009849090240860114,
+      -0.007549371559362656,
+      0.026151253239848907,
+      -0.03992547961137968,
+      0.01242335027996163,
+      -0.01987989219694659
+    ],
+    "supportedFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  }
+]

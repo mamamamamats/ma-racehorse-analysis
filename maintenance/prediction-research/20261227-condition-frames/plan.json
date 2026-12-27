@@ -1,0 +1,63 @@
+{
+  "startedAtUTC": "2026-12-27T09:53:37.481990+00:00",
+  "input": "maintenance/prediction-research/20261227-small-sample/dataset.json.gz",
+  "inputSha256": "cb2488600fb7094f7bdcfe29f7915fcbf87c077679e67de76668a670a4eb1999",
+  "task": "条件ごと枠成績・外枠有利も含む仮の重み",
+  "productionChanges": false,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "frameDefinition": "JRA numbered gate layout from complete declared horse-number sequence; audited against110 stored result rows; retain cancellations in declared field size",
+  "hierarchy": [
+    "venue_surface_exact_distance",
+    "venue_surface_distance_band",
+    "surface_distance_band",
+    "surface"
+  ],
+  "distanceBands": [
+    "<=1400",
+    "1500-1900",
+    ">=2000"
+  ],
+  "minimumConditionRaces": 20,
+  "minimumHorsesPerFrame": 20,
+  "residualPriorHorses": 60,
+  "pointScale": 2,
+  "maxAbsoluteBonus": 0.3,
+  "expectedPlaceModel": {
+    "numeric": [
+      "score",
+      "field",
+      "distance",
+      "overall_count"
+    ],
+    "categorical": [
+      "venue",
+      "surface",
+      "going",
+      "grade"
+    ],
+    "C": 0.1,
+    "frameExcluded": true
+  },
+  "bonusFormula": "clip(2*((actual-expected)/(frameN+60)-(conditionActual-conditionExpected)/(conditionN+60)), -0.30, +0.30)",
+  "evaluation": "expanding training on strictly prior dates, min36 races and3 dates; also frozen-throughDec13 onDec19-20; exploratory, not a fresh holdout",
+  "fixedMissingPenalty": "0.05 per unscorable factor, max0.25",
+  "trainingOnlyWeights": true,
+  "unavailableTier": "fallback to broader supported condition; no match =>0",
+  "nextResultDates": [
+    "20261226",
+    "20261227"
+  ],
+  "calibrationExpansion": {
+    "decidedAtUTC": "2026-12-27T09:55:40.239861+00:00",
+    "reason": "174R restricted to scored-coverage conditions leaves maximum venue-band14R; use all valid public results for gate statistics",
+    "beforeExpansionMetricsSaved": "results-restricted174.json",
+    "pool": "frame-calibration-pool.json.gz",
+    "poolSha256": "113aaed07da12c2feec8e649083ea4f1fd8ef0878fca86e8adb91e44dd5698e6",
+    "races": 492,
+    "rows": 6897,
+    "knownAbilityRows": 2244,
+    "hyperparametersUnchanged": true,
+    "expectedScoreMissingIndicator": true
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "cells": 920,
+  "supportedCells": 136,
+  "cumulative": {
+    "score": {
+      "races": 135,
+      "observations": 135,
+      "wins": 21,
+      "places": 54,
+      "placePct": 40.0,
+      "winROI": 65.77777777777777,
+      "placeROI": 101.48148148148148,
+      "winPayoutCoverage": 135,
+      "placePayoutCoverage": 135
+    },
+    "score_missing": {
+      "races": 135,
+      "observations": 135,
+      "wins": 23,
+      "places": 56,
+      "placePct": 41.48148148148148,
+      "winROI": 72.81481481481481,
+      "placeROI": 104.88888888888889,
+      "winPayoutCoverage": 135,
+      "placePayoutCoverage": 135
+    },
+    "score_frame": {
+      "races": 135,
+      "observations": 135,
+      "wins": 19,
+      "places": 51,
+      "placePct": 37.77777777777778,
+      "winROI": 56.888888888888886,
+      "placeROI": 97.18518518518519,
+      "winPayoutCoverage": 135,
+      "placePayoutCoverage": 135
+    },
+    "score_frame_missing": {
+      "races": 135,
+      "observations": 135,
+      "wins": 21,
+      "places": 53,
+      "placePct": 39.25925925925926,
+      "winROI": 67.4074074074074,
+      "placeROI": 99.70370370370371,
+      "winPayoutCoverage": 135,
+      "placePayoutCoverage": 135
+    },
+    "paired": {
+      "score_missing": {
+        "changedPicks": 8,
+        "gainedPlace": 3,
+        "lostPlace": 1,
+        "placeDifferencePP": 1.4814814814814816,
+        "dayBootstrap95PP": [
+          -1.574803149606299,
+          4.093567251461988
+        ]
+      },
+      "score_frame": {
+        "changedPicks": 13,
+        "gainedPlace": 2,
+        "lostPlace": 5,
+        "placeDifferencePP": -2.2222222222222223,
+        "dayBootstrap95PP": [
+          -5.172973578145992,
+          0.78125
+        ]
+      },
+      "score_frame_missing": {
+        "changedPicks": 9,
+        "gainedPlace": 2,
+        "lostPlace": 3,
+        "placeDifferencePP": -0.7407407407407408,
+        "dayBootstrap95PP": [
+          -4.465291184041184,
+          2.1739130434782608
+        ]
+      }
+    }
+  },
+  "latestFrozen": {
+    "score": {
+      "races": 24,
+      "observations": 24,
+      "wins": 5,
+      "places": 11,
+      "placePct": 45.83333333333333,
+      "winROI": 80.41666666666667,
+      "placeROI": 100.0,
+      "winPayoutCoverage": 24,
+      "placePayoutCoverage": 24
+    },
+    "score_missing": {
+      "races": 24,
+      "observations": 24,
+      "wins": 5,
+      "places": 11,
+      "placePct": 45.83333333333333,
+      "winROI": 80.41666666666667,
+      "placeROI": 100.0,
+      "winPayoutCoverage": 24,
+      "placePayoutCoverage": 24
+    },
+    "score_frame": {
+      "races": 24,
+      "observations": 24,
+      "wins": 4,
+      "places": 10,
+      "placePct": 41.66666666666667,
+      "winROI": 46.25,
+      "placeROI": 90.41666666666667,
+      "winPayoutCoverage": 24,
+      "placePayoutCoverage": 24
+    },
+    "score_frame_missing": {
+      "races": 24,
+      "observations": 24,
+      "wins": 4,
+      "places": 10,
+      "placePct": 41.66666666666667,
+      "winROI": 46.25,
+      "placeROI": 90.41666666666667,
+      "winPayoutCoverage": 24,
+      "placePayoutCoverage": 24
+    },
+    "paired": {
+      "score_missing": {
+        "changedPicks": 0,
+        "gainedPlace": 0,
+        "lostPlace": 0,
+        "placeDifferencePP": 0.0,
+        "dayBootstrap95PP": null
+      },
+      "score_frame": {
+        "changedPicks": 1,
+        "gainedPlace": 0,
+        "lostPlace": 1,
+        "placeDifferencePP": -4.166666666666666,
+        "dayBootstrap95PP": null
+      },
+      "score_frame_missing": {
+        "changedPicks": 1,
+        "gainedPlace": 0,
+        "lostPlace": 1,
+        "placeDifferencePP": -4.166666666666666,
+        "dayBootstrap95PP": null
+      }
+    }
+  }
+}
