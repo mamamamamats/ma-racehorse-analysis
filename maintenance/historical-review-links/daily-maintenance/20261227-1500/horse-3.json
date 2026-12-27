@@ -1,0 +1,258 @@
+{
+  "source": "sportsnavi",
+  "horseName": "リフラ",
+  "title": "競馬 - リフラ データベース - スポーツナビ",
+  "complete": false,
+  "status": "raw-extracted-requires-coverage-and-result-check",
+  "headers": [
+    {
+      "text": "日付",
+      "links": []
+    },
+    {
+      "text": "レース",
+      "links": []
+    },
+    {
+      "text": "着順",
+      "links": []
+    },
+    {
+      "text": "馬番",
+      "links": []
+    },
+    {
+      "text": "騎手(斤量)",
+      "links": []
+    },
+    {
+      "text": "人気(オッズ)",
+      "links": []
+    },
+    {
+      "text": "馬体重",
+      "links": []
+    },
+    {
+      "text": "タイム差",
+      "links": []
+    },
+    {
+      "text": "通過順位上3F",
+      "links": []
+    }
+  ],
+  "rows": [
+    [
+      {
+        "text": "2026/08/16",
+        "links": []
+      },
+      {
+        "text": "未勝利 中京 ダ1400m 16頭",
+        "links": [
+          "/keiba/race/index/2607020805"
+        ]
+      },
+      {
+        "text": "13",
+        "links": []
+      },
+      {
+        "text": "4",
+        "links": []
+      },
+      {
+        "text": "柴田 裕一郎(△55.0)",
+        "links": [
+          "/keiba/directory/jockey/01212/"
+        ]
+      },
+      {
+        "text": "9(33.0)",
+        "links": []
+      },
+      {
+        "text": "472(-6)",
+        "links": []
+      },
+      {
+        "text": "1:26.9(+2.6)",
+        "links": []
+      },
+      {
+        "text": "11-1238.6",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/12/14",
+        "links": []
+      },
+      {
+        "text": "未勝利 中京 ダ1400m 13頭",
+        "links": [
+          "/keiba/race/index/2507050402"
+        ]
+      },
+      {
+        "text": "13",
+        "links": []
+      },
+      {
+        "text": "3",
+        "links": []
+      },
+      {
+        "text": "亀田 温心(56.0)",
+        "links": [
+          "/keiba/directory/jockey/01176/"
+        ]
+      },
+      {
+        "text": "6(11.1)",
+        "links": []
+      },
+      {
+        "text": "478(0)",
+        "links": []
+      },
+      {
+        "text": "1:29.1(+3.2)",
+        "links": []
+      },
+      {
+        "text": "12-1340.4",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/11/15",
+        "links": []
+      },
+      {
+        "text": "未勝利 京都 ダ1400m 11頭",
+        "links": [
+          "/keiba/race/index/2508040302"
+        ]
+      },
+      {
+        "text": "3",
+        "links": []
+      },
+      {
+        "text": "4",
+        "links": []
+      },
+      {
+        "text": "西村 淳也(56.0)",
+        "links": [
+          "/keiba/directory/jockey/01171/"
+        ]
+      },
+      {
+        "text": "3(12.2)",
+        "links": []
+      },
+      {
+        "text": "478(0)",
+        "links": []
+      },
+      {
+        "text": "1:26.4(+1.4)",
+        "links": []
+      },
+      {
+        "text": "07-0637.5",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/10/25",
+        "links": []
+      },
+      {
+        "text": "未勝利 京都 ダ1800m 11頭",
+        "links": [
+          "/keiba/race/index/2508030802"
+        ]
+      },
+      {
+        "text": "6",
+        "links": []
+      },
+      {
+        "text": "7",
+        "links": []
+      },
+      {
+        "text": "西村 淳也(56.0)",
+        "links": [
+          "/keiba/directory/jockey/01171/"
+        ]
+      },
+      {
+        "text": "4(11.4)",
+        "links": []
+      },
+      {
+        "text": "478(-2)",
+        "links": []
+      },
+      {
+        "text": "1:56.8(+1.2)",
+        "links": []
+      },
+      {
+        "text": "10-10-08-0538.0",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/10/12",
+        "links": []
+      },
+      {
+        "text": "新馬 京都 ダ1800m 16頭",
+        "links": [
+          "/keiba/race/index/2508030406"
+        ]
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "3",
+        "links": []
+      },
+      {
+        "text": "高杉 吏麒(56.0)",
+        "links": [
+          "/keiba/directory/jockey/01213/"
+        ]
+      },
+      {
+        "text": "2(3.4)",
+        "links": []
+      },
+      {
+        "text": "480",
+        "links": []
+      },
+      {
+        "text": "1:56.9(+2.4)",
+        "links": []
+      },
+      {
+        "text": "14-14-08-0939.6",
+        "links": []
+      }
+    ]
+  ],
+  "rowCount": 5
+}

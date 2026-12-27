@@ -43652,29 +43652,23 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261227-1300",
-    "finishedAtUTC": "2026-12-27T04:04:14.443522+00:00",
-    "source": "sportsnavi",
-    "masterExportedAt": "2026-12-26T15:03:49.280Z",
-    "httpRequests": 3,
-    "fetchedHorseProfiles": 3,
-    "historyRows": 47,
-    "reviewsScreened": 32,
+    "run": "20261227-1500",
+    "fetchedProfiles": 3,
+    "fetchedHistoryRows": 28,
+    "screenedReviews": 21,
+    "resultCasesChecked": 3,
+    "newResultHttpRequests": 0,
     "stagedUnlinkedReviews": 12,
+    "stagedUnlinkedReviewsCumulative": 395,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 9,
-    "pendingGradeCandidates": 18,
-    "priorApprovedRespected": 0,
-    "carriedCandidatesChanged": 0,
-    "savedLinksCumulative": 25625,
-    "oldUnappliedLinks": 5,
+    "newGradeCandidates": 2,
+    "pendingGradeCandidates": 20,
+    "cumulativeSavedReviews": 25625,
+    "pendingPreparedReviews": 5,
     "dbReads": 0,
     "dbWrites": 0,
     "dbErrors": 0,
-    "resultCasesChecked": 3,
-    "resultCasesWithDiscrepancy": 1,
-    "stagedUnlinkedReviewsCumulative": 383,
-    "newFullyVerifiedLinks": 0
+    "finishedAtUTC": "2026-12-27T06:04:30.644185+00:00"
   },
   "recordCollisionHolds": [
     {
@@ -44885,6 +44879,17 @@
       ],
       "totalReviewsInSource": 32,
       "report": "maintenance/historical-review-links/daily-maintenance/20261227-1300/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261227-1500",
+      "horseNames": [
+        "ムイ",
+        "ユナダイヤ",
+        "リフラ"
+      ],
+      "totalReviewsInSource": 21,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261227-1500/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],

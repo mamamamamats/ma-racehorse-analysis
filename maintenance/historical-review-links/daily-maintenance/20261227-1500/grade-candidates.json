@@ -1,0 +1,70 @@
+{
+  "candidates": [
+    {
+      "id": "RG-0bf42b408016",
+      "horseName": "ムイ",
+      "sourceIndex": 11,
+      "original": {
+        "linkVerification": {
+          "verifiedAt": "2026-11-27T04:02:36.833Z",
+          "officialFieldSize": 12,
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022102408/10",
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialDate": "2025/3/29",
+          "officialGoing": "良"
+        },
+        "name": "1勝クラス",
+        "raceRef": {
+          "raceNumber": 6,
+          "surface": "芝",
+          "track": "芝1400",
+          "grade": "1s",
+          "distance": 1400,
+          "raceName": "3歳1勝クラス",
+          "r": 6,
+          "trackCondition": "良",
+          "name": "3歳1勝クラス",
+          "venue": "阪神",
+          "dayId": "day-2025-03-29",
+          "date": "2025/3/29"
+        },
+        "eval": "S",
+        "track": "阪神芝1400",
+        "raceId": "race_day-2025-03-29_%E9%98%AA%E7%A5%9E_6",
+        "comment": "出遅れて後方から伸びて1着。ハイペースの展開は向いたがいい足で勝ちきれた。スタート"
+      },
+      "proposedGrade": "B",
+      "reason": "ハイペースの展開が向いたと明記。いい脚で勝ち切った点は認めるが、出遅れ・スタート課題があり、Sを支える独立した強さの根拠が不足。",
+      "confidence": "高",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-27"
+    },
+    {
+      "id": "RG-21d1221c202d",
+      "horseName": "ユナダイヤ",
+      "sourceIndex": 2,
+      "original": {
+        "eval": "D",
+        "comment": "スタート五分で中断やや後ろから伸びきれず6着。とまってはいないが上位にはきれ負け。ペースは早くなくスプリント適性はまだ未知",
+        "name": "2歳未勝利",
+        "track": "京都芝1200稍重"
+      },
+      "proposedGrade": "C",
+      "reason": "6着で上位に切れ負けした一方、止まってはいないと明記。ペースが速くなく適性も未知という留保があり、明確な大崩れを示すDよりCを提案。",
+      "confidence": "中",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-27"
+    }
+  ],
+  "status": "awaiting-user-approval",
+  "dbReads": 0,
+  "dbWrites": 0
+}
