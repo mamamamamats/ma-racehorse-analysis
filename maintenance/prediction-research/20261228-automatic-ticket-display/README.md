@@ -25,3 +25,5 @@
 - Firestore接続・読み書き0、自動購入なし。従来の別件テスト失敗は前回記録のままで、本修正の対象に含めない。
 
 [自動表示例](preview.html)／[画面](preview-desktop.png)／[スマホ](preview-mobile.png)。例は保存スコアの表示動作確認で、現在の実レースに対する購入推奨ではない。
+
+公開サイトで自動表示版のモデル/UI・分析済みカタログ・更新シェル版のSHA256一致を確認。[公開確認](public-verification.json)。
