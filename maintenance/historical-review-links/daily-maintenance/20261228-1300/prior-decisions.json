@@ -1,0 +1,467 @@
+[
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/plan.json",
+    "id": "RG-1c355847553b",
+    "horseName": "ジョイフルニュース",
+    "status": "apply",
+    "approval": {
+      "type": "user-explicit",
+      "dateJST": "2026-12-16",
+      "scope": "着差以上に評価できないはB。非勝利で悲観不要はA、スムーズ記載ならB。非勝利Sは原則禁止。"
+    },
+    "proposedGrade": "A",
+    "original": {
+      "eval": "S",
+      "raceId": "race_day-2025-10-19_%E6%9D%B1%E4%BA%AC_12",
+      "linkVerification": {
+        "officialDate": "2025/10/19",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105369/7F",
+        "officialFieldSize": 18,
+        "source": "jra-official-history",
+        "verifiedAt": "2026-11-27T00:17:28.193Z",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFinish": 2
+      },
+      "name": "甲斐路S",
+      "comment": "スタート良かったが控えて中断前目から伸びて2着。折り合い欠いて直線進路切り替えるロスもいい足は使えた。勝ち馬がスムーズだった。折り合ってスムーズならチャンスあり。",
+      "raceRef": {
+        "grade": "g3",
+        "raceName": "甲斐路S",
+        "track": "芝1800",
+        "trackCondition": "良",
+        "dayId": "day-2025-10-19",
+        "date": "2025/10/19",
+        "distance": 1800,
+        "raceNumber": 12,
+        "surface": "芝",
+        "name": "甲斐路S",
+        "r": 12,
+        "venue": "東京"
+      },
+      "track": "東京芝1800"
+    },
+    "decision": null
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/plan.json",
+    "id": "RG-7a26a996f3f8",
+    "horseName": "ドリームコア",
+    "status": "apply",
+    "approval": {
+      "type": "user-explicit",
+      "dateJST": "2026-12-16",
+      "scope": "着差以上に評価できないはB。非勝利で悲観不要はA、スムーズ記載ならB。非勝利Sは原則禁止。"
+    },
+    "proposedGrade": "A",
+    "original": {
+      "comment": "行き足ついて中団前目から伸びて2着。スローペースの展開が向いてスムーズな競馬。ほぼ完璧に走れたが勝ち馬にややキレ負け。東京あっている",
+      "track": "東京芝2400",
+      "eval": "S",
+      "name": "オークス"
+    },
+    "decision": null
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/plan.json",
+    "id": "RG-3e86da764e60",
+    "horseName": "ファリーザ",
+    "status": "apply",
+    "approval": {
+      "type": "user-explicit",
+      "dateJST": "2026-12-16",
+      "scope": "着差以上に評価できないはB。非勝利で悲観不要はA、スムーズ記載ならB。非勝利Sは原則禁止。"
+    },
+    "proposedGrade": "A",
+    "original": {
+      "comment": "行き足ついて4番手から伸びて2着。ペースが遅く前残りの展開の中進路を切り替えてやや外に膨れるロスがありながら最後一瞬の足で伸びてきた。あと少しあれば差し切っていた。時計は早くないためペース流れてどうか。",
+      "name": "新馬2024/6/29",
+      "track": "福島芝1200",
+      "eval": "S"
+    },
+    "decision": null
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+    "id": "RG-7db29e8de6c5",
+    "horseName": "ヒズマスターピース",
+    "status": "extracted-awaiting-review-not-approved",
+    "approval": null,
+    "proposedGrade": null,
+    "original": {
+      "name": "2歳未勝利",
+      "raceId": "race_day-2025-10-25_%E6%9D%B1%E4%BA%AC_2",
+      "raceRef": {
+        "dayId": "day-2025-10-25",
+        "grade": "un",
+        "r": 2,
+        "distance": 1600,
+        "raceName": "2歳未勝利",
+        "raceNumber": 2,
+        "venue": "東京",
+        "track": "芝1600",
+        "surface": "芝",
+        "date": "2025/10/25",
+        "name": "2歳未勝利",
+        "trackCondition": "良"
+      },
+      "eval": "S",
+      "track": "東京芝1600",
+      "comment": "逃げて押し切って1着。マイペースで走れて前有利の展開が向いた。上がりかかっており時計早くはない。",
+      "linkVerification": {
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002023105714/40",
+        "source": "jra-official-history",
+        "officialDate": "2025/10/25",
+        "officialFieldSize": 10,
+        "verifiedAt": "2026-11-25T23:44:13.201Z",
+        "officialFinish": 1
+      }
+    },
+    "decision": null
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+    "id": "RG-50406a05c650",
+    "horseName": "ジョイフルニュース",
+    "status": "extracted-awaiting-review-not-approved",
+    "approval": null,
+    "proposedGrade": null,
+    "original": {
+      "comment": "逃げて1着。馬場向いたが絡まれながら勝ちきれた。時計悪くない",
+      "linkVerification": {
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialDate": "2024/12/1",
+        "verifiedAt": "2026-11-27T00:17:28.193Z",
+        "source": "jra-official-history",
+        "officialFieldSize": 15,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105369/7F",
+        "officialFinish": 1
+      },
+      "raceId": "race_day-2024-12-01_%E4%B8%AD%E5%B1%B1_3",
+      "raceRef": {
+        "raceName": "2歳未勝利",
+        "dayId": "day-2024-12-01",
+        "grade": "un",
+        "distance": 1600,
+        "trackCondition": "良",
+        "raceNumber": 3,
+        "venue": "中山",
+        "track": "芝1600",
+        "date": "2024/12/1",
+        "r": 3,
+        "surface": "芝",
+        "name": "2歳未勝利"
+      },
+      "eval": "S",
+      "name": "2歳未勝利",
+      "track": "中山芝1600"
+    },
+    "decision": null
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+    "id": "RG-e9ba3638ac61",
+    "horseName": "ヒルノハンブルク",
+    "status": "extracted-awaiting-review-not-approved",
+    "approval": null,
+    "proposedGrade": null,
+    "original": {
+      "track": "京都ダ1800",
+      "comment": "先行して伸びて1着。内からうまく抜けてきた。完勝だった。",
+      "name": "2歳未勝利",
+      "eval": "S"
+    },
+    "decision": null
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+    "id": "RG-0863fe8d0870",
+    "horseName": "ファリーザ",
+    "status": "extracted-awaiting-review-not-approved",
+    "approval": null,
+    "proposedGrade": null,
+    "original": {
+      "linkVerification": {
+        "officialGoing": "良",
+        "officialFieldSize": 16,
+        "verifiedAt": "2026-11-27T06:14:27.587Z",
+        "officialDate": "2025/6/7",
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022105564/89",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFinish": 1
+      },
+      "raceRef": {
+        "raceName": "3歳未勝利",
+        "distance": 1600,
+        "r": 3,
+        "surface": "ダート",
+        "trackCondition": "良",
+        "name": "3歳未勝利",
+        "grade": "un",
+        "dayId": "day-2025-06-07",
+        "raceNumber": 3,
+        "venue": "東京",
+        "track": "ダート1600",
+        "date": "2025/6/7"
+      },
+      "name": "未勝利",
+      "comment": "スタートよく先行して伸びて1着。内から突き抜けて着差つけて完勝。加速ラップで時計も悪くない。外回したりしてどうか",
+      "track": "東京ダ1600",
+      "raceId": "race_day-2025-06-07_%E6%9D%B1%E4%BA%AC_3",
+      "eval": "S"
+    },
+    "decision": null
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+    "id": "RG-7db29e8de6c5",
+    "horseName": "ヒズマスターピース",
+    "status": "extracted-awaiting-review-not-approved",
+    "approval": null,
+    "proposedGrade": null,
+    "original": {
+      "name": "2歳未勝利",
+      "raceId": "race_day-2025-10-25_%E6%9D%B1%E4%BA%AC_2",
+      "raceRef": {
+        "dayId": "day-2025-10-25",
+        "grade": "un",
+        "r": 2,
+        "distance": 1600,
+        "raceName": "2歳未勝利",
+        "raceNumber": 2,
+        "venue": "東京",
+        "track": "芝1600",
+        "surface": "芝",
+        "date": "2025/10/25",
+        "name": "2歳未勝利",
+        "trackCondition": "良"
+      },
+      "eval": "S",
+      "track": "東京芝1600",
+      "comment": "逃げて押し切って1着。マイペースで走れて前有利の展開が向いた。上がりかかっており時計早くはない。",
+      "linkVerification": {
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002023105714/40",
+        "source": "jra-official-history",
+        "officialDate": "2025/10/25",
+        "officialFieldSize": 10,
+        "verifiedAt": "2026-11-25T23:44:13.201Z",
+        "officialFinish": 1
+      }
+    },
+    "decision": null
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+    "id": "RG-50406a05c650",
+    "horseName": "ジョイフルニュース",
+    "status": "extracted-awaiting-review-not-approved",
+    "approval": null,
+    "proposedGrade": null,
+    "original": {
+      "comment": "逃げて1着。馬場向いたが絡まれながら勝ちきれた。時計悪くない",
+      "linkVerification": {
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialDate": "2024/12/1",
+        "verifiedAt": "2026-11-27T00:17:28.193Z",
+        "source": "jra-official-history",
+        "officialFieldSize": 15,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105369/7F",
+        "officialFinish": 1
+      },
+      "raceId": "race_day-2024-12-01_%E4%B8%AD%E5%B1%B1_3",
+      "raceRef": {
+        "raceName": "2歳未勝利",
+        "dayId": "day-2024-12-01",
+        "grade": "un",
+        "distance": 1600,
+        "trackCondition": "良",
+        "raceNumber": 3,
+        "venue": "中山",
+        "track": "芝1600",
+        "date": "2024/12/1",
+        "r": 3,
+        "surface": "芝",
+        "name": "2歳未勝利"
+      },
+      "eval": "S",
+      "name": "2歳未勝利",
+      "track": "中山芝1600"
+    },
+    "decision": null
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+    "id": "RG-e9ba3638ac61",
+    "horseName": "ヒルノハンブルク",
+    "status": "extracted-awaiting-review-not-approved",
+    "approval": null,
+    "proposedGrade": null,
+    "original": {
+      "track": "京都ダ1800",
+      "comment": "先行して伸びて1着。内からうまく抜けてきた。完勝だった。",
+      "name": "2歳未勝利",
+      "eval": "S"
+    },
+    "decision": null
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+    "id": "RG-0863fe8d0870",
+    "horseName": "ファリーザ",
+    "status": "extracted-awaiting-review-not-approved",
+    "approval": null,
+    "proposedGrade": null,
+    "original": {
+      "linkVerification": {
+        "officialGoing": "良",
+        "officialFieldSize": 16,
+        "verifiedAt": "2026-11-27T06:14:27.587Z",
+        "officialDate": "2025/6/7",
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022105564/89",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFinish": 1
+      },
+      "raceRef": {
+        "raceName": "3歳未勝利",
+        "distance": 1600,
+        "r": 3,
+        "surface": "ダート",
+        "trackCondition": "良",
+        "name": "3歳未勝利",
+        "grade": "un",
+        "dayId": "day-2025-06-07",
+        "raceNumber": 3,
+        "venue": "東京",
+        "track": "ダート1600",
+        "date": "2025/6/7"
+      },
+      "name": "未勝利",
+      "comment": "スタートよく先行して伸びて1着。内から突き抜けて着差つけて完勝。加速ラップで時計も悪くない。外回したりしてどうか",
+      "track": "東京ダ1600",
+      "raceId": "race_day-2025-06-07_%E6%9D%B1%E4%BA%AC_3",
+      "eval": "S"
+    },
+    "decision": null
+  },
+  {
+    "file": "maintenance/historical-review-links/weekly-preparation/20261219-priority/flagged-review-decisions.json",
+    "id": null,
+    "horseName": "ジョイフルニュース",
+    "status": null,
+    "approval": null,
+    "proposedGrade": null,
+    "original": {
+      "name": "2025ファイナルS",
+      "eval": "S",
+      "comment": "スタート悪くなく中団前目から伸びて1着。スムーズな競馬で展開向いたが加速ラップで完勝。OPでも通用するか。",
+      "track": "中山芝1600"
+    },
+    "decision": "held-no-new-grade-proposal"
+  },
+  {
+    "file": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/grade-screening-log.json",
+    "id": "RG-cee7b0637441",
+    "horseName": "ヒルノハンブルク",
+    "status": null,
+    "approval": null,
+    "proposedGrade": null,
+    "original": {
+      "comment": "先行して早めに仕掛けて伸びきれず5着。ペース流れて差しの届く展開。上位とはやや着差あるが条件戦なら。",
+      "eval": "D",
+      "name": "ユニコーンS",
+      "track": "京都ダ1900稍重",
+      "linkVerification": {
+        "officialFinish": 5,
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022103614/8C",
+        "officialDate": "2025/5/3",
+        "officialFieldSize": 13,
+        "verifiedAt": "2026-11-27T00:05:15.381Z",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "going"
+        ]
+      },
+      "raceId": "race_day-2025-05-03_%E4%BA%AC%E9%83%BD_11",
+      "raceRef": {
+        "track": "ダート1900",
+        "r": 11,
+        "grade": "g2",
+        "distance": 1900,
+        "surface": "ダート",
+        "dayId": "day-2025-05-03",
+        "date": "2025/5/3",
+        "raceName": "ユニコーンS",
+        "venue": "京都",
+        "trackCondition": "稍重",
+        "name": "ユニコーンS",
+        "raceNumber": 11
+      }
+    },
+    "decision": "no-new-proposal"
+  },
+  {
+    "file": "maintenance/historical-review-links/daily-maintenance/20261212-dec13-priority/grade-screening-log.json",
+    "id": "RG-1048572c150a",
+    "horseName": "ヒルノハンブルク",
+    "status": null,
+    "approval": null,
+    "proposedGrade": null,
+    "original": {
+      "name": "1勝クラス",
+      "eval": "D",
+      "track": "中京ダ1800",
+      "comment": "出遅れて後方まま。"
+    },
+    "decision": "no-new-proposal"
+  }
+]

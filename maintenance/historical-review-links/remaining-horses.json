@@ -43652,27 +43652,29 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261228-1100",
-    "fetchedProfiles": 2,
-    "fetchedHistoryRows": 12,
-    "cachedOfficialHorses": 6,
-    "officialReviewCasesChecked": 15,
-    "resultCasesChecked": 2,
-    "newResultHttpRequests": 0,
-    "screenedReviews": 57,
-    "stagedUnlinkedReviews": 4,
-    "stagedUnlinkedReviewsCumulative": 408,
-    "newPreparedReviews": 2,
-    "newPreparedBatch": "batch-105",
-    "newGradeCandidates": 4,
-    "pendingGradeCandidates": 7,
+    "run": "20261228-1500",
+    "fetchedProfiles": 0,
+    "fetchedHistoryRows": 0,
+    "cachedOfficialHorses": 3,
+    "officialReviewCasesChecked": 3,
+    "resultCasesChecked": 0,
+    "screenedReviews": 29,
+    "newPreparedReviews": 1,
+    "newPreparedBatch": "batch-107",
+    "recoveredPreviousRun": "20261228-1300",
+    "recoveredPreparedReviews": 2,
+    "recoveredNotionRows": 7,
+    "newGradeCandidates": 1,
+    "pendingGradeCandidates": 15,
+    "stagedUnlinkedReviews": 0,
+    "stagedUnlinkedReviewsCumulative": 414,
     "cumulativeSavedReviews": 25625,
-    "cumulativeConfirmedBatchReviews": 25630,
-    "pendingPreparedReviews": 7,
+    "cumulativeConfirmedBatchReviews": 25633,
+    "pendingPreparedReviews": 10,
     "dbReads": 0,
     "dbWrites": 0,
     "dbErrors": 0,
-    "finishedAtUTC": "2026-12-28T02:00:59.397453+00:00"
+    "finishedAtUTC": "2026-12-28T06:08:35.528557+00:00"
   },
   "recordCollisionHolds": [
     {
@@ -44923,6 +44925,35 @@
       ],
       "totalReviewsInSource": 57,
       "report": "maintenance/historical-review-links/daily-maintenance/20261228-1100/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261228-1300",
+      "horseNames": [
+        "ジョイフルニュース",
+        "ドリームコア",
+        "ヒズマスターピース",
+        "ヒルノハンブルク",
+        "ファフロツキーズ",
+        "ファリーザ",
+        "ベルダイナフェロー",
+        "ホワイトオーキッド",
+        "ミッキージャンプ",
+        "メロウアンバー"
+      ],
+      "totalReviewsInSource": 86,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261228-1300/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261228-1500",
+      "horseNames": [
+        "アイカンアズーラ",
+        "ゴールデンオスカー",
+        "ニシノコイブミ"
+      ],
+      "totalReviewsInSource": 29,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261228-1500/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
@@ -46537,6 +46568,32 @@
       "newPreparedReviews": 2,
       "batch": "batch-105",
       "report": "maintenance/historical-review-links/daily-maintenance/20261228-1100/README.md"
+    },
+    {
+      "run": "20261228-1300",
+      "horseNames": [
+        "ジョイフルニュース",
+        "ドリームコア",
+        "ヒルノハンブルク",
+        "ファリーザ",
+        "ベルダイナフェロー",
+        "ホワイトオーキッド",
+        "ミッキージャンプ"
+      ],
+      "newPreparedReviews": 2,
+      "batch": "batch-106",
+      "report": "maintenance/historical-review-links/daily-maintenance/20261228-1300/README.md"
+    },
+    {
+      "run": "20261228-1500",
+      "horseNames": [
+        "アイカンアズーラ",
+        "ゴールデンオスカー",
+        "ニシノコイブミ"
+      ],
+      "newPreparedReviews": 1,
+      "batch": "batch-107",
+      "report": "maintenance/historical-review-links/daily-maintenance/20261228-1500/README.md"
     }
   ],
   "lastApplyCheck": {
@@ -46650,5 +46707,5 @@
     "nonEvalFieldsAndOrderUnchanged": true,
     "report": "maintenance/review-grade-audit/20261226-pending-approved/README.md"
   },
-  "nextSportsnaviHorseQueue": "maintenance/historical-review-links/daily-maintenance/20261228-1100/next-horses.json"
+  "nextSportsnaviHorseQueue": "maintenance/historical-review-links/daily-maintenance/20261228-1500/next-horses.json"
 }

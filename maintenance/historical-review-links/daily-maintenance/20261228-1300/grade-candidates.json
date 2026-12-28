@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-4df63817b601",
+      "horseName": "ジョイフルニュース",
+      "sourceIndex": 3,
+      "original": {
+        "raceId": "race_day-2026-03-15_%E4%B8%AD%E5%B1%B1_10",
+        "linkVerification": {
+          "verifiedAt": "2026-11-27T00:17:28.193Z",
+          "officialFinish": 2,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialDate": "2026/3/15",
+          "officialFieldSize": 16,
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105369/7F"
+        },
+        "comment": "スタート悪くなく中団から伸びて2着。スムーズな競馬で展開向いたが勝ち馬に届かず。差はないが長期休養明けの馬に競り負けた。",
+        "raceRef": {
+          "raceNumber": 10,
+          "raceName": "東風S",
+          "grade": "g3",
+          "dayId": "day-2026-03-15",
+          "trackCondition": "良",
+          "date": "2026/3/15",
+          "r": 10,
+          "track": "芝1600",
+          "venue": "中山",
+          "distance": 1600,
+          "name": "東風S",
+          "surface": "芝"
+        },
+        "eval": "F",
+        "name": "東風S",
+        "track": "中山芝1600"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "スムーズに展開が向いた2着で、勝ち馬に届かなかった内容を具体的に評価できる回顧。参考外の根拠に乏しく、能力を評価しにくいFよりB案。僅差と休養明けの勝ち馬への競り負けを残し、高評価にはしない。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-28",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-5d727f24a968",
+      "horseName": "ドリームコア",
+      "sourceIndex": 5,
+      "original": {
+        "track": "東京芝1600",
+        "comment": "二の足で中団につけて伸びて1着。スムーズな競馬で力出しきれた。2着とは差はない。3着以下は着差つけており時計も悪くない。スタートと折り合いがやや課題。",
+        "eval": "S",
+        "raceId": "race_day-2025-11-30_%E6%9D%B1%E4%BA%AC_8",
+        "raceRef": {
+          "name": "ベゴニア賞",
+          "raceName": "ベゴニア賞",
+          "raceNumber": 8,
+          "date": "2025/11/30",
+          "dayId": "day-2025-11-30",
+          "distance": 1600,
+          "trackCondition": "良",
+          "venue": "東京",
+          "track": "芝1600",
+          "grade": "g3",
+          "surface": "芝",
+          "r": 8
+        },
+        "name": "ベゴニア賞",
+        "linkVerification": {
+          "officialGoing": "良",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023107146/F5",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialDate": "2025/11/30",
+          "officialFinish": 1,
+          "verifiedAt": "2026-11-27T06:14:27.586Z",
+          "officialFieldSize": 8,
+          "source": "jra-official-history"
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "スムーズに力を出しきった勝利で2着とは差がないと明記。3着以下との着差と時計は評価するが、例外的Sを裏付ける不利克服等に乏しくB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-28",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-5e029451c094",
+      "horseName": "ドリームコア",
+      "sourceIndex": 7,
+      "original": {
+        "eval": "S",
+        "comment": "逃げて押し切って1着。どスローペースでマイペースの競馬が向いた。",
+        "name": "新馬2025/6/14",
+        "track": "東京芝1600"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "どスローペースの逃げでマイペースの競馬が向いたと明記。新馬勝ちという区分ではなく、展開利に比べてSの追加根拠がないことからB案。紐付けバッチの元評価Sは承認前に変更しない。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-28",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-5a4b88f9508e",
+      "horseName": "ヒズマスターピース",
+      "sourceIndex": 4,
+      "original": {
+        "comment": "スタートよく逃げて粘り切れず7着。マイペースで走れて前有利の展開が向いて伸び負け。若干馬場タフだった？マイペースでハマる必要あり。",
+        "track": "中山芝1600",
+        "eval": "B",
+        "name": "NZT"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "マイペースで前有利の展開が向きながら7着に伸び負けたと明記。馬場の留保はあるが、有利な条件でもハマる必要があるという本文に合わせBよりC案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-28",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-2033f08c9a66",
+      "horseName": "ヒズマスターピース",
+      "sourceIndex": 7,
+      "original": {
+        "raceId": "race_day-2025-11-23_%E6%9D%B1%E4%BA%AC_9",
+        "comment": "逃げて押し切って1着。スローペースの展開が向いた。マイペースで完璧な競馬。時計は悪くない。マイナス16キロで減ったのが次走以降どうか。",
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002023105714/40",
+          "source": "jra-official-history",
+          "officialDate": "2025/11/23",
+          "officialFieldSize": 8,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 1,
+          "verifiedAt": "2026-11-25T23:44:13.201Z"
+        },
+        "raceRef": {
+          "grade": "g3",
+          "venue": "東京",
+          "raceNumber": 9,
+          "r": 9,
+          "name": "赤松賞",
+          "distance": 1600,
+          "trackCondition": "良",
+          "dayId": "day-2025-11-23",
+          "surface": "芝",
+          "raceName": "赤松賞",
+          "date": "2025/11/23",
+          "track": "芝1600"
+        },
+        "track": "東京芝1600",
+        "eval": "S",
+        "name": "赤松賞"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "スローペースの逃げでマイペースの完璧な競馬と明記。時計は悪くない点は残すが、展開利と次走の馬体重不安もあり例外SよりB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-28",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-d7de8ea682a8",
+      "horseName": "ファリーザ",
+      "sourceIndex": 2,
+      "original": {
+        "comment": "スタート悪くなく中団前目から伸びて1着。スムーズな競馬で砂を被らず走れた。後ろと差はない。プラス10キロでまだ力つけているかも。",
+        "raceRef": {
+          "raceNumber": 12,
+          "distance": 1600,
+          "raceName": "3歳以上2勝クラス",
+          "track": "ダート1600",
+          "grade": "2s",
+          "surface": "ダート",
+          "date": "2025/10/5",
+          "r": 12,
+          "venue": "東京",
+          "dayId": "day-2025-10-05",
+          "name": "3歳以上2勝クラス",
+          "trackCondition": "良"
+        },
+        "eval": "S",
+        "raceId": "race_day-2025-10-05_%E6%9D%B1%E4%BA%AC_12",
+        "name": "2勝クラス",
+        "track": "東京ダ1600",
+        "linkVerification": {
+          "verifiedAt": "2026-11-27T06:14:27.587Z",
+          "officialFinish": 1,
+          "officialFieldSize": 16,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "source": "jra-official-history",
+          "officialDate": "2025/10/5",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022105564/89",
+          "officialGoing": "良"
+        }
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "スムーズに砂を被らず走れた勝利で後続との差はないと明記。馬体増による成長は仮説であり、Sの根拠として断定せずB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-28",
+      "previousDecisions": []
+    },
+    {
+      "id": "RG-0cee4e79d5aa",
+      "horseName": "ファリーザ",
+      "sourceIndex": 3,
+      "original": {
+        "name": "1勝クラス",
+        "raceRef": {
+          "trackCondition": "良",
+          "track": "ダート1800",
+          "grade": "1s",
+          "surface": "ダート",
+          "date": "2025/8/2",
+          "raceNumber": 10,
+          "name": "3歳以上1勝クラス",
+          "raceName": "3歳以上1勝クラス",
+          "distance": 1800,
+          "venue": "新潟",
+          "dayId": "day-2025-08-02",
+          "r": 10
+        },
+        "eval": "S",
+        "linkVerification": {
+          "officialDate": "2025/8/2",
+          "verifiedAt": "2026-11-27T06:14:27.587Z",
+          "officialFieldSize": 13,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022105564/89",
+          "officialGoing": "良",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "source": "jra-official-history",
+          "officialFinish": 1
+        },
+        "track": "新潟ダ1800",
+        "comment": "先行して伸びて1着。スムーズな競馬で前有利の展開がむいた。着差つけて快勝も完璧な競馬だった。ダート適正やはり高い",
+        "raceId": "race_day-2025-08-02_%E6%96%B0%E6%BD%9F_10"
+      },
+      "proposedGrade": "B",
+      "confidence": "高",
+      "reason": "前有利の展開が向いたスムーズな完璧な競馬と明記。着差のある快勝とダート適性は評価するが、例外的Sの独立した根拠に乏しくB案。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-28",
+      "previousDecisions": []
+    }
+  ]
+}

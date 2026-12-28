@@ -1,0 +1,80 @@
+{
+  "observedAt": "2026-12-28 06:09:04 UTC",
+  "createResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"pages\":[{\"id\":\"444814eb-f369-81c2-8fc9-c605839a8ee0\",\"url\":\"https://app.notion.com/p/444814ebf36981c28fc9c605839a8ee0?pvs=204\",\"properties\":{\"候補\":\"ゴールデンオスカー｜未勝利 D→C\",\"候補ID\":\"RG-137d920102f5\",\"馬名\":\"ゴールデンオスカー\",\"対象レース\":\"未勝利\",\"コース\":\"福島ダ1700\",\"現在評価\":\"D\",\"提案評価\":\"C\",\"回顧原文\":\"行き足ついて先行して伸びきれず4着。スムーズな競馬で粘りきれなかった。ややペース早かったか。差し馬が勝利しているためもう少し楽に行ければ？大きくは負けていない。\",\"理由\":\"スムーズに先行して4着だが、ペースがやや速く差し馬が勝ち、大きくは負けていないと本文に明記。勝ち切れなさは残しつつ能力を否定するDよりC案。楽に運べればという条件付き評価で、自動変更しない。\",\"確信度\":\"中\",\"内容SHA256\":\"ef2864f7d8fdf80bc98331fd1322ea486f52a27b7792ae02342602d76447388f\",\"承認してDB更新\":\"__NO__\",\"反映状態\":\"承認待ち\",\"根拠\":\"https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261228-1500/grade-candidates.json\"}}]}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "readbackResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"results\":[{\"理由\":\"スムーズに先行して4着だが、ペースがやや速く差し馬が勝ち、大きくは負けていないと本文に明記。勝ち切れなさは残しつつ能力を否定するDよりC案。楽に運べればという条件付き評価で、自動変更しない。\",\"date:保存日時:is_datetime\":0,\"内容SHA256\":\"ef2864f7d8fdf80bc98331fd1322ea486f52a27b7792ae02342602d76447388f\",\"確信度\":\"中\",\"提案評価\":\"C\",\"コース\":\"福島ダ1700\",\"候補ID\":\"RG-137d920102f5\",\"回顧原文\":\"行き足ついて先行して伸びきれず4着。スムーズな競馬で粘りきれなかった。ややペース早かったか。差し馬が勝利しているためもう少し楽に行ければ？大きくは負けていない。\",\"根拠\":\"https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261228-1500/grade-candidates.json\",\"反映状態\":\"承認待ち\",\"承認してDB更新\":\"__NO__\",\"馬名\":\"ゴールデンオスカー\",\"現在評価\":\"D\",\"対象レース\":\"未勝利\",\"反映結果\":\"\",\"候補\":\"ゴールデンオスカー｜未勝利 D→C\",\"url\":\"https://app.notion.com/p/444814ebf36981c28fc9c605839a8ee0\"}],\"has_more\":false}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "existingIdsResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"results\":[],\"has_more\":false}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "registeredCandidates": [
+    {
+      "id": "RG-137d920102f5",
+      "horseName": "ゴールデンオスカー",
+      "original": {
+        "comment": "行き足ついて先行して伸びきれず4着。スムーズな競馬で粘りきれなかった。ややペース早かったか。差し馬が勝利しているためもう少し楽に行ければ？大きくは負けていない。",
+        "eval": "D",
+        "name": "未勝利",
+        "raceId": "race_day-2024-07-20_%E7%A6%8F%E5%B3%B6_4",
+        "linkVerification": {
+          "verifiedAt": "2026-11-26T10:27:08.726Z",
+          "officialDate": "2024/7/20",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFieldSize": 15,
+          "source": "jra-official-history",
+          "officialFinish": 4,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021101235/0A"
+        },
+        "raceRef": {
+          "trackCondition": "良",
+          "name": "3歳未勝利",
+          "dayId": "day-2024-07-20",
+          "raceNumber": 4,
+          "surface": "ダート",
+          "distance": 1700,
+          "r": 4,
+          "track": "ダート1700",
+          "date": "2024/7/20",
+          "raceName": "3歳未勝利",
+          "grade": "un",
+          "venue": "福島"
+        },
+        "track": "福島ダ1700"
+      },
+      "proposedGrade": "C",
+      "reason": "スムーズに先行して4着だが、ペースがやや速く差し馬が勝ち、大きくは負けていないと本文に明記。勝ち切れなさは残しつつ能力を否定するDよりC案。楽に運べればという条件付き評価で、自動変更しない。",
+      "confidence": "中",
+      "contentSha256": "ef2864f7d8fdf80bc98331fd1322ea486f52a27b7792ae02342602d76447388f",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261228-1500/grade-candidates.json"
+    }
+  ]
+}

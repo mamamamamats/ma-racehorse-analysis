@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "source": "jra-official-history",
+  "acquisition": "reuse-only-no-new-JRA-request",
+  "rawFormat": "Original saved retrieval-tool JSON responses; not HTTP HTML bytes",
+  "sourceArchiveSha256": "609958926a452ef56b58a23384df137dede5d2f08015d0d3d65f37adf97eba90",
+  "histories": [
+    {
+      "horseName": "ドリームコア",
+      "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023107146/F5",
+      "retrievedAt": "2026-11-27T06:14:27.586Z",
+      "originalArchive": "maintenance/historical-review-links/batch-058/source-responses.json.gz",
+      "originalArchiveSha256": "03f21db3d45bbcb6169d05125bc7026be482e498bc063b5455285087788cc63a",
+      "reusedResponseFiles": 2
+    },
+    {
+      "horseName": "ファリーザ",
+      "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022105564/89",
+      "retrievedAt": "2026-11-27T06:14:27.587Z",
+      "originalArchive": "maintenance/historical-review-links/batch-058/source-responses.json.gz",
+      "originalArchiveSha256": "03f21db3d45bbcb6169d05125bc7026be482e498bc063b5455285087788cc63a",
+      "reusedResponseFiles": 2
+    }
+  ],
+  "masterZipSha256": "13777c2d696a1a976ae15c0da351a12edd094de317692a146ddaa3dd44ab08de"
+}

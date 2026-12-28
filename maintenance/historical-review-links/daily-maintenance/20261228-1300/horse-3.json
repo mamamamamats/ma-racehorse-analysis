@@ -1,0 +1,174 @@
+{
+  "source": "sportsnavi",
+  "horseName": "メロウアンバー",
+  "title": "競馬 - メロウアンバー データベース - スポーツナビ",
+  "complete": false,
+  "status": "raw-extracted-requires-coverage-and-result-check",
+  "headers": [
+    {
+      "text": "日付",
+      "links": []
+    },
+    {
+      "text": "レース",
+      "links": []
+    },
+    {
+      "text": "着順",
+      "links": []
+    },
+    {
+      "text": "馬番",
+      "links": []
+    },
+    {
+      "text": "騎手(斤量)",
+      "links": []
+    },
+    {
+      "text": "人気(オッズ)",
+      "links": []
+    },
+    {
+      "text": "馬体重",
+      "links": []
+    },
+    {
+      "text": "タイム差",
+      "links": []
+    },
+    {
+      "text": "通過順位上3F",
+      "links": []
+    }
+  ],
+  "rows": [
+    [
+      {
+        "text": "2026/02/15",
+        "links": []
+      },
+      {
+        "text": "未勝利 小倉 芝1200m 18頭",
+        "links": [
+          "/keiba/race/index/2610010802"
+        ]
+      },
+      {
+        "text": "18",
+        "links": []
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "和田 陽希(▲54.0)",
+        "links": [
+          "/keiba/directory/jockey/01223/"
+        ]
+      },
+      {
+        "text": "14(187.0)",
+        "links": []
+      },
+      {
+        "text": "420(-10)",
+        "links": []
+      },
+      {
+        "text": "1:12.6(+3.5)",
+        "links": []
+      },
+      {
+        "text": "13-1638.0",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/11/15",
+        "links": []
+      },
+      {
+        "text": "未勝利 京都 ダ1400m 11頭",
+        "links": [
+          "/keiba/race/index/2508040302"
+        ]
+      },
+      {
+        "text": "8",
+        "links": []
+      },
+      {
+        "text": "7",
+        "links": []
+      },
+      {
+        "text": "幸 英明(56.0)",
+        "links": [
+          "/keiba/directory/jockey/00732/"
+        ]
+      },
+      {
+        "text": "11(280.4)",
+        "links": []
+      },
+      {
+        "text": "430(+6)",
+        "links": []
+      },
+      {
+        "text": "1:27.4(+2.4)",
+        "links": []
+      },
+      {
+        "text": "04-0438.8",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/11/02",
+        "links": []
+      },
+      {
+        "text": "新馬 京都 ダ1400m 16頭",
+        "links": [
+          "/keiba/race/index/2508031103"
+        ]
+      },
+      {
+        "text": "11",
+        "links": []
+      },
+      {
+        "text": "6",
+        "links": []
+      },
+      {
+        "text": "吉村 誠之助(☆55.0)",
+        "links": [
+          "/keiba/directory/jockey/01216/"
+        ]
+      },
+      {
+        "text": "10(44.9)",
+        "links": []
+      },
+      {
+        "text": "424",
+        "links": []
+      },
+      {
+        "text": "1:28.0(+3.2)",
+        "links": []
+      },
+      {
+        "text": "07-0738.7",
+        "links": []
+      }
+    ]
+  ],
+  "rowCount": 3
+}

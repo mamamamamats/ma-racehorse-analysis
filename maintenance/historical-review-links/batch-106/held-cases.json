@@ -1,0 +1,28 @@
+[
+  {
+    "horse": "ドリームコア",
+    "index": 2,
+    "run": {
+      "name": "オークス",
+      "eval": "A",
+      "comment": "行き足ついて中団前目から伸びて2着。スローペースの展開が向いてスムーズな競馬。ほぼ完璧に走れたが勝ち馬にややキレ負け。東京あっている",
+      "track": "東京芝2400"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "ファリーザ",
+    "index": 5,
+    "run": {
+      "eval": "D",
+      "comment": "中団後ろまま。差し馬も上位にきており評価はできない。",
+      "name": "未勝利",
+      "track": "東京芝1600"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2025/5/4"
+    ]
+  }
+]

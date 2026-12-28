@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "all107PlanHashesMatch": true,
+  "previous105RegistryRowsUnchanged": true,
+  "protectedFiles": {
+    "index.html": "53f828d50d5c2b067b678b3103a6f9a7eb3c39c7b217a1ca3643cad5d50a03e6",
+    "keiba-data.json.zip": "13777c2d696a1a976ae15c0da351a12edd094de317692a146ddaa3dd44ab08de",
+    "verified-review-links.json": "6a9a429d1b98ca8960c68ccf82f02cc6539bfb8426e10830be6bd7fa8c1cd2a6",
+    "prediction-data/manifest.json": "7d2eabfd37ab8de1ae57f0de7b57b4b3c5fa061df684936e7e51f26244acb8d4",
+    "maintenance/historical-review-links/db-write-pause.json": "3b38ac585c1893e47758ef6667ef31cf19861d87ad8e0fd57bb8bcaa04e928e5",
+    "maintenance/review-grade-audit/notion-approvals/completed.json": "5cd8a9dc1d9078be2b62a3b9e8bce2a3efa2b0eb1f11ad3327a86d4b3612db3b"
+  },
+  "uniquePendingCandidateIds": 15,
+  "noRecoveryDoubleCounting": true,
+  "newPreparedReviews": 1,
+  "recoveredPreparedReviews": 2,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "notionNewRowsReadBack": 1,
+  "recoveredNotionRowsReadBack": 7,
+  "notionNewRowsAllUnchecked": true,
+  "notionFullTextAndHashMatch": true,
+  "notionUnsyncedIds": []
+}
