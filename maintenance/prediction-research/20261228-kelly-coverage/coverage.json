@@ -1,0 +1,47 @@
+{
+  "publicDocuments": {
+    "predictions": 414,
+    "raceResults": 576,
+    "raceReviews": 9092,
+    "raceDays": 331,
+    "positionRecords": 30037,
+    "meta": 3
+  },
+  "publicAndMasterOddsFields": {},
+  "confirmedPayoutCoverage": {
+    "win": {
+      "publicResultDocumentsConfirmed": 451,
+      "standardCanonicalRacesConfirmed": 255
+    },
+    "place": {
+      "publicResultDocumentsConfirmed": 451,
+      "standardCanonicalRacesConfirmed": 255
+    },
+    "wide": {
+      "publicResultDocumentsConfirmed": 451,
+      "standardCanonicalRacesConfirmed": 255
+    },
+    "quinella": {
+      "publicResultDocumentsConfirmed": 451,
+      "standardCanonicalRacesConfirmed": 255
+    },
+    "trio": {
+      "publicResultDocumentsConfirmed": 451,
+      "standardCanonicalRacesConfirmed": 255
+    }
+  },
+  "standardCanonicalRaces": 255,
+  "engines": {
+    "shared-six-v2": 152,
+    "shared-six-race-level-v3": 103
+  },
+  "savedOddsStarts": 55,
+  "canonicalMatchedOddsStarts": 51,
+  "currentEngineQuotedStarts": 18,
+  "currentEngineQuotedRaces": 7,
+  "fullFieldOddsRaces": 0,
+  "oddsTiming": "post-race historical; pre-off timestamp not available",
+  "dbReads": 0,
+  "dbWrites": 0,
+  "profitValidated": false
+}

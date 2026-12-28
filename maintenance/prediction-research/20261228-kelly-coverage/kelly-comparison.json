@@ -1,0 +1,2906 @@
+[
+  {
+    "engine": "shared-six-race-level-v3",
+    "gate": "mean",
+    "fraction": 1,
+    "initialBankroll": 50000,
+    "raceCap": 1000,
+    "quotedStarts": 18,
+    "quotedRaces": 7,
+    "purchaseRaces": 5,
+    "spent": 4400.0,
+    "paid": 12460.0,
+    "roiPercent": 283.1818181818182,
+    "finalBankroll": 58060.0,
+    "maxDrawdownYen": 2000.0,
+    "ledger": [
+      {
+        "raceId": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_11",
+        "date": "20261212",
+        "bankrollBefore": 50000.0,
+        "tickets": [
+          {
+            "num": 2,
+            "name": "ムイ",
+            "odds": 66.1,
+            "stake": 1000.0,
+            "meanProbability": 0.0483149003116093,
+            "lowerProbability": 0.04551632496680265,
+            "meanExpectedReturnPercent": 319.3614910597375,
+            "lowerExpectedReturnPercent": 300.86290803056545,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.7,
+            "conservativeRequiredOdds": 22.0,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 1000.0,
+        "paid": 0.0,
+        "bankrollAfter": 49000.0
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+        "date": "20261219",
+        "bankrollBefore": 49000.0,
+        "tickets": [
+          {
+            "num": 4,
+            "name": "タイセイボーグ",
+            "odds": 13.0,
+            "stake": 0.0,
+            "meanProbability": 0.07824561403227864,
+            "lowerProbability": 0.06662213599518861,
+            "meanExpectedReturnPercent": 101.71929824196224,
+            "lowerExpectedReturnPercent": 86.60877679374519,
+            "positiveFitFraction": 0.765,
+            "accepted": false,
+            "meanRequiredOdds": 12.8,
+            "conservativeRequiredOdds": 15.1,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 8,
+            "name": "セフィロ",
+            "odds": 40.6,
+            "stake": 500.0,
+            "meanProbability": 0.036004330486810864,
+            "lowerProbability": 0.027553221728012202,
+            "meanExpectedReturnPercent": 146.17758177645212,
+            "lowerExpectedReturnPercent": 111.86608021572954,
+            "positiveFitFraction": 0.94,
+            "accepted": true,
+            "meanRequiredOdds": 27.8,
+            "conservativeRequiredOdds": 36.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 9,
+            "name": "ナムラコスモス",
+            "odds": 53.5,
+            "stake": 100.0,
+            "meanProbability": 0.02217938363478435,
+            "lowerProbability": 0.01655186462024736,
+            "meanExpectedReturnPercent": 118.65970244609628,
+            "lowerExpectedReturnPercent": 88.55247571832338,
+            "positiveFitFraction": 0.785,
+            "accepted": false,
+            "meanRequiredOdds": 45.1,
+            "conservativeRequiredOdds": 60.5,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 11,
+            "name": "ウイントワイライト",
+            "odds": 32.4,
+            "stake": 100.0,
+            "meanProbability": 0.0351036679558605,
+            "lowerProbability": 0.02686662816167833,
+            "meanExpectedReturnPercent": 113.73588417698801,
+            "lowerExpectedReturnPercent": 87.04787524383778,
+            "positiveFitFraction": 0.805,
+            "accepted": false,
+            "meanRequiredOdds": 28.5,
+            "conservativeRequiredOdds": 37.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 13,
+            "name": "ドロップオブライト",
+            "odds": 20.5,
+            "stake": 0.0,
+            "meanProbability": 0.050536512885702226,
+            "lowerProbability": 0.04010469828994765,
+            "meanExpectedReturnPercent": 103.59985141568956,
+            "lowerExpectedReturnPercent": 82.21463149439268,
+            "positiveFitFraction": 0.7,
+            "accepted": false,
+            "meanRequiredOdds": 19.8,
+            "conservativeRequiredOdds": 25.0,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 700.0,
+        "paid": 0.0,
+        "bankrollAfter": 48300.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_11",
+        "date": "20261220",
+        "bankrollBefore": 48300.0,
+        "tickets": [
+          {
+            "num": 8,
+            "name": "スマートジュリアス",
+            "odds": 17.8,
+            "stake": 700.0,
+            "meanProbability": 0.07133690608664216,
+            "lowerProbability": 0.06907290510189835,
+            "meanExpectedReturnPercent": 126.97969283422304,
+            "lowerExpectedReturnPercent": 122.94977108137908,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.1,
+            "conservativeRequiredOdds": 14.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 700.0,
+        "paid": 12460.0,
+        "bankrollAfter": 60060.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_8",
+        "date": "20261220",
+        "bankrollBefore": 60060.0,
+        "tickets": [
+          {
+            "num": 4,
+            "name": "ザバルガド",
+            "odds": 123.0,
+            "stake": 1000.0,
+            "meanProbability": 0.039071663162271925,
+            "lowerProbability": 0.034004889255691485,
+            "meanExpectedReturnPercent": 480.5814568959447,
+            "lowerExpectedReturnPercent": 418.26013784500526,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 25.6,
+            "conservativeRequiredOdds": 29.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 1000.0,
+        "paid": 0.0,
+        "bankrollAfter": 59060.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_11",
+        "date": "20261220",
+        "bankrollBefore": 59060.0,
+        "tickets": [
+          {
+            "num": 5,
+            "name": "ハワイアンティアレ",
+            "odds": 26.7,
+            "stake": 1000.0,
+            "meanProbability": 0.05693355664444203,
+            "lowerProbability": 0.05479094702534295,
+            "meanExpectedReturnPercent": 152.01259624066023,
+            "lowerExpectedReturnPercent": 146.29182855766567,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 17.6,
+            "conservativeRequiredOdds": 18.3,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 1000.0,
+        "paid": 0.0,
+        "bankrollAfter": 58060.0
+      }
+    ]
+  },
+  {
+    "engine": "shared-six-race-level-v3",
+    "gate": "mean",
+    "fraction": 0.5,
+    "initialBankroll": 50000,
+    "raceCap": 1000,
+    "quotedStarts": 18,
+    "quotedRaces": 7,
+    "purchaseRaces": 5,
+    "spent": 2700.0,
+    "paid": 5340.0,
+    "roiPercent": 197.77777777777777,
+    "finalBankroll": 52640.0,
+    "maxDrawdownYen": 1300.0,
+    "ledger": [
+      {
+        "raceId": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_11",
+        "date": "20261212",
+        "bankrollBefore": 50000.0,
+        "tickets": [
+          {
+            "num": 2,
+            "name": "ムイ",
+            "odds": 66.1,
+            "stake": 800.0,
+            "meanProbability": 0.0483149003116093,
+            "lowerProbability": 0.04551632496680265,
+            "meanExpectedReturnPercent": 319.3614910597375,
+            "lowerExpectedReturnPercent": 300.86290803056545,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.7,
+            "conservativeRequiredOdds": 22.0,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 800.0,
+        "paid": 0.0,
+        "bankrollAfter": 49200.0
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+        "date": "20261219",
+        "bankrollBefore": 49200.0,
+        "tickets": [
+          {
+            "num": 4,
+            "name": "タイセイボーグ",
+            "odds": 13.0,
+            "stake": 0.0,
+            "meanProbability": 0.07824561403227864,
+            "lowerProbability": 0.06662213599518861,
+            "meanExpectedReturnPercent": 101.71929824196224,
+            "lowerExpectedReturnPercent": 86.60877679374519,
+            "positiveFitFraction": 0.765,
+            "accepted": false,
+            "meanRequiredOdds": 12.8,
+            "conservativeRequiredOdds": 15.1,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 8,
+            "name": "セフィロ",
+            "odds": 40.6,
+            "stake": 200.0,
+            "meanProbability": 0.036004330486810864,
+            "lowerProbability": 0.027553221728012202,
+            "meanExpectedReturnPercent": 146.17758177645212,
+            "lowerExpectedReturnPercent": 111.86608021572954,
+            "positiveFitFraction": 0.94,
+            "accepted": true,
+            "meanRequiredOdds": 27.8,
+            "conservativeRequiredOdds": 36.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 9,
+            "name": "ナムラコスモス",
+            "odds": 53.5,
+            "stake": 0.0,
+            "meanProbability": 0.02217938363478435,
+            "lowerProbability": 0.01655186462024736,
+            "meanExpectedReturnPercent": 118.65970244609628,
+            "lowerExpectedReturnPercent": 88.55247571832338,
+            "positiveFitFraction": 0.785,
+            "accepted": false,
+            "meanRequiredOdds": 45.1,
+            "conservativeRequiredOdds": 60.5,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 11,
+            "name": "ウイントワイライト",
+            "odds": 32.4,
+            "stake": 100.0,
+            "meanProbability": 0.0351036679558605,
+            "lowerProbability": 0.02686662816167833,
+            "meanExpectedReturnPercent": 113.73588417698801,
+            "lowerExpectedReturnPercent": 87.04787524383778,
+            "positiveFitFraction": 0.805,
+            "accepted": false,
+            "meanRequiredOdds": 28.5,
+            "conservativeRequiredOdds": 37.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 13,
+            "name": "ドロップオブライト",
+            "odds": 20.5,
+            "stake": 0.0,
+            "meanProbability": 0.050536512885702226,
+            "lowerProbability": 0.04010469828994765,
+            "meanExpectedReturnPercent": 103.59985141568956,
+            "lowerExpectedReturnPercent": 82.21463149439268,
+            "positiveFitFraction": 0.7,
+            "accepted": false,
+            "meanRequiredOdds": 19.8,
+            "conservativeRequiredOdds": 25.0,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 300.0,
+        "paid": 0.0,
+        "bankrollAfter": 48900.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_11",
+        "date": "20261220",
+        "bankrollBefore": 48900.0,
+        "tickets": [
+          {
+            "num": 8,
+            "name": "スマートジュリアス",
+            "odds": 17.8,
+            "stake": 300.0,
+            "meanProbability": 0.07133690608664216,
+            "lowerProbability": 0.06907290510189835,
+            "meanExpectedReturnPercent": 126.97969283422304,
+            "lowerExpectedReturnPercent": 122.94977108137908,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.1,
+            "conservativeRequiredOdds": 14.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 300.0,
+        "paid": 5340.0,
+        "bankrollAfter": 53940.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_8",
+        "date": "20261220",
+        "bankrollBefore": 53940.0,
+        "tickets": [
+          {
+            "num": 4,
+            "name": "ザバルガド",
+            "odds": 123.0,
+            "stake": 800.0,
+            "meanProbability": 0.039071663162271925,
+            "lowerProbability": 0.034004889255691485,
+            "meanExpectedReturnPercent": 480.5814568959447,
+            "lowerExpectedReturnPercent": 418.26013784500526,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 25.6,
+            "conservativeRequiredOdds": 29.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 800.0,
+        "paid": 0.0,
+        "bankrollAfter": 53140.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_11",
+        "date": "20261220",
+        "bankrollBefore": 53140.0,
+        "tickets": [
+          {
+            "num": 5,
+            "name": "ハワイアンティアレ",
+            "odds": 26.7,
+            "stake": 500.0,
+            "meanProbability": 0.05693355664444203,
+            "lowerProbability": 0.05479094702534295,
+            "meanExpectedReturnPercent": 152.01259624066023,
+            "lowerExpectedReturnPercent": 146.29182855766567,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 17.6,
+            "conservativeRequiredOdds": 18.3,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 500.0,
+        "paid": 0.0,
+        "bankrollAfter": 52640.0
+      }
+    ]
+  },
+  {
+    "engine": "shared-six-race-level-v3",
+    "gate": "mean",
+    "fraction": 0.25,
+    "initialBankroll": 50000,
+    "raceCap": 1000,
+    "quotedStarts": 18,
+    "quotedRaces": 7,
+    "purchaseRaces": 5,
+    "spent": 1100.0,
+    "paid": 1780.0,
+    "roiPercent": 161.8181818181818,
+    "finalBankroll": 50680.0,
+    "maxDrawdownYen": 500.0,
+    "ledger": [
+      {
+        "raceId": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_11",
+        "date": "20261212",
+        "bankrollBefore": 50000.0,
+        "tickets": [
+          {
+            "num": 2,
+            "name": "ムイ",
+            "odds": 66.1,
+            "stake": 400.0,
+            "meanProbability": 0.0483149003116093,
+            "lowerProbability": 0.04551632496680265,
+            "meanExpectedReturnPercent": 319.3614910597375,
+            "lowerExpectedReturnPercent": 300.86290803056545,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.7,
+            "conservativeRequiredOdds": 22.0,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 400.0,
+        "paid": 0.0,
+        "bankrollAfter": 49600.0
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+        "date": "20261219",
+        "bankrollBefore": 49600.0,
+        "tickets": [
+          {
+            "num": 4,
+            "name": "タイセイボーグ",
+            "odds": 13.0,
+            "stake": 0.0,
+            "meanProbability": 0.07824561403227864,
+            "lowerProbability": 0.06662213599518861,
+            "meanExpectedReturnPercent": 101.71929824196224,
+            "lowerExpectedReturnPercent": 86.60877679374519,
+            "positiveFitFraction": 0.765,
+            "accepted": false,
+            "meanRequiredOdds": 12.8,
+            "conservativeRequiredOdds": 15.1,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 8,
+            "name": "セフィロ",
+            "odds": 40.6,
+            "stake": 100.0,
+            "meanProbability": 0.036004330486810864,
+            "lowerProbability": 0.027553221728012202,
+            "meanExpectedReturnPercent": 146.17758177645212,
+            "lowerExpectedReturnPercent": 111.86608021572954,
+            "positiveFitFraction": 0.94,
+            "accepted": true,
+            "meanRequiredOdds": 27.8,
+            "conservativeRequiredOdds": 36.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 9,
+            "name": "ナムラコスモス",
+            "odds": 53.5,
+            "stake": 0.0,
+            "meanProbability": 0.02217938363478435,
+            "lowerProbability": 0.01655186462024736,
+            "meanExpectedReturnPercent": 118.65970244609628,
+            "lowerExpectedReturnPercent": 88.55247571832338,
+            "positiveFitFraction": 0.785,
+            "accepted": false,
+            "meanRequiredOdds": 45.1,
+            "conservativeRequiredOdds": 60.5,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 11,
+            "name": "ウイントワイライト",
+            "odds": 32.4,
+            "stake": 0.0,
+            "meanProbability": 0.0351036679558605,
+            "lowerProbability": 0.02686662816167833,
+            "meanExpectedReturnPercent": 113.73588417698801,
+            "lowerExpectedReturnPercent": 87.04787524383778,
+            "positiveFitFraction": 0.805,
+            "accepted": false,
+            "meanRequiredOdds": 28.5,
+            "conservativeRequiredOdds": 37.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 13,
+            "name": "ドロップオブライト",
+            "odds": 20.5,
+            "stake": 0.0,
+            "meanProbability": 0.050536512885702226,
+            "lowerProbability": 0.04010469828994765,
+            "meanExpectedReturnPercent": 103.59985141568956,
+            "lowerExpectedReturnPercent": 82.21463149439268,
+            "positiveFitFraction": 0.7,
+            "accepted": false,
+            "meanRequiredOdds": 19.8,
+            "conservativeRequiredOdds": 25.0,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 100.0,
+        "paid": 0.0,
+        "bankrollAfter": 49500.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_11",
+        "date": "20261220",
+        "bankrollBefore": 49500.0,
+        "tickets": [
+          {
+            "num": 8,
+            "name": "スマートジュリアス",
+            "odds": 17.8,
+            "stake": 100.0,
+            "meanProbability": 0.07133690608664216,
+            "lowerProbability": 0.06907290510189835,
+            "meanExpectedReturnPercent": 126.97969283422304,
+            "lowerExpectedReturnPercent": 122.94977108137908,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.1,
+            "conservativeRequiredOdds": 14.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 100.0,
+        "paid": 1780.0,
+        "bankrollAfter": 51180.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_8",
+        "date": "20261220",
+        "bankrollBefore": 51180.0,
+        "tickets": [
+          {
+            "num": 4,
+            "name": "ザバルガド",
+            "odds": 123.0,
+            "stake": 300.0,
+            "meanProbability": 0.039071663162271925,
+            "lowerProbability": 0.034004889255691485,
+            "meanExpectedReturnPercent": 480.5814568959447,
+            "lowerExpectedReturnPercent": 418.26013784500526,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 25.6,
+            "conservativeRequiredOdds": 29.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 300.0,
+        "paid": 0.0,
+        "bankrollAfter": 50880.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_11",
+        "date": "20261220",
+        "bankrollBefore": 50880.0,
+        "tickets": [
+          {
+            "num": 5,
+            "name": "ハワイアンティアレ",
+            "odds": 26.7,
+            "stake": 200.0,
+            "meanProbability": 0.05693355664444203,
+            "lowerProbability": 0.05479094702534295,
+            "meanExpectedReturnPercent": 152.01259624066023,
+            "lowerExpectedReturnPercent": 146.29182855766567,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 17.6,
+            "conservativeRequiredOdds": 18.3,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 200.0,
+        "paid": 0.0,
+        "bankrollAfter": 50680.0
+      }
+    ]
+  },
+  {
+    "engine": "shared-six-race-level-v3",
+    "gate": "lower10",
+    "fraction": 1,
+    "initialBankroll": 50000,
+    "raceCap": 1000,
+    "quotedStarts": 18,
+    "quotedRaces": 7,
+    "purchaseRaces": 5,
+    "spent": 4200.0,
+    "paid": 12460.0,
+    "roiPercent": 296.6666666666667,
+    "finalBankroll": 58260.0,
+    "maxDrawdownYen": 2000.0,
+    "ledger": [
+      {
+        "raceId": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_11",
+        "date": "20261212",
+        "bankrollBefore": 50000.0,
+        "tickets": [
+          {
+            "num": 2,
+            "name": "ムイ",
+            "odds": 66.1,
+            "stake": 1000.0,
+            "meanProbability": 0.0483149003116093,
+            "lowerProbability": 0.04551632496680265,
+            "meanExpectedReturnPercent": 319.3614910597375,
+            "lowerExpectedReturnPercent": 300.86290803056545,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.7,
+            "conservativeRequiredOdds": 22.0,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 1000.0,
+        "paid": 0.0,
+        "bankrollAfter": 49000.0
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+        "date": "20261219",
+        "bankrollBefore": 49000.0,
+        "tickets": [
+          {
+            "num": 8,
+            "name": "セフィロ",
+            "odds": 40.6,
+            "stake": 500.0,
+            "meanProbability": 0.036004330486810864,
+            "lowerProbability": 0.027553221728012202,
+            "meanExpectedReturnPercent": 146.17758177645212,
+            "lowerExpectedReturnPercent": 111.86608021572954,
+            "positiveFitFraction": 0.94,
+            "accepted": true,
+            "meanRequiredOdds": 27.8,
+            "conservativeRequiredOdds": 36.3,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 500.0,
+        "paid": 0.0,
+        "bankrollAfter": 48500.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_11",
+        "date": "20261220",
+        "bankrollBefore": 48500.0,
+        "tickets": [
+          {
+            "num": 8,
+            "name": "スマートジュリアス",
+            "odds": 17.8,
+            "stake": 700.0,
+            "meanProbability": 0.07133690608664216,
+            "lowerProbability": 0.06907290510189835,
+            "meanExpectedReturnPercent": 126.97969283422304,
+            "lowerExpectedReturnPercent": 122.94977108137908,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.1,
+            "conservativeRequiredOdds": 14.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 700.0,
+        "paid": 12460.0,
+        "bankrollAfter": 60260.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_8",
+        "date": "20261220",
+        "bankrollBefore": 60260.0,
+        "tickets": [
+          {
+            "num": 4,
+            "name": "ザバルガド",
+            "odds": 123.0,
+            "stake": 1000.0,
+            "meanProbability": 0.039071663162271925,
+            "lowerProbability": 0.034004889255691485,
+            "meanExpectedReturnPercent": 480.5814568959447,
+            "lowerExpectedReturnPercent": 418.26013784500526,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 25.6,
+            "conservativeRequiredOdds": 29.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 1000.0,
+        "paid": 0.0,
+        "bankrollAfter": 59260.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_11",
+        "date": "20261220",
+        "bankrollBefore": 59260.0,
+        "tickets": [
+          {
+            "num": 5,
+            "name": "ハワイアンティアレ",
+            "odds": 26.7,
+            "stake": 1000.0,
+            "meanProbability": 0.05693355664444203,
+            "lowerProbability": 0.05479094702534295,
+            "meanExpectedReturnPercent": 152.01259624066023,
+            "lowerExpectedReturnPercent": 146.29182855766567,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 17.6,
+            "conservativeRequiredOdds": 18.3,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 1000.0,
+        "paid": 0.0,
+        "bankrollAfter": 58260.0
+      }
+    ]
+  },
+  {
+    "engine": "shared-six-race-level-v3",
+    "gate": "lower10",
+    "fraction": 0.5,
+    "initialBankroll": 50000,
+    "raceCap": 1000,
+    "quotedStarts": 18,
+    "quotedRaces": 7,
+    "purchaseRaces": 5,
+    "spent": 2600.0,
+    "paid": 5340.0,
+    "roiPercent": 205.38461538461536,
+    "finalBankroll": 52740.0,
+    "maxDrawdownYen": 1300.0,
+    "ledger": [
+      {
+        "raceId": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_11",
+        "date": "20261212",
+        "bankrollBefore": 50000.0,
+        "tickets": [
+          {
+            "num": 2,
+            "name": "ムイ",
+            "odds": 66.1,
+            "stake": 800.0,
+            "meanProbability": 0.0483149003116093,
+            "lowerProbability": 0.04551632496680265,
+            "meanExpectedReturnPercent": 319.3614910597375,
+            "lowerExpectedReturnPercent": 300.86290803056545,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.7,
+            "conservativeRequiredOdds": 22.0,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 800.0,
+        "paid": 0.0,
+        "bankrollAfter": 49200.0
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+        "date": "20261219",
+        "bankrollBefore": 49200.0,
+        "tickets": [
+          {
+            "num": 8,
+            "name": "セフィロ",
+            "odds": 40.6,
+            "stake": 200.0,
+            "meanProbability": 0.036004330486810864,
+            "lowerProbability": 0.027553221728012202,
+            "meanExpectedReturnPercent": 146.17758177645212,
+            "lowerExpectedReturnPercent": 111.86608021572954,
+            "positiveFitFraction": 0.94,
+            "accepted": true,
+            "meanRequiredOdds": 27.8,
+            "conservativeRequiredOdds": 36.3,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 200.0,
+        "paid": 0.0,
+        "bankrollAfter": 49000.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_11",
+        "date": "20261220",
+        "bankrollBefore": 49000.0,
+        "tickets": [
+          {
+            "num": 8,
+            "name": "スマートジュリアス",
+            "odds": 17.8,
+            "stake": 300.0,
+            "meanProbability": 0.07133690608664216,
+            "lowerProbability": 0.06907290510189835,
+            "meanExpectedReturnPercent": 126.97969283422304,
+            "lowerExpectedReturnPercent": 122.94977108137908,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.1,
+            "conservativeRequiredOdds": 14.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 300.0,
+        "paid": 5340.0,
+        "bankrollAfter": 54040.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_8",
+        "date": "20261220",
+        "bankrollBefore": 54040.0,
+        "tickets": [
+          {
+            "num": 4,
+            "name": "ザバルガド",
+            "odds": 123.0,
+            "stake": 800.0,
+            "meanProbability": 0.039071663162271925,
+            "lowerProbability": 0.034004889255691485,
+            "meanExpectedReturnPercent": 480.5814568959447,
+            "lowerExpectedReturnPercent": 418.26013784500526,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 25.6,
+            "conservativeRequiredOdds": 29.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 800.0,
+        "paid": 0.0,
+        "bankrollAfter": 53240.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_11",
+        "date": "20261220",
+        "bankrollBefore": 53240.0,
+        "tickets": [
+          {
+            "num": 5,
+            "name": "ハワイアンティアレ",
+            "odds": 26.7,
+            "stake": 500.0,
+            "meanProbability": 0.05693355664444203,
+            "lowerProbability": 0.05479094702534295,
+            "meanExpectedReturnPercent": 152.01259624066023,
+            "lowerExpectedReturnPercent": 146.29182855766567,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 17.6,
+            "conservativeRequiredOdds": 18.3,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 500.0,
+        "paid": 0.0,
+        "bankrollAfter": 52740.0
+      }
+    ]
+  },
+  {
+    "engine": "shared-six-race-level-v3",
+    "gate": "lower10",
+    "fraction": 0.25,
+    "initialBankroll": 50000,
+    "raceCap": 1000,
+    "quotedStarts": 18,
+    "quotedRaces": 7,
+    "purchaseRaces": 5,
+    "spent": 1100.0,
+    "paid": 1780.0,
+    "roiPercent": 161.8181818181818,
+    "finalBankroll": 50680.0,
+    "maxDrawdownYen": 500.0,
+    "ledger": [
+      {
+        "raceId": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_11",
+        "date": "20261212",
+        "bankrollBefore": 50000.0,
+        "tickets": [
+          {
+            "num": 2,
+            "name": "ムイ",
+            "odds": 66.1,
+            "stake": 400.0,
+            "meanProbability": 0.0483149003116093,
+            "lowerProbability": 0.04551632496680265,
+            "meanExpectedReturnPercent": 319.3614910597375,
+            "lowerExpectedReturnPercent": 300.86290803056545,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.7,
+            "conservativeRequiredOdds": 22.0,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 400.0,
+        "paid": 0.0,
+        "bankrollAfter": 49600.0
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+        "date": "20261219",
+        "bankrollBefore": 49600.0,
+        "tickets": [
+          {
+            "num": 8,
+            "name": "セフィロ",
+            "odds": 40.6,
+            "stake": 100.0,
+            "meanProbability": 0.036004330486810864,
+            "lowerProbability": 0.027553221728012202,
+            "meanExpectedReturnPercent": 146.17758177645212,
+            "lowerExpectedReturnPercent": 111.86608021572954,
+            "positiveFitFraction": 0.94,
+            "accepted": true,
+            "meanRequiredOdds": 27.8,
+            "conservativeRequiredOdds": 36.3,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 100.0,
+        "paid": 0.0,
+        "bankrollAfter": 49500.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_11",
+        "date": "20261220",
+        "bankrollBefore": 49500.0,
+        "tickets": [
+          {
+            "num": 8,
+            "name": "スマートジュリアス",
+            "odds": 17.8,
+            "stake": 100.0,
+            "meanProbability": 0.07133690608664216,
+            "lowerProbability": 0.06907290510189835,
+            "meanExpectedReturnPercent": 126.97969283422304,
+            "lowerExpectedReturnPercent": 122.94977108137908,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.1,
+            "conservativeRequiredOdds": 14.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 100.0,
+        "paid": 1780.0,
+        "bankrollAfter": 51180.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_8",
+        "date": "20261220",
+        "bankrollBefore": 51180.0,
+        "tickets": [
+          {
+            "num": 4,
+            "name": "ザバルガド",
+            "odds": 123.0,
+            "stake": 300.0,
+            "meanProbability": 0.039071663162271925,
+            "lowerProbability": 0.034004889255691485,
+            "meanExpectedReturnPercent": 480.5814568959447,
+            "lowerExpectedReturnPercent": 418.26013784500526,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 25.6,
+            "conservativeRequiredOdds": 29.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 300.0,
+        "paid": 0.0,
+        "bankrollAfter": 50880.0
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_11",
+        "date": "20261220",
+        "bankrollBefore": 50880.0,
+        "tickets": [
+          {
+            "num": 5,
+            "name": "ハワイアンティアレ",
+            "odds": 26.7,
+            "stake": 200.0,
+            "meanProbability": 0.05693355664444203,
+            "lowerProbability": 0.05479094702534295,
+            "meanExpectedReturnPercent": 152.01259624066023,
+            "lowerExpectedReturnPercent": 146.29182855766567,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 17.6,
+            "conservativeRequiredOdds": 18.3,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 200.0,
+        "paid": 0.0,
+        "bankrollAfter": 50680.0
+      }
+    ]
+  },
+  {
+    "engine": "shared-six-v2",
+    "gate": "mean",
+    "fraction": 1,
+    "initialBankroll": 50000,
+    "raceCap": 1000,
+    "quotedStarts": 33,
+    "quotedRaces": 12,
+    "purchaseRaces": 7,
+    "spent": 5900.0,
+    "paid": 0.0,
+    "roiPercent": 0.0,
+    "finalBankroll": 44100.0,
+    "maxDrawdownYen": 5900.0,
+    "ledger": [
+      {
+        "raceId": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_7",
+        "date": "20261114",
+        "bankrollBefore": 50000.0,
+        "tickets": [
+          {
+            "num": 15,
+            "name": "ワールドキッス",
+            "odds": 69.1,
+            "stake": 1000.0,
+            "meanProbability": 0.050483579991956046,
+            "lowerProbability": 0.04756713701906348,
+            "meanExpectedReturnPercent": 348.84153774441626,
+            "lowerExpectedReturnPercent": 328.6889168017287,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 19.9,
+            "conservativeRequiredOdds": 21.1,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 1000.0,
+        "paid": 0.0,
+        "bankrollAfter": 49000.0
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_11",
+        "date": "20261115",
+        "bankrollBefore": 49000.0,
+        "tickets": [
+          {
+            "num": 1,
+            "name": "ラヴァンダ",
+            "odds": 32.0,
+            "stake": 0.0,
+            "meanProbability": 0.05013453855510472,
+            "lowerProbability": 0.04918615799438385,
+            "meanExpectedReturnPercent": 160.4305233763351,
+            "lowerExpectedReturnPercent": 157.3957055820283,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.0,
+            "conservativeRequiredOdds": 20.4,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 5,
+            "name": "ニシノティアモ",
+            "odds": 82.5,
+            "stake": 900.0,
+            "meanProbability": 0.04912614724517908,
+            "lowerProbability": 0.04807873149335135,
+            "meanExpectedReturnPercent": 405.2907147727274,
+            "lowerExpectedReturnPercent": 396.64953482014863,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.4,
+            "conservativeRequiredOdds": 20.8,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 900.0,
+        "paid": 0.0,
+        "bankrollAfter": 48100.0
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_11",
+        "date": "20261122",
+        "bankrollBefore": 48100.0,
+        "tickets": [
+          {
+            "num": 13,
+            "name": "レザベーション",
+            "odds": 83.3,
+            "stake": 900.0,
+            "meanProbability": 0.04220084049878242,
+            "lowerProbability": 0.04007222393114755,
+            "meanExpectedReturnPercent": 351.53300135485756,
+            "lowerExpectedReturnPercent": 333.8016253464591,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 23.7,
+            "conservativeRequiredOdds": 25.0,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 16,
+            "name": "スズハローム",
+            "odds": 40.1,
+            "stake": 0.0,
+            "meanProbability": 0.033651659464671795,
+            "lowerProbability": 0.03106107575499809,
+            "meanExpectedReturnPercent": 134.9431544533339,
+            "lowerExpectedReturnPercent": 124.55491377754234,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 29.8,
+            "conservativeRequiredOdds": 32.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 18,
+            "name": "オフトレイル",
+            "odds": 28.1,
+            "stake": 0.0,
+            "meanProbability": 0.044019549700190265,
+            "lowerProbability": 0.04202507857162837,
+            "meanExpectedReturnPercent": 123.69493465753466,
+            "lowerExpectedReturnPercent": 118.09047078627573,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 22.8,
+            "conservativeRequiredOdds": 23.8,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 900.0,
+        "paid": 0.0,
+        "bankrollAfter": 47200.0
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261122",
+        "bankrollBefore": 47200.0,
+        "tickets": [
+          {
+            "num": 2,
+            "name": "スマートジュリアス",
+            "odds": 60.3,
+            "stake": 900.0,
+            "meanProbability": 0.1484491125847877,
+            "lowerProbability": 0.13730976229567737,
+            "meanExpectedReturnPercent": 895.1481488862698,
+            "lowerExpectedReturnPercent": 827.9778666429345,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 6.8,
+            "conservativeRequiredOdds": 7.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 3,
+            "name": "ワイワイレジェンド",
+            "odds": 24.3,
+            "stake": 0.0,
+            "meanProbability": 0.06742733424298306,
+            "lowerProbability": 0.06521561008981211,
+            "meanExpectedReturnPercent": 163.84842221044883,
+            "lowerExpectedReturnPercent": 158.47393251824343,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.9,
+            "conservativeRequiredOdds": 15.4,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 7,
+            "name": "ペイシャケイプ",
+            "odds": 9.4,
+            "stake": 0.0,
+            "meanProbability": 0.11481706281669869,
+            "lowerProbability": 0.10957709547000674,
+            "meanExpectedReturnPercent": 107.92803904769677,
+            "lowerExpectedReturnPercent": 103.00246974180634,
+            "positiveFitFraction": 0.975,
+            "accepted": true,
+            "meanRequiredOdds": 8.8,
+            "conservativeRequiredOdds": 9.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 13,
+            "name": "ブレーザー",
+            "odds": 67.6,
+            "stake": 0.0,
+            "meanProbability": 0.03905215873134862,
+            "lowerProbability": 0.035350658315086166,
+            "meanExpectedReturnPercent": 263.99259302391664,
+            "lowerExpectedReturnPercent": 238.97045020998246,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 25.7,
+            "conservativeRequiredOdds": 28.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 15,
+            "name": "ブラウンラチェット",
+            "odds": 150.6,
+            "stake": 0.0,
+            "meanProbability": 0.021625622678943676,
+            "lowerProbability": 0.0181431473505751,
+            "meanExpectedReturnPercent": 325.68187754489173,
+            "lowerExpectedReturnPercent": 273.235799099661,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 46.3,
+            "conservativeRequiredOdds": 55.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 16,
+            "name": "ヴィヴァン",
+            "odds": 99.6,
+            "stake": 0.0,
+            "meanProbability": 0.048651780480438216,
+            "lowerProbability": 0.04529489916304384,
+            "meanExpectedReturnPercent": 484.5717335851646,
+            "lowerExpectedReturnPercent": 451.13719566391666,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.6,
+            "conservativeRequiredOdds": 22.1,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 900.0,
+        "paid": 0.0,
+        "bankrollAfter": 46300.0
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261128",
+        "bankrollBefore": 46300.0,
+        "tickets": [
+          {
+            "num": 7,
+            "name": "ウイントワイライト",
+            "odds": 25.5,
+            "stake": 1000.0,
+            "meanProbability": 0.0699815516125189,
+            "lowerProbability": 0.06922084425103867,
+            "meanExpectedReturnPercent": 178.45295661192318,
+            "lowerExpectedReturnPercent": 176.5131528401486,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.3,
+            "conservativeRequiredOdds": 14.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 1000.0,
+        "paid": 0.0,
+        "bankrollAfter": 45300.0
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_7",
+        "date": "20261129",
+        "bankrollBefore": 45300.0,
+        "tickets": [
+          {
+            "num": 12,
+            "name": "ワールドキッス",
+            "odds": 308.6,
+            "stake": 1000.0,
+            "meanProbability": 0.054560079585474465,
+            "lowerProbability": 0.05167140384373398,
+            "meanExpectedReturnPercent": 1683.724056007742,
+            "lowerExpectedReturnPercent": 1594.579522617631,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 18.4,
+            "conservativeRequiredOdds": 19.4,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 1000.0,
+        "paid": 0.0,
+        "bankrollAfter": 44300.0
+      },
+      {
+        "raceId": "race_day-2026-11-30_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261130",
+        "bankrollBefore": 44300.0,
+        "tickets": [
+          {
+            "num": 7,
+            "name": "ジェイエルマスター",
+            "odds": 12.3,
+            "stake": 200.0,
+            "meanProbability": 0.08579803365608027,
+            "lowerProbability": 0.08356976686554068,
+            "meanExpectedReturnPercent": 105.53158139697874,
+            "lowerExpectedReturnPercent": 102.79081324461505,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 11.7,
+            "conservativeRequiredOdds": 12.0,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 200.0,
+        "paid": 0.0,
+        "bankrollAfter": 44100.0
+      }
+    ]
+  },
+  {
+    "engine": "shared-six-v2",
+    "gate": "mean",
+    "fraction": 0.5,
+    "initialBankroll": 50000,
+    "raceCap": 1000,
+    "quotedStarts": 33,
+    "quotedRaces": 12,
+    "purchaseRaces": 7,
+    "spent": 5300.0,
+    "paid": 0.0,
+    "roiPercent": 0.0,
+    "finalBankroll": 44700.0,
+    "maxDrawdownYen": 5300.0,
+    "ledger": [
+      {
+        "raceId": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_7",
+        "date": "20261114",
+        "bankrollBefore": 50000.0,
+        "tickets": [
+          {
+            "num": 15,
+            "name": "ワールドキッス",
+            "odds": 69.1,
+            "stake": 900.0,
+            "meanProbability": 0.050483579991956046,
+            "lowerProbability": 0.04756713701906348,
+            "meanExpectedReturnPercent": 348.84153774441626,
+            "lowerExpectedReturnPercent": 328.6889168017287,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 19.9,
+            "conservativeRequiredOdds": 21.1,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 900.0,
+        "paid": 0.0,
+        "bankrollAfter": 49100.0
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_11",
+        "date": "20261115",
+        "bankrollBefore": 49100.0,
+        "tickets": [
+          {
+            "num": 1,
+            "name": "ラヴァンダ",
+            "odds": 32.0,
+            "stake": 200.0,
+            "meanProbability": 0.05013453855510472,
+            "lowerProbability": 0.04918615799438385,
+            "meanExpectedReturnPercent": 160.4305233763351,
+            "lowerExpectedReturnPercent": 157.3957055820283,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.0,
+            "conservativeRequiredOdds": 20.4,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 5,
+            "name": "ニシノティアモ",
+            "odds": 82.5,
+            "stake": 700.0,
+            "meanProbability": 0.04912614724517908,
+            "lowerProbability": 0.04807873149335135,
+            "meanExpectedReturnPercent": 405.2907147727274,
+            "lowerExpectedReturnPercent": 396.64953482014863,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.4,
+            "conservativeRequiredOdds": 20.8,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 900.0,
+        "paid": 0.0,
+        "bankrollAfter": 48200.0
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_11",
+        "date": "20261122",
+        "bankrollBefore": 48200.0,
+        "tickets": [
+          {
+            "num": 13,
+            "name": "レザベーション",
+            "odds": 83.3,
+            "stake": 600.0,
+            "meanProbability": 0.04220084049878242,
+            "lowerProbability": 0.04007222393114755,
+            "meanExpectedReturnPercent": 351.53300135485756,
+            "lowerExpectedReturnPercent": 333.8016253464591,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 23.7,
+            "conservativeRequiredOdds": 25.0,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 16,
+            "name": "スズハローム",
+            "odds": 40.1,
+            "stake": 100.0,
+            "meanProbability": 0.033651659464671795,
+            "lowerProbability": 0.03106107575499809,
+            "meanExpectedReturnPercent": 134.9431544533339,
+            "lowerExpectedReturnPercent": 124.55491377754234,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 29.8,
+            "conservativeRequiredOdds": 32.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 18,
+            "name": "オフトレイル",
+            "odds": 28.1,
+            "stake": 100.0,
+            "meanProbability": 0.044019549700190265,
+            "lowerProbability": 0.04202507857162837,
+            "meanExpectedReturnPercent": 123.69493465753466,
+            "lowerExpectedReturnPercent": 118.09047078627573,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 22.8,
+            "conservativeRequiredOdds": 23.8,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 800.0,
+        "paid": 0.0,
+        "bankrollAfter": 47400.0
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261122",
+        "bankrollBefore": 47400.0,
+        "tickets": [
+          {
+            "num": 2,
+            "name": "スマートジュリアス",
+            "odds": 60.3,
+            "stake": 800.0,
+            "meanProbability": 0.1484491125847877,
+            "lowerProbability": 0.13730976229567737,
+            "meanExpectedReturnPercent": 895.1481488862698,
+            "lowerExpectedReturnPercent": 827.9778666429345,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 6.8,
+            "conservativeRequiredOdds": 7.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 3,
+            "name": "ワイワイレジェンド",
+            "odds": 24.3,
+            "stake": 0.0,
+            "meanProbability": 0.06742733424298306,
+            "lowerProbability": 0.06521561008981211,
+            "meanExpectedReturnPercent": 163.84842221044883,
+            "lowerExpectedReturnPercent": 158.47393251824343,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.9,
+            "conservativeRequiredOdds": 15.4,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 7,
+            "name": "ペイシャケイプ",
+            "odds": 9.4,
+            "stake": 0.0,
+            "meanProbability": 0.11481706281669869,
+            "lowerProbability": 0.10957709547000674,
+            "meanExpectedReturnPercent": 107.92803904769677,
+            "lowerExpectedReturnPercent": 103.00246974180634,
+            "positiveFitFraction": 0.975,
+            "accepted": true,
+            "meanRequiredOdds": 8.8,
+            "conservativeRequiredOdds": 9.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 13,
+            "name": "ブレーザー",
+            "odds": 67.6,
+            "stake": 0.0,
+            "meanProbability": 0.03905215873134862,
+            "lowerProbability": 0.035350658315086166,
+            "meanExpectedReturnPercent": 263.99259302391664,
+            "lowerExpectedReturnPercent": 238.97045020998246,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 25.7,
+            "conservativeRequiredOdds": 28.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 15,
+            "name": "ブラウンラチェット",
+            "odds": 150.6,
+            "stake": 0.0,
+            "meanProbability": 0.021625622678943676,
+            "lowerProbability": 0.0181431473505751,
+            "meanExpectedReturnPercent": 325.68187754489173,
+            "lowerExpectedReturnPercent": 273.235799099661,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 46.3,
+            "conservativeRequiredOdds": 55.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 16,
+            "name": "ヴィヴァン",
+            "odds": 99.6,
+            "stake": 100.0,
+            "meanProbability": 0.048651780480438216,
+            "lowerProbability": 0.04529489916304384,
+            "meanExpectedReturnPercent": 484.5717335851646,
+            "lowerExpectedReturnPercent": 451.13719566391666,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.6,
+            "conservativeRequiredOdds": 22.1,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 900.0,
+        "paid": 0.0,
+        "bankrollAfter": 46500.0
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261128",
+        "bankrollBefore": 46500.0,
+        "tickets": [
+          {
+            "num": 7,
+            "name": "ウイントワイライト",
+            "odds": 25.5,
+            "stake": 700.0,
+            "meanProbability": 0.0699815516125189,
+            "lowerProbability": 0.06922084425103867,
+            "meanExpectedReturnPercent": 178.45295661192318,
+            "lowerExpectedReturnPercent": 176.5131528401486,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.3,
+            "conservativeRequiredOdds": 14.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 700.0,
+        "paid": 0.0,
+        "bankrollAfter": 45800.0
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_7",
+        "date": "20261129",
+        "bankrollBefore": 45800.0,
+        "tickets": [
+          {
+            "num": 12,
+            "name": "ワールドキッス",
+            "odds": 308.6,
+            "stake": 1000.0,
+            "meanProbability": 0.054560079585474465,
+            "lowerProbability": 0.05167140384373398,
+            "meanExpectedReturnPercent": 1683.724056007742,
+            "lowerExpectedReturnPercent": 1594.579522617631,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 18.4,
+            "conservativeRequiredOdds": 19.4,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 1000.0,
+        "paid": 0.0,
+        "bankrollAfter": 44800.0
+      },
+      {
+        "raceId": "race_day-2026-11-30_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261130",
+        "bankrollBefore": 44800.0,
+        "tickets": [
+          {
+            "num": 7,
+            "name": "ジェイエルマスター",
+            "odds": 12.3,
+            "stake": 100.0,
+            "meanProbability": 0.08579803365608027,
+            "lowerProbability": 0.08356976686554068,
+            "meanExpectedReturnPercent": 105.53158139697874,
+            "lowerExpectedReturnPercent": 102.79081324461505,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 11.7,
+            "conservativeRequiredOdds": 12.0,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 100.0,
+        "paid": 0.0,
+        "bankrollAfter": 44700.0
+      }
+    ]
+  },
+  {
+    "engine": "shared-six-v2",
+    "gate": "mean",
+    "fraction": 0.25,
+    "initialBankroll": 50000,
+    "raceCap": 1000,
+    "quotedStarts": 33,
+    "quotedRaces": 12,
+    "purchaseRaces": 6,
+    "spent": 3100.0,
+    "paid": 0.0,
+    "roiPercent": 0.0,
+    "finalBankroll": 46900.0,
+    "maxDrawdownYen": 3100.0,
+    "ledger": [
+      {
+        "raceId": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_7",
+        "date": "20261114",
+        "bankrollBefore": 50000.0,
+        "tickets": [
+          {
+            "num": 15,
+            "name": "ワールドキッス",
+            "odds": 69.1,
+            "stake": 400.0,
+            "meanProbability": 0.050483579991956046,
+            "lowerProbability": 0.04756713701906348,
+            "meanExpectedReturnPercent": 348.84153774441626,
+            "lowerExpectedReturnPercent": 328.6889168017287,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 19.9,
+            "conservativeRequiredOdds": 21.1,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 400.0,
+        "paid": 0.0,
+        "bankrollAfter": 49600.0
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_11",
+        "date": "20261115",
+        "bankrollBefore": 49600.0,
+        "tickets": [
+          {
+            "num": 1,
+            "name": "ラヴァンダ",
+            "odds": 32.0,
+            "stake": 200.0,
+            "meanProbability": 0.05013453855510472,
+            "lowerProbability": 0.04918615799438385,
+            "meanExpectedReturnPercent": 160.4305233763351,
+            "lowerExpectedReturnPercent": 157.3957055820283,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.0,
+            "conservativeRequiredOdds": 20.4,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 5,
+            "name": "ニシノティアモ",
+            "odds": 82.5,
+            "stake": 400.0,
+            "meanProbability": 0.04912614724517908,
+            "lowerProbability": 0.04807873149335135,
+            "meanExpectedReturnPercent": 405.2907147727274,
+            "lowerExpectedReturnPercent": 396.64953482014863,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.4,
+            "conservativeRequiredOdds": 20.8,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 600.0,
+        "paid": 0.0,
+        "bankrollAfter": 49000.0
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_11",
+        "date": "20261122",
+        "bankrollBefore": 49000.0,
+        "tickets": [
+          {
+            "num": 13,
+            "name": "レザベーション",
+            "odds": 83.3,
+            "stake": 300.0,
+            "meanProbability": 0.04220084049878242,
+            "lowerProbability": 0.04007222393114755,
+            "meanExpectedReturnPercent": 351.53300135485756,
+            "lowerExpectedReturnPercent": 333.8016253464591,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 23.7,
+            "conservativeRequiredOdds": 25.0,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 16,
+            "name": "スズハローム",
+            "odds": 40.1,
+            "stake": 100.0,
+            "meanProbability": 0.033651659464671795,
+            "lowerProbability": 0.03106107575499809,
+            "meanExpectedReturnPercent": 134.9431544533339,
+            "lowerExpectedReturnPercent": 124.55491377754234,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 29.8,
+            "conservativeRequiredOdds": 32.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 18,
+            "name": "オフトレイル",
+            "odds": 28.1,
+            "stake": 100.0,
+            "meanProbability": 0.044019549700190265,
+            "lowerProbability": 0.04202507857162837,
+            "meanExpectedReturnPercent": 123.69493465753466,
+            "lowerExpectedReturnPercent": 118.09047078627573,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 22.8,
+            "conservativeRequiredOdds": 23.8,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 500.0,
+        "paid": 0.0,
+        "bankrollAfter": 48500.0
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261122",
+        "bankrollBefore": 48500.0,
+        "tickets": [
+          {
+            "num": 2,
+            "name": "スマートジュリアス",
+            "odds": 60.3,
+            "stake": 600.0,
+            "meanProbability": 0.1484491125847877,
+            "lowerProbability": 0.13730976229567737,
+            "meanExpectedReturnPercent": 895.1481488862698,
+            "lowerExpectedReturnPercent": 827.9778666429345,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 6.8,
+            "conservativeRequiredOdds": 7.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 3,
+            "name": "ワイワイレジェンド",
+            "odds": 24.3,
+            "stake": 0.0,
+            "meanProbability": 0.06742733424298306,
+            "lowerProbability": 0.06521561008981211,
+            "meanExpectedReturnPercent": 163.84842221044883,
+            "lowerExpectedReturnPercent": 158.47393251824343,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.9,
+            "conservativeRequiredOdds": 15.4,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 7,
+            "name": "ペイシャケイプ",
+            "odds": 9.4,
+            "stake": 0.0,
+            "meanProbability": 0.11481706281669869,
+            "lowerProbability": 0.10957709547000674,
+            "meanExpectedReturnPercent": 107.92803904769677,
+            "lowerExpectedReturnPercent": 103.00246974180634,
+            "positiveFitFraction": 0.975,
+            "accepted": true,
+            "meanRequiredOdds": 8.8,
+            "conservativeRequiredOdds": 9.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 13,
+            "name": "ブレーザー",
+            "odds": 67.6,
+            "stake": 0.0,
+            "meanProbability": 0.03905215873134862,
+            "lowerProbability": 0.035350658315086166,
+            "meanExpectedReturnPercent": 263.99259302391664,
+            "lowerExpectedReturnPercent": 238.97045020998246,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 25.7,
+            "conservativeRequiredOdds": 28.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 15,
+            "name": "ブラウンラチェット",
+            "odds": 150.6,
+            "stake": 0.0,
+            "meanProbability": 0.021625622678943676,
+            "lowerProbability": 0.0181431473505751,
+            "meanExpectedReturnPercent": 325.68187754489173,
+            "lowerExpectedReturnPercent": 273.235799099661,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 46.3,
+            "conservativeRequiredOdds": 55.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 16,
+            "name": "ヴィヴァン",
+            "odds": 99.6,
+            "stake": 100.0,
+            "meanProbability": 0.048651780480438216,
+            "lowerProbability": 0.04529489916304384,
+            "meanExpectedReturnPercent": 484.5717335851646,
+            "lowerExpectedReturnPercent": 451.13719566391666,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.6,
+            "conservativeRequiredOdds": 22.1,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 700.0,
+        "paid": 0.0,
+        "bankrollAfter": 47800.0
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261128",
+        "bankrollBefore": 47800.0,
+        "tickets": [
+          {
+            "num": 7,
+            "name": "ウイントワイライト",
+            "odds": 25.5,
+            "stake": 300.0,
+            "meanProbability": 0.0699815516125189,
+            "lowerProbability": 0.06922084425103867,
+            "meanExpectedReturnPercent": 178.45295661192318,
+            "lowerExpectedReturnPercent": 176.5131528401486,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.3,
+            "conservativeRequiredOdds": 14.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 300.0,
+        "paid": 0.0,
+        "bankrollAfter": 47500.0
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_7",
+        "date": "20261129",
+        "bankrollBefore": 47500.0,
+        "tickets": [
+          {
+            "num": 12,
+            "name": "ワールドキッス",
+            "odds": 308.6,
+            "stake": 600.0,
+            "meanProbability": 0.054560079585474465,
+            "lowerProbability": 0.05167140384373398,
+            "meanExpectedReturnPercent": 1683.724056007742,
+            "lowerExpectedReturnPercent": 1594.579522617631,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 18.4,
+            "conservativeRequiredOdds": 19.4,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 600.0,
+        "paid": 0.0,
+        "bankrollAfter": 46900.0
+      },
+      {
+        "raceId": "race_day-2026-11-30_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261130",
+        "bankrollBefore": 46900.0,
+        "tickets": [
+          {
+            "num": 7,
+            "name": "ジェイエルマスター",
+            "odds": 12.3,
+            "stake": 0.0,
+            "meanProbability": 0.08579803365608027,
+            "lowerProbability": 0.08356976686554068,
+            "meanExpectedReturnPercent": 105.53158139697874,
+            "lowerExpectedReturnPercent": 102.79081324461505,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 11.7,
+            "conservativeRequiredOdds": 12.0,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 0.0,
+        "paid": 0.0,
+        "bankrollAfter": 46900.0
+      }
+    ]
+  },
+  {
+    "engine": "shared-six-v2",
+    "gate": "lower10",
+    "fraction": 1,
+    "initialBankroll": 50000,
+    "raceCap": 1000,
+    "quotedStarts": 33,
+    "quotedRaces": 12,
+    "purchaseRaces": 7,
+    "spent": 5900.0,
+    "paid": 0.0,
+    "roiPercent": 0.0,
+    "finalBankroll": 44100.0,
+    "maxDrawdownYen": 5900.0,
+    "ledger": [
+      {
+        "raceId": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_7",
+        "date": "20261114",
+        "bankrollBefore": 50000.0,
+        "tickets": [
+          {
+            "num": 15,
+            "name": "ワールドキッス",
+            "odds": 69.1,
+            "stake": 1000.0,
+            "meanProbability": 0.050483579991956046,
+            "lowerProbability": 0.04756713701906348,
+            "meanExpectedReturnPercent": 348.84153774441626,
+            "lowerExpectedReturnPercent": 328.6889168017287,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 19.9,
+            "conservativeRequiredOdds": 21.1,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 1000.0,
+        "paid": 0.0,
+        "bankrollAfter": 49000.0
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_11",
+        "date": "20261115",
+        "bankrollBefore": 49000.0,
+        "tickets": [
+          {
+            "num": 1,
+            "name": "ラヴァンダ",
+            "odds": 32.0,
+            "stake": 0.0,
+            "meanProbability": 0.05013453855510472,
+            "lowerProbability": 0.04918615799438385,
+            "meanExpectedReturnPercent": 160.4305233763351,
+            "lowerExpectedReturnPercent": 157.3957055820283,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.0,
+            "conservativeRequiredOdds": 20.4,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 5,
+            "name": "ニシノティアモ",
+            "odds": 82.5,
+            "stake": 900.0,
+            "meanProbability": 0.04912614724517908,
+            "lowerProbability": 0.04807873149335135,
+            "meanExpectedReturnPercent": 405.2907147727274,
+            "lowerExpectedReturnPercent": 396.64953482014863,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.4,
+            "conservativeRequiredOdds": 20.8,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 900.0,
+        "paid": 0.0,
+        "bankrollAfter": 48100.0
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_11",
+        "date": "20261122",
+        "bankrollBefore": 48100.0,
+        "tickets": [
+          {
+            "num": 13,
+            "name": "レザベーション",
+            "odds": 83.3,
+            "stake": 900.0,
+            "meanProbability": 0.04220084049878242,
+            "lowerProbability": 0.04007222393114755,
+            "meanExpectedReturnPercent": 351.53300135485756,
+            "lowerExpectedReturnPercent": 333.8016253464591,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 23.7,
+            "conservativeRequiredOdds": 25.0,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 16,
+            "name": "スズハローム",
+            "odds": 40.1,
+            "stake": 0.0,
+            "meanProbability": 0.033651659464671795,
+            "lowerProbability": 0.03106107575499809,
+            "meanExpectedReturnPercent": 134.9431544533339,
+            "lowerExpectedReturnPercent": 124.55491377754234,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 29.8,
+            "conservativeRequiredOdds": 32.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 18,
+            "name": "オフトレイル",
+            "odds": 28.1,
+            "stake": 0.0,
+            "meanProbability": 0.044019549700190265,
+            "lowerProbability": 0.04202507857162837,
+            "meanExpectedReturnPercent": 123.69493465753466,
+            "lowerExpectedReturnPercent": 118.09047078627573,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 22.8,
+            "conservativeRequiredOdds": 23.8,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 900.0,
+        "paid": 0.0,
+        "bankrollAfter": 47200.0
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261122",
+        "bankrollBefore": 47200.0,
+        "tickets": [
+          {
+            "num": 2,
+            "name": "スマートジュリアス",
+            "odds": 60.3,
+            "stake": 900.0,
+            "meanProbability": 0.1484491125847877,
+            "lowerProbability": 0.13730976229567737,
+            "meanExpectedReturnPercent": 895.1481488862698,
+            "lowerExpectedReturnPercent": 827.9778666429345,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 6.8,
+            "conservativeRequiredOdds": 7.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 3,
+            "name": "ワイワイレジェンド",
+            "odds": 24.3,
+            "stake": 0.0,
+            "meanProbability": 0.06742733424298306,
+            "lowerProbability": 0.06521561008981211,
+            "meanExpectedReturnPercent": 163.84842221044883,
+            "lowerExpectedReturnPercent": 158.47393251824343,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.9,
+            "conservativeRequiredOdds": 15.4,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 7,
+            "name": "ペイシャケイプ",
+            "odds": 9.4,
+            "stake": 0.0,
+            "meanProbability": 0.11481706281669869,
+            "lowerProbability": 0.10957709547000674,
+            "meanExpectedReturnPercent": 107.92803904769677,
+            "lowerExpectedReturnPercent": 103.00246974180634,
+            "positiveFitFraction": 0.975,
+            "accepted": true,
+            "meanRequiredOdds": 8.8,
+            "conservativeRequiredOdds": 9.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 13,
+            "name": "ブレーザー",
+            "odds": 67.6,
+            "stake": 0.0,
+            "meanProbability": 0.03905215873134862,
+            "lowerProbability": 0.035350658315086166,
+            "meanExpectedReturnPercent": 263.99259302391664,
+            "lowerExpectedReturnPercent": 238.97045020998246,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 25.7,
+            "conservativeRequiredOdds": 28.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 15,
+            "name": "ブラウンラチェット",
+            "odds": 150.6,
+            "stake": 0.0,
+            "meanProbability": 0.021625622678943676,
+            "lowerProbability": 0.0181431473505751,
+            "meanExpectedReturnPercent": 325.68187754489173,
+            "lowerExpectedReturnPercent": 273.235799099661,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 46.3,
+            "conservativeRequiredOdds": 55.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 16,
+            "name": "ヴィヴァン",
+            "odds": 99.6,
+            "stake": 0.0,
+            "meanProbability": 0.048651780480438216,
+            "lowerProbability": 0.04529489916304384,
+            "meanExpectedReturnPercent": 484.5717335851646,
+            "lowerExpectedReturnPercent": 451.13719566391666,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.6,
+            "conservativeRequiredOdds": 22.1,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 900.0,
+        "paid": 0.0,
+        "bankrollAfter": 46300.0
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261128",
+        "bankrollBefore": 46300.0,
+        "tickets": [
+          {
+            "num": 7,
+            "name": "ウイントワイライト",
+            "odds": 25.5,
+            "stake": 1000.0,
+            "meanProbability": 0.0699815516125189,
+            "lowerProbability": 0.06922084425103867,
+            "meanExpectedReturnPercent": 178.45295661192318,
+            "lowerExpectedReturnPercent": 176.5131528401486,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.3,
+            "conservativeRequiredOdds": 14.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 1000.0,
+        "paid": 0.0,
+        "bankrollAfter": 45300.0
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_7",
+        "date": "20261129",
+        "bankrollBefore": 45300.0,
+        "tickets": [
+          {
+            "num": 12,
+            "name": "ワールドキッス",
+            "odds": 308.6,
+            "stake": 1000.0,
+            "meanProbability": 0.054560079585474465,
+            "lowerProbability": 0.05167140384373398,
+            "meanExpectedReturnPercent": 1683.724056007742,
+            "lowerExpectedReturnPercent": 1594.579522617631,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 18.4,
+            "conservativeRequiredOdds": 19.4,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 1000.0,
+        "paid": 0.0,
+        "bankrollAfter": 44300.0
+      },
+      {
+        "raceId": "race_day-2026-11-30_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261130",
+        "bankrollBefore": 44300.0,
+        "tickets": [
+          {
+            "num": 7,
+            "name": "ジェイエルマスター",
+            "odds": 12.3,
+            "stake": 200.0,
+            "meanProbability": 0.08579803365608027,
+            "lowerProbability": 0.08356976686554068,
+            "meanExpectedReturnPercent": 105.53158139697874,
+            "lowerExpectedReturnPercent": 102.79081324461505,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 11.7,
+            "conservativeRequiredOdds": 12.0,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 200.0,
+        "paid": 0.0,
+        "bankrollAfter": 44100.0
+      }
+    ]
+  },
+  {
+    "engine": "shared-six-v2",
+    "gate": "lower10",
+    "fraction": 0.5,
+    "initialBankroll": 50000,
+    "raceCap": 1000,
+    "quotedStarts": 33,
+    "quotedRaces": 12,
+    "purchaseRaces": 7,
+    "spent": 5300.0,
+    "paid": 0.0,
+    "roiPercent": 0.0,
+    "finalBankroll": 44700.0,
+    "maxDrawdownYen": 5300.0,
+    "ledger": [
+      {
+        "raceId": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_7",
+        "date": "20261114",
+        "bankrollBefore": 50000.0,
+        "tickets": [
+          {
+            "num": 15,
+            "name": "ワールドキッス",
+            "odds": 69.1,
+            "stake": 900.0,
+            "meanProbability": 0.050483579991956046,
+            "lowerProbability": 0.04756713701906348,
+            "meanExpectedReturnPercent": 348.84153774441626,
+            "lowerExpectedReturnPercent": 328.6889168017287,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 19.9,
+            "conservativeRequiredOdds": 21.1,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 900.0,
+        "paid": 0.0,
+        "bankrollAfter": 49100.0
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_11",
+        "date": "20261115",
+        "bankrollBefore": 49100.0,
+        "tickets": [
+          {
+            "num": 1,
+            "name": "ラヴァンダ",
+            "odds": 32.0,
+            "stake": 200.0,
+            "meanProbability": 0.05013453855510472,
+            "lowerProbability": 0.04918615799438385,
+            "meanExpectedReturnPercent": 160.4305233763351,
+            "lowerExpectedReturnPercent": 157.3957055820283,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.0,
+            "conservativeRequiredOdds": 20.4,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 5,
+            "name": "ニシノティアモ",
+            "odds": 82.5,
+            "stake": 700.0,
+            "meanProbability": 0.04912614724517908,
+            "lowerProbability": 0.04807873149335135,
+            "meanExpectedReturnPercent": 405.2907147727274,
+            "lowerExpectedReturnPercent": 396.64953482014863,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.4,
+            "conservativeRequiredOdds": 20.8,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 900.0,
+        "paid": 0.0,
+        "bankrollAfter": 48200.0
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_11",
+        "date": "20261122",
+        "bankrollBefore": 48200.0,
+        "tickets": [
+          {
+            "num": 13,
+            "name": "レザベーション",
+            "odds": 83.3,
+            "stake": 600.0,
+            "meanProbability": 0.04220084049878242,
+            "lowerProbability": 0.04007222393114755,
+            "meanExpectedReturnPercent": 351.53300135485756,
+            "lowerExpectedReturnPercent": 333.8016253464591,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 23.7,
+            "conservativeRequiredOdds": 25.0,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 16,
+            "name": "スズハローム",
+            "odds": 40.1,
+            "stake": 100.0,
+            "meanProbability": 0.033651659464671795,
+            "lowerProbability": 0.03106107575499809,
+            "meanExpectedReturnPercent": 134.9431544533339,
+            "lowerExpectedReturnPercent": 124.55491377754234,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 29.8,
+            "conservativeRequiredOdds": 32.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 18,
+            "name": "オフトレイル",
+            "odds": 28.1,
+            "stake": 100.0,
+            "meanProbability": 0.044019549700190265,
+            "lowerProbability": 0.04202507857162837,
+            "meanExpectedReturnPercent": 123.69493465753466,
+            "lowerExpectedReturnPercent": 118.09047078627573,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 22.8,
+            "conservativeRequiredOdds": 23.8,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 800.0,
+        "paid": 0.0,
+        "bankrollAfter": 47400.0
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261122",
+        "bankrollBefore": 47400.0,
+        "tickets": [
+          {
+            "num": 2,
+            "name": "スマートジュリアス",
+            "odds": 60.3,
+            "stake": 800.0,
+            "meanProbability": 0.1484491125847877,
+            "lowerProbability": 0.13730976229567737,
+            "meanExpectedReturnPercent": 895.1481488862698,
+            "lowerExpectedReturnPercent": 827.9778666429345,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 6.8,
+            "conservativeRequiredOdds": 7.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 3,
+            "name": "ワイワイレジェンド",
+            "odds": 24.3,
+            "stake": 0.0,
+            "meanProbability": 0.06742733424298306,
+            "lowerProbability": 0.06521561008981211,
+            "meanExpectedReturnPercent": 163.84842221044883,
+            "lowerExpectedReturnPercent": 158.47393251824343,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.9,
+            "conservativeRequiredOdds": 15.4,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 7,
+            "name": "ペイシャケイプ",
+            "odds": 9.4,
+            "stake": 0.0,
+            "meanProbability": 0.11481706281669869,
+            "lowerProbability": 0.10957709547000674,
+            "meanExpectedReturnPercent": 107.92803904769677,
+            "lowerExpectedReturnPercent": 103.00246974180634,
+            "positiveFitFraction": 0.975,
+            "accepted": true,
+            "meanRequiredOdds": 8.8,
+            "conservativeRequiredOdds": 9.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 13,
+            "name": "ブレーザー",
+            "odds": 67.6,
+            "stake": 0.0,
+            "meanProbability": 0.03905215873134862,
+            "lowerProbability": 0.035350658315086166,
+            "meanExpectedReturnPercent": 263.99259302391664,
+            "lowerExpectedReturnPercent": 238.97045020998246,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 25.7,
+            "conservativeRequiredOdds": 28.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 15,
+            "name": "ブラウンラチェット",
+            "odds": 150.6,
+            "stake": 0.0,
+            "meanProbability": 0.021625622678943676,
+            "lowerProbability": 0.0181431473505751,
+            "meanExpectedReturnPercent": 325.68187754489173,
+            "lowerExpectedReturnPercent": 273.235799099661,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 46.3,
+            "conservativeRequiredOdds": 55.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 16,
+            "name": "ヴィヴァン",
+            "odds": 99.6,
+            "stake": 100.0,
+            "meanProbability": 0.048651780480438216,
+            "lowerProbability": 0.04529489916304384,
+            "meanExpectedReturnPercent": 484.5717335851646,
+            "lowerExpectedReturnPercent": 451.13719566391666,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.6,
+            "conservativeRequiredOdds": 22.1,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 900.0,
+        "paid": 0.0,
+        "bankrollAfter": 46500.0
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261128",
+        "bankrollBefore": 46500.0,
+        "tickets": [
+          {
+            "num": 7,
+            "name": "ウイントワイライト",
+            "odds": 25.5,
+            "stake": 700.0,
+            "meanProbability": 0.0699815516125189,
+            "lowerProbability": 0.06922084425103867,
+            "meanExpectedReturnPercent": 178.45295661192318,
+            "lowerExpectedReturnPercent": 176.5131528401486,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.3,
+            "conservativeRequiredOdds": 14.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 700.0,
+        "paid": 0.0,
+        "bankrollAfter": 45800.0
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_7",
+        "date": "20261129",
+        "bankrollBefore": 45800.0,
+        "tickets": [
+          {
+            "num": 12,
+            "name": "ワールドキッス",
+            "odds": 308.6,
+            "stake": 1000.0,
+            "meanProbability": 0.054560079585474465,
+            "lowerProbability": 0.05167140384373398,
+            "meanExpectedReturnPercent": 1683.724056007742,
+            "lowerExpectedReturnPercent": 1594.579522617631,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 18.4,
+            "conservativeRequiredOdds": 19.4,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 1000.0,
+        "paid": 0.0,
+        "bankrollAfter": 44800.0
+      },
+      {
+        "raceId": "race_day-2026-11-30_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261130",
+        "bankrollBefore": 44800.0,
+        "tickets": [
+          {
+            "num": 7,
+            "name": "ジェイエルマスター",
+            "odds": 12.3,
+            "stake": 100.0,
+            "meanProbability": 0.08579803365608027,
+            "lowerProbability": 0.08356976686554068,
+            "meanExpectedReturnPercent": 105.53158139697874,
+            "lowerExpectedReturnPercent": 102.79081324461505,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 11.7,
+            "conservativeRequiredOdds": 12.0,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 100.0,
+        "paid": 0.0,
+        "bankrollAfter": 44700.0
+      }
+    ]
+  },
+  {
+    "engine": "shared-six-v2",
+    "gate": "lower10",
+    "fraction": 0.25,
+    "initialBankroll": 50000,
+    "raceCap": 1000,
+    "quotedStarts": 33,
+    "quotedRaces": 12,
+    "purchaseRaces": 6,
+    "spent": 3100.0,
+    "paid": 0.0,
+    "roiPercent": 0.0,
+    "finalBankroll": 46900.0,
+    "maxDrawdownYen": 3100.0,
+    "ledger": [
+      {
+        "raceId": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_7",
+        "date": "20261114",
+        "bankrollBefore": 50000.0,
+        "tickets": [
+          {
+            "num": 15,
+            "name": "ワールドキッス",
+            "odds": 69.1,
+            "stake": 400.0,
+            "meanProbability": 0.050483579991956046,
+            "lowerProbability": 0.04756713701906348,
+            "meanExpectedReturnPercent": 348.84153774441626,
+            "lowerExpectedReturnPercent": 328.6889168017287,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 19.9,
+            "conservativeRequiredOdds": 21.1,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 400.0,
+        "paid": 0.0,
+        "bankrollAfter": 49600.0
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_11",
+        "date": "20261115",
+        "bankrollBefore": 49600.0,
+        "tickets": [
+          {
+            "num": 1,
+            "name": "ラヴァンダ",
+            "odds": 32.0,
+            "stake": 200.0,
+            "meanProbability": 0.05013453855510472,
+            "lowerProbability": 0.04918615799438385,
+            "meanExpectedReturnPercent": 160.4305233763351,
+            "lowerExpectedReturnPercent": 157.3957055820283,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.0,
+            "conservativeRequiredOdds": 20.4,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 5,
+            "name": "ニシノティアモ",
+            "odds": 82.5,
+            "stake": 400.0,
+            "meanProbability": 0.04912614724517908,
+            "lowerProbability": 0.04807873149335135,
+            "meanExpectedReturnPercent": 405.2907147727274,
+            "lowerExpectedReturnPercent": 396.64953482014863,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.4,
+            "conservativeRequiredOdds": 20.8,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 600.0,
+        "paid": 0.0,
+        "bankrollAfter": 49000.0
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_11",
+        "date": "20261122",
+        "bankrollBefore": 49000.0,
+        "tickets": [
+          {
+            "num": 13,
+            "name": "レザベーション",
+            "odds": 83.3,
+            "stake": 300.0,
+            "meanProbability": 0.04220084049878242,
+            "lowerProbability": 0.04007222393114755,
+            "meanExpectedReturnPercent": 351.53300135485756,
+            "lowerExpectedReturnPercent": 333.8016253464591,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 23.7,
+            "conservativeRequiredOdds": 25.0,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 16,
+            "name": "スズハローム",
+            "odds": 40.1,
+            "stake": 100.0,
+            "meanProbability": 0.033651659464671795,
+            "lowerProbability": 0.03106107575499809,
+            "meanExpectedReturnPercent": 134.9431544533339,
+            "lowerExpectedReturnPercent": 124.55491377754234,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 29.8,
+            "conservativeRequiredOdds": 32.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 18,
+            "name": "オフトレイル",
+            "odds": 28.1,
+            "stake": 100.0,
+            "meanProbability": 0.044019549700190265,
+            "lowerProbability": 0.04202507857162837,
+            "meanExpectedReturnPercent": 123.69493465753466,
+            "lowerExpectedReturnPercent": 118.09047078627573,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 22.8,
+            "conservativeRequiredOdds": 23.8,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 500.0,
+        "paid": 0.0,
+        "bankrollAfter": 48500.0
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261122",
+        "bankrollBefore": 48500.0,
+        "tickets": [
+          {
+            "num": 2,
+            "name": "スマートジュリアス",
+            "odds": 60.3,
+            "stake": 600.0,
+            "meanProbability": 0.1484491125847877,
+            "lowerProbability": 0.13730976229567737,
+            "meanExpectedReturnPercent": 895.1481488862698,
+            "lowerExpectedReturnPercent": 827.9778666429345,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 6.8,
+            "conservativeRequiredOdds": 7.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 3,
+            "name": "ワイワイレジェンド",
+            "odds": 24.3,
+            "stake": 0.0,
+            "meanProbability": 0.06742733424298306,
+            "lowerProbability": 0.06521561008981211,
+            "meanExpectedReturnPercent": 163.84842221044883,
+            "lowerExpectedReturnPercent": 158.47393251824343,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.9,
+            "conservativeRequiredOdds": 15.4,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 7,
+            "name": "ペイシャケイプ",
+            "odds": 9.4,
+            "stake": 0.0,
+            "meanProbability": 0.11481706281669869,
+            "lowerProbability": 0.10957709547000674,
+            "meanExpectedReturnPercent": 107.92803904769677,
+            "lowerExpectedReturnPercent": 103.00246974180634,
+            "positiveFitFraction": 0.975,
+            "accepted": true,
+            "meanRequiredOdds": 8.8,
+            "conservativeRequiredOdds": 9.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 13,
+            "name": "ブレーザー",
+            "odds": 67.6,
+            "stake": 0.0,
+            "meanProbability": 0.03905215873134862,
+            "lowerProbability": 0.035350658315086166,
+            "meanExpectedReturnPercent": 263.99259302391664,
+            "lowerExpectedReturnPercent": 238.97045020998246,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 25.7,
+            "conservativeRequiredOdds": 28.3,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 15,
+            "name": "ブラウンラチェット",
+            "odds": 150.6,
+            "stake": 0.0,
+            "meanProbability": 0.021625622678943676,
+            "lowerProbability": 0.0181431473505751,
+            "meanExpectedReturnPercent": 325.68187754489173,
+            "lowerExpectedReturnPercent": 273.235799099661,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 46.3,
+            "conservativeRequiredOdds": 55.2,
+            "notPosteriorProfitProbability": true
+          },
+          {
+            "num": 16,
+            "name": "ヴィヴァン",
+            "odds": 99.6,
+            "stake": 100.0,
+            "meanProbability": 0.048651780480438216,
+            "lowerProbability": 0.04529489916304384,
+            "meanExpectedReturnPercent": 484.5717335851646,
+            "lowerExpectedReturnPercent": 451.13719566391666,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 20.6,
+            "conservativeRequiredOdds": 22.1,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 700.0,
+        "paid": 0.0,
+        "bankrollAfter": 47800.0
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261128",
+        "bankrollBefore": 47800.0,
+        "tickets": [
+          {
+            "num": 7,
+            "name": "ウイントワイライト",
+            "odds": 25.5,
+            "stake": 300.0,
+            "meanProbability": 0.0699815516125189,
+            "lowerProbability": 0.06922084425103867,
+            "meanExpectedReturnPercent": 178.45295661192318,
+            "lowerExpectedReturnPercent": 176.5131528401486,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 14.3,
+            "conservativeRequiredOdds": 14.5,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 300.0,
+        "paid": 0.0,
+        "bankrollAfter": 47500.0
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_7",
+        "date": "20261129",
+        "bankrollBefore": 47500.0,
+        "tickets": [
+          {
+            "num": 12,
+            "name": "ワールドキッス",
+            "odds": 308.6,
+            "stake": 600.0,
+            "meanProbability": 0.054560079585474465,
+            "lowerProbability": 0.05167140384373398,
+            "meanExpectedReturnPercent": 1683.724056007742,
+            "lowerExpectedReturnPercent": 1594.579522617631,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 18.4,
+            "conservativeRequiredOdds": 19.4,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 600.0,
+        "paid": 0.0,
+        "bankrollAfter": 46900.0
+      },
+      {
+        "raceId": "race_day-2026-11-30_%E6%9D%B1%E4%BA%AC_11",
+        "date": "20261130",
+        "bankrollBefore": 46900.0,
+        "tickets": [
+          {
+            "num": 7,
+            "name": "ジェイエルマスター",
+            "odds": 12.3,
+            "stake": 0.0,
+            "meanProbability": 0.08579803365608027,
+            "lowerProbability": 0.08356976686554068,
+            "meanExpectedReturnPercent": 105.53158139697874,
+            "lowerExpectedReturnPercent": 102.79081324461505,
+            "positiveFitFraction": 1.0,
+            "accepted": true,
+            "meanRequiredOdds": 11.7,
+            "conservativeRequiredOdds": 12.0,
+            "notPosteriorProfitProbability": true
+          }
+        ],
+        "spent": 0.0,
+        "paid": 0.0,
+        "bankrollAfter": 46900.0
+      }
+    ]
+  }
+]
