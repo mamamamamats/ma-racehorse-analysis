@@ -1,27 +1,26 @@
-/* Optional public score-to-ticket panel; static reference and in-memory manual odds only. */
+/* Automatic display of offline-analyzed purchase conditions. No odds inputs or live analysis. */
 (()=>{
  'use strict';
- let reference=null,loading=false,error='',context=null,identity='',odds={};
- const options={targetPercent:100,conservative:true,budget:600,objective:'profit',filter:'all'};
+ let catalog=null,pending=null,error='',context=null;
  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const pct=v=>Number.isFinite(v)?(100*v).toFixed(1)+'%':'—';
- const state=window.TicketAdvisorUI={};
- state.html=input=>{const next=JSON.stringify([input.raceId,input.date,input.engineVersion,input.standard,input.fieldSize,input.horses.map(h=>[h.num,h.score])]);if(next!==identity){identity=next;odds={};}context=input;return '<section class="pa-panel" id="ticketAdvisorPanel">'+body()+'</section>';};
  function body(){
-  let text='<h3>スコアから馬券を比較</h3><p class="pa-muted">各馬のスコアと点差に近い過去レースから、単勝・複勝・ワイド・馬連を比較します。印に限定しません。オッズが必要倍率を下回る買い目は見送り候補です。</p>';
-  if(!reference)return text+'<button type="button" class="pa-btn" data-ticket-action="load" '+(loading?'disabled':'')+'>'+(loading?'比較資料を読み込み中…':'必要オッズを調べる')+'</button>'+(error?'<p role="alert">'+esc(error)+'</p>':'');
-  const result=window.TicketAdvisorModel.analyze(context,reference,{...options,odds});
-  if(result.held)return text+'<p role="status">'+esc(result.held)+'</p>';
-  text+='<div class="pa-toolbar"><label>目標の推定回収率（%） <input data-ticket-setting="targetPercent" aria-label="目標の推定回収率" type="number" min="100" max="300" step="1" value="'+options.targetPercent+'" style="width:6em"></label><label><input data-ticket-setting="conservative" type="checkbox" '+(options.conservative?'checked':'')+'> 慎重な必要オッズを使う</label></div>';
-  text+='<p class="pa-muted">比較 '+result.neighbors.length+'レース／資料は'+esc(reference.dataThrough)+'まで。最大上位5頭を比較。推定回収率が目標を超える0.1倍刻みの最低倍率を表示します。複勝・ワイドが幅表示の場合は下限オッズを入力してください。</p>';
-  text+='<label>表示する券種 <select data-ticket-setting="filter" aria-label="表示する券種">'+[['all','すべて'],['single','単勝・複勝'],['wide','ワイド'],['quinella','馬連']].map(([v,l])=>'<option value="'+v+'" '+(options.filter===v?'selected':'')+'>'+l+'</option>').join('')+'</select></label><p class="pa-muted">数字は馬番です。表は横にスクロールできます。</p><div style="overflow-x:auto"><table style="width:100%;min-width:640px"><thead><tr><th>買い目</th><th>的中率・件数</th><th>必要倍率以上</th><th>確認したオッズ</th><th>判定</th></tr></thead><tbody>'+result.tickets.filter(t=>options.filter==='all'||(options.filter==='single'?['win','place'].includes(t.type):t.type===options.filter)).map(t=>'<tr><td>'+esc(t.label)+'<br><small>'+t.nums.map(n=>{const h=context.horses.find(h=>h.num===n),top=Math.max(...context.horses.filter(h=>Number.isFinite(h.score)).map(h=>h.score));return esc(h.name||n+'番')+' '+h.score.toFixed(2)+'点（首位差'+(top-h.score).toFixed(2)+'）';}).join(' ／ ')+'</small></td><td>'+pct(t.probability)+'<br><small>'+t.hits+'/'+t.total+'R'+(t.interval?' ／ 95%範囲 '+pct(t.interval[0])+'〜'+pct(t.interval[1]):'')+'</small></td><td>'+(t.requiredOdds==null?'推定不足':t.requiredOdds.toFixed(1)+'倍')+'</td><td><input type="number" min="1" step="0.1" data-ticket-odds="'+esc(t.key)+'" aria-label="'+esc(t.label)+'のオッズ" value="'+esc(odds[t.key]??'')+'" style="width:6em"></td><td>'+esc(t.status)+(t.odds&&t.supported?'<br><small>平均推定 '+t.expectedReturnPercent.toFixed(1)+'%</small>':'')+'</td></tr>').join('')+'</tbody></table></div>';
-  text+='<p class="pa-muted">慎重な倍率は的中率の95%範囲の下限から計算します。比較30レース未満または的中3回未満は判定保留です。0回を勝率0%の確定判断には使いません。</p><h4>入力オッズで組み合わせを比較</h4><div class="pa-toolbar"><label>予算（円） <input data-ticket-setting="budget" aria-label="馬券比較の予算" type="number" min="100" step="100" value="'+options.budget+'" style="width:7em"></label><label>比較の優先 <select data-ticket-setting="objective" aria-label="組み合わせ比較の優先"><option value="profit" '+(options.objective==='profit'?'selected':'')+'>収支プラス頻度</option><option value="return" '+(options.objective==='return'?'selected':'')+'>推定回収率</option></select></label></div>';
-  const sets=window.TicketAdvisorModel.portfolios(result,options);
-  text+=sets.length?'<ol>'+sets.map(s=>'<li>'+s.tickets.map(t=>esc(t.label)+' '+t.amount.toLocaleString()+'円').join(' ＋ ')+'<br><small>平均推定回収率 '+s.expectedReturnPercent.toFixed(1)+'% ／ 収支プラス '+s.profitPercent.toFixed(1)+'% ／ 収支マイナス '+s.lossPercent.toFixed(1)+'%</small></li>').join('')+'</ol>':'<p>条件を達成した入力済みの買い目がないため、組み合わせは提案しません。</p>';
-  text+='<p class="pa-muted">比較は条件達成した買い目の推定回収率上位12件から最大3件、同じ予算で試算します。配分は均等を基本に100円単位、端数は推定回収率の高い買い目へ。BOXも各組合せを個別に判定し、全組が揃う場合のみ相当するセットになります。表示は今回の入力オッズを同じ過去照合結果に当てた参考試算で、過去の実購入回収率や将来の利益保証ではありません。オッズ・購入額は端末内の一時入力で、DB保存・自動購入は行いません。</p><details><summary>比較方法と対象</summary><p>同じ採点方式で上位スコアと首位からの点差が近い最大50レースを、結果を見ずに選びます。頭数±2、採点割合±20ポイント、スコア形状の距離1.25点以内。未評価が20%超、同点で順位対応が決まらない場合、変更した採点条件は保留。過去開催ではその開催より前の資料だけを使います。各買い目の同時的中を同じ照合レースで数え、馬の確率を掛け合わせません。件数の基準や距離は初期設定で、利益を最大化するよう学習した値ではありません。発走前保存・未知レースでの利益を検証済みのモデルではありません。</p></details>';
-  return text;
+  const heading='<h3>オッズ条件付きの購入候補</h3>';
+  if(error)return heading+'<p role="status">購入条件の表示資料を読み込めませんでした。ページを再読み込みしてください。</p>';
+  if(!catalog)return heading+'<p role="status">分析済みの購入条件を読み込み中…</p>';
+  const result=window.TicketAdvisorModel.lookup(context,catalog);
+  if(result.held)return heading+'<p role="status">'+esc(result.held)+'</p>';
+  const groups=[['win','単勝'],['place','複勝'],['wide','ワイド'],['quinella','馬連']];
+  let html=heading+'<p class="pa-muted">過去の分析済みパターンに照らした条件です。表示倍率以上なら購入候補、下回る場合は見送りです。現在オッズは未連携のため、実際の購入可否は未判定です。</p>';
+  html+='<p class="pa-muted">現在の上位スコア '+context.horses.filter(h=>Number.isFinite(h.score)).sort((a,b)=>b.score-a.score).slice(0,5).map(h=>h.score.toFixed(2)).join(' → ')+'点 ／ 対応する分析の比較件数 '+result.sampleCount+'レース</p>';
+  for(const [type,label]of groups){const tickets=result.tickets.filter(t=>t.type===type);if(!tickets.length)continue;html+='<h4>'+label+'</h4><ul>'+tickets.map(t=>{
+   const horses=t.horses.map(h=>esc(h.num+'番 '+h.name)).join(' ― '),rateName=type==='win'?'推定勝率':'推定的中率';
+   return '<li style="margin-bottom:12px"><strong>'+horses+'の'+label+'：'+t.requiredOdds.toFixed(1)+'倍以上なら購入候補</strong><br><small class="pa-muted">'+rateName+' '+pct(t.probability)+'（'+t.hits+'/'+t.total+'例） ／ '+t.horses.map(h=>h.num+'番 '+h.score.toFixed(2)+'点・首位差'+h.gap.toFixed(2)+'点').join('、')+'</small></li>';
+  }).join('')+'</ul>';}
+  html+='<p class="pa-muted">複勝・ワイドは下限オッズで判断します。倍率条件を満たす買い目が複数あれば併用候補ですが、オッズ未確認の買い目を足してBOXやセットにはしません。推定に基づく目安で、将来の利益を確認済みの推奨ではありません。</p><details><summary>表示の根拠</summary><p>すでに分析・保存したスコアと首位差のパターンから最も近いものを表示しています。この画面で勝率を学習・集計し直すことはありません。資料は'+esc(catalog.dataThrough)+'まで。同じ採点方式・頭数±2・採点割合±20ポイントの範囲で、上位スコアの並びが近いパターンだけに対応付けます。必要倍率は推定回収率100%を超える最低0.1倍刻み。事例不足・対応パターンなし・同点で順位不明の場合は候補を作りません。</p></details>';
+  return html;
  }
  function refresh(){const el=document.getElementById('ticketAdvisorPanel');if(el&&context)el.innerHTML=body();}
- document.addEventListener('click',async e=>{if(!e.target.closest('[data-ticket-action="load"]')||loading)return;loading=true;error='';refresh();try{const r=await fetch(new URL('ticket-advisor-reference.json',document.baseURI));if(!r.ok)throw Error('比較資料を読み込めませんでした。');const data=await r.json();if(data.schemaVersion!==1||!Array.isArray(data.cases))throw Error('比較資料の形式を確認できません。');reference=data;}catch(err){error=err.message;}finally{loading=false;refresh();}});
- document.addEventListener('change',e=>{const t=e.target;if(!t.closest('#ticketAdvisorPanel'))return;if(t.dataset.ticketOdds){odds[t.dataset.ticketOdds]=t.value;}else if(t.dataset.ticketSetting){const k=t.dataset.ticketSetting;options[k]=k==='conservative'?t.checked:['objective','filter'].includes(k)?t.value:k==='targetPercent'?Math.min(300,Math.max(100,Number(t.value)||100)):Math.min(100000,Math.max(100,Math.floor((Number(t.value)||600)/100)*100));}refresh();});
+ function load(){if(catalog||pending)return;pending=(async()=>{try{const r=await fetch(new URL('ticket-advisor-catalog.json?v=20261228-auto1',document.baseURI));if(!r.ok)throw Error('catalog unavailable');const data=await r.json();if(data.schemaVersion!==2||!Array.isArray(data.patterns))throw Error('invalid catalog');catalog=data;error='';}catch(e){error=e.message;}finally{pending=null;refresh();}})();}
+ window.TicketAdvisorUI={html(input){context=input;if(!catalog&&!error)load();return '<section class="pa-panel" id="ticketAdvisorPanel">'+body()+'</section>';}};
 })();
