@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-28T11:19:04.001359+00:00",
+  "base": "https://mamamamamats.github.io/ma-racehorse-analysis/",
+  "allMatch": true,
+  "deploymentStatus": "completed",
+  "deploymentConclusion": "success",
+  "deploymentUrl": "https://github.com/mamamamamats/ma-racehorse-analysis/actions/runs/52283759828",
+  "files": [
+    {
+      "path": "index.html",
+      "matches": true,
+      "sha256": "33b549e5150fc1a5920ac82bf781402f485faf6e1c020eeb3ccb6ebef53e45aa"
+    },
+    {
+      "path": "ticket-advisor-model.js",
+      "matches": true,
+      "sha256": "510fcd5b5cb4e87141e94e32049d84d1d61536acda299ce66fe2e58fe9209c8b"
+    },
+    {
+      "path": "ticket-advisor-ui.js",
+      "matches": true,
+      "sha256": "fa8406dd5ac7cf3287311122457378f894e7fcdfdbd35abd39623f6b10e3703d"
+    },
+    {
+      "path": "ticket-advisor-catalog.json",
+      "matches": true,
+      "sha256": "9f12b98ddbf005637c4b6cb0283d018925402948b9b2a7535d291828766dae37"
+    },
+    {
+      "path": "public-release.json",
+      "matches": true,
+      "sha256": "cd328b6039f86fa557e63c2b4e019e47696e2038ce2ca823b59122a9f1690298"
+    },
+    {
+      "path": "public-refresh.js",
+      "matches": true,
+      "sha256": "04a5aa73136f5105407a4e028bcebaba2113094352212a9cf5ddc01a569ed26f"
+    }
+  ],
+  "dbReads": 0,
+  "dbWrites": 0
+}
