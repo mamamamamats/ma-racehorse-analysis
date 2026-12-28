@@ -1,0 +1,170 @@
+{
+  "source": "maintenance/prediction-research/20261227-combined-all-results/all-horse-trials.csv.gz",
+  "sourceSha256": "e1aa89038f699fce8557226c466773865b7541e977a1f01a7a3d79acc64d399b",
+  "sourceInputsVerified": [
+    {
+      "path": "prediction-data/predictions/2026-10-07f5b388b00b150b.json",
+      "sha256": "07f5b388b00b150b0b9b233887eaf62bac9d0272b4748c7e9065b4fe0df8863b"
+    },
+    {
+      "path": "prediction-data/predictions/2026-11-90f8488af7b56892.json",
+      "sha256": "90f8488af7b56892607a8603d660724d416b0b2ca704dd8355d19c06f5d6966e"
+    },
+    {
+      "path": "prediction-data/predictions/2026-12-fa72c231f7a1b625.json",
+      "sha256": "fa72c231f7a1b625ed98ede6f763f9754cf9c687e4427addd4b7bf67f0f0822c"
+    },
+    {
+      "path": "prediction-data/raceResults/2026-10-257540e56a28f828.json",
+      "sha256": "257540e56a28f828c760f916b7c8ae0814dedb28cbe6bc9b3acfa44a4ef42d90"
+    },
+    {
+      "path": "prediction-data/raceResults/2026-11-781e439621a7eeb9.json",
+      "sha256": "781e439621a7eeb9730964ee8527f94d8850ba273a3c745e1cf1440c2282c466"
+    },
+    {
+      "path": "prediction-data/raceResults/2026-12-1e87cba804ea2e77.json",
+      "sha256": "1e87cba804ea2e77e574a6ab20e9595459e6c4389b3b52c94c98020acea5bbf3"
+    }
+  ],
+  "gitCommit": "261905df800ebc23e9009fe8309e160e929965f7",
+  "dateRange": [
+    "20261004",
+    "20261227"
+  ],
+  "races": 298,
+  "horses": 3637,
+  "scopes": {
+    "current_v3": {
+      "horses": 1288,
+      "races": 101,
+      "wins": 97,
+      "top3": 287,
+      "win_pct": 7.531055900621118,
+      "top3_pct": 22.282608695652172,
+      "win_wilson95": [
+        0.06212783685125984,
+        0.09101901988555766
+      ],
+      "top3_wilson95": [
+        0.2009426662036135,
+        0.24635793316575366
+      ],
+      "win_break_even_odds": 13.278350515463917,
+      "top3_reference_inverse": 4.487804878048781,
+      "sample_status": "参考集計",
+      "win_settled_horses": 1288,
+      "win_roi_pct": 67.77173913043478,
+      "place_settled_horses": 1288,
+      "place_roi_pct": 77.11180124223603,
+      "win_race_bootstrap95": [
+        0.07079907264629619,
+        0.07943633565822301
+      ],
+      "top3_race_bootstrap95": [
+        0.2115049751243781,
+        0.2340971846809339
+      ]
+    },
+    "old_v2": {
+      "horses": 1830,
+      "races": 151,
+      "wins": 138,
+      "top3": 407,
+      "win_pct": 7.540983606557377,
+      "top3_pct": 22.240437158469945,
+      "win_wilson95": [
+        0.06418131142092194,
+        0.08841719019690848
+      ],
+      "top3_wilson95": [
+        0.20394361410217543,
+        0.24202812183329153
+      ],
+      "win_break_even_odds": 13.26086956521739,
+      "top3_reference_inverse": 4.496314496314496,
+      "sample_status": "参考集計",
+      "win_settled_horses": 1830,
+      "win_roi_pct": 58.27322404371585,
+      "place_settled_horses": 1830,
+      "place_roi_pct": 69.45901639344262,
+      "win_race_bootstrap95": [
+        0.07069426772012175,
+        0.0799220160846642
+      ],
+      "top3_race_bootstrap95": [
+        0.21331188951818109,
+        0.23185413459644713
+      ]
+    },
+    "old_v1": {
+      "horses": 519,
+      "races": 46,
+      "wins": 42,
+      "top3": 124,
+      "win_pct": 8.092485549132949,
+      "top3_pct": 23.892100192678228,
+      "win_wilson95": [
+        0.06042550234773557,
+        0.10758232744224848
+      ],
+      "top3_wilson95": [
+        0.2042374287292999,
+        0.2774410123582534
+      ],
+      "win_break_even_odds": 12.357142857142858,
+      "top3_reference_inverse": 4.185483870967742,
+      "sample_status": "参考集計",
+      "win_settled_horses": 0,
+      "win_roi_pct": null,
+      "place_settled_horses": 0,
+      "place_roi_pct": null,
+      "win_race_bootstrap95": [
+        0.07148778359511343,
+        0.09073908375089478
+      ],
+      "top3_race_bootstrap95": [
+        0.21349034481108373,
+        0.2609612362493452
+      ]
+    },
+    "all_mixed_reference": {
+      "horses": 3637,
+      "races": 298,
+      "wins": 277,
+      "top3": 818,
+      "win_pct": 7.616167170745119,
+      "top3_pct": 22.491064063788837,
+      "win_wilson95": [
+        0.06798111359299824,
+        0.08523661509145392
+      ],
+      "top3_wilson95": [
+        0.2116356464502685,
+        0.23876612944904668
+      ],
+      "win_break_even_odds": 13.129963898916968,
+      "top3_reference_inverse": 4.446210268948655,
+      "sample_status": "参考集計",
+      "win_settled_horses": 3118,
+      "win_roi_pct": 62.19692110327133,
+      "place_settled_horses": 3118,
+      "place_roi_pct": 72.62026940346377,
+      "win_race_bootstrap95": [
+        0.07299201430438795,
+        0.07925768310814724
+      ],
+      "top3_race_bootstrap95": [
+        0.21739588617071337,
+        0.23139113144791962
+      ]
+    }
+  },
+  "dnfRetainedAsLosses": 5,
+  "leadersTiedRaces": 12,
+  "notPreOffVerified": true,
+  "trainTestSplit": false,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "productionChanges": 0
+}
