@@ -1,0 +1,17 @@
+{
+  "mainCommit": "27673f7187c17c13848ca323d10d565b9ab01722",
+  "frozenInput": "maintenance/prediction-research/20261227-combined-all-results/all-horse-trials.csv.gz",
+  "frozenInputSha256": "e1aa89038f699fce8557226c466773865b7541e977a1f01a7a3d79acc64d399b",
+  "protectedFiles": {
+    "index.html": "53f828d50d5c2b067b678b3103a6f9a7eb3c39c7b217a1ca3643cad5d50a03e6",
+    "keiba-data.json.zip": "13777c2d696a1a976ae15c0da351a12edd094de317692a146ddaa3dd44ab08de",
+    "prediction-data/manifest.json": "7d2eabfd37ab8de1ae57f0de7b57b4b3c5fa061df684936e7e51f26244acb8d4"
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "dbReads": 0,
+  "dbWrites": 0,
+  "newExternalFetches": 0
+}

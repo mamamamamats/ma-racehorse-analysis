@@ -1,0 +1,19 @@
+{
+  "mode": "research-what-if-only",
+  "purchaseRecommendations": [],
+  "combinationOddsCoverage": {
+    "winFavorite": 3,
+    "place": 0,
+    "wide": 0,
+    "quinella": 0,
+    "exacta": 0
+  },
+  "refuseMissingOdds": true,
+  "neverFallbackFromUnattractiveWinToProfitablePair": true,
+  "pointGapThreshold": "Implicit continuous logistic surface; no arbitrary fixed threshold",
+  "condition": "For each individual hypothetical ticket: predictedProbability * suppliedDecimalOdds > 1. Pair/multi-ticket amounts decided separately; sum expected returns divided by total stake.",
+  "probabilitiesUnvalidated": true,
+  "noTrainTestSplit": true,
+  "dbReads": 0,
+  "dbWrites": 0
+}

@@ -1,0 +1,83 @@
+{
+  "models": [
+    "saved_actual",
+    "common_baseline",
+    "Lunknown50_Fhistorical10_raw_Rnone"
+  ],
+  "features": [
+    "topScore",
+    "gap12",
+    "gap23",
+    "fieldSize",
+    "coverage",
+    "scoreGapInteraction",
+    "gapSquared"
+  ],
+  "categoricalFeatures": [
+    "engine"
+  ],
+  "estimator": "L2 logistic regression C=0.1, standardized numerical features and engine one-hot. No hyperparameter selection or outcome-based point-gap threshold grid.",
+  "targets": {
+    "win1": [
+      "win",
+      [
+        0
+      ]
+    ],
+    "place1": [
+      "place",
+      [
+        0
+      ]
+    ],
+    "wide12": [
+      "wide",
+      [
+        0,
+        1
+      ]
+    ],
+    "wide13": [
+      "wide",
+      [
+        0,
+        2
+      ]
+    ],
+    "quinella12": [
+      "quinella",
+      [
+        0,
+        1
+      ]
+    ],
+    "quinella13": [
+      "quinella",
+      [
+        0,
+        2
+      ]
+    ],
+    "exacta12": [
+      "exacta",
+      [
+        0,
+        1
+      ]
+    ],
+    "exacta13": [
+      "exacta",
+      [
+        0,
+        2
+      ]
+    ]
+  },
+  "minPositiveEventsForFit": 5,
+  "bootstrapReplicatesPrimary": 150,
+  "scope": "All298 eligible races, no train/test split as requested. Binary win label from full outcomes; other targets from confirmed official payouts. Same-data fit metrics only.",
+  "odds": "Saved Sportsnavi historical odds only, final/post-race, never reconstructed for losing horses. Public JSON lacks odds. Odds are NOT fitted as features due to only3 favorite observations.",
+  "productionGate": "Research-only, no automatic purchase recommendation. Need pre-race combination odds, reliable probabilities and uncertainty margin.",
+  "dbReads": 0,
+  "dbWrites": 0
+}
