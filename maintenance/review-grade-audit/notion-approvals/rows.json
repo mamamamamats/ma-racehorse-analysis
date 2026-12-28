@@ -419,6 +419,66 @@
         "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261227-1500/grade-candidates.json",
         "内容SHA256": "55e6845951edeb922b8e4aadd8f62c5fa1c6ca38327e58b1c70f8f682592d9b5"
       }
+    },
+    {
+      "id": "444814eb-f369-8154-92d6-ffd6a4fc2536",
+      "url": "https://app.notion.com/p/444814ebf369815492d6ffd6a4fc2536?pvs=204",
+      "properties": {
+        "候補": "クランフォード｜谷川岳S B→C",
+        "候補ID": "RG-ea7b8c2da24a",
+        "馬名": "クランフォード",
+        "対象レース": "谷川岳S",
+        "コース": "新潟芝1400",
+        "現在評価": "B",
+        "提案評価": "C",
+        "回顧原文": "スタート悪くなく4,5番手から伸びきれず11着。最後挟まれる不利はあったがすでに手応えで劣勢だった。おそらく新潟あっていない。早めに抜け出す形がベストなため京都の方が合う。",
+        "理由": "先行して11着、進路不利が起きる前から手応えで劣勢だったと本文に明記。進路不利だけで評価を維持せず、上位への伸び負けを反映するC案。コース不適の仮説は残す。",
+        "確信度": "中",
+        "内容SHA256": "98ffd6d3fef75eeb4fd7c6f7b5c8e85cdf06a59648279cad5d2f06bb1f79a31f",
+        "承認してDB更新": "__NO__",
+        "反映状態": "承認待ち",
+        "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261228-0900/grade-candidates.json"
+      }
+    },
+    {
+      "id": "444814eb-f369-81fc-a208-dbb603c750b6",
+      "url": "https://app.notion.com/p/444814ebf36981fca208dbb603c750b6?pvs=204",
+      "properties": {
+        "候補": "クランフォード｜スワンS D→C",
+        "候補ID": "RG-3dc1e72c1551",
+        "馬名": "クランフォード",
+        "対象レース": "スワンS",
+        "コース": "京都芝1400",
+        "現在評価": "D",
+        "提案評価": "C",
+        "回顧原文": "スタートよく先行して伸びきれず13着。外差し有利の馬場と展開が向いていないため評価を下げる必要はないが重賞ではハマる必要ありか。OPから出直し",
+        "理由": "13着でも外差し有利の馬場・展開が向かず「評価を下げる必要はない」と本文に明記。重賞では条件が必要という留保もあるため、能力を否定するDよりC案。紐付け先未確定のまま評価案として提示。",
+        "確信度": "中",
+        "内容SHA256": "8f92bf54389f4f169d24f3a0adc0d93ac2896c4545f24a7e65d5983bc170b602",
+        "承認してDB更新": "__NO__",
+        "反映状態": "承認待ち",
+        "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261228-0900/grade-candidates.json"
+      }
+    },
+    {
+      "id": "444814eb-f369-81f0-a201-f5efd638cb8f",
+      "url": "https://app.notion.com/p/444814ebf36981f0a201f5efd638cb8f?pvs=204",
+      "properties": {
+        "候補": "ショーンバローズ｜2歳未勝利 B→C",
+        "候補ID": "RG-52dd728205d4",
+        "馬名": "ショーンバローズ",
+        "対象レース": "2歳未勝利",
+        "コース": "京都ダ1800",
+        "現在評価": "B",
+        "提案評価": "C",
+        "回顧原文": "スタート良かったが控えて中団から伸びず。",
+        "理由": "スタート良好から控えて中団に入り、その後伸びずと記載。明確な不利や見直せる末脚の記載がなく、Bを維持する裏付けが弱いのでC案。着順だけで下げず、断定できないため承認待ち。",
+        "確信度": "中",
+        "内容SHA256": "1b9ee3aa51f7bfc05405d2460ce41e0a22d75706ac48cc6b4ae7c29c2544e9ac",
+        "承認してDB更新": "__NO__",
+        "反映状態": "承認待ち",
+        "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261228-0900/grade-candidates.json"
+      }
     }
   ]
 }

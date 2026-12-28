@@ -43652,23 +43652,25 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261227-1500",
+    "run": "20261228-0900",
     "fetchedProfiles": 3,
-    "fetchedHistoryRows": 28,
-    "screenedReviews": 21,
+    "fetchedHistoryRows": 16,
+    "cachedOfficialHorses": 2,
+    "screenedReviews": 29,
     "resultCasesChecked": 3,
     "newResultHttpRequests": 0,
-    "stagedUnlinkedReviews": 12,
-    "stagedUnlinkedReviewsCumulative": 395,
+    "officialReviewCasesChecked": 6,
+    "stagedUnlinkedReviews": 9,
+    "stagedUnlinkedReviewsCumulative": 404,
     "newPreparedReviews": 0,
-    "newGradeCandidates": 2,
-    "pendingGradeCandidates": 20,
+    "newGradeCandidates": 3,
+    "pendingGradeCandidates": 3,
     "cumulativeSavedReviews": 25625,
     "pendingPreparedReviews": 5,
     "dbReads": 0,
     "dbWrites": 0,
     "dbErrors": 0,
-    "finishedAtUTC": "2026-12-27T06:04:30.644185+00:00"
+    "finishedAtUTC": "2026-12-28T00:04:50.122098+00:00"
   },
   "recordCollisionHolds": [
     {
@@ -44890,6 +44892,19 @@
       ],
       "totalReviewsInSource": 21,
       "report": "maintenance/historical-review-links/daily-maintenance/20261227-1500/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261228-0900",
+      "horseNames": [
+        "クランフォード",
+        "ダンシングドール",
+        "ショーンバローズ",
+        "マイディアホープ",
+        "リリーサンライズ"
+      ],
+      "totalReviewsInSource": 29,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261228-0900/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
@@ -46602,5 +46617,6 @@
     "publicJsonGradesVerified": 210,
     "nonEvalFieldsAndOrderUnchanged": true,
     "report": "maintenance/review-grade-audit/20261226-pending-approved/README.md"
-  }
+  },
+  "nextSportsnaviHorseQueue": "maintenance/historical-review-links/daily-maintenance/20261228-0900/next-horses.json"
 }
