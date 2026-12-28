@@ -1,0 +1,99 @@
+{
+  "hypotheticalOdds": true,
+  "bankrollExampleNotUserSetting": 10000,
+  "raceCap": 1000,
+  "tickets": [
+    {
+      "type": "win",
+      "numbers": [
+        1
+      ],
+      "odds": 7.1
+    },
+    {
+      "type": "wide",
+      "numbers": [
+        1,
+        8
+      ],
+      "odds": 7.6
+    },
+    {
+      "type": "trio",
+      "numbers": [
+        1,
+        8,
+        7
+      ],
+      "odds": 47.5
+    }
+  ],
+  "trial": {
+    "gates": [
+      {
+        "meanProbability": 0.19779778648339894,
+        "lowerProbability": 0.17733194255273707,
+        "meanExpectedReturnPercent": 140.43642840321323,
+        "lowerExpectedReturnPercent": 125.9056792124433,
+        "positiveFitFraction": 1.0,
+        "accepted": true,
+        "meanRequiredOdds": 5.1,
+        "conservativeRequiredOdds": 5.7,
+        "notPosteriorProfitProbability": true
+      },
+      {
+        "meanProbability": 0.18540264462880748,
+        "lowerProbability": 0.1553582797267371,
+        "meanExpectedReturnPercent": 140.9060099178937,
+        "lowerExpectedReturnPercent": 118.0722925923202,
+        "positiveFitFraction": 0.97,
+        "accepted": true,
+        "meanRequiredOdds": 5.4,
+        "conservativeRequiredOdds": 6.5,
+        "notPosteriorProfitProbability": true
+      },
+      {
+        "meanProbability": 0.02947274726465533,
+        "lowerProbability": 0.022822262768225684,
+        "meanExpectedReturnPercent": 139.9955495071128,
+        "lowerExpectedReturnPercent": 108.40574814907201,
+        "positiveFitFraction": 0.955,
+        "accepted": true,
+        "meanRequiredOdds": 34.0,
+        "conservativeRequiredOdds": 43.9,
+        "notPosteriorProfitProbability": true
+      }
+    ],
+    "allocation": {
+      "stakes": [
+        100.0,
+        100.0,
+        0.0
+      ],
+      "fullKellyStakes": [
+        560.1288251780416,
+        516.85840170671,
+        0.0
+      ],
+      "spent": 200.0,
+      "unspentRaceBudget": 800.0,
+      "fraction": 0.25,
+      "expectedReturnPercent": 140.67121916055348,
+      "profitFraction": 0.314190864355975,
+      "lossFraction": 0.6858091356440251,
+      "allMissFraction": 0.6858091356440251,
+      "expectedLogWealthChange": 0.0071437728234792315,
+      "status": "research trial only"
+    },
+    "selectedInputIndices": [
+      0,
+      1,
+      2
+    ],
+    "onlyQuotedTicketsCompared": true,
+    "jointScenariosUsed": true,
+    "riskMethod": "90% resample EV gate + quarter joint Kelly + round down to 100 yen",
+    "bankrollIsNotRaceBudget": true,
+    "productionProfitValidated": false
+  }
+}

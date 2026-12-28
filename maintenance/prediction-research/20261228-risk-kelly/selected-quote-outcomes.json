@@ -1,0 +1,23 @@
+{
+  "retrospectiveBiasedSample": true,
+  "methods": [
+    {
+      "method": "mean",
+      "selectedStarts": 9,
+      "wins": 1,
+      "settled": 9,
+      "stakeYen": 900,
+      "returnYen": 1780,
+      "ROI": 197.77777777777777
+    },
+    {
+      "method": "bootstrap_lower",
+      "selectedStarts": 5,
+      "wins": 1,
+      "settled": 5,
+      "stakeYen": 500,
+      "returnYen": 1780,
+      "ROI": 356.0
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "mode": "date-ordered model diagnostics; not verified pre-off predictions",
+  "folds": [
+    {
+      "day": "20261219",
+      "trainingRaces": 41,
+      "trainingMaxDate": "20261213",
+      "testRaces": 18
+    },
+    {
+      "day": "20261220",
+      "trainingRaces": 59,
+      "trainingMaxDate": "20261219",
+      "testRaces": 20
+    },
+    {
+      "day": "20261226",
+      "trainingRaces": 79,
+      "trainingMaxDate": "20261220",
+      "testRaces": 11
+    },
+    {
+      "day": "20261227",
+      "trainingRaces": 90,
+      "trainingMaxDate": "20261226",
+      "testRaces": 13
+    }
+  ],
+  "testRaces": 62,
+  "bins": [
+    {
+      "scope": "all",
+      "min": 0,
+      "max": 0.05,
+      "starts": 372,
+      "races": 59,
+      "predictedMean": 0.03468581869038918,
+      "actualWinRate": 0.024193548387096774,
+      "wins": 9
+    },
+    {
+      "scope": "all",
+      "min": 0.05,
+      "max": 0.1,
+      "starts": 382,
+      "races": 62,
+      "predictedMean": 0.06934311161778048,
+      "actualWinRate": 0.08376963350785341,
+      "wins": 32
+    },
+    {
+      "scope": "all",
+      "min": 0.1,
+      "max": 0.2,
+      "starts": 139,
+      "races": 57,
+      "predictedMean": 0.13186858096967502,
+      "actualWinRate": 0.1366906474820144,
+      "wins": 19
+    },
+    {
+      "scope": "all",
+      "min": 0.2,
+      "max": 0.4,
+      "starts": 16,
+      "races": 16,
+      "predictedMean": 0.24004042337591833,
+      "actualWinRate": 0.0625,
+      "wins": 1
+    },
+    {
+      "scope": "all",
+      "min": 0.4,
+      "max": 1.01,
+      "starts": 1,
+      "races": 1,
+      "predictedMean": 0.43742728038356027,
+      "actualWinRate": 1.0,
+      "wins": 1
+    },
+    {
+      "scope": "scored",
+      "min": 0,
+      "max": 0.05,
+      "starts": 274,
+      "races": 58,
+      "predictedMean": 0.03605259491981575,
+      "actualWinRate": 0.021897810218978103,
+      "wins": 6
+    },
+    {
+      "scope": "scored",
+      "min": 0.05,
+      "max": 0.1,
+      "starts": 374,
+      "races": 61,
+      "predictedMean": 0.06952989076917877,
+      "actualWinRate": 0.0855614973262032,
+      "wins": 32
+    },
+    {
+      "scope": "scored",
+      "min": 0.1,
+      "max": 0.2,
+      "starts": 139,
+      "races": 57,
+      "predictedMean": 0.13186858096967502,
+      "actualWinRate": 0.1366906474820144,
+      "wins": 19
+    },
+    {
+      "scope": "scored",
+      "min": 0.2,
+      "max": 0.4,
+      "starts": 16,
+      "races": 16,
+      "predictedMean": 0.24004042337591833,
+      "actualWinRate": 0.0625,
+      "wins": 1
+    },
+    {
+      "scope": "scored",
+      "min": 0.4,
+      "max": 1.01,
+      "starts": 1,
+      "races": 1,
+      "predictedMean": 0.43742728038356027,
+      "actualWinRate": 1.0,
+      "wins": 1
+    }
+  ],
+  "productionCalibrationProven": false
+}

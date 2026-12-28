@@ -1,0 +1,34 @@
+{
+  "engine": "shared-six-race-level-v3",
+  "races": 103,
+  "raceRefits": 200,
+  "dateRefits": 200,
+  "independentDates": 6,
+  "raceCoefficientP10": [
+    0.5155283180915617,
+    0.0,
+    -0.9551206682248642
+  ],
+  "raceCoefficientP90": [
+    0.7762648623797573,
+    0.07521152862411984,
+    -0.5234434914152343
+  ],
+  "dateCoefficientP10": [
+    0.4079205004794186,
+    0.0,
+    -0.9603583068875692
+  ],
+  "dateCoefficientP90": [
+    0.7535148888608484,
+    0.11445105518816254,
+    -0.522911509062265
+  ],
+  "productionProfitValidated": false,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "historicQuotedStarts": 18,
+  "meanEVPasses": 9,
+  "conservativePasses": 5,
+  "quoteSampleLimitation": "Selected archived post-race single odds only, in-sample; not strategy profitability validation"
+}
