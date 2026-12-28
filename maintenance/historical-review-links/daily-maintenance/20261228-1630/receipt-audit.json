@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-28T07:30:22.136Z",
+  "mode": "offline-success-receipt-content-order-type-and-precondition-audit",
+  "dbReads": 0,
+  "dbWrites": 0,
+  "totalSuccessfulNewReviews": 5,
+  "batches": [
+    {
+      "batch": "batch-105",
+      "successfulNewReviews": 2,
+      "savedHorses": 2
+    },
+    {
+      "batch": "batch-106",
+      "successfulNewReviews": 2,
+      "savedHorses": 2
+    },
+    {
+      "batch": "batch-107",
+      "successfulNewReviews": 1,
+      "savedHorses": 1
+    }
+  ]
+}

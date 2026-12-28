@@ -9,8 +9,8 @@
   "dbWrites": 0,
   "updatedAt": "2026-12-28T06:08:35.528557+00:00",
   "lastGradeApprovalReport": "maintenance/review-grade-audit/20261219-runners-approved/README.md",
-  "lastApplyRun": "20261227-1630",
-  "applyReport": "maintenance/historical-review-links/daily-maintenance/20261227-1630/README.md",
+  "lastApplyRun": "20261228-1630",
+  "applyReport": "maintenance/historical-review-links/daily-maintenance/20261228-1630/README.md",
   "nightlyReport": "maintenance/historical-review-links/daily-maintenance/20261228/README.md",
   "gradeCandidateFiles": [
     "maintenance/historical-review-links/daily-maintenance/20261208-0900/grade-candidates.json",
@@ -160,8 +160,8 @@
   },
   "lastApplyDbReadAttempts": 0,
   "dbPaused": false,
-  "pendingPreparedReviews": 10,
-  "cumulativeSavedReviews": 25625,
+  "pendingPreparedReviews": 5,
+  "cumulativeSavedReviews": 25630,
   "latestGradePolicy": "maintenance/review-grade-audit/POLICY.md",
   "ungradedMaidenSAudit": {
     "report": "maintenance/review-grade-audit/20261215-maiden-s/README.md",
@@ -207,5 +207,10 @@
   "notionGradeApprovalHome": "https://app.notion.com/p/443814ebf369813ebef4f36416bf2bff",
   "notionGradeApprovalDataSource": "collection://443814eb-f369-81ad-b7c2-000b2dc60ad6",
   "notionGradeApprovalWorkflow": "maintenance/review-grade-audit/notion-approvals/README.md",
-  "notionGradeApprovalCadence": "Every 12 hours, 07:05 and 19:05 Asia/Tokyo"
+  "notionGradeApprovalCadence": "Every 12 hours, 07:05 and 19:05 Asia/Tokyo",
+  "applySavedReviews": 5,
+  "applyDbReads": 5,
+  "applyDbWrites": 5,
+  "applyDbErrors": 0,
+  "lastApplyFinishedAt": "2026-12-28T07:30:13.524Z"
 }

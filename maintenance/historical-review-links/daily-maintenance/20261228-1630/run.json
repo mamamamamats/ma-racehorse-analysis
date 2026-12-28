@@ -1,0 +1,66 @@
+{
+  "startedAt": "2026-12-28T07:30:05.279Z",
+  "selectedBatches": [
+    "batch-105",
+    "batch-106",
+    "batch-107"
+  ],
+  "maxHorses": 5,
+  "attemptedReads": 5,
+  "attemptedWrites": 5,
+  "results": [
+    {
+      "batch": "batch-105",
+      "mode": "apply",
+      "planSha256": "285cb8e951058906034aacad580b049f01b6bf9a3d725f46efd206592dc76d00",
+      "plannedReviews": 2,
+      "knownCompletedReviews": 0,
+      "pendingHorses": 2,
+      "pendingReviews": 2,
+      "selectedHorses": 2,
+      "readHorses": 2,
+      "savedHorses": 2,
+      "linkedReviews": 2,
+      "alreadyLinkedReviews": 0,
+      "skipped": [],
+      "stopped": null,
+      "backupDirectory": "/workspace/work/ma-racehorse-analysis/.local/historical-review-links/batch-105/run-3pRxrb"
+    },
+    {
+      "batch": "batch-106",
+      "mode": "apply",
+      "planSha256": "0a2960e1629c414019e4822091a8c1657d8a4edb01b19764739f32996ff97a41",
+      "plannedReviews": 2,
+      "knownCompletedReviews": 0,
+      "pendingHorses": 2,
+      "pendingReviews": 2,
+      "selectedHorses": 2,
+      "readHorses": 2,
+      "savedHorses": 2,
+      "linkedReviews": 2,
+      "alreadyLinkedReviews": 0,
+      "skipped": [],
+      "stopped": null,
+      "backupDirectory": "/workspace/work/ma-racehorse-analysis/.local/historical-review-links/batch-106/run-P146Y7"
+    },
+    {
+      "batch": "batch-107",
+      "mode": "apply",
+      "planSha256": "5e3887a626b6f8bc45aec474067c294f8b6f1a1fa014340add05d99b6b5d2ba7",
+      "plannedReviews": 1,
+      "knownCompletedReviews": 0,
+      "pendingHorses": 1,
+      "pendingReviews": 1,
+      "selectedHorses": 1,
+      "readHorses": 1,
+      "savedHorses": 1,
+      "linkedReviews": 1,
+      "alreadyLinkedReviews": 0,
+      "skipped": [],
+      "stopped": null,
+      "backupDirectory": "/workspace/work/ma-racehorse-analysis/.local/historical-review-links/batch-107/run-gJ4xeN"
+    }
+  ],
+  "stopped": null,
+  "finishedAt": "2026-12-28T07:30:13.524Z"
+}
