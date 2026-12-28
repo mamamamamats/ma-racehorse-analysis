@@ -25,5 +25,9 @@
   "dbWrites": 0,
   "automaticPurchase": false,
   "probabilityProfitValidated": false,
-  "browserValidation": "browser-validation.json"
+  "browserValidation": "browser-validation.json",
+  "publicForecastIntegration": {
+    "panelRendered": "passed",
+    "firestoreRequests": 0
+  }
 }
