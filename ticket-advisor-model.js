@@ -43,21 +43,30 @@
   visit(0,[]);return sets.sort((a,b)=>(objective==='return'?b.expectedReturnPercent-a.expectedReturnPercent:b.profitPercent-a.profitPercent)||b.expectedReturnPercent-a.expectedReturnPercent||a.returnSD-b.returnSD).slice(0,3);
  }
  function lookup(input,catalog){
-  if(catalog?.schemaVersion!==2||!Array.isArray(catalog.patterns)||catalog.engineVersion!==input.engineVersion)return {held:'この採点方式の分析済みパターンはまだありません。',tickets:[]};
-  if(!/^20\d{6}$/.test(input.date||'')||input.date<=catalog.dataThrough)return {held:'この開催日より前の分析済み資料がないため、候補を表示できません。',tickets:[]};
-  if(input.standard===false)return {held:'変更した採点条件に対応する分析済みパターンはまだありません。',tickets:[]};
-  const cfg=catalog.settings,rows=(input.horses||[]).filter(h=>finite(h.score)).map(h=>({...h})).sort((a,b)=>b.score-a.score||a.num-b.num),field=input.fieldSize;
-  if(!cfg||!finite(cfg.maxLookupDistance)||!Number.isInteger(field)||field<4||rows.length>field||new Set(rows.map(h=>h.num)).size!==rows.length)return {held:'出走データを確認できないため候補を表示できません。',tickets:[]};
-  const coverage=rows.length/field,n=Math.min(cfg.maxHorses,rows.length),scores=rows.map(h=>h.score);
-  if(n<2||coverage<cfg.minCoverage)return {held:'評価できている馬が少ないため、対応する購入候補は未確定です。',tickets:[]};
-  if(tied(scores,n))return {held:'同点で順位対応を確定できないため、購入候補は未確定です。',tickets:[]};
-  const matches=catalog.patterns.filter(p=>!p.held&&p.scores.length>=n&&Math.abs(p.fieldSize-field)<=cfg.maxFieldDifference&&(p.fieldSize>=8)===(field>=8)&&Math.abs(p.coverage-coverage)<=cfg.maxCoverageDifference).map(p=>{
-   const distance=Math.sqrt(scores.slice(0,n).reduce((sum,v,i)=>sum+(v-p.scores[i])**2+((scores[0]-v)-(p.scores[0]-p.scores[i]))**2,0)/(2*n));return {pattern:p,distance};
-  }).filter(p=>p.distance<=cfg.maxLookupDistance).sort((a,b)=>a.distance-b.distance||a.pattern.id.localeCompare(b.pattern.id));
-  // Select by scores alone; never search for another pattern with better outcomes.
-  const match=matches[0];if(!match)return {held:'このスコアの並びに対応する分析済みの購入候補はまだありません。',tickets:[]};
-  const tickets=match.pattern.tickets.filter(t=>t.supported&&t.requiredOdds!=null&&t.ranks.every(r=>r<n)).map(t=>({...t,nums:t.ranks.map(r=>rows[r].num),horses:t.ranks.map(r=>({num:rows[r].num,name:rows[r].name||'',score:rows[r].score,gap:scores[0]-rows[r].score})),label:types[t.type]+' '+t.ranks.map(r=>rows[r].num).join('－')}));
-  return {held:tickets.length?null:'対応パターンはありますが、購入条件を示すための事例数が不足しています。',tickets,patternId:match.pattern.id,patternScores:match.pattern.scores,matchDistance:match.distance,dataThrough:catalog.dataThrough,sampleCount:match.pattern.neighbors.length,targetPercent:catalog.targetPercent};
+  if(catalog?.schemaVersion!==3||!catalog.engines?.[input.engineVersion])return {held:'この採点方式の集計資料はまだありません。',tickets:[]};
+  if(input.standard===false)return {held:'変更した採点条件は集計資料の対象外です。',tickets:[]};
+  const rows=(input.horses||[]).filter(h=>finite(h.score)).map(h=>({...h})).sort((a,b)=>b.score-a.score||a.num-b.num),field=input.fieldSize;
+  if(!Number.isInteger(field)||field<4||!rows.length||rows.length>field||new Set(rows.map(h=>h.num)).size!==rows.length)return {held:'出走データを確認できないため候補を表示できません。',tickets:[]};
+  const score=(s,w=1)=>String(Math.floor(s/w)*w),rank=r=>r<=3?String(r):r<=5?'4-5':'6+',gap=g=>Math.abs(g)<1e-8?'0':g<.5?'<0.5':g<1?'<1':g<2?'<2':'2+';
+  const top=rows[0].score,coverage=rows.length/field,groups=catalog.engines[input.engineVersion].groups,tickets=[];
+  for(const h of rows)h.scoreRank=1+rows.filter(x=>x.score>h.score+1e-8).length;
+  const cutoff=rows[Math.min(catalog.settings.maxHorses,rows.length)-1].score,candidates=rows.filter(h=>h.score>=cutoff-1e-8);
+  function find(type,features,rules){
+   for(const rule of rules){
+    if(coverage<.8&&rule.fields.some(f=>['rank','ranks','behind','leadgap'].includes(f)))continue;
+    const key=JSON.stringify([type,rule.id,...rule.fields.map(f=>features[f])]),g=groups[key];
+    if(g?.supported&&g.requiredOdds!=null)return {...g,basis:rule.label,basisId:rule.id,key};
+   }return null;
+  }
+  function add(type,hs,features,rules){const kind=type==='place'?(field>=8?'place3':'place2'):type,g=find(kind,features,rules);if(!g)return;
+   tickets.push({...g,type,nums:hs.map(h=>h.num),horses:hs.map(h=>({num:h.num,name:h.name||'',score:h.score,gap:top-h.score,rank:h.scoreRank})),total:g.n,sampleRaces:g.races,label:types[type]+' '+hs.map(h=>h.num).join('－')});
+  }
+  for(let i=0;i<candidates.length;i++){
+   const a=candidates[i],features={score:score(a.score),scoreWide:score(a.score,2),rank:rank(a.scoreRank),behind:gap(top-a.score)};
+   add('win',[a],features,catalog.rules.single);add('place',[a],features,catalog.rules.single);
+   for(let j=i+1;j<candidates.length;j++){const b=candidates[j],f={ranks:[a.scoreRank,b.scoreRank].sort((a,b)=>a-b).join(':'),weakScore:score(Math.min(a.score,b.score),2),strongScore:score(Math.max(a.score,b.score),2),between:gap(Math.abs(a.score-b.score)),leadgap:gap(top-(rows[1]?.score??top))};add('wide',[a,b],f,catalog.rules.pair);add('quinella',[a,b],f,catalog.rules.pair);}
+  }
+  return {held:tickets.length?null:'この採点方式では、広い条件にまとめても事例数が不足しています。',tickets,coverage,dataThrough:catalog.dataThrough,retrospective:!!input.date&&input.date<=catalog.dataThrough,targetPercent:catalog.targetPercent,method:catalog.method};
  }
  const api={analyze,portfolios,hit,wilson,lookup};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.TicketAdvisorModel=api;
 })(typeof window==='undefined'?globalThis:window);

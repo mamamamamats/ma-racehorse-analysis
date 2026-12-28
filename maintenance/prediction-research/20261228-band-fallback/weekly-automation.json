@@ -1,0 +1,10 @@
+{
+  "id": "Automation_23a0e32efcbc8191b678e57ec2ee2892",
+  "title": "予想モデルの傾向を検証",
+  "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Tokyo:20261214T150000\nRRULE:FREQ=WEEKLY;BYDAY=MO\nEND:VEVENT",
+  "defaultTimezone": "Asia/Tokyo",
+  "nextRun": "2027-01-04T15:00:00+09:00",
+  "enabled": true,
+  "updateConfirmed": true,
+  "changed": "Append weekly derived ticket-calibration rebuild and publication; preserve previous research instructions and schedule."
+}
