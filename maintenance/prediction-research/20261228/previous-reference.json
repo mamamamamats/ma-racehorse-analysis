@@ -1,0 +1,22 @@
+{
+  "previousRun": "20261221",
+  "files": [
+    {
+      "path": "maintenance/prediction-research/20261221/dataset.json",
+      "sha256": "812f8bc155388e49a727803620cba9bf3b9761675460488917ab40fe35a3206a"
+    },
+    {
+      "path": "maintenance/prediction-research/20261221/results.json",
+      "sha256": "e087e8aa55bb16fcb468a9fd98ec6a73fc9782249fde42ed4ba73e9ddd40d7cb"
+    },
+    {
+      "path": "maintenance/prediction-research/20261221/fitted-models-for-next-week.json",
+      "sha256": "3b34158ac7162387592bf87db0b0d88f76eebde728e93ab68b979fba781e685f"
+    },
+    {
+      "path": "maintenance/prediction-research/20261221/out-of-time-predictions.csv",
+      "sha256": "524512f41df9585f9b7fcb516f94b79cb8199b63c85d266a351caff12e7386ca"
+    }
+  ],
+  "frozenModelsNotRefitted": true
+}

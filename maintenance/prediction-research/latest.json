@@ -1,21 +1,27 @@
 {
-  "run": "20261221",
-  "report": "20261221/README.md",
-  "newWeekendRaces": 24,
+  "run": "20261228",
+  "report": "20261228/README.md",
+  "previousRun": "20261221",
+  "newWeekendRaces": 19,
   "newWeekendDates": [
-    "20261219",
-    "20261220"
+    "20261226",
+    "20261227"
   ],
   "missingWeekendDates": [],
-  "cumulativeRaces": 174,
-  "testRaces": 135,
+  "publicUnrecordedRaceSlots": [
+    "20261226中山10R",
+    "20261227阪神5R"
+  ],
+  "addedTotalRaces": 19,
+  "cumulativeRaces": 193,
+  "testRaces": 154,
+  "trainingOnlyRaces": 39,
+  "savedSnapshotRaces": 24,
+  "savedSnapshotPlaces": 7,
+  "newGloballyUnseenRaces": 0,
+  "weekendLabelUnseenForDec21FrozenEstimators": true,
+  "weekendPreviouslyUsedInAllDataExploration": true,
+  "nextFrozenModel": "20261228/fitted-models-for-next-week.json",
   "dbReads": 0,
-  "dbWrites": 0,
-  "addedTotalRaces": 43,
-  "backfilledDecember13Races": 18,
-  "olderEligibilityAddedRaces": 1,
-  "savedSnapshotRaces": 37,
-  "savedSnapshotPlaces": 18,
-  "previousRun": "20261214",
-  "nextFrozenModel": "20261221/fitted-models-for-next-week.json"
+  "dbWrites": 0
 }

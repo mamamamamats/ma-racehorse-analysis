@@ -1,0 +1,113 @@
+{
+  "source": "../20261221/fitted-models-for-next-week.json",
+  "models": {
+    "previous_spec_lr": {
+      "races": 19,
+      "wins": 1,
+      "places": 5,
+      "winRate": 0.05263157894736842,
+      "placeRate": 0.2631578947368421,
+      "winRateWilson95": [
+        0.009351994062300362,
+        0.24638731166898786
+      ],
+      "placeRateWilson95": [
+        0.11806412346782508,
+        0.487915508978151
+      ],
+      "dates": [
+        "20261226",
+        "20261227"
+      ],
+      "winROI": {
+        "races": 19,
+        "stakeJPY": 1900,
+        "returnJPY": 360.0,
+        "percent": 18.94736842105263
+      },
+      "placeROI": {
+        "races": 19,
+        "stakeJPY": 1900,
+        "returnJPY": 1010.0,
+        "percent": 53.1578947368421
+      },
+      "auc": 0.5760746606334841,
+      "logLoss": 0.5030736312671138,
+      "brier": 0.1623112706826463
+    },
+    "full_counts_lr": {
+      "races": 19,
+      "wins": 2,
+      "places": 7,
+      "winRate": 0.10526315789473684,
+      "placeRate": 0.3684210526315789,
+      "winRateWilson95": [
+        0.02935856029887013,
+        0.31394082711109006
+      ],
+      "placeRateWilson95": [
+        0.19149512745135075,
+        0.5896046683519692
+      ],
+      "dates": [
+        "20261226",
+        "20261227"
+      ],
+      "winROI": {
+        "races": 19,
+        "stakeJPY": 1900,
+        "returnJPY": 580.0,
+        "percent": 30.526315789473685
+      },
+      "placeROI": {
+        "races": 19,
+        "stakeJPY": 1900,
+        "returnJPY": 1340.0,
+        "percent": 70.52631578947368
+      },
+      "auc": 0.5843231523378581,
+      "logLoss": 0.5013476986892923,
+      "brier": 0.1612672180213461
+    },
+    "extended_lr": {
+      "races": 19,
+      "wins": 2,
+      "places": 7,
+      "winRate": 0.10526315789473684,
+      "placeRate": 0.3684210526315789,
+      "winRateWilson95": [
+        0.02935856029887013,
+        0.31394082711109006
+      ],
+      "placeRateWilson95": [
+        0.19149512745135075,
+        0.5896046683519692
+      ],
+      "dates": [
+        "20261226",
+        "20261227"
+      ],
+      "winROI": {
+        "races": 19,
+        "stakeJPY": 1900,
+        "returnJPY": 580.0,
+        "percent": 30.526315789473685
+      },
+      "placeROI": {
+        "races": 19,
+        "stakeJPY": 1900,
+        "returnJPY": 1160.0,
+        "percent": 61.05263157894737
+      },
+      "auc": 0.585171568627451,
+      "logLoss": 0.5045298589233311,
+      "brier": 0.16176683247700552
+    }
+  },
+  "trainThrough": {
+    "previous_spec_lr": "20261220",
+    "full_counts_lr": "20261220",
+    "extended_lr": "20261220"
+  },
+  "refit": false
+}

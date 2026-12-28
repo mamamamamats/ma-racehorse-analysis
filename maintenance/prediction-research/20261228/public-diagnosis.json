@@ -1,0 +1,438 @@
+[
+  {
+    "predictionId": "daystd_v2_race_day-2026-11-14_%25E7%25A6%258F%25E5%25B3%25B6_11_%E8%89%AF",
+    "raceId": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_11",
+    "review": {
+      "categories": [
+        "style"
+      ],
+      "hypothesis": "",
+      "next": "",
+      "status": "investigating",
+      "updatedAt": "2026-12-07T15:13:50.179Z",
+      "version": 1
+    }
+  },
+  {
+    "predictionId": "daystd_v2_race_day-2026-11-28_%25E4%25BA%25AC%25E9%2583%25BD_10_%E8%89%AF",
+    "raceId": "race_day-2026-11-28_%E4%BA%AC%E9%83%BD_10",
+    "review": {
+      "categories": [
+        "style"
+      ],
+      "hypothesis": "好走時より後ろの4角12〜13番手。進路を内に切り替えるロスがあり、上がり32.6秒でも8着。",
+      "next": "映像で進路を切り替えた区間を確認し、中団より前から運んだ好走時と比較する。",
+      "status": "investigating",
+      "updatedAt": "2026-12-08T08:28:46.281Z",
+      "version": 1
+    }
+  },
+  {
+    "predictionId": "daystd_v2_race_day-2026-11-28_%25E4%25BA%25AC%25E9%2583%25BD_7_%E8%89%AF",
+    "raceId": "race_day-2026-11-28_%E4%BA%AC%E9%83%BD_7",
+    "review": {
+      "categories": [
+        "style"
+      ],
+      "hypothesis": "4角4〜6番手から15着。外から運んで折り合いがいまひとつで、伸びもじりじりだったとの回顧。",
+      "next": "内枠で折り合って脚をためられたレースを探し、直線の伸びを比較する。",
+      "status": "investigating",
+      "updatedAt": "2026-12-08T08:28:46.281Z",
+      "version": 1
+    }
+  },
+  {
+    "predictionId": "daystd_v2_race_day-2026-11-28_%25E6%259D%25B1%25E4%25BA%25AC_11_%E8%89%AF",
+    "raceId": "race_day-2026-11-28_%E6%9D%B1%E4%BA%AC_11",
+    "review": {
+      "categories": [
+        "style"
+      ],
+      "hypothesis": "4角4〜5番手は好走時の範囲内。終始折り合いが悪く、差し馬が上位に来る展開で10着。",
+      "next": "先行したときと控えたときで、折り合い・上がり・着順を比較する。",
+      "status": "investigating",
+      "updatedAt": "2026-12-08T08:28:46.281Z",
+      "version": 1
+    }
+  },
+  {
+    "predictionId": "daystd_v2_race_day-2026-11-28_%25E6%259D%25B1%25E4%25BA%25AC_7_%E7%A8%8D%E9%87%8D",
+    "raceId": "race_day-2026-11-28_%E6%9D%B1%E4%BA%AC_7",
+    "review": {
+      "categories": [
+        "style",
+        "other"
+      ],
+      "hypothesis": "休み明け。好走時は4角先行だったが、今回は6〜7番手から4角10番手に下がり11着。展開の向き不向きは回顧でも保留。",
+      "next": "過去の休み明けと叩き2走目を比較し、位置を下げた区間を映像で確認する。",
+      "status": "investigating",
+      "updatedAt": "2026-12-08T08:28:46.281Z",
+      "version": 1
+    }
+  },
+  {
+    "predictionId": "daystd_v2_race_day-2026-11-28_%25E6%259D%25B1%25E4%25BA%25AC_8_%E8%89%AF",
+    "raceId": "race_day-2026-11-28_%E6%9D%B1%E4%BA%AC_8",
+    "review": {
+      "categories": [
+        "style",
+        "other"
+      ],
+      "hypothesis": "休み明けで、道中は折り合いをかなり我慢していたとの回顧。好走時より後ろの4角7番手から差を詰め切れず7着。",
+      "next": "叩き2走目で折り合い・4角の位置・直線の伸びが変わるか確認する。",
+      "status": "investigating",
+      "updatedAt": "2026-12-08T08:28:46.281Z",
+      "version": 1
+    }
+  },
+  {
+    "predictionId": "daystd_v2_race_day-2026-11-30_%25E6%259D%25B1%25E4%25BA%25AC_7_%E8%89%AF",
+    "raceId": "race_day-2026-11-30_%E6%9D%B1%E4%BA%AC_7",
+    "review": {
+      "categories": [
+        "style"
+      ],
+      "hypothesis": "回顧に「致命的な出遅れ」。4角15番手から8着。スタートで位置を失ったことが敗因候補。",
+      "next": "過去の出遅れ頻度と、五分に出たときの位置取り・着順を比較する。",
+      "status": "investigating",
+      "updatedAt": "2026-12-08T08:28:46.281Z",
+      "version": 1
+    }
+  },
+  {
+    "predictionId": "daystd_v2_race_day-2026-11-30_%25E6%259D%25B1%25E4%25BA%25AC_8_%E8%89%AF",
+    "raceId": "race_day-2026-11-30_%E6%9D%B1%E4%BA%AC_8",
+    "review": {
+      "categories": [
+        "style"
+      ],
+      "hypothesis": "4角15〜16番手から12着。位置取りが後ろすぎ、大外を回ったロスが敗因候補。4角でバランスを崩したかは要確認。",
+      "next": "映像で4角の進路と体勢を確認し、好走時の位置取りと比較する。",
+      "status": "investigating",
+      "updatedAt": "2026-12-08T08:28:46.281Z",
+      "version": 1
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E4%25BA%25AC_10_%E7%A8%8D%E9%87%8D",
+    "raceId": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_10",
+    "review": {
+      "categories": [],
+      "hypothesis": "枠差もあるが着差的に関係なさそう。どちらも好走しているため問題ない。",
+      "next": "",
+      "primaryCause": "hold",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-22T12:29:21.280Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E4%25BA%25AC_11_%E7%A8%8D%E9%87%8D",
+    "raceId": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_11",
+    "review": {
+      "categories": [],
+      "hypothesis": "位置取りが想定外かつ勝ち馬初ダート",
+      "next": "",
+      "primaryCause": "hold",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-22T12:52:40.233Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E4%25BA%25AC_12_%E8%89%AF",
+    "raceId": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_12",
+    "review": {
+      "categories": [],
+      "hypothesis": "本命馬完全に詰まった。勝ち馬も三番手評価で悪くない",
+      "next": "",
+      "primaryCause": "incident",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-22T13:27:20.751Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E4%25BA%25AC_2_%E7%A8%8D%E9%87%8D",
+    "raceId": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_2",
+    "review": {
+      "categories": [],
+      "hypothesis": "位置悪かった",
+      "next": "",
+      "primaryCause": "pace",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-21T14:21:19.311Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E4%25BA%25AC_3_%E7%A8%8D%E9%87%8D",
+    "raceId": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_3",
+    "review": {
+      "categories": [],
+      "hypothesis": "",
+      "next": "",
+      "primaryCause": "overrated",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-21T14:39:33.407Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E4%25BA%25AC_7_%E7%A8%8D%E9%87%8D",
+    "raceId": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_7",
+    "review": {
+      "categories": [],
+      "hypothesis": "",
+      "next": "",
+      "primaryCause": "overrated",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-22T11:17:42.593Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E4%25BA%25AC_8_%E8%89%AF",
+    "raceId": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_8",
+    "review": {
+      "categories": [],
+      "hypothesis": "",
+      "next": "",
+      "primaryCause": "overrated",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-22T11:32:04.188Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E4%25BA%25AC_9_%E8%89%AF",
+    "raceId": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_9",
+    "review": {
+      "categories": [],
+      "hypothesis": "展開のあや、予測の誤りではない。どちらも好走しておりほとんど問題なし。",
+      "next": "",
+      "primaryCause": "hold",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-22T12:10:19.687Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E5%25B1%25B1_10_%E7%A8%8D%E9%87%8D",
+    "raceId": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_10",
+    "review": {
+      "categories": [],
+      "hypothesis": "位置取りの差",
+      "next": "",
+      "primaryCause": "risk",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-20T13:49:13.547Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E5%25B1%25B1_12_%E7%A8%8D%E9%87%8D",
+    "raceId": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_12",
+    "review": {
+      "categories": [],
+      "hypothesis": "長期の休養明けかつ去勢明け（勝ち馬も休養明け）",
+      "next": "",
+      "primaryCause": "risk",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-21T12:13:28.251Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E5%25B1%25B1_8_%E7%A8%8D%E9%87%8D",
+    "raceId": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_8",
+    "review": {
+      "categories": [],
+      "hypothesis": "追加で回顧の不足あり",
+      "next": "",
+      "primaryCause": "overrated",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-20T13:18:28.722Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E9%2598%25AA%25E7%25A5%259E_10_%E8%89%AF",
+    "raceId": "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_10",
+    "review": {
+      "categories": [],
+      "hypothesis": "本命の仕掛け早く勝ち馬がベストパフォーマンス",
+      "next": "",
+      "primaryCause": "hold",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-21T13:24:30.401Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E9%2598%25AA%25E7%25A5%259E_11_%E8%89%AF",
+    "raceId": "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_11",
+    "review": {
+      "categories": [],
+      "hypothesis": "出遅れと内前有利の馬場",
+      "next": "",
+      "primaryCause": "risk",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-21T13:37:25.199Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E9%2598%25AA%25E7%25A5%259E_12_%E8%89%AF",
+    "raceId": "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_12",
+    "review": {
+      "categories": [],
+      "hypothesis": "前残り展開で勝ち馬ほぼ最後方",
+      "next": "",
+      "primaryCause": "pace",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-21T13:59:08.853Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E9%2598%25AA%25E7%25A5%259E_9_%E7%A8%8D%E9%87%8D",
+    "raceId": "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_9",
+    "review": {
+      "categories": [],
+      "hypothesis": "ハイペースで勝ち馬に展開向いた（展開向いても勝ち馬力上の可能性あり）",
+      "next": "",
+      "primaryCause": "pace",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-21T13:00:09.175Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E5%25B1%25B1_11_%E4%B8%8D%E8%89%AF",
+    "raceId": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_11",
+    "review": {
+      "categories": [],
+      "hypothesis": "勝ち馬の過小評価",
+      "next": "",
+      "primaryCause": "underrated",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-23T14:12:04.623Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E5%25B1%25B1_12_%E4%B8%8D%E8%89%AF",
+    "raceId": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_12",
+    "review": {
+      "categories": [],
+      "hypothesis": "本命馬取り消し",
+      "next": "",
+      "primaryCause": "hold",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-23T15:06:55.168Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E5%25B1%25B1_8_%E9%87%8D",
+    "raceId": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_8",
+    "review": {
+      "categories": [],
+      "hypothesis": "馬場の差",
+      "next": "",
+      "primaryCause": "risk",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-22T14:26:49.499Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E9%2598%25AA%25E7%25A5%259E_10_%E7%A8%8D%E9%87%8D",
+    "raceId": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_10",
+    "review": {
+      "categories": [],
+      "hypothesis": "展開",
+      "next": "",
+      "primaryCause": "risk",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-24T16:20:17.959Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E9%2598%25AA%25E7%25A5%259E_11_%E7%A8%8D%E9%87%8D",
+    "raceId": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_11",
+    "review": {
+      "categories": [],
+      "hypothesis": "馬場と位置取り",
+      "next": "",
+      "primaryCause": "pace",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-24T15:34:48.223Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E9%2598%25AA%25E7%25A5%259E_8_%E7%A8%8D%E9%87%8D",
+    "raceId": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_8",
+    "review": {
+      "categories": [],
+      "hypothesis": "",
+      "next": "",
+      "primaryCause": "underrated",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-23T15:37:23.896Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_race_level_v3_race_day-2026-12-26_%25E4%25B8%25AD%25E5%25B1%25B1_7_%E9%87%8D",
+    "raceId": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_7",
+    "review": {
+      "categories": [],
+      "hypothesis": "長期休養明け。▲好走は人気に対していい評価",
+      "next": "",
+      "primaryCause": "risk",
+      "status": "unreviewed",
+      "successReason": null,
+      "updatedAt": "2026-12-27T13:23:35.267Z",
+      "version": 2
+    }
+  },
+  {
+    "predictionId": "daystd_v2_race_day-2026-12-05_%25E9%2598%25AA%25E7%25A5%259E_11_%E8%89%AF",
+    "raceId": "race_day-2026-12-05_%E9%98%AA%E7%A5%9E_11",
+    "review": {
+      "categories": [
+        "other"
+      ],
+      "hypothesis": "◎は長期の休養明け。",
+      "next": "休養明けによる評価の方式",
+      "status": "unreviewed",
+      "updatedAt": "2026-12-09T12:58:33.332Z",
+      "version": 1
+    }
+  }
+]

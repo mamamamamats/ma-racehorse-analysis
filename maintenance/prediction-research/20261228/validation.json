@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "checks": [
+    "unique horse/race keys",
+    "strict before-target reviews and actual previous starts",
+    "strict earlier-date training",
+    "80% coverage",
+    "target-day cutoff respected",
+    "all source/code hashes",
+    "CSV metrics and payout denominators independently recomputed",
+    "serialized model parity checked during fitting"
+  ],
+  "horseRows": 2500,
+  "races": 193,
+  "testRaces": 154,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "previousFrozenModelMetricsVerified": true,
+  "nextWeekTrainCutoff": "20261227",
+  "previousArtifactHashesVerified": true,
+  "frozenEstimatorTrainedThrough": "20261220",
+  "weekendTrainIdsDisjoint": true,
+  "globalUnseenRaces": 0,
+  "productionAndPreviousResearchUnchanged": true,
+  "protectedFiles": {
+    "index.html": "53f828d50d5c2b067b678b3103a6f9a7eb3c39c7b217a1ca3643cad5d50a03e6",
+    "shared-prediction-engine.js": "301758f080d90dd794dd2fe433ec151c41e822c7d2e69479cc2d18f26ea9dbd2",
+    "keiba-data.json.zip": "13777c2d696a1a976ae15c0da351a12edd094de317692a146ddaa3dd44ab08de",
+    "prediction-data/manifest.json": "7d2eabfd37ab8de1ae57f0de7b57b4b3c5fa061df684936e7e51f26244acb8d4",
+    "maintenance/historical-review-links/batches.json": "83ccde1593eedb780a892c093c444bb4b47389c683aaf888dcd4e0ba586fded0",
+    "maintenance/review-grade-audit/notion-approvals/candidates.json": "b2a1c1b6eeca9fbe3ab8e7a17cb1e06eb87321a1d5187c4edce743e08189b21e"
+  }
+}

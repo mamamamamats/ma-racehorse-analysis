@@ -1,0 +1,2470 @@
+{
+  "sameHorseRaceFeatureRowsChanged": 103,
+  "changedFeatureRows": [
+    {
+      "race_id": "race_day-2026-10-18_%E6%96%B0%E6%BD%9F_11",
+      "num": 6,
+      "name": "パフュームセント",
+      "changedFields": [
+        "distance_factor",
+        "form",
+        "lap",
+        "bonus"
+      ],
+      "before": {
+        "distance_factor": 4.75,
+        "form": 3.6666666666666665,
+        "lap": 4,
+        "bonus": 2.59625
+      },
+      "after": {
+        "distance_factor": 4.25,
+        "form": 3,
+        "lap": 3.7142857142857144,
+        "bonus": 2.45875
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-01_%E6%9D%B1%E4%BA%AC_8",
+      "num": 1,
+      "name": "ピックデムッシュ",
+      "changedFields": [
+        "overall",
+        "distance_factor",
+        "going_factor",
+        "form",
+        "lap",
+        "bonus"
+      ],
+      "before": {
+        "overall": 4.125,
+        "distance_factor": 3.3333333333333335,
+        "going_factor": 4.8,
+        "form": 3,
+        "lap": 4.125,
+        "bonus": 3.2283333333333335
+      },
+      "after": {
+        "overall": 3.5,
+        "distance_factor": 3,
+        "going_factor": 4,
+        "form": 2.6666666666666665,
+        "lap": 3.5,
+        "bonus": 2.9166666666666665
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_11",
+      "num": 9,
+      "name": "ドラゴン",
+      "changedFields": [
+        "bonus"
+      ],
+      "before": {
+        "bonus": 1.4875
+      },
+      "after": {
+        "bonus": 0.7375
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+      "num": 6,
+      "name": "リラボニート",
+      "changedFields": [
+        "distance_factor",
+        "going_factor",
+        "lap",
+        "race_level_bonus"
+      ],
+      "before": {
+        "distance_factor": 2.5,
+        "going_factor": 2.769230769230769,
+        "lap": 3.125,
+        "race_level_bonus": 1.3166666666666667
+      },
+      "after": {
+        "distance_factor": 2.3333333333333335,
+        "going_factor": 2.923076923076923,
+        "lap": 3.375,
+        "race_level_bonus": 1.3583333333333332
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-14_%E6%9D%B1%E4%BA%AC_10",
+      "num": 10,
+      "name": "トライアンフパス",
+      "changedFields": [
+        "form"
+      ],
+      "before": {
+        "form": 5
+      },
+      "after": {
+        "form": 4
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+      "num": 2,
+      "name": "スマートジュリアス",
+      "changedFields": [
+        "overall",
+        "form"
+      ],
+      "before": {
+        "overall": 4,
+        "form": 4
+      },
+      "after": {
+        "overall": 3,
+        "form": 3
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-21_%E7%A6%8F%E5%B3%B6_11",
+      "num": 7,
+      "name": "シリウスコルト",
+      "changedFields": [
+        "bonus"
+      ],
+      "before": {
+        "bonus": 2.81
+      },
+      "after": {
+        "bonus": 2.06
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_11",
+      "num": 5,
+      "name": "ニシノティアモ",
+      "changedFields": [
+        "overall",
+        "form",
+        "lap"
+      ],
+      "before": {
+        "overall": 3.5555555555555554,
+        "form": 5.333333333333333,
+        "lap": 3.6
+      },
+      "after": {
+        "overall": 2.888888888888889,
+        "form": 3.6666666666666665,
+        "lap": 2.6
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_10",
+      "num": 5,
+      "name": "キングスコール",
+      "changedFields": [
+        "overall",
+        "race_level_bonus",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 3,
+        "race_level_bonus": 1.7045454545454546,
+        "overall_count": 11
+      },
+      "after": {
+        "overall": 2.75,
+        "race_level_bonus": 1.4249999999999998,
+        "overall_count": 12
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_11",
+      "num": 4,
+      "name": "シックスペンス",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "form",
+        "lap",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 1.6,
+        "venue_factor": 0,
+        "distance_factor": 0,
+        "going_factor": 1.6,
+        "form": 0,
+        "lap": 2,
+        "overall_count": 5
+      },
+      "after": {
+        "overall": 2.4285714285714284,
+        "venue_factor": null,
+        "distance_factor": 1.5,
+        "going_factor": 2.5,
+        "form": 2.5,
+        "lap": 2.5,
+        "overall_count": 7
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_10",
+      "num": 1,
+      "name": "ホウオウタイタン",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "lap",
+        "bonus",
+        "race_level_bonus",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 2.875,
+        "going_factor": 3.5,
+        "lap": 2.4285714285714284,
+        "bonus": 0.7375,
+        "race_level_bonus": 1.5187499999999998,
+        "overall_count": 8
+      },
+      "after": {
+        "overall": 3,
+        "going_factor": 3.1666666666666665,
+        "lap": 2.8333333333333335,
+        "bonus": 0.6458333333333333,
+        "race_level_bonus": 1.6714285714285715,
+        "overall_count": 7
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_9",
+      "num": 9,
+      "name": "ジャズ",
+      "changedFields": [
+        "bonus"
+      ],
+      "before": {
+        "bonus": 1.35
+      },
+      "after": {
+        "bonus": 0.6
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+      "num": 5,
+      "name": "ランフォーヴァウ",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 1.1428571428571428,
+        "going_factor": 1.3333333333333333,
+        "race_level_bonus": 0.5142857142857143
+      },
+      "after": {
+        "overall": 1,
+        "going_factor": 1.1666666666666667,
+        "race_level_bonus": 0.44999999999999996
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-01_%E6%9D%B1%E4%BA%AC_9",
+      "num": 1,
+      "name": "ミッキーソルジャー",
+      "changedFields": [
+        "bonus"
+      ],
+      "before": {
+        "bonus": 2.3916666666666666
+      },
+      "after": {
+        "bonus": 3.1416666666666666
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+      "num": 8,
+      "name": "セフィロ",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "bonus",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 3.4,
+        "going_factor": 3.25,
+        "bonus": 0.66875,
+        "race_level_bonus": 1.53
+      },
+      "after": {
+        "overall": 2.8,
+        "going_factor": 2.5,
+        "bonus": 0,
+        "race_level_bonus": 1.35
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-15_%E6%9D%B1%E4%BA%AC_11",
+      "num": 5,
+      "name": "マイネルチケット",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "form",
+        "lap",
+        "bonus",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 3.3,
+        "venue_factor": 4,
+        "distance_factor": 2.8,
+        "going_factor": 3.4444444444444446,
+        "form": 3.3333333333333335,
+        "lap": 3.8,
+        "bonus": 1.5972222222222223,
+        "overall_count": 10
+      },
+      "after": {
+        "overall": 3,
+        "venue_factor": 3.2,
+        "distance_factor": 2.6,
+        "going_factor": 3,
+        "form": 2.6666666666666665,
+        "lap": 3.5,
+        "bonus": 1.255,
+        "overall_count": 13
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+      "num": 1,
+      "name": "メリディアンスター",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "form",
+        "bonus"
+      ],
+      "before": {
+        "overall": 4.5,
+        "venue_factor": 5.25,
+        "distance_factor": 5.25,
+        "going_factor": 6,
+        "form": 5,
+        "bonus": 2.4375
+      },
+      "after": {
+        "overall": 3.6666666666666665,
+        "venue_factor": 4,
+        "distance_factor": 4,
+        "going_factor": 5,
+        "form": 4.333333333333333,
+        "bonus": 1.75
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_11",
+      "num": 1,
+      "name": "アラレタバシル",
+      "changedFields": [
+        "overall",
+        "distance_factor",
+        "bonus",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.5454545454545454,
+        "distance_factor": 2.75,
+        "bonus": 0,
+        "race_level_bonus": 1.4727272727272724
+      },
+      "after": {
+        "overall": 2.8181818181818183,
+        "distance_factor": 3.125,
+        "bonus": 0.634375,
+        "race_level_bonus": 1.5954545454545452
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_11",
+      "num": 2,
+      "name": "バトゥーキ",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "lap",
+        "race_level_bonus",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 2.6666666666666665,
+        "going_factor": 3,
+        "lap": 2.6666666666666665,
+        "race_level_bonus": 1.975,
+        "overall_count": 6
+      },
+      "after": {
+        "overall": 3,
+        "going_factor": 2.5,
+        "lap": 3,
+        "race_level_bonus": 2.25,
+        "overall_count": 5
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+      "num": 4,
+      "name": "サトノカルナバル",
+      "changedFields": [
+        "overall"
+      ],
+      "before": {
+        "overall": 2.4
+      },
+      "after": {
+        "overall": 1.8
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_11",
+      "num": 16,
+      "name": "スズハローム",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "form",
+        "lap"
+      ],
+      "before": {
+        "overall": 2.4,
+        "venue_factor": 3,
+        "distance_factor": 4,
+        "going_factor": 2.4,
+        "form": 2.6666666666666665,
+        "lap": 3
+      },
+      "after": {
+        "overall": 1.6,
+        "venue_factor": 1.5,
+        "distance_factor": 2.5,
+        "going_factor": 1.6,
+        "form": 1.6666666666666667,
+        "lap": 1.5
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_11",
+      "num": 7,
+      "name": "カムニャック",
+      "changedFields": [
+        "overall",
+        "lap"
+      ],
+      "before": {
+        "overall": 4.666666666666667,
+        "lap": 5
+      },
+      "after": {
+        "overall": 3.6666666666666665,
+        "lap": 3.5
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_11",
+      "num": 13,
+      "name": "マイネルオーシャン",
+      "changedFields": [
+        "venue_factor",
+        "distance_factor",
+        "form",
+        "race_level_bonus"
+      ],
+      "before": {
+        "venue_factor": 2,
+        "distance_factor": 1,
+        "form": 2.6666666666666665,
+        "race_level_bonus": 0.49090909090909096
+      },
+      "after": {
+        "venue_factor": 2.25,
+        "distance_factor": 0.75,
+        "form": 2.3333333333333335,
+        "race_level_bonus": 0.5318181818181819
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_12",
+      "num": 7,
+      "name": "レッドフェルメール",
+      "changedFields": [
+        "overall",
+        "distance_factor",
+        "going_factor",
+        "form",
+        "lap",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.5,
+        "distance_factor": 1.5,
+        "going_factor": 2.5,
+        "form": 1.6666666666666667,
+        "lap": 2.6,
+        "race_level_bonus": 0.75
+      },
+      "after": {
+        "overall": 2.8333333333333335,
+        "distance_factor": 2.5,
+        "going_factor": 2.8333333333333335,
+        "form": 2.3333333333333335,
+        "lap": 3,
+        "race_level_bonus": 0.9000000000000001
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-23_%E7%A6%8F%E5%B3%B6_10",
+      "num": 2,
+      "name": "レッセパッセ",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "going_factor"
+      ],
+      "before": {
+        "overall": 1.7272727272727273,
+        "venue_factor": 2,
+        "going_factor": 1.8
+      },
+      "after": {
+        "overall": 1.6818181818181819,
+        "venue_factor": 1.6666666666666667,
+        "going_factor": 1.75
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-12_%E4%B8%AD%E5%B1%B1_10",
+      "num": 2,
+      "name": "ワンダラー",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "lap",
+        "bonus",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.727272727272727,
+        "venue_factor": 3.6666666666666665,
+        "distance_factor": 3.5,
+        "lap": 3.111111111111111,
+        "bonus": 1.5208333333333335,
+        "race_level_bonus": 1.3650000000000002
+      },
+      "after": {
+        "overall": 2.4545454545454546,
+        "venue_factor": 3.1666666666666665,
+        "distance_factor": 3.125,
+        "lap": 2.7777777777777777,
+        "bonus": 1.2802083333333334,
+        "race_level_bonus": 1.275
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+      "num": 13,
+      "name": "ブレーザー",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "form",
+        "lap"
+      ],
+      "before": {
+        "overall": 3.076923076923077,
+        "going_factor": 2.4444444444444446,
+        "form": 5,
+        "lap": 3.076923076923077
+      },
+      "after": {
+        "overall": 2.769230769230769,
+        "going_factor": 2.5555555555555554,
+        "form": 3.3333333333333335,
+        "lap": 2.769230769230769
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-01_%E4%BA%AC%E9%83%BD_11",
+      "num": 9,
+      "name": "ムイ",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "bonus"
+      ],
+      "before": {
+        "overall": 2.6666666666666665,
+        "going_factor": 3.2,
+        "bonus": 0.655
+      },
+      "after": {
+        "overall": 2.1666666666666665,
+        "going_factor": 2.6,
+        "bonus": 0
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+      "num": 10,
+      "name": "マピュース",
+      "changedFields": [
+        "overall",
+        "distance_factor",
+        "going_factor",
+        "form",
+        "lap",
+        "bonus",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.2222222222222223,
+        "distance_factor": 2.2857142857142856,
+        "going_factor": 2.5714285714285716,
+        "form": 1.3333333333333333,
+        "lap": 1,
+        "bonus": 0,
+        "race_level_bonus": 1.05
+      },
+      "after": {
+        "overall": 2.6666666666666665,
+        "distance_factor": 2.5714285714285716,
+        "going_factor": 3.142857142857143,
+        "form": 2,
+        "lap": 2,
+        "bonus": 0.6392857142857142,
+        "race_level_bonus": 1.2833333333333334
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+      "num": 3,
+      "name": "ワイワイレジェンド",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "lap",
+        "bonus"
+      ],
+      "before": {
+        "overall": 2.4166666666666665,
+        "venue_factor": 3,
+        "distance_factor": 4.2,
+        "going_factor": 3.375,
+        "lap": 2.3333333333333335,
+        "bonus": 2.2331250000000002
+      },
+      "after": {
+        "overall": 2,
+        "venue_factor": 2,
+        "distance_factor": 3.2,
+        "going_factor": 2.75,
+        "lap": 2.111111111111111,
+        "bonus": 0.655
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+      "num": 16,
+      "name": "ヴィヴァン",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "going_factor",
+        "form",
+        "lap",
+        "bonus"
+      ],
+      "before": {
+        "overall": 3.3333333333333335,
+        "venue_factor": 4,
+        "going_factor": 3.3333333333333335,
+        "form": 4,
+        "lap": 3.3333333333333335,
+        "bonus": 0.6916666666666667
+      },
+      "after": {
+        "overall": 2.3333333333333335,
+        "venue_factor": 2.5,
+        "going_factor": 2.3333333333333335,
+        "form": 2.5,
+        "lap": 2.3333333333333335,
+        "bonus": 0
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-30_%E6%9D%B1%E4%BA%AC_11",
+      "num": 7,
+      "name": "ジェイエルマスター",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "lap",
+        "bonus"
+      ],
+      "before": {
+        "overall": 2.9,
+        "venue_factor": 3.2,
+        "distance_factor": 3.5,
+        "lap": 3.2,
+        "bonus": 1.3925
+      },
+      "after": {
+        "overall": 2.6,
+        "venue_factor": 2.6,
+        "distance_factor": 2.75,
+        "lap": 2.6,
+        "bonus": 0
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_11",
+      "num": 18,
+      "name": "オフトレイル",
+      "changedFields": [
+        "overall",
+        "distance_factor",
+        "going_factor",
+        "form"
+      ],
+      "before": {
+        "overall": 2.5,
+        "distance_factor": 2.6666666666666665,
+        "going_factor": 2.5,
+        "form": 2
+      },
+      "after": {
+        "overall": 2.3333333333333335,
+        "distance_factor": 2.3333333333333335,
+        "going_factor": 2.3333333333333335,
+        "form": 1.6666666666666667
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_11",
+      "num": 9,
+      "name": "クイーンズウォーク",
+      "changedFields": [
+        "overall"
+      ],
+      "before": {
+        "overall": 3.25
+      },
+      "after": {
+        "overall": 3.5
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_11",
+      "num": 15,
+      "name": "キャントウェイト",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.3,
+        "venue_factor": 2,
+        "race_level_bonus": 1.2000000000000002
+      },
+      "after": {
+        "overall": 3,
+        "venue_factor": 4,
+        "race_level_bonus": 1.6000000000000003
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_10",
+      "num": 9,
+      "name": "マイノワール",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "form",
+        "lap",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 3,
+        "venue_factor": 4.5,
+        "distance_factor": 6,
+        "going_factor": 6,
+        "form": 4.5,
+        "lap": 6,
+        "race_level_bonus": 1.425
+      },
+      "after": {
+        "overall": 2.5384615384615383,
+        "venue_factor": 3.5,
+        "distance_factor": 3.5,
+        "going_factor": 3,
+        "form": 3,
+        "lap": 4,
+        "race_level_bonus": 1.1624999999999999
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_11",
+      "num": 5,
+      "name": "ハワイアンティアレ",
+      "changedFields": [
+        "overall",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.4444444444444446,
+        "race_level_bonus": 1.2187500000000002
+      },
+      "after": {
+        "overall": 2.7777777777777777,
+        "race_level_bonus": 1.6125000000000003
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-01_%E6%9D%B1%E4%BA%AC_9",
+      "num": 2,
+      "name": "マテンロウブラボー",
+      "changedFields": [
+        "overall",
+        "distance_factor",
+        "bonus"
+      ],
+      "before": {
+        "overall": 3.1818181818181817,
+        "distance_factor": 3.2857142857142856,
+        "bonus": 1.4160714285714286
+      },
+      "after": {
+        "overall": 2.6363636363636362,
+        "distance_factor": 2.857142857142857,
+        "bonus": 0.7375
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+      "num": 9,
+      "name": "ナムラコスモス",
+      "changedFields": [
+        "overall",
+        "distance_factor",
+        "going_factor",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.5,
+        "distance_factor": 2.6666666666666665,
+        "going_factor": 2.5,
+        "race_level_bonus": 0.9000000000000001
+      },
+      "after": {
+        "overall": 2.125,
+        "distance_factor": 2,
+        "going_factor": 2.125,
+        "race_level_bonus": 0.7875000000000001
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_11",
+      "num": 11,
+      "name": "アルテヴェローチェ",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "going_factor",
+        "bonus",
+        "race_level_bonus",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 2.7142857142857144,
+        "venue_factor": 2,
+        "going_factor": 3.1666666666666665,
+        "bonus": 0.6458333333333333,
+        "race_level_bonus": 1.0285714285714287,
+        "overall_count": 7
+      },
+      "after": {
+        "overall": 3.5555555555555554,
+        "venue_factor": 3.5,
+        "going_factor": 3.7142857142857144,
+        "bonus": 1.6714285714285715,
+        "race_level_bonus": 1.516666666666667,
+        "overall_count": 9
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-01_%E6%9D%B1%E4%BA%AC_9",
+      "num": 5,
+      "name": "コスモアンソロジー",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "lap",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 2.5714285714285716,
+        "venue_factor": 2,
+        "distance_factor": 2,
+        "going_factor": 2.3333333333333335,
+        "lap": 2.2857142857142856,
+        "overall_count": 14
+      },
+      "after": {
+        "overall": 2.769230769230769,
+        "venue_factor": 2.5,
+        "distance_factor": 2.3333333333333335,
+        "going_factor": 2.5454545454545454,
+        "lap": 2.142857142857143,
+        "overall_count": 13
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_9",
+      "num": 6,
+      "name": "レッセパッセ",
+      "changedFields": [
+        "overall",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 1.7826086956521738,
+        "race_level_bonus": 0.6886363636363637
+      },
+      "after": {
+        "overall": 1.7391304347826086,
+        "race_level_bonus": 0.6681818181818182
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+      "num": 15,
+      "name": "ブラウンラチェット",
+      "changedFields": [
+        "overall",
+        "form"
+      ],
+      "before": {
+        "overall": 6,
+        "form": 6
+      },
+      "after": {
+        "overall": 4,
+        "form": 4
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-23_%E7%A6%8F%E5%B3%B6_10",
+      "num": 7,
+      "name": "デファイ",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "lap"
+      ],
+      "before": {
+        "overall": 1.3846153846153846,
+        "going_factor": 1.6,
+        "lap": 0.6666666666666666
+      },
+      "after": {
+        "overall": 1.6153846153846154,
+        "going_factor": 1.9,
+        "lap": 1.6666666666666667
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_12",
+      "num": 3,
+      "name": "ヤブサメ",
+      "changedFields": [
+        "venue_factor",
+        "going_factor",
+        "bonus",
+        "overall_count"
+      ],
+      "before": {
+        "venue_factor": 2.5,
+        "going_factor": 3,
+        "bonus": 1.3375,
+        "overall_count": 13
+      },
+      "after": {
+        "venue_factor": 2.7142857142857144,
+        "going_factor": 3.066666666666667,
+        "bonus": 1.3558333333333334,
+        "overall_count": 16
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-14_%E6%9D%B1%E4%BA%AC_10",
+      "num": 16,
+      "name": "コートアリシアン",
+      "changedFields": [
+        "venue_factor",
+        "bonus"
+      ],
+      "before": {
+        "venue_factor": 3.6666666666666665,
+        "bonus": 1.4444444444444444
+      },
+      "after": {
+        "venue_factor": 3,
+        "bonus": 1.261111111111111
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_12",
+      "num": 2,
+      "name": "ニシノサリーナ",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "form"
+      ],
+      "before": {
+        "overall": 6,
+        "going_factor": 6,
+        "form": 6
+      },
+      "after": {
+        "overall": 3,
+        "going_factor": 3,
+        "form": 3
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_12",
+      "num": 5,
+      "name": "ホウオウシェリー",
+      "changedFields": [
+        "overall",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.4444444444444446,
+        "race_level_bonus": 1.1718750000000004
+      },
+      "after": {
+        "overall": 2.388888888888889,
+        "race_level_bonus": 1.1437500000000003
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_9",
+      "num": 2,
+      "name": "リカントロポ",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "lap",
+        "bonus",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 2.3529411764705883,
+        "venue_factor": 2.3,
+        "distance_factor": 2.25,
+        "going_factor": 2.2666666666666666,
+        "lap": 2.2222222222222223,
+        "bonus": 0,
+        "overall_count": 17
+      },
+      "after": {
+        "overall": 2.75,
+        "venue_factor": 3,
+        "distance_factor": 2.7142857142857144,
+        "going_factor": 2.7142857142857144,
+        "lap": 2.4444444444444446,
+        "bonus": 0.6,
+        "overall_count": 16
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_10",
+      "num": 8,
+      "name": "デファイ",
+      "changedFields": [
+        "overall",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 1.3846153846153846,
+        "race_level_bonus": 0.553846153846154
+      },
+      "after": {
+        "overall": 1.6153846153846154,
+        "race_level_bonus": 0.6576923076923078
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-01_%E6%9D%B1%E4%BA%AC_9",
+      "num": 4,
+      "name": "マクリール",
+      "changedFields": [
+        "overall"
+      ],
+      "before": {
+        "overall": 4.25
+      },
+      "after": {
+        "overall": 3.75
+      }
+    },
+    {
+      "race_id": "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_12",
+      "num": 11,
+      "name": "タイムレスキス",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "form",
+        "lap"
+      ],
+      "before": {
+        "overall": 4,
+        "venue_factor": 4,
+        "distance_factor": 4,
+        "going_factor": 4,
+        "form": 4,
+        "lap": 4
+      },
+      "after": {
+        "overall": 3,
+        "venue_factor": 3,
+        "distance_factor": 3,
+        "going_factor": 3,
+        "form": 3,
+        "lap": 3
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-01_%E6%9D%B1%E4%BA%AC_8",
+      "num": 6,
+      "name": "イブキ",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "lap",
+        "bonus"
+      ],
+      "before": {
+        "overall": 3.2,
+        "going_factor": 3.25,
+        "lap": 3.2,
+        "bonus": 1.40625
+      },
+      "after": {
+        "overall": 3.4,
+        "going_factor": 3.5,
+        "lap": 3.4,
+        "bonus": 1.475
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+      "num": 11,
+      "name": "ウイントワイライト",
+      "changedFields": [
+        "overall"
+      ],
+      "before": {
+        "overall": 4.333333333333333
+      },
+      "after": {
+        "overall": 3.3333333333333335
+      }
+    },
+    {
+      "race_id": "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_9",
+      "num": 4,
+      "name": "ホウオウタイタン",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "lap",
+        "bonus",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 2.857142857142857,
+        "venue_factor": 0,
+        "distance_factor": 3.3333333333333335,
+        "going_factor": 3.6,
+        "lap": 2.3333333333333335,
+        "bonus": 1.4566666666666666,
+        "overall_count": 7
+      },
+      "after": {
+        "overall": 3,
+        "venue_factor": null,
+        "distance_factor": 3,
+        "going_factor": 3.2,
+        "lap": 2.8,
+        "bonus": 1.255,
+        "overall_count": 6
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-08_%E6%9D%B1%E4%BA%AC_11",
+      "num": 17,
+      "name": "キングスコール",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "lap",
+        "bonus",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 3,
+        "going_factor": 3.375,
+        "lap": 3,
+        "bonus": 0.703125,
+        "overall_count": 11
+      },
+      "after": {
+        "overall": 2.75,
+        "going_factor": 3.25,
+        "lap": 2.6363636363636362,
+        "bonus": 0.66875,
+        "overall_count": 12
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_11",
+      "num": 15,
+      "name": "ヨリノレジェンド",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "lap",
+        "bonus",
+        "race_level_bonus",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 2.5833333333333335,
+        "going_factor": 2.5,
+        "lap": 2.5,
+        "bonus": 1.5895833333333333,
+        "race_level_bonus": 1.1045454545454545,
+        "overall_count": 12
+      },
+      "after": {
+        "overall": 3.1818181818181817,
+        "going_factor": 3,
+        "lap": 3,
+        "bonus": 2.189583333333333,
+        "race_level_bonus": 1.395,
+        "overall_count": 11
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_12",
+      "num": 1,
+      "name": "メイショウミリオレ",
+      "changedFields": [
+        "overall",
+        "race_level_bonus",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 2.75,
+        "race_level_bonus": 1.4590909090909092,
+        "overall_count": 12
+      },
+      "after": {
+        "overall": 3,
+        "race_level_bonus": 1.29,
+        "overall_count": 10
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+      "num": 7,
+      "name": "ペイシャケイプ",
+      "changedFields": [
+        "venue_factor",
+        "form",
+        "lap",
+        "bonus"
+      ],
+      "before": {
+        "venue_factor": 3.6,
+        "form": 6,
+        "lap": 2.7142857142857144,
+        "bonus": 2.3958333333333335
+      },
+      "after": {
+        "venue_factor": 3.2,
+        "form": 5,
+        "lap": 3,
+        "bonus": 2.2858333333333336
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_11",
+      "num": 10,
+      "name": "セキトバイースト",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "form"
+      ],
+      "before": {
+        "overall": 2.6666666666666665,
+        "venue_factor": 4,
+        "form": 3
+      },
+      "after": {
+        "overall": 2.1666666666666665,
+        "venue_factor": 2.5,
+        "form": 2
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-21_%E7%A6%8F%E5%B3%B6_11",
+      "num": 15,
+      "name": "キャントウェイト",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "bonus"
+      ],
+      "before": {
+        "overall": 2.2222222222222223,
+        "venue_factor": 0,
+        "distance_factor": 2,
+        "bonus": 0
+      },
+      "after": {
+        "overall": 3,
+        "venue_factor": 4,
+        "distance_factor": 3,
+        "bonus": 0.6
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_11",
+      "num": 2,
+      "name": "ムイ",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "going_factor",
+        "bonus",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.6666666666666665,
+        "venue_factor": 6,
+        "going_factor": 3.2,
+        "bonus": 0.655,
+        "race_level_bonus": 0.375
+      },
+      "after": {
+        "overall": 2.1666666666666665,
+        "venue_factor": 3,
+        "going_factor": 2.6,
+        "bonus": 0,
+        "race_level_bonus": 0.22499999999999998
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+      "num": 13,
+      "name": "ドロップオブライト",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "lap",
+        "bonus",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.142857142857143,
+        "going_factor": 2.5454545454545454,
+        "lap": 1.75,
+        "bonus": 1.4520833333333334,
+        "race_level_bonus": 1.2535714285714286
+      },
+      "after": {
+        "overall": 2.9285714285714284,
+        "going_factor": 3.1818181818181817,
+        "lap": 2.625,
+        "bonus": 2.1020833333333333,
+        "race_level_bonus": 1.65
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-15_%E6%9D%B1%E4%BA%AC_11",
+      "num": 10,
+      "name": "セフィロ",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "lap",
+        "bonus"
+      ],
+      "before": {
+        "overall": 3.5,
+        "venue_factor": 3.3333333333333335,
+        "distance_factor": 5,
+        "going_factor": 3.3333333333333335,
+        "lap": 4.666666666666667,
+        "bonus": 1.3833333333333333
+      },
+      "after": {
+        "overall": 2.75,
+        "venue_factor": 2.3333333333333335,
+        "distance_factor": 3.5,
+        "going_factor": 2.3333333333333335,
+        "lap": 3.6666666666666665,
+        "bonus": 0
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+      "num": 6,
+      "name": "サトノボヤージュ",
+      "changedFields": [
+        "overall",
+        "form"
+      ],
+      "before": {
+        "overall": 4,
+        "form": 4
+      },
+      "after": {
+        "overall": 3,
+        "form": 3
+      }
+    },
+    {
+      "race_id": "race_day-2026-10-04_%E4%BA%AC%E9%83%BD_11",
+      "num": 17,
+      "name": "キングスコール",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "lap",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 3,
+        "going_factor": 3,
+        "lap": 3,
+        "overall_count": 11
+      },
+      "after": {
+        "overall": 2.75,
+        "going_factor": 1.5,
+        "lap": 2.6363636363636362,
+        "overall_count": 12
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_11",
+      "num": 9,
+      "name": "キングスコール",
+      "changedFields": [
+        "overall",
+        "distance_factor",
+        "going_factor",
+        "lap",
+        "bonus",
+        "race_level_bonus",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 3,
+        "distance_factor": 2,
+        "going_factor": 3.375,
+        "lap": 3,
+        "bonus": 0.703125,
+        "race_level_bonus": 1.7045454545454546,
+        "overall_count": 11
+      },
+      "after": {
+        "overall": 2.75,
+        "distance_factor": 1.75,
+        "going_factor": 3.25,
+        "lap": 2.6363636363636362,
+        "bonus": 0.66875,
+        "race_level_bonus": 1.4249999999999998,
+        "overall_count": 12
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_11",
+      "num": 7,
+      "name": "マジッククッキー",
+      "changedFields": [
+        "bonus"
+      ],
+      "before": {
+        "bonus": 2.06
+      },
+      "after": {
+        "bonus": 1.31
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+      "num": 9,
+      "name": "マーゴットゲイン",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "lap",
+        "bonus"
+      ],
+      "before": {
+        "overall": 2.7,
+        "going_factor": 3.2,
+        "lap": 2.5,
+        "bonus": 0.655
+      },
+      "after": {
+        "overall": 2.8,
+        "going_factor": 3.4,
+        "lap": 2.75,
+        "bonus": 0.71
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-08_%E4%BA%AC%E9%83%BD_11",
+      "num": 6,
+      "name": "シゲルショウグン",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "form",
+        "lap",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 0.6666666666666666,
+        "venue_factor": 0,
+        "distance_factor": 0,
+        "going_factor": 2,
+        "form": 0.6666666666666666,
+        "lap": 1,
+        "overall_count": 3
+      },
+      "after": {
+        "overall": 1,
+        "venue_factor": 1,
+        "distance_factor": 1,
+        "going_factor": null,
+        "form": 1,
+        "lap": 2,
+        "overall_count": 2
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_12",
+      "num": 8,
+      "name": "スネーフリンガ",
+      "changedFields": [
+        "overall",
+        "distance_factor",
+        "going_factor",
+        "lap"
+      ],
+      "before": {
+        "overall": 1.3529411764705883,
+        "distance_factor": 1.5333333333333334,
+        "going_factor": 1.4615384615384615,
+        "lap": 1.5
+      },
+      "after": {
+        "overall": 1.5294117647058822,
+        "distance_factor": 1.7333333333333334,
+        "going_factor": 1.6923076923076923,
+        "lap": 1.75
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_11",
+      "num": 5,
+      "name": "タマモキャリコ",
+      "changedFields": [
+        "overall",
+        "distance_factor",
+        "lap",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.5,
+        "distance_factor": 2.6363636363636362,
+        "lap": 2.5,
+        "race_level_bonus": 1.17
+      },
+      "after": {
+        "overall": 2.375,
+        "distance_factor": 2.4545454545454546,
+        "lap": 2,
+        "race_level_bonus": 1.1099999999999999
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+      "num": 2,
+      "name": "エリカエクスプレス",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "form",
+        "lap",
+        "bonus",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 3.4285714285714284,
+        "venue_factor": 3.3333333333333335,
+        "distance_factor": 4,
+        "going_factor": 3.5,
+        "form": 2.6666666666666665,
+        "lap": 2.5,
+        "bonus": 2.3041666666666667,
+        "race_level_bonus": 1.9285714285714288
+      },
+      "after": {
+        "overall": 2.7142857142857144,
+        "venue_factor": 2.6666666666666665,
+        "distance_factor": 3,
+        "going_factor": 2.75,
+        "form": 2.3333333333333335,
+        "lap": 2.25,
+        "bonus": 0.6,
+        "race_level_bonus": 1.7142857142857142
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_7",
+      "num": 12,
+      "name": "ワールドキッス",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "form"
+      ],
+      "before": {
+        "overall": 3.6666666666666665,
+        "venue_factor": 6,
+        "form": 4
+      },
+      "after": {
+        "overall": 3.3333333333333335,
+        "venue_factor": 4,
+        "form": 3
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-14_%E4%BA%AC%E9%83%BD_7",
+      "num": 3,
+      "name": "ハグレジョー",
+      "changedFields": [
+        "overall",
+        "distance_factor",
+        "going_factor",
+        "lap",
+        "bonus"
+      ],
+      "before": {
+        "overall": 3.3333333333333335,
+        "distance_factor": 4,
+        "going_factor": 3.2,
+        "lap": 3.25,
+        "bonus": 2.2800000000000002
+      },
+      "after": {
+        "overall": 2.888888888888889,
+        "distance_factor": 3.4,
+        "going_factor": 3,
+        "lap": 2.75,
+        "bonus": 2.06
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-23_%E7%A6%8F%E5%B3%B6_10",
+      "num": 10,
+      "name": "アンディムジーク",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "bonus"
+      ],
+      "before": {
+        "overall": 3.3333333333333335,
+        "going_factor": 3.25,
+        "bonus": 0.66875
+      },
+      "after": {
+        "overall": 3.5,
+        "going_factor": 3.75,
+        "bonus": 0.80625
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+      "num": 15,
+      "name": "ワタシマツワ",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "lap",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.1666666666666665,
+        "going_factor": 2.6,
+        "lap": 2.25,
+        "race_level_bonus": 1.17
+      },
+      "after": {
+        "overall": 1.6666666666666667,
+        "going_factor": 2,
+        "lap": 1.75,
+        "race_level_bonus": 0.9899999999999999
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_10",
+      "num": 5,
+      "name": "アルベリック",
+      "changedFields": [
+        "overall"
+      ],
+      "before": {
+        "overall": 2.1
+      },
+      "after": {
+        "overall": 2
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+      "num": 8,
+      "name": "ヤマニンアストロン",
+      "changedFields": [
+        "overall",
+        "form"
+      ],
+      "before": {
+        "overall": 6,
+        "form": 6
+      },
+      "after": {
+        "overall": 3,
+        "form": 3
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_11",
+      "num": 11,
+      "name": "セキトバイースト",
+      "changedFields": [
+        "overall",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.7142857142857144,
+        "race_level_bonus": 1.5428571428571423
+      },
+      "after": {
+        "overall": 2.2857142857142856,
+        "race_level_bonus": 1.4142857142857141
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_9",
+      "num": 2,
+      "name": "グレイトクラウン",
+      "changedFields": [
+        "overall",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 1.4615384615384615,
+        "race_level_bonus": 0.75
+      },
+      "after": {
+        "overall": 1.6923076923076923,
+        "race_level_bonus": 0.8625
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_11",
+      "num": 1,
+      "name": "ラヴァンダ",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "form",
+        "lap"
+      ],
+      "before": {
+        "overall": 3,
+        "venue_factor": 3,
+        "form": 5,
+        "lap": 3.25
+      },
+      "after": {
+        "overall": 2.6,
+        "venue_factor": 2.5,
+        "form": 3.5,
+        "lap": 2.75
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_12",
+      "num": 9,
+      "name": "メイショウソラフネ",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "lap"
+      ],
+      "before": {
+        "overall": 1.875,
+        "venue_factor": 2.75,
+        "distance_factor": 1.875,
+        "lap": 1.6
+      },
+      "after": {
+        "overall": 1.75,
+        "venue_factor": 2.5,
+        "distance_factor": 1.75,
+        "lap": 1.4
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-21_%E4%BA%AC%E9%83%BD_12",
+      "num": 7,
+      "name": "ホウオウタイタン",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "lap",
+        "bonus",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 2.857142857142857,
+        "venue_factor": 0,
+        "distance_factor": 3.3333333333333335,
+        "going_factor": 3.6,
+        "lap": 2.3333333333333335,
+        "bonus": 1.4566666666666666,
+        "overall_count": 7
+      },
+      "after": {
+        "overall": 3,
+        "venue_factor": null,
+        "distance_factor": 3,
+        "going_factor": 3.2,
+        "lap": 2.8,
+        "bonus": 1.255,
+        "overall_count": 6
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_11",
+      "num": 7,
+      "name": "ブレーザー",
+      "changedFields": [
+        "overall",
+        "distance_factor",
+        "going_factor",
+        "form",
+        "lap",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.857142857142857,
+        "distance_factor": 2.888888888888889,
+        "going_factor": 6,
+        "form": 3,
+        "lap": 3.076923076923077,
+        "race_level_bonus": 1.6607142857142856
+      },
+      "after": {
+        "overall": 2.5714285714285716,
+        "distance_factor": 2.5555555555555554,
+        "going_factor": 3,
+        "form": 2.3333333333333335,
+        "lap": 2.769230769230769,
+        "race_level_bonus": 1.5214285714285714
+      }
+    },
+    {
+      "race_id": "race_day-2026-10-11_%E6%9D%B1%E4%BA%AC_8",
+      "num": 1,
+      "name": "イブキ",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "lap",
+        "bonus"
+      ],
+      "before": {
+        "overall": 3.25,
+        "going_factor": 3.3333333333333335,
+        "lap": 3.25,
+        "bonus": 1.475
+      },
+      "after": {
+        "overall": 3.5,
+        "going_factor": 3.6666666666666665,
+        "lap": 3.5,
+        "bonus": 1.5666666666666667
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_11",
+      "num": 10,
+      "name": "ミラビリスマジック",
+      "changedFields": [
+        "overall",
+        "form",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.5,
+        "form": 2.3333333333333335,
+        "race_level_bonus": 1.2375
+      },
+      "after": {
+        "overall": 2.25,
+        "form": 2,
+        "race_level_bonus": 1.1249999999999998
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_7",
+      "num": 11,
+      "name": "ホウオウザロイヤル",
+      "changedFields": [
+        "overall",
+        "distance_factor",
+        "form",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 6,
+        "distance_factor": 6,
+        "form": 6,
+        "race_level_bonus": 2.25
+      },
+      "after": {
+        "overall": 4,
+        "distance_factor": 4,
+        "form": 4,
+        "race_level_bonus": 1.8000000000000003
+      }
+    },
+    {
+      "race_id": "race_day-2026-10-31_%E6%9D%B1%E4%BA%AC_10",
+      "num": 2,
+      "name": "ブライティアダイヤ",
+      "changedFields": [
+        "overall",
+        "going_factor"
+      ],
+      "before": {
+        "overall": 2.5454545454545454,
+        "going_factor": 2.5714285714285716
+      },
+      "after": {
+        "overall": 2,
+        "going_factor": 2.142857142857143
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_11",
+      "num": 3,
+      "name": "ヤマニンアルリフラ",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "bonus",
+        "race_level_bonus",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 2.875,
+        "going_factor": 2.888888888888889,
+        "bonus": 0,
+        "race_level_bonus": 1.4156250000000001,
+        "overall_count": 16
+      },
+      "after": {
+        "overall": 2.9444444444444446,
+        "going_factor": 3,
+        "bonus": 0.6,
+        "race_level_bonus": 1.4333333333333331,
+        "overall_count": 18
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-23_%E6%9D%B1%E4%BA%AC_9",
+      "num": 9,
+      "name": "カレンラップスター",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "lap",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 2,
+        "going_factor": 1.7777777777777777,
+        "lap": 2,
+        "overall_count": 13
+      },
+      "after": {
+        "overall": 2.25,
+        "going_factor": 2.125,
+        "lap": 2.3,
+        "overall_count": 12
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_7",
+      "num": 15,
+      "name": "ワールドキッス",
+      "changedFields": [
+        "overall",
+        "form"
+      ],
+      "before": {
+        "overall": 3.6666666666666665,
+        "form": 3.6666666666666665
+      },
+      "after": {
+        "overall": 3.3333333333333335,
+        "form": 3
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-15_%E6%9D%B1%E4%BA%AC_11",
+      "num": 11,
+      "name": "アルテヴェローチェ",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "form",
+        "bonus",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 2.6666666666666665,
+        "venue_factor": null,
+        "distance_factor": 1,
+        "going_factor": 3.2,
+        "form": 0,
+        "bonus": 0.655,
+        "overall_count": 6
+      },
+      "after": {
+        "overall": 3.625,
+        "venue_factor": 4,
+        "distance_factor": 3,
+        "going_factor": 3.8333333333333335,
+        "form": null,
+        "bonus": 0.8291666666666667,
+        "overall_count": 8
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+      "num": 4,
+      "name": "タイセイボーグ",
+      "changedFields": [
+        "overall",
+        "distance_factor",
+        "going_factor",
+        "bonus",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 3.3333333333333335,
+        "distance_factor": 3.3333333333333335,
+        "going_factor": 3.4,
+        "bonus": 1.4016666666666666,
+        "race_level_bonus": 1.2600000000000002
+      },
+      "after": {
+        "overall": 3,
+        "distance_factor": 3,
+        "going_factor": 3,
+        "bonus": 1.2,
+        "race_level_bonus": 1.17
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_10",
+      "num": 4,
+      "name": "メイショウピリカ",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2,
+        "venue_factor": 0,
+        "distance_factor": 1.6666666666666667,
+        "race_level_bonus": 0.2625
+      },
+      "after": {
+        "overall": 2.0714285714285716,
+        "venue_factor": 3,
+        "distance_factor": 2.1666666666666665,
+        "race_level_bonus": 0.375
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_12",
+      "num": 18,
+      "name": "エーティーマクフィ",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "lap",
+        "bonus",
+        "overall_count"
+      ],
+      "before": {
+        "overall": 4,
+        "venue_factor": 4,
+        "distance_factor": 4,
+        "going_factor": 4,
+        "lap": null,
+        "bonus": 0,
+        "overall_count": 2
+      },
+      "after": {
+        "overall": 3.2,
+        "venue_factor": 3,
+        "distance_factor": 3.2,
+        "going_factor": 3,
+        "lap": 4,
+        "bonus": 1.255,
+        "overall_count": 5
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_11",
+      "num": 8,
+      "name": "スマートジュリアス",
+      "changedFields": [
+        "overall",
+        "form"
+      ],
+      "before": {
+        "overall": 4,
+        "form": 4
+      },
+      "after": {
+        "overall": 3,
+        "form": 3
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+      "num": 10,
+      "name": "マピュース",
+      "changedFields": [
+        "overall",
+        "form"
+      ],
+      "before": {
+        "overall": 2.25,
+        "form": 1.6666666666666667
+      },
+      "after": {
+        "overall": 2.75,
+        "form": 2.3333333333333335
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_11",
+      "num": 13,
+      "name": "ジョスラン",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "form",
+        "lap"
+      ],
+      "before": {
+        "overall": 3.75,
+        "venue_factor": 3,
+        "form": 3,
+        "lap": 4
+      },
+      "after": {
+        "overall": 3.25,
+        "venue_factor": 4,
+        "form": 3.3333333333333335,
+        "lap": 2.5
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-08_%E4%BA%AC%E9%83%BD_11",
+      "num": 7,
+      "name": "マイノワール",
+      "changedFields": [
+        "overall",
+        "venue_factor",
+        "distance_factor",
+        "going_factor",
+        "form",
+        "lap",
+        "bonus"
+      ],
+      "before": {
+        "overall": 3,
+        "venue_factor": 6,
+        "distance_factor": 6,
+        "going_factor": 4,
+        "form": 5,
+        "lap": 6,
+        "bonus": 0.875
+      },
+      "after": {
+        "overall": 2.5384615384615383,
+        "venue_factor": 3,
+        "distance_factor": 3.5,
+        "going_factor": 3.3333333333333335,
+        "form": 3.3333333333333335,
+        "lap": 4,
+        "bonus": 0.6916666666666667
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_11",
+      "num": 9,
+      "name": "マーゴットゲイン",
+      "changedFields": [
+        "overall",
+        "lap",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.727272727272727,
+        "lap": 2.5,
+        "race_level_bonus": 1.23
+      },
+      "after": {
+        "overall": 2.8181818181818183,
+        "lap": 2.75,
+        "race_level_bonus": 1.185
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_11",
+      "num": 15,
+      "name": "チェルビアット",
+      "changedFields": [
+        "overall",
+        "going_factor",
+        "bonus",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 2.7777777777777777,
+        "going_factor": 2.875,
+        "bonus": 0.6,
+        "race_level_bonus": 1.3499999999999999
+      },
+      "after": {
+        "overall": 2.888888888888889,
+        "going_factor": 3,
+        "bonus": 1.2,
+        "race_level_bonus": 1.3999999999999997
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_11",
+      "num": 12,
+      "name": "オニャンコポン",
+      "changedFields": [
+        "overall",
+        "distance_factor",
+        "race_level_bonus"
+      ],
+      "before": {
+        "overall": 0.4666666666666667,
+        "distance_factor": 0.5714285714285714,
+        "race_level_bonus": 0.276923076923077
+      },
+      "after": {
+        "overall": 0.6666666666666666,
+        "distance_factor": 1,
+        "race_level_bonus": 0.4153846153846154
+      }
+    }
+  ],
+  "changedBaselineSelectionsSame135R": [
+    {
+      "race_id": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_12",
+      "before": {
+        "num": 2,
+        "name": "ニシノサリーナ",
+        "finish": 14.0,
+        "win": 0,
+        "y": 0,
+        "score": 6.0,
+        "place_payout": 0.0
+      },
+      "after": {
+        "num": 3,
+        "name": "レザンクレール",
+        "finish": 12.0,
+        "win": 0,
+        "y": 0,
+        "score": 4.380555555555556,
+        "place_payout": 0.0
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_11",
+      "before": {
+        "num": 7,
+        "name": "カムニャック",
+        "finish": 2.0,
+        "win": 0,
+        "y": 1,
+        "score": 4.555555555555555,
+        "place_payout": 180.0
+      },
+      "after": {
+        "num": 4,
+        "name": "エストゥペンダ",
+        "finish": 16.0,
+        "win": 0,
+        "y": 0,
+        "score": 4.491666666666666,
+        "place_payout": 0.0
+      }
+    },
+    {
+      "race_id": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+      "before": {
+        "num": 1,
+        "name": "メリディアンスター",
+        "finish": 6.0,
+        "win": 0,
+        "y": 0,
+        "score": 7.6375,
+        "place_payout": 0.0
+      },
+      "after": {
+        "num": 5,
+        "name": "スナッピードレッサ",
+        "finish": 2.0,
+        "win": 0,
+        "y": 1,
+        "score": 6.0,
+        "place_payout": 150.0
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_11",
+      "before": {
+        "num": 8,
+        "name": "インヴォーグ",
+        "finish": 5.0,
+        "win": 0,
+        "y": 0,
+        "score": 5.852777777777778,
+        "place_payout": 0.0
+      },
+      "after": {
+        "num": 11,
+        "name": "アルテヴェローチェ",
+        "finish": 9.0,
+        "win": 0,
+        "y": 0,
+        "score": 6.871957671957672,
+        "place_payout": 0.0
+      }
+    },
+    {
+      "race_id": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_11",
+      "before": {
+        "num": 9,
+        "name": "ドラゴン",
+        "finish": 7.0,
+        "win": 0,
+        "y": 0,
+        "score": 5.9556818181818185,
+        "place_payout": 0.0
+      },
+      "after": {
+        "num": 1,
+        "name": "アラレタバシル",
+        "finish": 2.0,
+        "win": 0,
+        "y": 1,
+        "score": 5.720359848484849,
+        "place_payout": 180.0
+      }
+    }
+  ],
+  "interpretation": "Input refresh and current retrospective reconstruction; not effect of changing production weights."
+}
