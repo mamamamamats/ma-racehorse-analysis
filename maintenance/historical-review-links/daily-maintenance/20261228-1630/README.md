@@ -16,7 +16,7 @@ DB操作は16:30:05〜16:30:13日本時間。既存apply-historical-review-links
 
 DB読み取り5件・書き込み5件、エラー0・競合0。停止フラグは変更なし。各対象馬の変更前Firestore応答・成功commit応答をbatch-105〜107のreceipts-run-*.json.gzへ既存checkpointスクリプトで保存。本文・評価・配列順・型・updateTime前提の不変を[オフライン監査](receipt-audit.json)で確認。成功応答と保存レシートに基づく確認であり、追加のDB読み戻しは行わない。
 
-公開verified-review-links.jsonは成功した5件だけ追加し、旧25,623件は完全不変。[索引差分検証](public-index-diff.json)。公開ZIP・採点式・予想スナップショット未変更。公開配信の確認結果はpublic-verification.jsonへ記録。
+公開verified-review-links.jsonは成功した5件だけ追加し、旧25,623件は完全不変。[索引差分検証](public-index-diff.json)。公開ZIP・採点式・予想スナップショット未変更。16:36日本時間にGitHub Pages配信成功、HTTP200・25,628件・SHA256完全一致を確認。[公開確認記録](public-verification.json)。最初の確認時は旧索引で、配信完了を待って確認した。
 
 [評価見直し15件の原文付き一覧](../20261228/README.md)／[Notion承認台帳](https://app.notion.com/p/443814ebf369813ebef4f36416bf2bff)。未承認評価は変更しない。リリードリーマー・ドリームコア等の評価候補は手動紐付け移動として別承認タスクの競合判定対象になり得るため、紐付けを保持して再確認する。承認チェックやNotionの行は本タスクで変更しない。
 
