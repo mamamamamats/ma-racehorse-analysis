@@ -1,0 +1,542 @@
+[
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "condition": "all",
+    "races": 252,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "condition": "gap12>=1",
+    "races": 86,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "condition": "topScore>=6 & gap12>=1",
+    "races": 51,
+    "mixedTrials": 500,
+    "historicalAbove100": 113,
+    "largestReturnDependentAbove100": 113
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "condition": "gap12<0.5 & gap23>=1",
+    "races": 22,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "condition": "coverage>=0.8 & gap12>=1",
+    "races": 60,
+    "mixedTrials": 500,
+    "historicalAbove100": 2,
+    "largestReturnDependentAbove100": 2
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "condition": "all",
+    "races": 101,
+    "mixedTrials": 500,
+    "historicalAbove100": 18,
+    "largestReturnDependentAbove100": 18
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "condition": "gap12>=1",
+    "races": 36,
+    "mixedTrials": 500,
+    "historicalAbove100": 451,
+    "largestReturnDependentAbove100": 401
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "condition": "topScore>=6 & gap12>=1",
+    "races": 25,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "condition": "gap12<0.5 & gap23>=1",
+    "races": 11,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "condition": "coverage>=0.8 & gap12>=1",
+    "races": 28,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "common_baseline",
+    "period": "v2",
+    "condition": "all",
+    "races": 151,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "common_baseline",
+    "period": "v2",
+    "condition": "gap12>=1",
+    "races": 50,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "common_baseline",
+    "period": "v2",
+    "condition": "topScore>=6 & gap12>=1",
+    "races": 26,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "common_baseline",
+    "period": "v2",
+    "condition": "gap12<0.5 & gap23>=1",
+    "races": 11,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "common_baseline",
+    "period": "v2",
+    "condition": "coverage>=0.8 & gap12>=1",
+    "races": 32,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "common_baseline",
+    "period": "latest_weekend",
+    "condition": "all",
+    "races": 24,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "common_baseline",
+    "period": "latest_weekend",
+    "condition": "gap12>=1",
+    "races": 6,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "common_baseline",
+    "period": "latest_weekend",
+    "condition": "topScore>=6 & gap12>=1",
+    "races": 4,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "common_baseline",
+    "period": "latest_weekend",
+    "condition": "gap12<0.5 & gap23>=1",
+    "races": 4,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "common_baseline",
+    "period": "latest_weekend",
+    "condition": "coverage>=0.8 & gap12>=1",
+    "races": 5,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "condition": "all",
+    "races": 252,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "condition": "gap12>=1",
+    "races": 87,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "condition": "topScore>=6 & gap12>=1",
+    "races": 50,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "condition": "gap12<0.5 & gap23>=1",
+    "races": 18,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "condition": "coverage>=0.8 & gap12>=1",
+    "races": 58,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "condition": "all",
+    "races": 101,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "condition": "gap12>=1",
+    "races": 35,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "condition": "topScore>=6 & gap12>=1",
+    "races": 26,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "condition": "gap12<0.5 & gap23>=1",
+    "races": 6,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "condition": "coverage>=0.8 & gap12>=1",
+    "races": 25,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v2",
+    "condition": "all",
+    "races": 151,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v2",
+    "condition": "gap12>=1",
+    "races": 52,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v2",
+    "condition": "topScore>=6 & gap12>=1",
+    "races": 24,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v2",
+    "condition": "gap12<0.5 & gap23>=1",
+    "races": 12,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v2",
+    "condition": "coverage>=0.8 & gap12>=1",
+    "races": 33,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "latest_weekend",
+    "condition": "all",
+    "races": 24,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "latest_weekend",
+    "condition": "gap12>=1",
+    "races": 7,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "latest_weekend",
+    "condition": "topScore>=6 & gap12>=1",
+    "races": 5,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "latest_weekend",
+    "condition": "gap12<0.5 & gap23>=1",
+    "races": 4,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "latest_weekend",
+    "condition": "coverage>=0.8 & gap12>=1",
+    "races": 5,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "all",
+    "condition": "all",
+    "races": 252,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "all",
+    "condition": "gap12>=1",
+    "races": 87,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "all",
+    "condition": "topScore>=6 & gap12>=1",
+    "races": 50,
+    "mixedTrials": 500,
+    "historicalAbove100": 116,
+    "largestReturnDependentAbove100": 116
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "all",
+    "condition": "gap12<0.5 & gap23>=1",
+    "races": 26,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "all",
+    "condition": "coverage>=0.8 & gap12>=1",
+    "races": 61,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "v3",
+    "condition": "all",
+    "races": 101,
+    "mixedTrials": 500,
+    "historicalAbove100": 91,
+    "largestReturnDependentAbove100": 91
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "v3",
+    "condition": "gap12>=1",
+    "races": 36,
+    "mixedTrials": 500,
+    "historicalAbove100": 450,
+    "largestReturnDependentAbove100": 390
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "v3",
+    "condition": "topScore>=6 & gap12>=1",
+    "races": 25,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "v3",
+    "condition": "gap12<0.5 & gap23>=1",
+    "races": 14,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "v3",
+    "condition": "coverage>=0.8 & gap12>=1",
+    "races": 28,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "v2",
+    "condition": "all",
+    "races": 151,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "v2",
+    "condition": "gap12>=1",
+    "races": 51,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "v2",
+    "condition": "topScore>=6 & gap12>=1",
+    "races": 25,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "v2",
+    "condition": "gap12<0.5 & gap23>=1",
+    "races": 12,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "v2",
+    "condition": "coverage>=0.8 & gap12>=1",
+    "races": 33,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "latest_weekend",
+    "condition": "all",
+    "races": 24,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "latest_weekend",
+    "condition": "gap12>=1",
+    "races": 6,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "latest_weekend",
+    "condition": "topScore>=6 & gap12>=1",
+    "races": 4,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "latest_weekend",
+    "condition": "gap12<0.5 & gap23>=1",
+    "races": 5,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  },
+  {
+    "model": "Lbaseline5_Fhistorical10_market_Rnone",
+    "period": "latest_weekend",
+    "condition": "coverage>=0.8 & gap12>=1",
+    "races": 5,
+    "mixedTrials": 500,
+    "historicalAbove100": 0,
+    "largestReturnDependentAbove100": 0
+  }
+]

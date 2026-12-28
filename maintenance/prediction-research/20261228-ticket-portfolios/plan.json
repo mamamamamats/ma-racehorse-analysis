@@ -1,0 +1,29 @@
+{
+  "sourceStudy": "maintenance/prediction-research/20261228-ticket-selection",
+  "models": [
+    "common_baseline",
+    "Lunknown50_Fhistorical10_raw_Rnone",
+    "Lbaseline5_Fhistorical10_market_Rnone"
+  ],
+  "components": [
+    "win_top1",
+    "place_top1",
+    "wide_12",
+    "wide_1to23",
+    "quinella_12",
+    "quinella_1to23"
+  ],
+  "stakeUnits": 10,
+  "yenPerUnit": 100,
+  "allocation": "Nonnegative integer per-ticket units, exact total1000 yen; at most one pattern per ticket type. All valid allocations retained, no train/test split.",
+  "conditions": [
+    "all",
+    "gap12>=1",
+    "topScore>=6 & gap12>=1",
+    "gap12<0.5 & gap23>=1",
+    "coverage>=0.8 & gap12>=1"
+  ],
+  "productionRecommendationGate": "No pre-race combination odds or validated joint-probability estimates: all results research-only regardless of realized ROI. No production recommendation until evidence supports prospective EV>100%.",
+  "dbReads": 0,
+  "dbWrites": 0
+}
