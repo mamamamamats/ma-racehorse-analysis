@@ -719,6 +719,97 @@
       "confidence": "中",
       "contentSha256": "1b9ee3aa51f7bfc05405d2460ce41e0a22d75706ac48cc6b4ae7c29c2544e9ac",
       "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261228-0900/grade-candidates.json"
+    },
+    {
+      "id": "RG-49e54638b22e",
+      "horseName": "フェーダーローター",
+      "original": {
+        "raceRef": {
+          "venue": "東京",
+          "distance": 1400,
+          "track": "芝1400",
+          "name": "2歳未勝利",
+          "r": 3,
+          "grade": "un",
+          "raceName": "2歳未勝利",
+          "surface": "芝",
+          "date": "2025/10/5",
+          "raceNumber": 3,
+          "trackCondition": "良",
+          "dayId": "day-2025-10-05"
+        },
+        "name": "2歳未勝利",
+        "eval": "A",
+        "raceId": "race_day-2025-10-05_%E6%9D%B1%E4%BA%AC_3",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-27T05:34:40.184Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106484/F3",
+          "officialDate": "2025/10/5",
+          "officialFieldSize": 17,
+          "officialGoing": "良",
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        },
+        "comment": "スタートよく先行して伸びて1着。内を走れてスムーズな競馬も馬が変わった？",
+        "track": "東京芝1400"
+      },
+      "proposedGrade": "B",
+      "reason": "好スタートから先行し、内を走れてスムーズな勝利と本文に明記。馬が変わったかという留保はあるが、不利を克服した等の追加根拠はなくAよりB案。未勝利勝ちという条件だけを理由にしない。",
+      "confidence": "中",
+      "contentSha256": "69d7f82d96b226f19354c0368d4904b0a64c4857fe88057c80ffec00352a1dde",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261228-1100/grade-candidates.json"
+    },
+    {
+      "id": "RG-15ae63b854ae",
+      "horseName": "ミツカネベネラ",
+      "original": {
+        "eval": "A",
+        "comment": "5,6番手から伸びて1着。馬場の良いところ走れた。ラップ失速していないが上がりかかっているため早い足勝負に対応できれば",
+        "track": "新潟芝1400",
+        "name": "新馬2025/8/30"
+      },
+      "proposedGrade": "B",
+      "reason": "馬場の良いところを走れた勝利で、速い上がり勝負への対応は未確認と本文に記載。ラップが失速していない点は評価するが、上積みを断定せずAよりB案。未勝利というレース区分のみで下げない。",
+      "confidence": "中",
+      "contentSha256": "33a46203562a5ca78ae1c5f2b56f62ab3871a5032c8281ec35b4bde960197e9b",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261228-1100/grade-candidates.json"
+    },
+    {
+      "id": "RG-e9afeb8e08fd",
+      "horseName": "リリードリーマー",
+      "original": {
+        "eval": "D",
+        "comment": "スタート五分で中団から伸びきれず8着。外を回すロスがあったため評価を下げる必要はないが評価はできない。",
+        "name": "新馬2024/6/22",
+        "track": "東京芝1400稍重"
+      },
+      "proposedGrade": "C",
+      "reason": "8着でも外を回すロスがあり「評価を下げる必要はない」と本文に明記。高評価はしないという留保も尊重し、DからCで見直す案。紐付けの準備と評価の承認は別扱い。",
+      "confidence": "中",
+      "contentSha256": "3ceeeb459e2902977c93c13686fddb6450b1d322fbd08172e516583730567b6b",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261228-1100/grade-candidates.json"
+    },
+    {
+      "id": "RG-d57b075466af",
+      "horseName": "ジッピーチューン",
+      "original": {
+        "track": "中山芝1600重",
+        "name": "2歳未勝利",
+        "comment": "先行して伸びて1着。ややタフなペースもスムーズな競馬で力出しきれた。着差はつけた",
+        "eval": "A"
+      },
+      "proposedGrade": "B",
+      "reason": "先行して伸びた着差のある勝利は評価するが、スムーズに力を出しきったと記載。タフなペースへの対応を残しつつ、Aより標準B案。未勝利勝ちという理由のみでは下げない。",
+      "confidence": "高",
+      "contentSha256": "f44dbf0a0deedf8fc66f22472ae8e248beca231c03eb5c339d8f74d8a6c5a00c",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261228-1100/grade-candidates.json"
     }
   ]
 }

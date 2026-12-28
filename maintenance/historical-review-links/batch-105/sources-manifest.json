@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "source": "jra-official-history",
+  "acquisition": "reuse-only-no-new-JRA-request",
+  "rawFormat": "Original saved retrieval-tool JSON responses; not HTTP HTML bytes",
+  "sourceArchiveSha256": "6a378e7df2cd450f83e29e849828543dafd7287bfac2a0484f896c065fc2ed89",
+  "histories": [
+    {
+      "horseName": "リリードリーマー",
+      "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106007/95",
+      "retrievedAt": "2026-11-27T06:19:40.309Z",
+      "originalArchive": "maintenance/historical-review-links/batch-060/source-responses.json.gz",
+      "originalArchiveSha256": "dab86c9074420ea461947b4bb79e0141e588b9a8e2dbce54393cdea4df935d80",
+      "reusedResponseFiles": 2
+    },
+    {
+      "horseName": "レディーゴール",
+      "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023100917/37",
+      "retrievedAt": "2026-11-27T05:38:57.880Z",
+      "originalArchive": "maintenance/historical-review-links/batch-054/source-responses.json.gz",
+      "originalArchiveSha256": "60ef7eb7acf86b791502c2b124da781385e2110d9b4160e885cff53068ff4a6f",
+      "reusedResponseFiles": 2
+    }
+  ],
+  "masterZipSha256": "13777c2d696a1a976ae15c0da351a12edd094de317692a146ddaa3dd44ab08de"
+}

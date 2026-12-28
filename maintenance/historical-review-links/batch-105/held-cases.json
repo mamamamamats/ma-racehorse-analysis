@@ -1,0 +1,55 @@
+[
+  {
+    "horse": "リリードリーマー",
+    "index": 4,
+    "run": {
+      "eval": "C",
+      "name": "2歳未勝利",
+      "comment": "先行して失速。メンタル？",
+      "track": "中京ダ1400"
+    },
+    "status": "ambiguous-official-races",
+    "candidateDates": [
+      "2024/11/30",
+      "2024/9/16"
+    ]
+  },
+  {
+    "horse": "リリードリーマー",
+    "index": 5,
+    "run": {
+      "name": "2歳未勝利",
+      "track": "京都ダ1400",
+      "comment": "スタートよく先行したが失速。負けすぎ。前走はなんだったか。",
+      "eval": "D"
+    },
+    "status": "generic-without-own-finish",
+    "candidateDates": [
+      "2024/10/6"
+    ]
+  },
+  {
+    "horse": "レディーゴール",
+    "index": 2,
+    "run": {
+      "name": "カーネーションC",
+      "comment": "中団後ろまま。",
+      "track": "東京芝1800",
+      "eval": "C"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  },
+  {
+    "horse": "レディーゴール",
+    "index": 3,
+    "run": {
+      "name": "スイートピーS",
+      "track": "東京芝1800",
+      "eval": "D",
+      "comment": "出遅れて後方まま。位置悪かったがジリ足。出直し"
+    },
+    "status": "no-official-match",
+    "candidateDates": []
+  }
+]

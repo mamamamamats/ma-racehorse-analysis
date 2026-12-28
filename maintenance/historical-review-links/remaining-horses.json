@@ -43652,25 +43652,27 @@
     }
   ],
   "latestPreparation": {
-    "run": "20261228-0900",
-    "fetchedProfiles": 3,
-    "fetchedHistoryRows": 16,
-    "cachedOfficialHorses": 2,
-    "screenedReviews": 29,
-    "resultCasesChecked": 3,
+    "run": "20261228-1100",
+    "fetchedProfiles": 2,
+    "fetchedHistoryRows": 12,
+    "cachedOfficialHorses": 6,
+    "officialReviewCasesChecked": 15,
+    "resultCasesChecked": 2,
     "newResultHttpRequests": 0,
-    "officialReviewCasesChecked": 6,
-    "stagedUnlinkedReviews": 9,
-    "stagedUnlinkedReviewsCumulative": 404,
-    "newPreparedReviews": 0,
-    "newGradeCandidates": 3,
-    "pendingGradeCandidates": 3,
+    "screenedReviews": 57,
+    "stagedUnlinkedReviews": 4,
+    "stagedUnlinkedReviewsCumulative": 408,
+    "newPreparedReviews": 2,
+    "newPreparedBatch": "batch-105",
+    "newGradeCandidates": 4,
+    "pendingGradeCandidates": 7,
     "cumulativeSavedReviews": 25625,
-    "pendingPreparedReviews": 5,
+    "cumulativeConfirmedBatchReviews": 25630,
+    "pendingPreparedReviews": 7,
     "dbReads": 0,
     "dbWrites": 0,
     "dbErrors": 0,
-    "finishedAtUTC": "2026-12-28T00:04:50.122098+00:00"
+    "finishedAtUTC": "2026-12-28T02:00:59.397453+00:00"
   },
   "recordCollisionHolds": [
     {
@@ -44905,6 +44907,22 @@
       ],
       "totalReviewsInSource": 29,
       "report": "maintenance/historical-review-links/daily-maintenance/20261228-0900/README.md",
+      "doesNotCompleteOfficialLinkAudit": true
+    },
+    {
+      "run": "20261228-1100",
+      "horseNames": [
+        "フェーダーローター",
+        "ミツカネベネラ",
+        "リリードリーマー",
+        "レディーゴール",
+        "エイズルブルーム",
+        "コニーアイランド",
+        "シャマレル",
+        "ジッピーチューン"
+      ],
+      "totalReviewsInSource": 57,
+      "report": "maintenance/historical-review-links/daily-maintenance/20261228-1100/README.md",
       "doesNotCompleteOfficialLinkAudit": true
     }
   ],
@@ -46505,6 +46523,20 @@
       "newPreparedReviews": 0,
       "heldReviews": 27,
       "holdReason": "official-history-not-current"
+    },
+    {
+      "run": "20261228-1100",
+      "horseNames": [
+        "フェーダーローター",
+        "ミツカネベネラ",
+        "リリードリーマー",
+        "レディーゴール",
+        "エイズルブルーム",
+        "コニーアイランド"
+      ],
+      "newPreparedReviews": 2,
+      "batch": "batch-105",
+      "report": "maintenance/historical-review-links/daily-maintenance/20261228-1100/README.md"
     }
   ],
   "lastApplyCheck": {
@@ -46618,5 +46650,5 @@
     "nonEvalFieldsAndOrderUnchanged": true,
     "report": "maintenance/review-grade-audit/20261226-pending-approved/README.md"
   },
-  "nextSportsnaviHorseQueue": "maintenance/historical-review-links/daily-maintenance/20261228-0900/next-horses.json"
+  "nextSportsnaviHorseQueue": "maintenance/historical-review-links/daily-maintenance/20261228-1100/next-horses.json"
 }
