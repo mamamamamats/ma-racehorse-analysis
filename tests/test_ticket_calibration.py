@@ -49,6 +49,15 @@ class CalibrationTests(unittest.TestCase):
    with patch.object(C,'ROOT',root),patch.object(C,'atomic_bytes',side_effect=fail),patch('sys.argv',['update','--report-dir','maintenance/prediction-research/failure','--publish']):
     with self.assertRaises(OSError):C.main()
    self.assertEqual((root/'ticket-advisor-catalog.json').read_bytes(),before)
+ def test_whole_field_fit_keeps_missing_runners_and_excludes_top_three_ties(self):
+  import runpy
+  fitter=runpy.run_path(str(pathlib.Path(C.__file__).with_name('fit-race-competition.py')))
+  with tempfile.TemporaryDirectory() as tmp:
+   root=pathlib.Path(tmp);self.fixtures(root,count=40);records,_=C.collect(root)
+   for i,r in enumerate(records):
+    if i%5==0:r['runners'][-1]['score']=None
+   records[0]['runners'][2]['finish']=2
+   m=fitter['fit_models'](records)['test'];self.assertEqual(m['status'],'fitted');self.assertEqual(m['races'],39);self.assertEqual(len(m['excluded']),1);self.assertGreater(m['cohorts']['partial_scores'],0);self.assertFalse(m['oddsUsed']);self.assertFalse(m['productionEVValidated'])
  def test_date_and_tie_rank_bins(self):
   self.assertEqual(C.date('2026/1/4'),'20260104');self.assertEqual(C.date('20261227'),'20261227');self.assertEqual(C.rankbin(5),'4-5');self.assertEqual(C.gapbin(0),'0')
 if __name__=='__main__':unittest.main()

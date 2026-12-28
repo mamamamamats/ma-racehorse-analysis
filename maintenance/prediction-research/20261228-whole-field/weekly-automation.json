@@ -1,0 +1,7 @@
+{
+  "id": "Automation_23a0e32efcbc8191b678e57ec2ee2892",
+  "updateConfirmed": true,
+  "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Tokyo:20261214T150000\nRRULE:FREQ=WEEKLY;BYDAY=MO\nEND:VEVENT",
+  "nextRun": "2027-01-04T15:00:00+09:00",
+  "mode": "weekly post-score whole-field model fitting; scoring formula unchanged"
+}

@@ -74,7 +74,7 @@ def collect(root):
    if not numeric(h.get('score')) or a.get('status') in ['取消','除外']:continue
    scores.append({'num':h['num'],'name':h.get('name',''),'score':h['score'],'finish':a.get('finish') if a.get('status')!='中止' else 99})
   if not scores:continue
-  scores.sort(key=lambda h:(-h['score'],h['num']));engine=p.get('engineVersion','legacy');records.append({'raceId':rid,'predictionId':p.get('_docId'),'date':card['date'],'engine':engine,'fieldSize':len(active),'horses':scores,'createdAt':p.get('createdAt'),'duplicatesRemoved':len(ps)-1})
+  scores.sort(key=lambda h:(-h['score'],h['num']));scored_by_num={h['num']:h['score'] for h in scores};runners=[{'num':a['num'],'name':entry[a['num']].get('name',''),'score':scored_by_num.get(a['num']),'finish':a.get('finish') if a.get('status')!='中止' else 99} for a in active];engine=p.get('engineVersion','legacy');records.append({'raceId':rid,'predictionId':p.get('_docId'),'date':card['date'],'engine':engine,'fieldSize':len(active),'horses':scores,'runners':runners,'payouts':result.get('payouts'),'createdAt':p.get('createdAt'),'duplicatesRemoved':len(ps)-1})
  return records,{'exportedAt':manifest.get('exportedAt'),'sources':sources,'canonical':canonical,'held':held,'publicPredictions':len(sets['predictions']),'publicResults':len(sets['raceResults'])}
 
 def aggregate(records,meta):
@@ -106,7 +106,7 @@ def aggregate(records,meta):
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--report-dir',required=True);ap.add_argument('--publish',action='store_true');args=ap.parse_args();report=(ROOT/args.report_dir).resolve();assert report.is_relative_to(ROOT/'maintenance/prediction-research'),'Keep reports in research folder';report.mkdir(parents=True,exist_ok=True)
  if (report/'summary.json').exists():raise RuntimeError('Use a new report-dir; completed run records must not be overwritten')
- records,meta=collect(ROOT);catalog,ledger=aggregate(records,meta);assert records and catalog['engines'];dest=ROOT/'ticket-advisor-catalog.json';old=json.loads(dest.read_text()) if dest.exists() else {};old_counts={e:v['races'] for e,v in old.get('engines',{}).items()}
+ records,meta=collect(ROOT);catalog,ledger=aggregate(records,meta);import runpy;fitter=runpy.run_path(str(pathlib.Path(__file__).with_name('fit-race-competition.py')));catalog['competitionModels']=fitter['fit_models'](records);catalog['schemaVersion']=4;catalog['method']='whole-field-competition-v1';assert records and catalog['engines'];dest=ROOT/'ticket-advisor-catalog.json';old=json.loads(dest.read_text()) if dest.exists() else {};old_counts={e:v['races'] for e,v in old.get('engines',{}).items()}
  if old.get('schemaVersion')==2:old_counts[old['engineVersion']]=len(old['patterns'])
  for e,n in old_counts.items():assert catalog['engines'].get(e,{}).get('races',0)>=.8*n,'Unexpected source shrink; preserve previous published catalog'
  old_ids=set()
@@ -114,7 +114,7 @@ def main():
   prior=json.loads((ROOT/'maintenance/prediction-research/ticket-calibration-latest.json').read_text());old_ids=set(prior.get('raceIds',[]))
  dump(report/'catalog-candidate.json',catalog);dump(report/'source-provenance.json',meta)
  with gzip.GzipFile(str(report/'horse-ledger.json.gz'),'wb',mtime=0) as f:f.write(json.dumps(ledger,ensure_ascii=False,separators=(',',':')).encode())
- ids={r['raceId'] for r in records};summary={'schemaVersion':3,'sourceExportedAt':meta['exportedAt'],'dataThrough':catalog['dataThrough'],'races':len(records),'starts':sum(len(r['horses']) for r in records),'newRaces':len(ids-old_ids) if old_ids else None,'initialBaseline':not bool(old_ids),'engines':{e:{'races':v['races'],'starts':v['starts']} for e,v in catalog['engines'].items()},'held':len(meta['held']),'catalogSha256':sha(report/'catalog-candidate.json'),'published':False,'publicationRequested':args.publish,'dbReads':0,'dbWrites':0};dump(report/'summary.json',summary)
+ ids={r['raceId'] for r in records};summary={'schemaVersion':4,'sourceExportedAt':meta['exportedAt'],'dataThrough':catalog['dataThrough'],'races':len(records),'starts':sum(len(r['horses']) for r in records),'newRaces':len(ids-old_ids) if old_ids else None,'initialBaseline':not bool(old_ids),'engines':{e:{'races':v['races'],'starts':v['starts']} for e,v in catalog['engines'].items()},'held':len(meta['held']),'catalogSha256':sha(report/'catalog-candidate.json'),'published':False,'publicationRequested':args.publish,'dbReads':0,'dbWrites':0};dump(report/'summary.json',summary)
  if args.publish:
   before=dest.read_bytes() if dest.exists() else None;latest=ROOT/'maintenance/prediction-research/ticket-calibration-latest.json'
   if before is not None:

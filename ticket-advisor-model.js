@@ -43,6 +43,7 @@
   visit(0,[]);return sets.sort((a,b)=>(objective==='return'?b.expectedReturnPercent-a.expectedReturnPercent:b.profitPercent-a.profitPercent)||b.expectedReturnPercent-a.expectedReturnPercent||a.returnSD-b.returnSD).slice(0,3);
  }
  function lookup(input,catalog){
+  if(catalog?.schemaVersion===4){const C=typeof module==='object'&&module.exports?require('./race-competition-model.js'):root.RaceCompetitionModel;return C?C.recommend(input,catalog):{held:'全馬同時モデルを読み込めませんでした。',tickets:[]};}
   if(catalog?.schemaVersion!==3||!catalog.engines?.[input.engineVersion])return {held:'この採点方式の集計資料はまだありません。',tickets:[]};
   if(input.standard===false)return {held:'変更した採点条件は集計資料の対象外です。',tickets:[]};
   const rows=(input.horses||[]).filter(h=>finite(h.score)).map(h=>({...h})).sort((a,b)=>b.score-a.score||a.num-b.num),field=input.fieldSize;
