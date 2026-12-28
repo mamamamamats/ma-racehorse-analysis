@@ -1,0 +1,37 @@
+{
+  "mode": "apply",
+  "dbReadAttempts": 1,
+  "dbReads": 1,
+  "dbWriteAttempts": 1,
+  "dbWrites": 1,
+  "dbErrors": 0,
+  "changedReviews": 1,
+  "selectedHorses": 1,
+  "deferredHorses": 0,
+  "skipped": [
+    {
+      "id": "RG-52dd728205d4",
+      "pageUrl": "https://app.notion.com/p/444814ebf36981f0a201f5efd638cb8f",
+      "reason": "Displayed proposal differs from registered original"
+    },
+    {
+      "id": "RG-3dc1e72c1551",
+      "pageUrl": "https://app.notion.com/p/444814ebf36981fca208dbb603c750b6",
+      "reason": "Displayed proposal differs from registered original"
+    }
+  ],
+  "saved": [
+    {
+      "id": "RG-ea7b8c2da24a",
+      "horseName": "クランフォード",
+      "proposedGrade": "C",
+      "pageUrl": "https://app.notion.com/p/444814ebf369815492d6ffd6a4fc2536",
+      "commitTime": "2026-12-28T21:49:54.553962Z",
+      "receipt": "maintenance/review-grade-audit/notion-approvals/run-KUX6xr/%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%89.commit.json.gz"
+    }
+  ],
+  "stopped": null,
+  "run": "maintenance/review-grade-audit/notion-approvals/run-KUX6xr",
+  "startedAt": "2026-12-28T21:49:52.353Z",
+  "finishedAt": "2026-12-28T21:49:54.674Z"
+}

@@ -2,12 +2,12 @@
   "run": "20261228-1500",
   "report": "maintenance/historical-review-links/daily-maintenance/20261228-1500/README.md",
   "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261228-1500/grade-candidates.json",
-  "pendingGradeCandidates": 15,
+  "pendingGradeCandidates": 14,
   "newPreparedReviews": 1,
   "nextBatch": "batch-108",
   "dbReads": 0,
   "dbWrites": 0,
-  "updatedAt": "2026-12-28T06:08:35.528557+00:00",
+  "updatedAt": "2026-12-28T21:50:49.166701+00:00",
   "lastGradeApprovalReport": "maintenance/review-grade-audit/20261219-runners-approved/README.md",
   "lastApplyRun": "20261228-1630",
   "applyReport": "maintenance/historical-review-links/daily-maintenance/20261228-1630/README.md",
@@ -144,11 +144,7 @@
   "lastGradeApprovalDbErrors": 0,
   "lastPublicJsonRefreshReport": "maintenance/historical-review-links/daily-maintenance/20261218-manual-dec19/README.md",
   "pendingGradeCandidateFiles": [
-    "maintenance/review-grade-audit/20261227-twenty-approved/remaining-pending.json",
-    "maintenance/historical-review-links/daily-maintenance/20261228-0900/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261228-1100/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261228-1300/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261228-1500/grade-candidates.json"
+    "maintenance/review-grade-audit/notion-approvals/run-KUX6xr/pending-candidates.json"
   ],
   "lastPublicScheduleRefresh": {
     "date": "2026/12/13",
@@ -214,5 +210,6 @@
   "applyDbErrors": 0,
   "lastApplyFinishedAt": "2026-12-28T07:30:13.524Z",
   "applyPublicVerifiedAt": "2026-12-28T07:36:17.202328+00:00",
-  "applyPublicVerification": "maintenance/historical-review-links/daily-maintenance/20261228-1630/public-verification.json"
+  "applyPublicVerification": "maintenance/historical-review-links/daily-maintenance/20261228-1630/public-verification.json",
+  "lastNotionGradeApprovalReport": "maintenance/review-grade-audit/notion-approvals/run-KUX6xr/README.md"
 }

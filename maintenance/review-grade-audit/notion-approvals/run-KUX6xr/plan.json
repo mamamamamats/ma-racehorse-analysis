@@ -1,0 +1,54 @@
+{
+  "updates": [
+    {
+      "id": "RG-ea7b8c2da24a",
+      "horseName": "クランフォード",
+      "original": {
+        "comment": "スタート悪くなく4,5番手から伸びきれず11着。最後挟まれる不利はあったがすでに手応えで劣勢だった。おそらく新潟あっていない。早めに抜け出す形がベストなため京都の方が合う。",
+        "linkVerification": {
+          "officialDate": "2026/5/10",
+          "officialFinish": 11,
+          "verifiedAt": "2026-11-27T05:18:00.257Z",
+          "source": "jra-official-history",
+          "officialGoing": "良",
+          "officialFieldSize": 14,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102021100139/9D",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        },
+        "name": "谷川岳S",
+        "raceId": "race_day-2026-05-10_%E6%96%B0%E6%BD%9F_11",
+        "track": "新潟芝1400",
+        "eval": "B",
+        "raceRef": {
+          "name": "谷川岳S",
+          "trackCondition": "良",
+          "raceNumber": 11,
+          "date": "2026/5/10",
+          "dayId": "day-2026-05-10",
+          "venue": "新潟",
+          "raceName": "谷川岳S",
+          "track": "芝1400",
+          "r": 11,
+          "grade": "g3",
+          "surface": "芝",
+          "distance": 1400
+        }
+      },
+      "proposedGrade": "C",
+      "reason": "先行して11着、進路不利が起きる前から手応えで劣勢だったと本文に明記。進路不利だけで評価を維持せず、上位への伸び負けを反映するC案。コース不適の仮説は残す。",
+      "confidence": "中",
+      "approval": {
+        "type": "user-notion-checkbox",
+        "pageUrl": "https://app.notion.com/p/444814ebf369815492d6ffd6a4fc2536",
+        "observedAt": "2026-12-28T21:49:51.601Z",
+        "contentSha256": "98ffd6d3fef75eeb4fd7c6f7b5c8e85cdf06a59648279cad5d2f06bb1f79a31f"
+      }
+    }
+  ]
+}
