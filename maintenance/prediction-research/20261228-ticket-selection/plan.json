@@ -1,0 +1,14 @@
+{
+ "request":"Extend prior compound-factor study to wide/quinella ROI and examine score/gap-based ticket recommendation including trio formations",
+ "sourceStudy":"maintenance/prediction-research/20261227-combined-all-results",
+ "scope":"Same 298 eligible actual races, 252 with confirmed payouts, all available results without train/test split as requested. Score variants unchanged from prior frozen study. Actual saved mark formations separately reported.",
+ "settlement":"Existing betting-results-model.js validation and simulation. Each distinct ticket 100 yen, refunds excluded from effective stake, winnings excluding refunds divided by effective stake. Unconfirmed types excluded, not counted as losses. Cancellation refunds, race-abandonment refundAll, special payouts and unordered tickets handled by existing model.",
+ "strategies":["win_top1","place_top1","wide_12","wide_1to23","wide_1to234","wide_box123","quinella_12","quinella_1to23","quinella_1to234","quinella_box123","trio_123","trio_two_axis_12to345","trio_one_axis_1to2345","trio_formation_1_23_2345","trio_box1234","trio_box12345"],
+ "bands":{"topScore":[5,6,7],"gap12":[0.5,1,2]},
+ "thresholdGrid":{"minTopScore":[0,4,5,6,7,8],"minGap12":[0,0.25,0.5,0.75,1,1.5,2],"minGap23":[0,0.5,1]},
+ "focusModels":["common_baseline","Lunknown50_Fhistorical10_raw_Rnone"],
+ "comparison":"All 27 compound variants plus saved-original and common baseline, all/v3/latest weekend/exact-replay strata; independent combinations deduplicated, full ledger retained.",
+ "selectionResearch":"Use all results, no train/test split. Fixed coarse bands and declared threshold grid, report all trials and support; best same-sample rule is exploratory, not validated optimal policy. Minimum30 settled races for preliminary threshold candidate,50 for better supported candidate,100 for application-readiness sample flag only; none proves profitable. Report leave-one-largest-return sensitivity and date/engine concentration.",
+ "expectation":"No pre-race wide/quinella/trio market odds are available. Payouts only settle after race, never enter score/gap decision inputs. Cannot assert optimal expected-value bets from score alone. Record break-even odds and a draft future odds-aware decision interface, no live or production changes.",
+ "dbReads":0,"dbWrites":0,"productionChanges":0
+}

@@ -1,0 +1,353 @@
+[
+  {
+    "id": "win_top1",
+    "type": "win",
+    "ranks": [
+      [
+        1
+      ]
+    ],
+    "tickets": 1,
+    "stakePerTicketYen": 100
+  },
+  {
+    "id": "place_top1",
+    "type": "place",
+    "ranks": [
+      [
+        1
+      ]
+    ],
+    "tickets": 1,
+    "stakePerTicketYen": 100
+  },
+  {
+    "id": "wide_12",
+    "type": "wide",
+    "ranks": [
+      [
+        1,
+        2
+      ]
+    ],
+    "tickets": 1,
+    "stakePerTicketYen": 100
+  },
+  {
+    "id": "wide_1to23",
+    "type": "wide",
+    "ranks": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "tickets": 2,
+    "stakePerTicketYen": 100
+  },
+  {
+    "id": "wide_1to234",
+    "type": "wide",
+    "ranks": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "tickets": 3,
+    "stakePerTicketYen": 100
+  },
+  {
+    "id": "wide_box123",
+    "type": "wide",
+    "ranks": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "tickets": 3,
+    "stakePerTicketYen": 100
+  },
+  {
+    "id": "quinella_12",
+    "type": "quinella",
+    "ranks": [
+      [
+        1,
+        2
+      ]
+    ],
+    "tickets": 1,
+    "stakePerTicketYen": 100
+  },
+  {
+    "id": "quinella_1to23",
+    "type": "quinella",
+    "ranks": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "tickets": 2,
+    "stakePerTicketYen": 100
+  },
+  {
+    "id": "quinella_1to234",
+    "type": "quinella",
+    "ranks": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "tickets": 3,
+    "stakePerTicketYen": 100
+  },
+  {
+    "id": "quinella_box123",
+    "type": "quinella",
+    "ranks": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "tickets": 3,
+    "stakePerTicketYen": 100
+  },
+  {
+    "id": "trio_123",
+    "type": "trio",
+    "ranks": [
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "tickets": 1,
+    "stakePerTicketYen": 100
+  },
+  {
+    "id": "trio_two_axis_12to345",
+    "type": "trio",
+    "ranks": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ]
+    ],
+    "tickets": 3,
+    "stakePerTicketYen": 100
+  },
+  {
+    "id": "trio_one_axis_1to2345",
+    "type": "trio",
+    "ranks": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        4,
+        5
+      ]
+    ],
+    "tickets": 6,
+    "stakePerTicketYen": 100
+  },
+  {
+    "id": "trio_formation_1_23_2345",
+    "type": "trio",
+    "ranks": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        5
+      ]
+    ],
+    "tickets": 5,
+    "stakePerTicketYen": 100
+  },
+  {
+    "id": "trio_box1234",
+    "type": "trio",
+    "ranks": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ]
+    ],
+    "tickets": 4,
+    "stakePerTicketYen": 100
+  },
+  {
+    "id": "trio_box12345",
+    "type": "trio",
+    "ranks": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        3,
+        4,
+        5
+      ]
+    ],
+    "tickets": 10,
+    "stakePerTicketYen": 100
+  }
+]

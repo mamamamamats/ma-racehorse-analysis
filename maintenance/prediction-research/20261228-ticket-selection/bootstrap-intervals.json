@@ -1,0 +1,770 @@
+[
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "strategy": "win_top1",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      46.982142857142854,
+      106.15476190476188
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "strategy": "place_top1",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      59.36507936507937,
+      84.36805555555554
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "strategy": "wide_12",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      38.17261904761905,
+      117.94543650793646
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "strategy": "wide_1to23",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      51.1984126984127,
+      104.36557539682539
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "strategy": "wide_1to234",
+    "bootstrapRaces": 251,
+    "exploratoryPercentile95": [
+      49.74402390438247,
+      91.19920318725097
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "strategy": "wide_box123",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      49.548280423280424,
+      90.88888888888889
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "strategy": "quinella_12",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      16.705357142857142,
+      193.8164682539682
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "strategy": "quinella_1to23",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      23.663690476190478,
+      125.20882936507931
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "strategy": "quinella_1to234",
+    "bootstrapRaces": 251,
+    "exploratoryPercentile95": [
+      32.50066401062417,
+      108.88545816733067
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "strategy": "quinella_box123",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      26.01851851851852,
+      98.1494708994709
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "strategy": "trio_123",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      12.374007936507937,
+      134.2519841269841
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "strategy": "trio_two_axis_12to345",
+    "bootstrapRaces": 249,
+    "exploratoryPercentile95": [
+      23.60107095046854,
+      495.12215528781627
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "strategy": "trio_one_axis_1to2345",
+    "bootstrapRaces": 249,
+    "exploratoryPercentile95": [
+      28.94243641231593,
+      260.9650267737617
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "strategy": "trio_formation_1_23_2345",
+    "bootstrapRaces": 249,
+    "exploratoryPercentile95": [
+      24.09598393574297,
+      352.4748995983934
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "strategy": "trio_box1234",
+    "bootstrapRaces": 251,
+    "exploratoryPercentile95": [
+      17.927788844621514,
+      61.715886454183256
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "all",
+    "strategy": "trio_box12345",
+    "bootstrapRaces": 249,
+    "exploratoryPercentile95": [
+      29.153212851405623,
+      254.51034136546167
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "strategy": "win_top1",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      37.915841584158414,
+      96.24009900990097
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "strategy": "place_top1",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      60.2970297029703,
+      101.28960396039604
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "strategy": "wide_12",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      36.631188118811885,
+      151.7846534653465
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "strategy": "wide_1to23",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      57.71782178217822,
+      144.35643564356437
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "strategy": "wide_1to234",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      52.243399339933994,
+      117.92161716171617
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "strategy": "wide_box123",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      52.60643564356436,
+      113.97112211221116
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "strategy": "quinella_12",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      13.091584158415845,
+      274.85891089108907
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "strategy": "quinella_1to23",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      16.280940594059405,
+      186.80816831683154
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "strategy": "quinella_1to234",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      34.382013201320134,
+      165.81683168316826
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "strategy": "quinella_box123",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      19.636963696369637,
+      135.0181518151815
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "strategy": "trio_123",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      0.0,
+      50.21287128712863
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "strategy": "trio_two_axis_12to345",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      3.762376237623762,
+      80.56435643564355
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "strategy": "trio_one_axis_1to2345",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      13.910478547854787,
+      116.24504950495044
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "strategy": "trio_formation_1_23_2345",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      6.2772277227722775,
+      65.71188118811877
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "strategy": "trio_box1234",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      8.735148514851485,
+      56.511138613861384
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "common_baseline",
+    "period": "v3",
+    "strategy": "trio_box12345",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      12.503217821782178,
+      74.1118811881188
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "strategy": "win_top1",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      52.18055555555556,
+      109.40674603174601
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "strategy": "place_top1",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      65.95238095238095,
+      100.40178571428568
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "strategy": "wide_12",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      27.459325396825395,
+      96.31944444444439
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "strategy": "wide_1to23",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      37.220238095238095,
+      82.55952380952381
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "strategy": "wide_1to234",
+    "bootstrapRaces": 251,
+    "exploratoryPercentile95": [
+      53.93094289508632,
+      96.54050464807433
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "strategy": "wide_box123",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      43.58432539682539,
+      80.75595238095237
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "strategy": "quinella_12",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      11.942460317460318,
+      147.46527777777777
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "strategy": "quinella_1to23",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      16.606150793650794,
+      92.53025793650788
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "strategy": "quinella_1to234",
+    "bootstrapRaces": 251,
+    "exploratoryPercentile95": [
+      44.31573705179283,
+      126.41500664010624
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "strategy": "quinella_box123",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      20.950727513227513,
+      81.04662698412697
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "strategy": "trio_123",
+    "bootstrapRaces": 252,
+    "exploratoryPercentile95": [
+      10.909722222222223,
+      63.45634920634918
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "strategy": "trio_two_axis_12to345",
+    "bootstrapRaces": 249,
+    "exploratoryPercentile95": [
+      24.162650602409638,
+      471.83500669344045
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "strategy": "trio_one_axis_1to2345",
+    "bootstrapRaces": 249,
+    "exploratoryPercentile95": [
+      28.45983935742972,
+      264.64725568942424
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "strategy": "trio_formation_1_23_2345",
+    "bootstrapRaces": 249,
+    "exploratoryPercentile95": [
+      19.876104417670682,
+      291.2008032128513
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "strategy": "trio_box1234",
+    "bootstrapRaces": 251,
+    "exploratoryPercentile95": [
+      14.321464143426295,
+      51.954183266932255
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "all",
+    "strategy": "trio_box12345",
+    "bootstrapRaces": 249,
+    "exploratoryPercentile95": [
+      33.68333333333333,
+      251.55251004016054
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "strategy": "win_top1",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      35.3440594059406,
+      98.81435643564356
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "strategy": "place_top1",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      70.1930693069307,
+      140.59405940594058
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "strategy": "wide_12",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      22.77227722772277,
+      79.80445544554455
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "strategy": "wide_1to23",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      33.959158415841586,
+      101.14851485148509
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "strategy": "wide_1to234",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      54.3556105610561,
+      118.71369636963695
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "strategy": "wide_box123",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      38.48102310231023,
+      93.24009900990096
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "strategy": "quinella_12",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      0.0,
+      89.60396039603961
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "strategy": "quinella_1to23",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      5.638613861386139,
+      52.37623762376238
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "strategy": "quinella_1to234",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      34.59653465346535,
+      178.39603960396033
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "strategy": "quinella_box123",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      15.21039603960396,
+      94.526402640264
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "strategy": "trio_123",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      0.0,
+      52.07920792079208
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "strategy": "trio_two_axis_12to345",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      3.1353135313531353,
+      77.55775577557756
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "strategy": "trio_one_axis_1to2345",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      13.62871287128713,
+      117.46163366336633
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "strategy": "trio_formation_1_23_2345",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      1.881188118811881,
+      47.59207920792075
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "strategy": "trio_box1234",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      2.3514851485148514,
+      27.971534653465337
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  },
+  {
+    "model": "Lunknown50_Fhistorical10_raw_Rnone",
+    "period": "v3",
+    "strategy": "trio_box12345",
+    "bootstrapRaces": 101,
+    "exploratoryPercentile95": [
+      18.435643564356436,
+      86.534900990099
+    ],
+    "notSelectionAdjusted": true,
+    "doesNotCorrectSameSampleModelFit": true
+  }
+]

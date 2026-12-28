@@ -1,0 +1,17 @@
+{
+  "status": "research-hypothesis-not-approved-for-production",
+  "model": "common_baseline",
+  "engine": "shared-six-race-level-v3",
+  "condition": "gap12>=1",
+  "strategy": "wide_1to23",
+  "races": 36,
+  "ROI": 166.25,
+  "returnYen": 11970,
+  "netYen": 7200,
+  "exploratory95Percentile": [
+    78.46180555555557,
+    272.2256944444444
+  ],
+  "noIndependentValidation": true,
+  "missingPreRaceOdds": true
+}

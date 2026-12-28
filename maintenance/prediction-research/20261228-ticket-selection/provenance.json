@@ -1,0 +1,42 @@
+{
+  "mainCommit": "bc93aa99bbf1db4fa71d5b3a7fb4b63dba01d723",
+  "manifestExportedAt": "2026-12-27T15:07:13.009Z",
+  "sources": [
+    {
+      "path": "prediction-data/predictions/2026-10-07f5b388b00b150b.json",
+      "sha256": "07f5b388b00b150b0b9b233887eaf62bac9d0272b4748c7e9065b4fe0df8863b"
+    },
+    {
+      "path": "prediction-data/predictions/2026-11-90f8488af7b56892.json",
+      "sha256": "90f8488af7b56892607a8603d660724d416b0b2ca704dd8355d19c06f5d6966e"
+    },
+    {
+      "path": "prediction-data/predictions/2026-12-fa72c231f7a1b625.json",
+      "sha256": "fa72c231f7a1b625ed98ede6f763f9754cf9c687e4427addd4b7bf67f0f0822c"
+    },
+    {
+      "path": "prediction-data/raceResults/2026-10-257540e56a28f828.json",
+      "sha256": "257540e56a28f828c760f916b7c8ae0814dedb28cbe6bc9b3acfa44a4ef42d90"
+    },
+    {
+      "path": "prediction-data/raceResults/2026-11-781e439621a7eeb9.json",
+      "sha256": "781e439621a7eeb9730964ee8527f94d8850ba273a3c745e1cf1440c2282c466"
+    },
+    {
+      "path": "prediction-data/raceResults/2026-12-1e87cba804ea2e77.json",
+      "sha256": "1e87cba804ea2e77e574a6ab20e9595459e6c4389b3b52c94c98020acea5bbf3"
+    }
+  ],
+  "priorFrozenStudy": "../20261227-combined-all-results",
+  "models": 29,
+  "scoringRefitted": false,
+  "distinctRaces": 298,
+  "ledgerRows": 137837,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "frozenInputSha256": {
+    "maintenance/prediction-research/20261227-combined-all-results/all-horse-trials.csv.gz": "e1aa89038f699fce8557226c466773865b7541e977a1f01a7a3d79acc64d399b",
+    "maintenance/prediction-research/20261227-combined-all-results/model-rules.json": "bb3cc21d22fb747a86a0d68adaa6c485b21056d6d6adf4e6fcf3d104ca94446a",
+    "betting-results-model.js": "57b2f07527ebbb7e0289bfca7b8c1e7561c8ac33fecc1e02c6ea6bd7f1ddc1f9"
+  }
+}
