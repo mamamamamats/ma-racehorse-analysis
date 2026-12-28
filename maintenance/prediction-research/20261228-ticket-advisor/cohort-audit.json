@@ -1,0 +1,616 @@
+{
+  "mode": "mechanism-only-not-profit-validation",
+  "selfExcluded": true,
+  "dateOverride": "20261228; intentionally descriptive, not as-of historical replay",
+  "races": 101,
+  "withSupportedTickets": 29,
+  "held": 23,
+  "rows": [
+    {
+      "id": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_10",
+      "held": null,
+      "neighbors": 14,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_11",
+      "held": null,
+      "neighbors": 2,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_12",
+      "held": null,
+      "neighbors": 41,
+      "supported": 15
+    },
+    {
+      "id": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_2",
+      "held": null,
+      "neighbors": 17,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_3",
+      "held": null,
+      "neighbors": 17,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_6",
+      "held": null,
+      "neighbors": 14,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_7",
+      "held": null,
+      "neighbors": 8,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_9",
+      "held": null,
+      "neighbors": 11,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-12_%E4%B8%AD%E5%B1%B1_10",
+      "held": null,
+      "neighbors": 39,
+      "supported": 17
+    },
+    {
+      "id": "race_day-2026-12-12_%E4%B8%AD%E5%B1%B1_11",
+      "held": "評価済みが80%未満、または比較できる馬が不足しています。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-12_%E4%B8%AD%E5%B1%B1_12",
+      "held": "評価済みが80%未満、または比較できる馬が不足しています。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-12_%E4%B8%AD%E5%B1%B1_7",
+      "held": null,
+      "neighbors": 10,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-12_%E4%B8%AD%E5%B1%B1_8",
+      "held": "評価済みが80%未満、または比較できる馬が不足しています。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-12_%E4%B8%AD%E5%B1%B1_9",
+      "held": "評価済みが80%未満、または比較できる馬が不足しています。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_10",
+      "held": null,
+      "neighbors": 14,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_11",
+      "held": null,
+      "neighbors": 34,
+      "supported": 14
+    },
+    {
+      "id": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_12",
+      "held": null,
+      "neighbors": 8,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_7",
+      "held": null,
+      "neighbors": 12,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_8",
+      "held": null,
+      "neighbors": 9,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_9",
+      "held": "候補順位に同点があり、順位対応を確定できないため判定保留です。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_10",
+      "held": null,
+      "neighbors": 3,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_11",
+      "held": "評価済みが80%未満、または比較できる馬が不足しています。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_12",
+      "held": null,
+      "neighbors": 39,
+      "supported": 15
+    },
+    {
+      "id": "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_3",
+      "held": null,
+      "neighbors": 5,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_6",
+      "held": null,
+      "neighbors": 15,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_7",
+      "held": null,
+      "neighbors": 11,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_8",
+      "held": null,
+      "neighbors": 2,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_9",
+      "held": null,
+      "neighbors": 37,
+      "supported": 14
+    },
+    {
+      "id": "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_10",
+      "held": null,
+      "neighbors": 7,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_11",
+      "held": null,
+      "neighbors": 17,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_12",
+      "held": null,
+      "neighbors": 35,
+      "supported": 12
+    },
+    {
+      "id": "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_7",
+      "held": "候補順位に同点があり、順位対応を確定できないため判定保留です。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_8",
+      "held": null,
+      "neighbors": 13,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_9",
+      "held": "評価済みが80%未満、または比較できる馬が不足しています。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_10",
+      "held": null,
+      "neighbors": 7,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_11",
+      "held": null,
+      "neighbors": 30,
+      "supported": 9
+    },
+    {
+      "id": "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_12",
+      "held": null,
+      "neighbors": 5,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_7",
+      "held": null,
+      "neighbors": 38,
+      "supported": 14
+    },
+    {
+      "id": "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_8",
+      "held": "候補順位に同点があり、順位対応を確定できないため判定保留です。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_9",
+      "held": null,
+      "neighbors": 8,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_10",
+      "held": null,
+      "neighbors": 34,
+      "supported": 14
+    },
+    {
+      "id": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_11",
+      "held": null,
+      "neighbors": 17,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_12",
+      "held": null,
+      "neighbors": 31,
+      "supported": 13
+    },
+    {
+      "id": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_2",
+      "held": null,
+      "neighbors": 40,
+      "supported": 14
+    },
+    {
+      "id": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_3",
+      "held": null,
+      "neighbors": 13,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_7",
+      "held": null,
+      "neighbors": 29,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_8",
+      "held": null,
+      "neighbors": 26,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_9",
+      "held": "評価済みが80%未満、または比較できる馬が不足しています。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_10",
+      "held": "評価済みが80%未満、または比較できる馬が不足しています。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+      "held": null,
+      "neighbors": 1,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_12",
+      "held": null,
+      "neighbors": 35,
+      "supported": 14
+    },
+    {
+      "id": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_8",
+      "held": null,
+      "neighbors": 38,
+      "supported": 14
+    },
+    {
+      "id": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_9",
+      "held": "候補順位に同点があり、順位対応を確定できないため判定保留です。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_10",
+      "held": null,
+      "neighbors": 9,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_11",
+      "held": null,
+      "neighbors": 45,
+      "supported": 15
+    },
+    {
+      "id": "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_12",
+      "held": null,
+      "neighbors": 39,
+      "supported": 14
+    },
+    {
+      "id": "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_8",
+      "held": null,
+      "neighbors": 11,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_9",
+      "held": "候補順位に同点があり、順位対応を確定できないため判定保留です。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_10",
+      "held": null,
+      "neighbors": 42,
+      "supported": 18
+    },
+    {
+      "id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_11",
+      "held": null,
+      "neighbors": 22,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_12",
+      "held": "評価済みが80%未満、または比較できる馬が不足しています。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_2",
+      "held": null,
+      "neighbors": 33,
+      "supported": 14
+    },
+    {
+      "id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_3",
+      "held": null,
+      "neighbors": 21,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_6",
+      "held": null,
+      "neighbors": 27,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_7",
+      "held": null,
+      "neighbors": 26,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_8",
+      "held": null,
+      "neighbors": 10,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_9",
+      "held": "候補順位に同点があり、順位対応を確定できないため判定保留です。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_10",
+      "held": "評価済みが80%未満、または比較できる馬が不足しています。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_11",
+      "held": null,
+      "neighbors": 41,
+      "supported": 14
+    },
+    {
+      "id": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_8",
+      "held": null,
+      "neighbors": 33,
+      "supported": 16
+    },
+    {
+      "id": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_9",
+      "held": null,
+      "neighbors": 33,
+      "supported": 11
+    },
+    {
+      "id": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_10",
+      "held": null,
+      "neighbors": 12,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_11",
+      "held": null,
+      "neighbors": 28,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_12",
+      "held": null,
+      "neighbors": 21,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_7",
+      "held": null,
+      "neighbors": 27,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_8",
+      "held": null,
+      "neighbors": 15,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_9",
+      "held": "評価済みが80%未満、または比較できる馬が不足しています。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_11",
+      "held": "候補順位に同点があり、順位対応を確定できないため判定保留です。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_12",
+      "held": null,
+      "neighbors": 40,
+      "supported": 14
+    },
+    {
+      "id": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_7",
+      "held": null,
+      "neighbors": 19,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_8",
+      "held": null,
+      "neighbors": 26,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_9",
+      "held": null,
+      "neighbors": 41,
+      "supported": 16
+    },
+    {
+      "id": "race_day-2026-12-26_%E9%98%AA%E7%A5%9E_10",
+      "held": null,
+      "neighbors": 18,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-26_%E9%98%AA%E7%A5%9E_11",
+      "held": null,
+      "neighbors": 26,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-26_%E9%98%AA%E7%A5%9E_12",
+      "held": null,
+      "neighbors": 37,
+      "supported": 14
+    },
+    {
+      "id": "race_day-2026-12-26_%E9%98%AA%E7%A5%9E_7",
+      "held": "評価済みが80%未満、または比較できる馬が不足しています。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-26_%E9%98%AA%E7%A5%9E_8",
+      "held": "候補順位に同点があり、順位対応を確定できないため判定保留です。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-26_%E9%98%AA%E7%A5%9E_9",
+      "held": null,
+      "neighbors": 35,
+      "supported": 16
+    },
+    {
+      "id": "race_day-2026-12-27_%E4%B8%AD%E5%B1%B1_10",
+      "held": "評価済みが80%未満、または比較できる馬が不足しています。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-27_%E4%B8%AD%E5%B1%B1_11",
+      "held": null,
+      "neighbors": 7,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-27_%E4%B8%AD%E5%B1%B1_12",
+      "held": null,
+      "neighbors": 27,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-27_%E4%B8%AD%E5%B1%B1_4",
+      "held": null,
+      "neighbors": 37,
+      "supported": 14
+    },
+    {
+      "id": "race_day-2026-12-27_%E4%B8%AD%E5%B1%B1_7",
+      "held": null,
+      "neighbors": 39,
+      "supported": 13
+    },
+    {
+      "id": "race_day-2026-12-27_%E4%B8%AD%E5%B1%B1_8",
+      "held": null,
+      "neighbors": 32,
+      "supported": 13
+    },
+    {
+      "id": "race_day-2026-12-27_%E4%B8%AD%E5%B1%B1_9",
+      "held": null,
+      "neighbors": 17,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-27_%E9%98%AA%E7%A5%9E_10",
+      "held": "評価済みが80%未満、または比較できる馬が不足しています。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-27_%E9%98%AA%E7%A5%9E_11",
+      "held": null,
+      "neighbors": 21,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-27_%E9%98%AA%E7%A5%9E_12",
+      "held": "候補順位に同点があり、順位対応を確定できないため判定保留です。",
+      "neighbors": 0,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-27_%E9%98%AA%E7%A5%9E_7",
+      "held": null,
+      "neighbors": 40,
+      "supported": 15
+    },
+    {
+      "id": "race_day-2026-12-27_%E9%98%AA%E7%A5%9E_8",
+      "held": null,
+      "neighbors": 12,
+      "supported": 0
+    },
+    {
+      "id": "race_day-2026-12-27_%E9%98%AA%E7%A5%9E_9",
+      "held": null,
+      "neighbors": 32,
+      "supported": 12
+    }
+  ]
+}

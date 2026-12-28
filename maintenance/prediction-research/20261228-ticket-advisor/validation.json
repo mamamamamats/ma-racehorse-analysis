@@ -1,0 +1,29 @@
+{
+  "focusedTests": {
+    "passed": 7,
+    "failed": 0
+  },
+  "wholeUnitSuite": {
+    "passed": 280,
+    "failed": 2,
+    "baselineFailures": [
+      {
+        "test": "tests/historical-review-backlog.test.mjs",
+        "reason": "Recorded archive file count is undefined in an existing source manifest; no touched archive files"
+      },
+      {
+        "test": "tests/score-display-scale.test.mjs",
+        "reason": "Existing test extracts removed componentScores; same failure reproduced with git HEAD source"
+      }
+    ]
+  },
+  "existingBrowserRegression": {
+    "test": "tests/browser/pace-selection.cjs",
+    "result": "baseline version mismatch: test expects lap-selection-v1; unchanged model VERSION is lap-selection-v2"
+  },
+  "dbReads": 0,
+  "dbWrites": 0,
+  "automaticPurchase": false,
+  "probabilityProfitValidated": false,
+  "browserValidation": "browser-validation.json"
+}
