@@ -45,3 +45,5 @@
 関連JS31テスト、週次集計Python8テスト、デスクトップ/390pxの操作・シナリオ切替・横はみ出し・ページ例外・外部通信遮断を確認。スクリーンショットとbrowser-validation.json参照。Firestore接続/読書0、課金変更なし。
 
 再現: audit.py、`python scripts/fit-estimated-payouts.py --out maintenance/prediction-research/<新規実行>`。配当の全組合せ価格表や単勝入力が後で利用可能になれば、今回の条件付き配当モデルと別に市場価格モデルを検証する。
+
+公開サイトのHTML・計算JS・推定配当JSON・表示JSのSHA256一致を確認済み。[公開確認](public-verification.json)。配分計算では各買い目の推定配当を固定価格と仮定する。的中時の実配当のばらつきまで含めた真のケリー最適性を示すものではない。
