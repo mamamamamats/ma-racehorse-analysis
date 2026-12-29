@@ -719,6 +719,46 @@
         "反映状態": "承認待ち",
         "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261228-1500/grade-candidates.json"
       }
+    },
+    {
+      "id": "445814eb-f369-81c0-a264-d6c6a55a07a2",
+      "url": "https://app.notion.com/p/445814ebf36981c0a264d6c6a55a07a2?pvs=204",
+      "properties": {
+        "候補": "モルニケ｜3歳1勝クラス C→B",
+        "候補ID": "RG-8f8c000bdbee",
+        "馬名": "モルニケ",
+        "対象レース": "3歳1勝クラス",
+        "コース": "中山芝1600",
+        "現在評価": "C",
+        "提案評価": "B",
+        "回顧原文": "行き足つかず中団後方から早めに動いて伸びて3着。4コーナー大外回すロス。最後まで差を詰めれずも伸び負けてはいない。スタート課題",
+        "理由": "3着で大外を回すロスがあり、差を詰め切れなくても伸び負けてはいないと明記。スタート課題は残すが、能力面を過度に低く見るCよりBを提案。位置取りだけでAへ引き上げず承認待ち。",
+        "確信度": "中",
+        "内容SHA256": "a13efb43a9e4a9506aee2aa1cfd0867f399cda0c664654b5a82bd8eeb6d30bea",
+        "承認してDB更新": "__NO__",
+        "反映状態": "承認待ち",
+        "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261229-0900/grade-candidates.json"
+      }
+    },
+    {
+      "id": "445814eb-f369-811f-ac1b-d8ff8bb79d56",
+      "url": "https://app.notion.com/p/445814ebf369811fac1bd8ff8bb79d56?pvs=204",
+      "properties": {
+        "候補": "モルニケ｜クイーンC D→C",
+        "候補ID": "RG-fb69277f4f49",
+        "馬名": "モルニケ",
+        "対象レース": "クイーンC",
+        "コース": "東京芝1600",
+        "現在評価": "D",
+        "提案評価": "C",
+        "回顧原文": "スタート早くなく中団後ろから伸びきれず5着。スローペースの展開が向かず位置悪かった。外に持ち出すロスはあったが展開待ち。スタートもう少しで内枠欲しい",
+        "理由": "5着でスローペースと後方位置が向かず、外に持ち出すロスも記載。展開待ち・スタート課題は残すが、力負けを断定するDよりCを提案。条件付きで見直す案として承認待ち。",
+        "確信度": "中",
+        "内容SHA256": "1ec731697637ce3327d34e790614dcfecf38695c5fed721e640038aa5c8dab0d",
+        "承認してDB更新": "__NO__",
+        "反映状態": "承認待ち",
+        "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261229-0900/grade-candidates.json"
+      }
     }
   ]
 }

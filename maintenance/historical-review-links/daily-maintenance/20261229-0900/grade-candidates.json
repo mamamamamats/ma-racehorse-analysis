@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-8f8c000bdbee",
+      "horseName": "モルニケ",
+      "sourceIndex": 2,
+      "original": {
+        "linkVerification": {
+          "verifiedAt": "2026-11-27T06:17:12.259Z",
+          "officialFieldSize": 13,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106844/77",
+          "officialDate": "2026/3/21",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "source": "jra-official-history",
+          "officialFinish": 3,
+          "officialGoing": "良"
+        },
+        "eval": "C",
+        "raceRef": {
+          "trackCondition": "良",
+          "venue": "中山",
+          "dayId": "day-2026-03-21",
+          "raceNumber": 6,
+          "raceName": "3歳1勝クラス",
+          "distance": 1600,
+          "name": "3歳1勝クラス",
+          "date": "2026/3/21",
+          "r": 6,
+          "surface": "芝",
+          "grade": "1s",
+          "track": "芝1600"
+        },
+        "comment": "行き足つかず中団後方から早めに動いて伸びて3着。4コーナー大外回すロス。最後まで差を詰めれずも伸び負けてはいない。スタート課題",
+        "track": "中山芝1600",
+        "raceId": "race_day-2026-03-21_%E4%B8%AD%E5%B1%B1_6",
+        "name": "3歳1勝クラス"
+      },
+      "proposedGrade": "B",
+      "reason": "3着で大外を回すロスがあり、差を詰め切れなくても伸び負けてはいないと明記。スタート課題は残すが、能力面を過度に低く見るCよりBを提案。位置取りだけでAへ引き上げず承認待ち。",
+      "confidence": "中"
+    },
+    {
+      "id": "RG-fb69277f4f49",
+      "horseName": "モルニケ",
+      "sourceIndex": 3,
+      "original": {
+        "track": "東京芝1600",
+        "linkVerification": {
+          "officialDate": "2026/2/14",
+          "officialGoing": "良",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 5,
+          "officialFieldSize": 16,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106844/77",
+          "verifiedAt": "2026-11-27T06:17:12.259Z",
+          "source": "jra-official-history"
+        },
+        "name": "クイーンC",
+        "raceId": "race_day-2026-02-14_%E6%9D%B1%E4%BA%AC_11",
+        "eval": "D",
+        "raceRef": {
+          "r": 11,
+          "track": "芝1600",
+          "grade": "op",
+          "trackCondition": "良",
+          "distance": 1600,
+          "raceName": "クイーンC",
+          "date": "2026/2/14",
+          "surface": "芝",
+          "name": "クイーンC",
+          "raceNumber": 11,
+          "dayId": "day-2026-02-14",
+          "venue": "東京"
+        },
+        "comment": "スタート早くなく中団後ろから伸びきれず5着。スローペースの展開が向かず位置悪かった。外に持ち出すロスはあったが展開待ち。スタートもう少しで内枠欲しい"
+      },
+      "proposedGrade": "C",
+      "reason": "5着でスローペースと後方位置が向かず、外に持ち出すロスも記載。展開待ち・スタート課題は残すが、力負けを断定するDよりCを提案。条件付きで見直す案として承認待ち。",
+      "confidence": "中"
+    }
+  ]
+}

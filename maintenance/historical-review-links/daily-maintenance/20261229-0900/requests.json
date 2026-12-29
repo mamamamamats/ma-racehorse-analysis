@@ -1,0 +1,74 @@
+[
+  {
+    "horseName": "モルニケ",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023106844/",
+    "unlinkedReviews": 1,
+    "status": 200,
+    "discoveredFrom": "maintenance/historical-review-links/daily-maintenance/20261221-1300/queen-result.html.gz",
+    "source": "sportsnavi",
+    "fetchedAt": "2026-12-28T23:58:56.591532+00:00",
+    "discoveryFileSha256": "09f4a2f5a04a379d138f9088d68b3d5f6b50e89a7cbd45cd6748fbe22d60252c",
+    "finalUrl": "https://sports.yahoo.co.jp/keiba/directory/horse/2023106844/",
+    "contentType": "text/html;charset=UTF-8",
+    "file": "horse-1.html.gz",
+    "sha256": "c73679acbc2082dd976b959d0b84b7175b71fa92225d0ec7b84b701417a448a7"
+  },
+  {
+    "horseName": "ラヴノー",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023105325/",
+    "unlinkedReviews": 1,
+    "status": 200,
+    "discoveredFrom": "maintenance/historical-review-links/daily-maintenance/20261221-1300/queen-result.html.gz",
+    "source": "sportsnavi",
+    "fetchedAt": "2026-12-28T23:58:57.838474+00:00",
+    "discoveryFileSha256": "09f4a2f5a04a379d138f9088d68b3d5f6b50e89a7cbd45cd6748fbe22d60252c",
+    "finalUrl": "https://sports.yahoo.co.jp/keiba/directory/horse/2023105325/",
+    "contentType": "text/html;charset=UTF-8",
+    "file": "horse-2.html.gz",
+    "sha256": "08a6641d6baa18af5dc21be626d7623b88ce1cfd2104b2ff0ca9c91e8d6b87f4"
+  },
+  {
+    "horseName": "ルグランヴァン",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022105775/",
+    "unlinkedReviews": 1,
+    "status": 200,
+    "discoveredFrom": "maintenance/historical-review-links/daily-maintenance/20261222-1500/hakurei-result.html.gz",
+    "source": "sportsnavi",
+    "fetchedAt": "2026-12-28T23:58:58.836261+00:00",
+    "discoveryFileSha256": "36f6a85416237bd91eca128654fd099fb88bda7f622219f1064775c5755d28ce",
+    "finalUrl": "https://sports.yahoo.co.jp/keiba/directory/horse/2022105775/",
+    "contentType": "text/html;charset=UTF-8",
+    "file": "horse-3.html.gz",
+    "sha256": "c117c028280a5483e0b4d2ecdf89acb3681b16ee100999047fdbadfa300938a9"
+  },
+  {
+    "source": "sportsnavi",
+    "horseName": "モルニケ",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2506040305",
+    "discoveredFrom": "horse-1.json",
+    "fetchedAt": "2026-12-28T23:59:47.141414+00:00",
+    "status": 200,
+    "file": "race-1.html.gz",
+    "sha256": "1f3c91a3f464f9b8520a3500238f10fbdec75f9375669671c399333be7f5b2dd"
+  },
+  {
+    "source": "sportsnavi",
+    "horseName": "ラヴノー",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2506040604",
+    "discoveredFrom": "horse-2.json",
+    "fetchedAt": "2026-12-28T23:59:48.342826+00:00",
+    "status": 200,
+    "file": "race-2.html.gz",
+    "sha256": "7bd49aa0be018d255100aed0bdcd69b6aafed321b3a473d65b8ab815bd116668"
+  },
+  {
+    "source": "sportsnavi",
+    "horseName": "ルグランヴァン",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2405050604",
+    "discoveredFrom": "horse-3.json",
+    "fetchedAt": "2026-12-28T23:59:49.274351+00:00",
+    "status": 200,
+    "file": "race-3.html.gz",
+    "sha256": "a86bbc926b96aa179e789771a0c510c73dae5c0db887c69f3c44751e0343f19d"
+  }
+]

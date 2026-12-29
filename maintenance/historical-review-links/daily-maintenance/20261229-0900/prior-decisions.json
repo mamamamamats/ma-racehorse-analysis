@@ -1,0 +1,58 @@
+[
+  {
+    "horseName": "ラヴノー",
+    "sourceIndex": 7,
+    "original": {
+      "track": "中山芝1200",
+      "eval": "S",
+      "comment": "逃げて押し切って1着。どスローペース向いたが着差つけた。ペース上がってどうか。",
+      "name": "新馬2025/9/20"
+    },
+    "reason": "1着。今回の直接変更条件なし。S維持の例外根拠は追加確認対象。",
+    "id": "RG-91ce3b493fb8"
+  },
+  {
+    "horseName": "ルグランヴァン",
+    "sourceIndex": 6,
+    "original": {
+      "comment": "中団前目から早めに仕掛けて伸びて1着。2着馬をみながらスムーズな競馬。時計は優秀も渋った馬場。良馬場でどうか。",
+      "raceRef": {
+        "trackCondition": "重",
+        "track": "ダート1600",
+        "date": "2025/6/15",
+        "surface": "ダート",
+        "grade": "2s",
+        "distance": 1600,
+        "raceName": "3歳以上2勝クラス",
+        "r": 12,
+        "name": "3歳以上2勝クラス",
+        "dayId": "day-2025-06-15",
+        "venue": "東京",
+        "raceNumber": 12
+      },
+      "track": "東京ダ1600重",
+      "name": "2勝クラス",
+      "linkVerification": {
+        "officialDate": "2025/6/15",
+        "officialFieldSize": 16,
+        "officialGoing": "重",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "going"
+        ],
+        "verifiedAt": "2026-11-27T04:04:08.991Z",
+        "source": "jra-official-history",
+        "officialFinish": 1,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105775/87"
+      },
+      "raceId": "race_day-2025-06-15_%E6%9D%B1%E4%BA%AC_12",
+      "eval": "S"
+    },
+    "reason": "1着。今回の直接変更条件なし。S維持の例外根拠は追加確認対象。",
+    "id": "RG-b1bf6197e577"
+  }
+]
