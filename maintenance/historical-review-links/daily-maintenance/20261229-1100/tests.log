@@ -1,0 +1,25 @@
+✔ dated debut opt-in requires exact date, own finish and course and preserves default exclusion (481.667661ms)
+✔ missing reviews do not shift alignment: each review matches its own official facts (10.961448ms)
+✔ two official starts remain ambiguous even if only one appears in app starting lists (0.37208ms)
+✔ same course alone or vague generic text does not authorize a link (0.791977ms)
+✔ incomplete official history, different horse identity, missing app cards and duplicate targets are held (1.134932ms)
+✔ first-sentence own placing supports kanji and ignores another horse and position numbers (1.563778ms)
+✔ course, explicit going, age restriction and obstacle type must agree (0.234087ms)
+✔ date-and-venue in a debut title can validate identity without assuming review chronology (0.637864ms)
+✔ all registered hashes agree with canonical originals (4.577244ms)
+✔ unchecked, completed, unknown, duplicated, and stale approvals cannot update (4.054048ms)
+✔ only grade changes, native Firestore fields and updateTime guard retained (4.519019ms)
+✔ manual link moves, edited comments and duplicates are held (4.899112ms)
+✔ scheduled link window protected (0.717514ms)
+✔ unchecked observation performs zero DB calls even with apply (27.351532ms)
+✔ successful conditional commit records approval, backup, receipt and skips repeat (39.999192ms)
+✔ first DB error stops all subsequent reads/writes and sets pause without retry (23.572759ms)
+✔ public receipt patch preserves unrelated horses, races and manual links; conflicts held (152.558891ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1141.508302

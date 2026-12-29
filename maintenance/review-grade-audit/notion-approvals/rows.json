@@ -759,6 +759,86 @@
         "反映状態": "承認待ち",
         "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261229-0900/grade-candidates.json"
       }
+    },
+    {
+      "id": "445814eb-f369-812b-8e50-c46a9954883b",
+      "url": "https://app.notion.com/p/445814ebf369812b8e50c46a9954883b?pvs=204",
+      "properties": {
+        "候補": "ロッシニアーナ｜鋸山特別 A→B",
+        "候補ID": "RG-6fede79d4fd5",
+        "馬名": "ロッシニアーナ",
+        "対象レース": "鋸山特別",
+        "コース": "中山ダ1800",
+        "現在評価": "A",
+        "提案評価": "B",
+        "回顧原文": "二の足で中団につけて伸びて2着。うまくうちに入れることができた。勝ち馬には完敗。スタートやや不安。",
+        "理由": "2着でも内へうまく入れた競馬で、勝ち馬には完敗と明記。スタート不安は残るが、Aを支える不利や勝ち馬に迫る根拠は薄くB案。着順だけで変更せず本文を根拠とする。",
+        "確信度": "中",
+        "内容SHA256": "4aede1a13e9cdc14d0ced48bc07367cbce164752d95fed3e5e3171e433bfb21c",
+        "承認してDB更新": "__NO__",
+        "反映状態": "承認待ち",
+        "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261229-1100/grade-candidates.json"
+      }
+    },
+    {
+      "id": "445814eb-f369-81a1-9820-d7dd79c4535b",
+      "url": "https://app.notion.com/p/445814ebf36981a19820d7dd79c4535b?pvs=204",
+      "properties": {
+        "候補": "ワイドラトゥール｜長岡京S A→B",
+        "候補ID": "RG-af3e7dae1a16",
+        "馬名": "ワイドラトゥール",
+        "対象レース": "長岡京S",
+        "コース": "京都芝1400",
+        "現在評価": "A",
+        "提案評価": "B",
+        "回顧原文": "スタート五分も控えて中断後ろから伸びて1着。流れたペースで差しの届く展開が向いていたため素直に高評価はできない。直線外に持ち出すロスはあったがうまく進路確保できていた。地力はある。",
+        "理由": "差しの届く展開が向き「素直に高評価はできない」と本文に明記。外へ出すロスと地力は認めつつ、進路はうまく確保できており、Aより標準Bを提案。",
+        "確信度": "中",
+        "内容SHA256": "ea0a6bd5bf3029581755d5074309f5e5af59a78a1da1a255df2b34ebaa610236",
+        "承認してDB更新": "__NO__",
+        "反映状態": "承認待ち",
+        "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261229-1100/grade-candidates.json"
+      }
+    },
+    {
+      "id": "445814eb-f369-819b-bd1e-f9d0bd373ba9",
+      "url": "https://app.notion.com/p/445814ebf369819bbd1ef9d0bd373ba9?pvs=204",
+      "properties": {
+        "候補": "ワイドラトゥール｜紅梅S C→B",
+        "候補ID": "RG-fe0c7d52bf3b",
+        "馬名": "ワイドラトゥール",
+        "対象レース": "紅梅S",
+        "コース": "京都芝1400",
+        "現在評価": "C",
+        "提案評価": "B",
+        "回顧原文": "中団大外から追い込んで差し切って１着。内前有利の展開が向いていない中外から差し切ったのは評価できる。メンバーレベルには疑問があるがここでは力が上だった。",
+        "理由": "1着で内前有利の展開に反して外から差し切り、力が上だったと本文に明記。メンバーレベルへの留保は残すが、CよりBを提案。勝ったことだけで上げず、展開不利を克服した内容を根拠にする。",
+        "確信度": "中",
+        "内容SHA256": "3bb969511a2adec1e6ee82ca03b37c495e6670edea2e6ef4629392dd988ee20f",
+        "承認してDB更新": "__NO__",
+        "反映状態": "承認待ち",
+        "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261229-1100/grade-candidates.json"
+      }
+    },
+    {
+      "id": "445814eb-f369-8177-8eb1-d859f3cb51e9",
+      "url": "https://app.notion.com/p/445814ebf36981778eb1d859f3cb51e9?pvs=204",
+      "properties": {
+        "候補": "ヴァンドーム｜1勝クラス C→B",
+        "候補ID": "RG-ec4f51ebfb30",
+        "馬名": "ヴァンドーム",
+        "対象レース": "1勝クラス",
+        "コース": "東京ダ1400",
+        "現在評価": "C",
+        "提案評価": "B",
+        "回顧原文": "スタート出遅れて最後方から差し切って１着。差し有利な展開は向いていたが大外一気は力のある証拠。スタート改善必須",
+        "理由": "出遅れて最後方から差し切り、大外一気は力のある証拠と本文に明記。差し有利の展開とスタート課題は残すため高評価を断定せず、能力面のプラスを反映するB案。",
+        "確信度": "中",
+        "内容SHA256": "b41afcc47e8910c52ab1b0fd388557d132a0dd1ef170a8433cb26db49599b2c1",
+        "承認してDB更新": "__NO__",
+        "反映状態": "承認待ち",
+        "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261229-1100/grade-candidates.json"
+      }
     }
   ]
 }

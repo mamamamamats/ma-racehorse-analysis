@@ -1,0 +1,290 @@
+[
+  {
+    "file": "maintenance/review-grade-audit/20261226-pending-approved/plan.json",
+    "id": "RG-0492d23d79e7",
+    "horseName": "ロッシニアーナ",
+    "sourceIndex": 2,
+    "original": {
+      "comment": "先行して伸びて1着。スムーズな競馬で内前有利の展開と馬場が向いた。ペースかなり楽で後ろと差はない。",
+      "track": "東京ダ1600重",
+      "name": "清里特別",
+      "eval": "S"
+    },
+    "proposedGrade": "B",
+    "confidence": "高",
+    "reason": "先行して1着だがスムーズ・内前有利の展開と馬場・かなり楽なペースが向き、後ろと差がないと明記。例外的Sを支える走りではなく標準B案。以前のS維持根拠未確認の保留IDを引き継ぎ。",
+    "status": "apply",
+    "firstProposedOn": "2026-12-17",
+    "approval": {
+      "type": "user-explicit",
+      "instruction": "提案通りで承認保存してください。",
+      "recordedAt": "2026-12-26T10:24:32.541250+00:00",
+      "scope": "All 210 currently pending proposals, exact proposed grades. Grade only; preserve text, links, order, other data."
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261226-pending-approved/plan.json",
+    "id": "RG-040675fd07bf",
+    "horseName": "ロッシニアーナ",
+    "sourceIndex": 6,
+    "original": {
+      "name": "3歳未勝利",
+      "comment": "逃げて押し切って1着。完勝。マイペースでスムーズな競馬。",
+      "eval": "S",
+      "track": "中山ダ1800"
+    },
+    "proposedGrade": "B",
+    "confidence": "高",
+    "reason": "逃げ切り完勝だがマイペースでスムーズな競馬と明記。勝利だけでSとせず、時計/ラップ等の強い追加根拠がないため標準B案。未勝利のクラスだけで一律変更するものではない。以前の保留IDを引き継ぎ。",
+    "status": "apply",
+    "firstProposedOn": "2026-12-17",
+    "approval": {
+      "type": "user-explicit",
+      "instruction": "提案通りで承認保存してください。",
+      "recordedAt": "2026-12-26T10:24:32.541251+00:00",
+      "scope": "All 210 currently pending proposals, exact proposed grades. Grade only; preserve text, links, order, other data."
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/plan.json",
+    "id": "RG-0829436d4894",
+    "horseName": "ワイドラトゥール",
+    "sourceIndex": 4,
+    "original": {
+      "track": "京都芝1400",
+      "eval": "S",
+      "name": "スワンS",
+      "comment": "行き足つかず後方から伸びて2着。内をロスなく走ってハイペースの展開が向いた。差し馬の理想的な走りできた。牡馬相手にも好走できた。"
+    },
+    "status": "apply",
+    "proposedGrade": "A",
+    "rule": "nonwinner-cap-A",
+    "reason": "本人が1着ではないことを確認。S禁止の指示に従い、追加のB条件が確定しないものは上限Aへ抑える。A評価の根拠を新たに認定したという意味ではない。",
+    "finishEvidence": {
+      "fromText": 2,
+      "fromSavedOfficial": null,
+      "used": 2
+    },
+    "approval": {
+      "type": "user-explicit",
+      "dateJST": "2026-12-16",
+      "scope": "着差以上に評価できないはB。非勝利で悲観不要はA、スムーズ記載ならB。非勝利Sは原則禁止。"
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/plan.json",
+    "id": "RG-350563badba4",
+    "horseName": "ヴァンドーム",
+    "sourceIndex": 5,
+    "original": {
+      "comment": "スタートイマイチで後方から伸びて2着。大外からいい足使えているが勝ち馬ハマった。ハンデ重く自力見せたがスタートは不安定",
+      "linkVerification": {
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021100170/EB",
+        "officialFieldSize": 16,
+        "source": "jra-official-history",
+        "verifiedAt": "2026-11-26T10:27:08.732Z",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialDate": "2026/1/31",
+        "officialFinish": 2
+      },
+      "track": "東京ダ1600",
+      "raceRef": {
+        "distance": 1600,
+        "r": 9,
+        "venue": "東京",
+        "raceName": "白嶺S",
+        "dayId": "day-2026-01-31",
+        "name": "白嶺S",
+        "track": "ダート1600",
+        "surface": "ダート",
+        "grade": "g3",
+        "date": "2026/1/31",
+        "raceNumber": 9,
+        "trackCondition": "良"
+      },
+      "eval": "S",
+      "name": "白嶺S",
+      "raceId": "race_day-2026-01-31_%E6%9D%B1%E4%BA%AC_9"
+    },
+    "status": "apply",
+    "proposedGrade": "A",
+    "rule": "nonwinner-cap-A",
+    "reason": "本人が1着ではないことを確認。S禁止の指示に従い、追加のB条件が確定しないものは上限Aへ抑える。A評価の根拠を新たに認定したという意味ではない。",
+    "finishEvidence": {
+      "fromText": 2,
+      "fromSavedOfficial": 2,
+      "used": 2
+    },
+    "approval": {
+      "type": "user-explicit",
+      "dateJST": "2026-12-16",
+      "scope": "着差以上に評価できないはB。非勝利で悲観不要はA、スムーズ記載ならB。非勝利Sは原則禁止。"
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+    "horseName": "ロッシニアーナ",
+    "sourceIndex": 2,
+    "original": {
+      "name": "清里特別",
+      "eval": "S",
+      "comment": "先行して伸びて1着。スムーズな競馬で内前有利の展開と馬場が向いた。ペースかなり楽で後ろと差はない。",
+      "track": "東京ダ1600重"
+    },
+    "reason": "1着。今回の直接変更条件なし。S維持の例外根拠は追加確認対象。",
+    "id": "RG-0492d23d79e7"
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+    "horseName": "ロッシニアーナ",
+    "sourceIndex": 4,
+    "original": {
+      "eval": "S",
+      "name": "1勝クラス",
+      "track": "東京ダ1600",
+      "comment": "行き足ついて先行して伸びて1着。ややタフなペースも着差つけて完勝。今週は前目もなかなか止まらない馬場だった印象もある。マイル合うか。"
+    },
+    "reason": "1着。今回の直接変更条件なし。S維持の例外根拠は追加確認対象。",
+    "id": "RG-8ce1a351ba77"
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+    "horseName": "ロッシニアーナ",
+    "sourceIndex": 6,
+    "original": {
+      "comment": "逃げて押し切って1着。完勝。マイペースでスムーズな競馬。",
+      "name": "3歳未勝利",
+      "track": "中山ダ1800",
+      "eval": "S"
+    },
+    "reason": "1着。今回の直接変更条件なし。S維持の例外根拠は追加確認対象。",
+    "id": "RG-040675fd07bf"
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+    "horseName": "ワイドラトゥール",
+    "sourceIndex": 7,
+    "original": {
+      "eval": "S",
+      "comment": "後方から早めに仕掛けて伸びて1着。外を回すロスはあったがハイペースの展開が向いた。いい足は持っているが展開待ちになるか。広いコースならいい足使える。",
+      "name": "愛知杯",
+      "track": "中京芝1400",
+      "linkVerification": {
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFieldSize": 18,
+        "officialFinish": 1,
+        "officialDate": "2025/3/23",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021104434/C6",
+        "source": "jra-official-history",
+        "verifiedAt": "2026-11-26T10:56:48.093Z"
+      },
+      "raceId": "race_day-2025-03-23_%E4%B8%AD%E4%BA%AC_11",
+      "raceRef": {
+        "r": 11,
+        "date": "2025/3/23",
+        "grade": "op",
+        "surface": "芝",
+        "dayId": "day-2025-03-23",
+        "raceNumber": 11,
+        "trackCondition": "良",
+        "name": "愛知杯",
+        "distance": 1400,
+        "raceName": "愛知杯",
+        "venue": "中京",
+        "track": "芝1400"
+      }
+    },
+    "reason": "1着。今回の直接変更条件なし。S維持の例外根拠は追加確認対象。",
+    "id": "RG-0cb69d5af2e7"
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+    "horseName": "ヴァンドーム",
+    "sourceIndex": 11,
+    "original": {
+      "track": "東京ダ1400",
+      "raceRef": {
+        "dayId": "day-2025-02-23",
+        "name": "大島特別",
+        "venue": "東京",
+        "track": "ダート1400",
+        "grade": "op",
+        "surface": "ダート",
+        "trackCondition": "良",
+        "r": 12,
+        "distance": 1400,
+        "raceNumber": 12,
+        "raceName": "大島特別",
+        "date": "2025/2/23"
+      },
+      "raceId": "race_day-2025-02-23_%E6%9D%B1%E4%BA%AC_12",
+      "name": "大島特別",
+      "eval": "S",
+      "linkVerification": {
+        "officialFieldSize": 14,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021100170/EB",
+        "source": "jra-official-history",
+        "officialDate": "2025/2/23",
+        "verifiedAt": "2026-11-26T10:27:08.732Z",
+        "officialFinish": 1
+      },
+      "comment": "スタート五分で中団から伸びて1着。ペース早くなかったがいい脚で差し切った。これまでの中ではスタートでれた。"
+    },
+    "reason": "1着。今回の直接変更条件なし。S維持の例外根拠は追加確認対象。",
+    "id": "RG-ab34370b9c75"
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+    "id": "RG-040675fd07bf",
+    "horseName": "ロッシニアーナ",
+    "sourceIndices": [
+      6
+    ],
+    "original": {
+      "name": "3歳未勝利",
+      "eval": "S",
+      "track": "中山ダ1800",
+      "comment": "逃げて押し切って1着。完勝。マイペースでスムーズな競馬。"
+    },
+    "originals": [
+      {
+        "name": "3歳未勝利",
+        "eval": "S",
+        "track": "中山ダ1800",
+        "comment": "逃げて押し切って1着。完勝。マイペースでスムーズな競馬。"
+      }
+    ],
+    "proposedGrade": null,
+    "reviewDirection": "原則A以下で再検討。例外的Sを残すには具体的根拠を確認。",
+    "status": "extracted-awaiting-review-not-approved",
+    "classification": "未勝利表記",
+    "screeningGroup": "有利条件・時計の記述あり",
+    "matchedFavorablePhrases": [
+      "マイペース"
+    ],
+    "matchedStrongPhrases": [],
+    "screeningIsGradeDecision": false,
+    "date": "",
+    "previousDecisions": [],
+    "holdReason": "対象馬の有利展開等の明記が不足"
+  }
+]

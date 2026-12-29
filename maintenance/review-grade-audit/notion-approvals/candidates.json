@@ -1205,6 +1205,156 @@
       "confidence": "中",
       "contentSha256": "1ec731697637ce3327d34e790614dcfecf38695c5fed721e640038aa5c8dab0d",
       "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261229-0900/grade-candidates.json"
+    },
+    {
+      "id": "RG-6fede79d4fd5",
+      "horseName": "ロッシニアーナ",
+      "original": {
+        "comment": "二の足で中団につけて伸びて2着。うまくうちに入れることができた。勝ち馬には完敗。スタートやや不安。",
+        "eval": "A",
+        "name": "鋸山特別",
+        "track": "中山ダ1800"
+      },
+      "proposedGrade": "B",
+      "reason": "2着でも内へうまく入れた競馬で、勝ち馬には完敗と明記。スタート不安は残るが、Aを支える不利や勝ち馬に迫る根拠は薄くB案。着順だけで変更せず本文を根拠とする。",
+      "confidence": "中",
+      "contentSha256": "4aede1a13e9cdc14d0ced48bc07367cbce164752d95fed3e5e3171e433bfb21c",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261229-1100/grade-candidates.json"
+    },
+    {
+      "id": "RG-af3e7dae1a16",
+      "horseName": "ワイドラトゥール",
+      "original": {
+        "comment": "スタート五分も控えて中断後ろから伸びて1着。流れたペースで差しの届く展開が向いていたため素直に高評価はできない。直線外に持ち出すロスはあったがうまく進路確保できていた。地力はある。",
+        "track": "京都芝1400",
+        "eval": "A",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-26T10:56:48.093Z",
+          "officialFieldSize": 16,
+          "officialDate": "2024/10/6",
+          "officialFinish": 1,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021104434/C6"
+        },
+        "raceRef": {
+          "trackCondition": "良",
+          "raceName": "長岡京S",
+          "distance": 1400,
+          "surface": "芝",
+          "raceNumber": 9,
+          "dayId": "day-2024-10-06",
+          "venue": "京都",
+          "r": 9,
+          "date": "2024/10/6",
+          "name": "長岡京S",
+          "track": "芝1400",
+          "grade": "g3"
+        },
+        "raceId": "race_day-2024-10-06_%E4%BA%AC%E9%83%BD_9",
+        "name": "長岡京S"
+      },
+      "proposedGrade": "B",
+      "reason": "差しの届く展開が向き「素直に高評価はできない」と本文に明記。外へ出すロスと地力は認めつつ、進路はうまく確保できており、Aより標準Bを提案。",
+      "confidence": "中",
+      "contentSha256": "ea0a6bd5bf3029581755d5074309f5e5af59a78a1da1a255df2b34ebaa610236",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261229-1100/grade-candidates.json"
+    },
+    {
+      "id": "RG-fe0c7d52bf3b",
+      "horseName": "ワイドラトゥール",
+      "original": {
+        "comment": "中団大外から追い込んで差し切って１着。内前有利の展開が向いていない中外から差し切ったのは評価できる。メンバーレベルには疑問があるがここでは力が上だった。",
+        "name": "紅梅S",
+        "raceRef": {
+          "r": 10,
+          "grade": "g3",
+          "track": "芝1400",
+          "trackCondition": "良",
+          "name": "紅梅S",
+          "raceNumber": 10,
+          "surface": "芝",
+          "dayId": "day-2024-01-13",
+          "venue": "京都",
+          "date": "2024/1/13",
+          "distance": 1400,
+          "raceName": "紅梅S"
+        },
+        "raceId": "race_day-2024-01-13_%E4%BA%AC%E9%83%BD_10",
+        "linkVerification": {
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-26T10:56:48.093Z",
+          "officialFieldSize": 9,
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021104434/C6",
+          "officialDate": "2024/1/13"
+        },
+        "eval": "C",
+        "track": "京都芝1400"
+      },
+      "proposedGrade": "B",
+      "reason": "1着で内前有利の展開に反して外から差し切り、力が上だったと本文に明記。メンバーレベルへの留保は残すが、CよりBを提案。勝ったことだけで上げず、展開不利を克服した内容を根拠にする。",
+      "confidence": "中",
+      "contentSha256": "3bb969511a2adec1e6ee82ca03b37c495e6670edea2e6ef4629392dd988ee20f",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261229-1100/grade-candidates.json"
+    },
+    {
+      "id": "RG-ec4f51ebfb30",
+      "horseName": "ヴァンドーム",
+      "original": {
+        "raceId": "race_day-2024-04-28_%E6%9D%B1%E4%BA%AC_6",
+        "eval": "C",
+        "track": "東京ダ1400",
+        "comment": "スタート出遅れて最後方から差し切って１着。差し有利な展開は向いていたが大外一気は力のある証拠。スタート改善必須",
+        "linkVerification": {
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021100170/EB",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "source": "jra-official-history",
+          "officialFinish": 1,
+          "officialDate": "2024/4/28",
+          "verifiedAt": "2026-11-26T10:27:08.732Z",
+          "officialFieldSize": 14
+        },
+        "name": "1勝クラス",
+        "raceRef": {
+          "dayId": "day-2024-04-28",
+          "venue": "東京",
+          "name": "3歳1勝クラス",
+          "trackCondition": "良",
+          "date": "2024/4/28",
+          "surface": "ダート",
+          "grade": "1s",
+          "track": "ダート1400",
+          "raceNumber": 6,
+          "raceName": "3歳1勝クラス",
+          "distance": 1400,
+          "r": 6
+        }
+      },
+      "proposedGrade": "B",
+      "reason": "出遅れて最後方から差し切り、大外一気は力のある証拠と本文に明記。差し有利の展開とスタート課題は残すため高評価を断定せず、能力面のプラスを反映するB案。",
+      "confidence": "中",
+      "contentSha256": "b41afcc47e8910c52ab1b0fd388557d132a0dd1ef170a8433cb26db49599b2c1",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261229-1100/grade-candidates.json"
     }
   ]
 }
