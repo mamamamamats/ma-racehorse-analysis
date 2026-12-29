@@ -9,7 +9,7 @@
   "dbWrites": 0,
   "updatedAt": "2026-12-29T06:00:22.071608+00:00",
   "lastGradeApprovalReport": "maintenance/review-grade-audit/20261219-runners-approved/README.md",
-  "lastApplyRun": "20261228-1630",
+  "lastApplyRun": "20261229-1630",
   "applyReport": "maintenance/historical-review-links/daily-maintenance/20261228-1630/README.md",
   "nightlyReport": "maintenance/historical-review-links/daily-maintenance/20261228/README.md",
   "gradeCandidateFiles": [
@@ -207,11 +207,11 @@
   "notionGradeApprovalDataSource": "collection://443814eb-f369-81ad-b7c2-000b2dc60ad6",
   "notionGradeApprovalWorkflow": "maintenance/review-grade-audit/notion-approvals/README.md",
   "notionGradeApprovalCadence": "Every 12 hours, 07:05 and 19:05 Asia/Tokyo",
-  "applySavedReviews": 5,
-  "applyDbReads": 5,
-  "applyDbWrites": 5,
+  "applySavedReviews": 0,
+  "applyDbReads": 0,
+  "applyDbWrites": 0,
   "applyDbErrors": 0,
-  "lastApplyFinishedAt": "2026-12-28T07:30:13.524Z",
+  "lastApplyFinishedAt": "2026-12-29T07:31:47.402030+00:00",
   "applyPublicVerifiedAt": "2026-12-28T07:36:17.202328+00:00",
   "applyPublicVerification": "maintenance/historical-review-links/daily-maintenance/20261228-1630/public-verification.json",
   "lastNotionGradeApprovalReport": "maintenance/review-grade-audit/notion-approvals/run-KUX6xr/README.md",
@@ -221,5 +221,6 @@
   ],
   "stagedUnlinkedReviewsCumulative": 450,
   "sportsnaviLastAccessStatus": "4 HTTP200; 2 saved result pages reused; no retries",
-  "officialAccessPreviousStatus": "HTTP403-this-run-additional-fetches-stopped"
+  "officialAccessPreviousStatus": "HTTP403-this-run-additional-fetches-stopped",
+  "lastApplyReport": "maintenance/historical-review-links/daily-maintenance/20261229-1630/README.md"
 }
