@@ -8,7 +8,7 @@ test('mixed stakes, threshold rounding, missing odds and removal',async()=>{
  const document={baseURI:"https://example.org/",querySelectorAll:()=>[],getElementById:key=>fields[key.slice(3)]??={}};
  const window={EstimatedPayoutModel:{
   estimate:()=>({held:true}),
-  scenarios:()=>[{nums:[1,2,3],p:.03}]
+  scenarios:()=>[{nums:[1,2,3],p:.03},{nums:[1,3,2],p:.22},{nums:[2,1,3],p:.75}]
  }};
  const script=readFileSync(new URL('../ticket-advisor-ui.js',import.meta.url),'utf8');
  const rec={runners:[{num:1,score:5}],tickets:[{type:'win',nums:[1],probability:.25,label:'単勝 1'}]};
@@ -27,13 +27,22 @@ test('mixed stakes, threshold rounding, missing odds and removal',async()=>{
  fields.type.value='trifecta';
  ui.add();
  assert.match(fields.total.textContent,/入力/);
- assert.match(fields.result0.textContent,/必要オッズ 33.4倍以上/); assert.match(fields.all0.textContent,/8.4倍以上/);
+ assert.match(fields.result0.textContent,/この組み合わせ.*8.4倍以上/);
+ assert.doesNotMatch(fields.result0.textContent,/33.4倍/);
+ assert.match(fields.risk.innerHTML,/25.0%/);
+ assert.match(fields.risk.innerHTML,/—/);
  ui.edit(0,'odds','8.3');
  assert.match(fields.total.textContent,/目標未満/);
  ui.edit(0,'odds','8.4');
  assert.match(fields.total.textContent,/目標達成/);
  ui.goal('120');
- assert.match(fields.all0.textContent,/35.0倍以上/);
+ assert.match(fields.result0.textContent,/35.0倍以上/);
  ui.remove(0);
  assert.match(fields.total.textContent,/125.0%/);
+ assert.match(fields.result0.textContent,/この馬券.*4.8倍以上/);
+ rec.tickets.push({type:'win',nums:[2],probability:.75,label:'単勝 2'});
+ fields.type.value='win';fields.h0.value='2';
+ ui.add();ui.edit(0,'odds','1.5');
+ assert.match(fields.risk.innerHTML,/100%[\s\S]*25.0%/);
+ assert.match(fields.total.textContent,/121.9%/);
 });
