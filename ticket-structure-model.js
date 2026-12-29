@@ -41,8 +41,11 @@ function bundle(group,{mode='central',factor=1,bankroll=50000,raceCap=1000,fract
 function select(prepared,options={}){const evaluated=prepared.prepared.map(g=>bundle(g,options)).filter(Boolean).sort((a,b)=>b.expectedLogGrowth-a.expectedLogGrowth||a.spent-b.spent||a.label.localeCompare(b.label));const byFamily={};for(const g of evaluated)if(!byFamily[g.family])byFamily[g.family]=g;return {best:evaluated[0]||null,byFamily,evaluatedGroups:evaluated.length,allGenerated:prepared.allGenerated,unsupportedGroups:prepared.unsupportedGroups,alternatives:evaluated.filter(g=>g.family!==evaluated[0]?.family).filter((g,i,a)=>a.findIndex(x=>x.family===g.family)===i).slice(0,2),policy:'complete equal-stake bundles; quarter Kelly; maximum expected log-growth among fixed shapes'};}
 // Fixed picks have a fixed hit rate. Cover each distinct winning set first,
 // then maximize expected payout within that set of feasible allocations.
-function allocate(tickets,states,budget,target,limit=30000){
+function allocate(tickets,states,budget,target,limit=30000,minReturn=100){
  const units=budget/100,n=tickets.length;
+ if(!Number.isInteger(minReturn)||minReturn<100||minReturn>500)return {error:'的中時最低回収率は100〜500%で指定してください。'};
+ // Odds are integer tenths. A 100-yen unit therefore pays prices[i] * 10 yen.
+ const threshold=Math.ceil(units*minReturn/10);
  if(!Number.isSafeInteger(units)||units<1||!finite(target)||target<100||target>500)
   return {error:'予算は100円単位、目標は100〜500%で指定してください。'};
  if(!n||n>units)return {error:'全点に100円ずつ配分できません。点数または予算を調整してください。'};
@@ -50,13 +53,13 @@ function allocate(tickets,states,budget,target,limit=30000){
  if(prices.some(x=>!Number.isSafeInteger(x)||x<10))return {error:'全点のオッズを1.0倍以上、0.1倍単位で入力してください。'};
  const ev=tickets.map((t,i)=>t.probability*prices[i]/10);
  const best=ev.indexOf(Math.max(...ev));
- const base=Array(n).fill(1),sets=new Map();
+ const base=Array(n).fill(1),sets=new Map(),solo=new Set();
  let hit=0,all=true;
  for(const s of states){
   const ids=s.winners??tickets.flatMap((_,i)=>s.mask&(1<<i)?[i]:[]);
   if(!ids.length){all=false;continue;}
   hit+=s.p;
-  if(ids.length===1)base[ids[0]]=Math.ceil(units*10/prices[ids[0]]);
+  if(ids.length===1){solo.add(ids[0]);base[ids[0]]=Math.ceil(threshold/prices[ids[0]]);}
   else sets.set(ids.join(','),ids);
  }
  const constraints=[...sets.values()].sort((a,b)=>a.length-b.length);
@@ -71,7 +74,7 @@ function allocate(tickets,states,budget,target,limit=30000){
   const upper=a.reduce((s,v,i)=>s+v*ev[i],left*ev[best]);
   if(solution&&upper<=solution.expected/100+1e-10)continue;
   if((work+=n+constraints.length)>limit||stack.length*n>100000)return {error:'組み合わせが多く探索上限に達しました。点数を減らしてください。',limited:true};
-  const need=constraints.find(ids=>ids.reduce((s,i)=>s+prices[i]*a[i],0)<units*10);
+  const need=constraints.find(ids=>ids.reduce((s,i)=>s+prices[i]*a[i],0)<threshold);
   if(need){
    // Every feasible extension must add at least one unit to a winner here.
    if(left)for(const i of need){const next=a.slice();next[i]++;stack.push(next);}
@@ -80,7 +83,13 @@ function allocate(tickets,states,budget,target,limit=30000){
   a[best]+=left;
   solution={amounts:a.map(v=>v*100),expected:upper*100,hit,all,rate:upper/units,met:upper+1e-9>=units*target/100};
  }
- return solution||{error:'この予算・オッズでは全点を残してトリガミを回避できません。'};
+ if(!solution)return {error:'全点を残すと、的中時最低回収率'+minReturn+'%を満たせません。'};
+ let minimumPayout=Infinity;
+ const paid=i=>solution.amounts[i]/100*prices[i]*10;
+ for(const i of solo)minimumPayout=Math.min(minimumPayout,paid(i));
+ for(const ids of constraints)minimumPayout=Math.min(minimumPayout,ids.reduce((sum,i)=>sum+paid(i),0));
+ if(!finite(minimumPayout))return {error:'的中する着順がありません。'};
+ return {...solution,minimumPayout};
 }
 function recommendPlans(groups,budget,target){
  const byFamily=new Map();

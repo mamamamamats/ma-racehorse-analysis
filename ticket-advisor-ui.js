@@ -6,7 +6,7 @@
  const isOrdered=type=>type==='exacta'||type==='trifecta';
  const id=t=>t.type+':'+(isOrdered(t.type)?t.nums:[...t.nums].sort((a,b)=>a-b)).join('-');
  const get=name=>document.getElementById('ta-'+name);
- let raceKey,rec,plans,rows=[],target=120,budget=1000,preparedGroups=[],previous;
+ let raceKey,rec,plans,rows=[],target=120,minReturn=300,budget=1000,preparedGroups=[],previous;
  function prepare(r){
   const key=JSON.stringify([context.raceId,context.date,context.engineVersion,context.horses]);
   if(key!==raceKey){lastBatch.clear();rows=[];raceKey=key;}
@@ -111,7 +111,7 @@
    const key=tickets.map(id).sort().join('|');
    if(seen.has(key))return;
    seen.add(key);
-   const result=S.allocate(tickets,states,+budget,+target,1000);
+   const result=S.allocate(tickets,states,+budget,+target,1000,minReturn);
    if(result.limited)limited=true;
    if(result.error)return;
    const plan={...result,label,formation,multi,tickets:tickets.map((t,i)=>({...t,amount:result.amounts[i]}))};
@@ -147,13 +147,14 @@
     evaluate(tickets,joint(tickets),base.label+' ＋ '+t.label);
    }
   }
-  if(!candidates.length)return '<p>この予算とオッズでトリガミを避けられる候補が見つかりません。</p>';
-  const maxHit=Math.max(...candidates.map(g=>g.hit));
+  // Keep low-EV components during combination generation only.
+  for(let i=candidates.length-1;i>=0;i--)if(candidates[i].rate<1-1e-12)candidates.splice(i,1);
+  if(!candidates.length)return `<p>見送り目安 · 的中時最低回収率${minReturn}%と期待回収率100%以上を両立する案が見つかりません。${limited?'一部の候補は探索上限に達しました。':''}</p>`;
+
   for(const g of candidates){
-   const h=g.hit/maxHit,r=Math.min(1,g.rate*100/target);
-   g.balance=2*h*r/(h+r);
+   g.balance=g.hit;
   }
-  candidates.sort((a,b)=>b.balance-a.balance||byReturn(a,b));
+  candidates.sort((a,b)=>b.balance-a.balance||Number(b.met)-Number(a.met)||byReturn(a,b));
   // Keep a standalone triple only if it beats the best comparable
   // formation on balance. Compare mixed plans with the same base.
   for(const type of ['trio','trifecta']){
@@ -181,7 +182,7 @@
    <div class="ta-bar"><strong>${title}</strong><span>${g.met?'目標達成':g.rate>=1?'目標未達':'期待回収率100%未満'}</span></div>
    <div class="ta-need">${esc(g.label)}</div>
    <div class="ta-bar"><b>推定的中率 ${chance(g.hit,g.all)}</b><b>期待回収率 ${pct(g.rate)}</b></div>
-   <p>購入額回収確率 ${chance(g.hit,g.all)} ／ 期待払戻額 ${Math.round(g.expected).toLocaleString()}円</p>
+   <p>購入額回収確率 ${chance(g.hit,g.all)} ／ 期待払戻額 ${Math.round(g.expected).toLocaleString()}円<br><strong>的中時最低払戻額 ${g.minimumPayout.toLocaleString()}円</strong>（${pct(g.minimumPayout/budget)}）</p>
    ${g.tickets.map(t=>`<div class="ta-bar"><span>${esc(t.label)} · ${t.edited?'入力':'推定'} ${price(t.odds)}倍</span><strong>${t.amount}円</strong></div>`).join('')}
    <button class="ta-action" type="button" onclick="TicketAdvisorUI.add(${i})">購入予定に追加</button></article>`;
   }
@@ -200,7 +201,7 @@
    <label>含めたい券種 <select id="ta-kind" onchange="TicketAdvisorUI.kind(this.value)">${Object.entries({mix:'三連系ミックス',...types,multi:'三連単マルチ'}).map(([v,name])=>`<option value="${v}" ${selectedType===v?'selected':''}>${name}</option>`).join('')}</select></label>
    ${matching.slice(0,breadth).map(g=>card(g,'券種別')).join('')||(selectedType==='multi'?'<p>ほかに予算と推定オッズが揃うマルチ案はありません。下の三連単から手動で選べます。</p>':'<p>この券種のほかの案はありません。</p>')}
    ${matching.length>breadth?'<button type="button" onclick="TicketAdvisorUI.more()">さらに3件表示</button>':''}
-   <p class="pa-muted">バランス型は候補内の最高的中率に対する比率と、目標達成度（最大100%）の調和平均で比較。三連系は上位7頭のうち上位3頭のいずれかを含む推定可能な買い目から選びます。${limited?'探索上限に達した候補は除外しました。':''}</p></details>`;
+   <p class="pa-muted">最低条件を満たす案を的中率順に比較し、同率なら期待回収率を優先します。三連系は上位7頭のうち上位3頭のいずれかを含む推定可能な買い目から選びます。${limited?'探索上限に達した候補は除外しました。':''}</p></details>`;
  }
  function refreshPlans(){
   const open=get('other')?.open;
@@ -213,10 +214,10 @@
  function optimize(){
   const status=get('status');
   if(!rows.length){status.textContent='買い目を追加してください。';return;}
-  const result=window.TicketStructureModel.allocate(rows,selectedOutcomes(),+budget,+target);
+  const result=window.TicketStructureModel.allocate(rows,selectedOutcomes(),+budget,+target,30000,minReturn);
   if(result.error){status.textContent=result.error;return;}
   if(!result.met){
-   status.textContent='見送り目安 · トリガミを避けると最高でも期待回収率 '+pct(result.rate)+' です。金額は変更していません。';
+   status.textContent='見送り目安 · 的中時最低回収率'+minReturn+'%を守ると最高でも期待回収率 '+pct(result.rate)+' です。金額は変更していません。';
    return;
   }
   previous=rows.map(t=>t.amount);
@@ -407,18 +408,20 @@
   if(!rows.length){panel.innerHTML='';return;}
   const payouts=rows.map(t=>Math.round(t.amount*t.odds));
   let hit=0,covered=0,alwaysHit=true,alwaysCovered=true,loss=false;
+  let lowest=Infinity;
   const floors=rows.map(()=>1);
   for(const {p,winners} of selectedOutcomes()){
    if(!winners.length){alwaysHit=alwaysCovered=false;continue;}
    hit+=p;
    const paid=winners.reduce((sum,i)=>sum+payouts[i],0);
-   for(const i of winners)floors[i]=Math.max(floors[i],minimum((stake-paid+payouts[i])/rows[i].amount));
+   lowest=Math.min(lowest,paid);
+   for(const i of winners)floors[i]=Math.max(floors[i],minimum((stake*minReturn/100-paid+payouts[i])/rows[i].amount));
    if(ready&&paid>=stake)covered+=p;
    else {alwaysCovered=false;loss=true;}
   }
   panel.innerHTML=`<div>${rows.length===1?'推定的中率':'推定的中率（1点以上）'}<strong>${chance(hit,alwaysHit)}</strong></div>
    <div>推定購入額回収確率<strong>${ready?chance(covered,alwaysCovered):'—'}</strong></div>`;
-  return {loss,floors};
+  return {loss,floors,lowest,meetsFloor:ready&&lowest>=stake*minReturn/100};
  }
  function calculate(){
   refreshPlans();
@@ -438,15 +441,15 @@
     minimum((stake*target/100-(sum-(returns[i]??0)))/(t.amount*t.probability));
    const required=Math.max(expectedMinimum,risk.floors[i]);
    const label=rows.length===1?'この馬券':'この組み合わせ';
-   const candidate=!risk.loss&&stake<=budget&&settingsOK()&&t.odds>=required;
+   const candidate=risk.meetsFloor&&stake<=budget&&settingsOK()&&t.odds>=required;
    get('result'+i).textContent=!validTarget||!validAmounts?'':!available?'ほかのオッズを入力すると必要倍率を表示':
     label+'で必要なオッズ '+price(required)+'倍以上'+(candidate?' ✓ 購入候補':'');
   });
 
-  get('hint').textContent=!rows.length?'':(rows.length>1?'必要オッズは他の倍率を固定し、目標達成とこの馬券の的中時の元本回収を両立する最低倍率です。':'')+
+  get('hint').textContent=!rows.length?'':(rows.length>1?'必要オッズは他の倍率を固定し、目標達成とこの馬券の的中時最低回収率を両立する最低倍率です。':'')+
    '期待払戻は的中率を織り込んだ平均額です。購入額の回収には収支ゼロを含みます。';
   total.textContent=!rows.length?'買い目を追加してください。':!validTarget?'目標回収率を入力してください。':!validAmounts?'金額は100円単位で入力してください。':missing?rows.length+'点 · '+stake.toLocaleString()+'円 ／ あと'+missing+'点のオッズを入力（1.0倍以上、0.1倍単位）':
-   `${rows.length}点 合計 ${stake.toLocaleString()}円 ／ 期待払戻額 ${Math.round(sum).toLocaleString()}円 ／ 期待回収率 ${pct(sum/stake)}（${sum+1e-9>=stake*target/100?'目標達成':'目標未満'}）${risk.loss?' · トリガミあり':' · 的中時は購入額を回収'}${stake>budget?' · 予算超過':''}`;
+   `${rows.length}点 合計 ${stake.toLocaleString()}円 ／ 期待払戻額 ${Math.round(sum).toLocaleString()}円 ／ 期待回収率 ${pct(sum/stake)}（${sum+1e-9>=stake*target/100?'期待値目標達成':'期待値目標未満'}）\n的中時最低払戻額 ${risk.lowest.toLocaleString()}円（${pct(risk.lowest/stake)}） · ${risk.meetsFloor?'最低条件達成':'最低条件未達'}${risk.loss?' · トリガミあり':''}${stake>budget?' · 予算超過':''}`;
  }
  function body(){
   const heading='<h3>推定推奨馬券</h3>';
@@ -463,14 +466,16 @@
   return heading+`<div class="ta-bar">
    <label>予算 <input type="number" step="100" min="100" value="${budget}" oninput="TicketAdvisorUI.budget(this.value)"> 円</label>
 </div>
-   <p class="pa-muted">的中率と期待回収率のバランスで比較。目標未達も表示します。的中時に予算を回収できる配分を試算し、入力済みのオッズを優先します。</p>
+   <p class="pa-muted">下の的中時最低回収率と期待回収率100%以上を満たす案から、的中率を優先します。</p>
    <div id="ta-plans">${recommendations()}</div>
    <h3>配当シミュレーション</h3>
    <div class="ta-bar">
    <label>目標期待回収率 <input type="number" min="100" max="500" step="1" list="ta-targets" value="${target}" oninput="TicketAdvisorUI.goal(this.value)"> %</label>
+   <label>的中時最低回収率 <select id="ta-floor" onchange="TicketAdvisorUI.floor(this.value)">${[100,150,200,250,300,350,400,450,500].map(n=>`<option value="${n}" ${n===minReturn?'selected':''}>${n}%</option>`).join('')}</select></label>
    <datalist id="ta-targets">${[100,110,120,130,150,200,250,300,400,500].map(x=>'<option value="'+x+'"></option>').join('')}</datalist></div>
+   <p class="ta-help">1点以上当たる全着順で、同時的中分を含む払戻合計を購入総額と比較します。全点外れは0円です。</p>
    <p class="ta-help"><b>推定オッズ</b> は過去に的中した馬券の確定配当からの予測です。特に馬単・三連単は推定誤差が大きいため、実オッズでご確認ください。</p>
-   ${picker()}<h4>購入予定</h4><div id="ta-total" aria-live="polite"></div>
+   ${picker()}<h4>購入予定</h4><div id="ta-total" style="white-space:pre-line" aria-live="polite"></div>
    <div id="ta-risk"></div>
    <button type="button" class="ta-action" onclick="TicketAdvisorUI.optimize()">全点を残して予算を自動配分</button>
    <div id="ta-status" role="status"></div><p id="ta-hint" class="pa-muted"></p><div id="ta-rows"></div>`;
@@ -521,6 +526,7 @@
   },
   remove(i){rows.splice(i,1);renderRows();},
   edit(i,key,value){rows[i][key]=value;calculate();},
+  floor(value){minReturn=Number(value);settingsChanged();},
   goal(value){target=value;settingsChanged();},
   budget(value){budget=value;settingsChanged();},
   optimize,

@@ -62,3 +62,23 @@ test('trifecta multi covers each order exactly once, keeping anchors and partner
   assert.ok(tickets.every(t=>new Set(t.nums).size===3&&axes.every(a=>t.nums.includes(a))));
  }
 });
+test('minimum return covers every hit, including simultaneous payouts but excluding total misses',()=>{
+ const states=[{winners:[0,1],p:.15},{winners:[1],p:.2},{winners:[],p:.65}];
+ const tickets=[{probability:.15,odds:12},{probability:.35,odds:5}];
+ const result=S.allocate(tickets,states,1000,120,30000,300);
+ assert.deepEqual(result.amounts,[400,600]);
+ assert.equal(result.minimumPayout,3000);
+ assert.equal(result.hit,.35);
+ assert.equal(result.met,true);
+ assert.ok(S.allocate(tickets,states,1000,120,30000,500).error);
+ const solo=[{probability:.6,odds:1.7},{probability:.01,odds:150}];
+ const nested=[{winners:[0],p:.59},{winners:[0,1],p:.01},{winners:[],p:.4}];
+ assert.ok(S.allocate(solo,nested,1000,120,30000,300).error);
+ assert.equal(S.allocate(solo,nested,1000,120,30000,100).minimumPayout,1020);
+});
+test('minimum applies to the sum even if no ticket can cover it alone',()=>{
+ const states=[{winners:[0,1],p:.4},{winners:[],p:.6}];
+ const tickets=[{probability:.4,odds:3},{probability:.4,odds:3}];
+ assert.equal(S.allocate(tickets,states,1000,120,30000,300).minimumPayout,3000);
+ assert.ok(S.allocate(tickets,states,1000,120,30000,301).error);
+});

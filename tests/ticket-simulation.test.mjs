@@ -46,4 +46,7 @@ test('mixed stakes, threshold rounding, missing odds and removal',async()=>{
  ui.add();ui.edit(0,'odds','1.5');
  assert.match(fields.risk.innerHTML,/100%[\s\S]*25.0%/);
  assert.match(fields.total.textContent,/121.9%/);
+ assert.match(fields.total.textContent,/的中時最低払戻額 150円.*最低条件未達/);
+ ui.floor(400);
+ assert.match(fields.result0.textContent,/16.0倍以上/);
 });
