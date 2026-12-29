@@ -1,0 +1,39 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import vm from 'node:vm';
+import {readFileSync} from 'node:fs';
+
+test('mixed stakes, threshold rounding, missing odds and removal',async()=>{
+ const fields={type:{value:'win'},h0:{value:'1'},h1:{value:'2'},h2:{value:'3'}};
+ const document={baseURI:"https://example.org/",querySelectorAll:()=>[],getElementById:key=>fields[key.slice(3)]??={}};
+ const window={EstimatedPayoutModel:{
+  estimate:()=>({held:true}),
+  scenarios:()=>[{nums:[1,2,3],p:.03}]
+ }};
+ const script=readFileSync(new URL('../ticket-advisor-ui.js',import.meta.url),'utf8');
+ const rec={runners:[{num:1,score:5}],tickets:[{type:'win',nums:[1],probability:.25,label:'単勝 1'}]};
+ window.TicketAdvisorModel={lookup:()=>rec};
+ window.TicketStructureModel={prepare:()=>({}),select:()=>({byFamily:{}})};
+ const fetch=async()=>({ok:true,json:async()=>({schemaVersion:4,competitionModels:{}})});
+ vm.runInNewContext(script,{window,document,fetch,URL,queueMicrotask});
+ const ui=window.TicketAdvisorUI;
+ ui.html({raceId:1});
+ await new Promise(resolve=>setImmediate(resolve));
+ ui.add();
+ ui.edit(0,'amount','300');
+ ui.edit(0,'odds','5');
+ ui.add();
+ assert.match(fields.total.textContent,/1点 合計 300円/);
+ fields.type.value='trifecta';
+ ui.add();
+ assert.match(fields.total.textContent,/入力/);
+ assert.match(fields.result1.textContent,/単独 33.4倍以上.*8.4倍以上/);
+ ui.edit(1,'odds','8.3');
+ assert.match(fields.total.textContent,/目標未満/);
+ ui.edit(1,'odds','8.4');
+ assert.match(fields.total.textContent,/目標達成/);
+ ui.goal('120');
+ assert.match(fields.result1.textContent,/35.0倍以上/);
+ ui.remove(1);
+ assert.match(fields.total.textContent,/125.0%/);
+});
