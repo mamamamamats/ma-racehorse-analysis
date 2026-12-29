@@ -141,3 +141,27 @@ html[data-keiba-mode="public"] .pa-summary > div {min-width:min(100%,120px)!impo
 html[data-keiba-mode="public"] .pa-summary > div:first-child {min-width:min(100%,174px)!important}
 
 .pa-prediction-win-odds{display:block;font-size:11px;color:var(--muted,#64748b);font-weight:400;margin-top:3px}
+
+/* Ticket planner */
+#ticketAdvisorPanel{font-size:14px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#ticketAdvisorPanel :is(input,select,button){border:1px solid var(--pa-line);border-radius:10px;background:#111b29;color:inherit;padding:8px 10px;min-height:42px;max-width:100%;font-size:14px}
+#ticketAdvisorPanel input{width:6em;font-size:16px}
+#ticketAdvisorPanel :is(button[aria-pressed=true],.ta-action){background:var(--pa-mint);color:#102925;font-weight:750}
+#ticketAdvisorPanel button:disabled{opacity:.55;cursor:default}
+#ticketAdvisorPanel .ta-action{width:100%;margin-top:14px}
+.ta-card,.ta-builder{background:#ffffff05;border:1px solid var(--pa-line);border-radius:16px;margin:12px 0;padding:14px}
+.ta-bar,.ta-tabs,.ta-normal{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.ta-tabs,.ta-normal{margin-top:14px}
+.ta-tabs button{flex:auto}
+.ta-normal label{flex:1 1 190px;min-width:0;font-size:12px}
+.ta-normal select{display:block;width:100%}
+.ta-grid{display:grid;grid-template-columns:minmax(0,1fr) repeat(var(--cols),42px);gap:6px;align-items:center;margin-top:14px;font-size:12px}
+.ta-grid span:not(:first-child){text-align:center}
+.ta-grid span:has(b){text-align:left;font-size:13px}
+.ta-grid b,.ta-need,.ta-help b,#ta-note{color:var(--pa-mint)}
+.ta-grid small,.ta-card small{color:#adbed1}
+.ta-need{font-size:17px;font-weight:750;margin-top:6px}
+.ta-card .ta-bar:not(:first-child){margin-top:12px}
+.ta-help{font-size:13px;line-height:1.85}
+#ta-total{padding:14px;border-radius:12px;border-left:4px solid var(--pa-mint);background:#79edc910;font-weight:700}
+#ta-note:not(:empty){padding-top:8px;text-align:center}

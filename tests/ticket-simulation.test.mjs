@@ -4,7 +4,7 @@ import vm from 'node:vm';
 import {readFileSync} from 'node:fs';
 
 test('mixed stakes, threshold rounding, missing odds and removal',async()=>{
- const fields={type:{value:'win'},h0:{value:'1'},h1:{value:'2'},h2:{value:'3'}};
+ const fields={unit:{value:'100'},type:{value:'win'},h0:{value:'1'},h1:{value:'2'},h2:{value:'3'}};
  const document={baseURI:"https://example.org/",querySelectorAll:()=>[],getElementById:key=>fields[key.slice(3)]??={}};
  const window={EstimatedPayoutModel:{
   estimate:()=>({held:true}),
@@ -27,13 +27,13 @@ test('mixed stakes, threshold rounding, missing odds and removal',async()=>{
  fields.type.value='trifecta';
  ui.add();
  assert.match(fields.total.textContent,/入力/);
- assert.match(fields.result1.textContent,/単独 33.4倍以上.*8.4倍以上/);
- ui.edit(1,'odds','8.3');
+ assert.match(fields.result0.textContent,/必要オッズ 33.4倍以上/); assert.match(fields.all0.textContent,/8.4倍以上/);
+ ui.edit(0,'odds','8.3');
  assert.match(fields.total.textContent,/目標未満/);
- ui.edit(1,'odds','8.4');
+ ui.edit(0,'odds','8.4');
  assert.match(fields.total.textContent,/目標達成/);
  ui.goal('120');
- assert.match(fields.result1.textContent,/35.0倍以上/);
- ui.remove(1);
+ assert.match(fields.all0.textContent,/35.0倍以上/);
+ ui.remove(0);
  assert.match(fields.total.textContent,/125.0%/);
 });
