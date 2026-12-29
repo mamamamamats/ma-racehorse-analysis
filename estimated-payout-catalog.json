@@ -223,6 +223,89 @@
           "withinFactor2": 0.4716981132075472,
           "notUnconditionalMarketQuoteError": true
         }
+      },
+      "exacta": {
+        "model": {
+          "coefficients": [
+            3.9857507831612287,
+            -0.5150102588711138,
+            -0.4937193915539799,
+            1.7148336701961246,
+            -0.5079751625692428
+          ],
+          "smearing": 1.8096662603006168,
+          "featureMin": [
+            1.0,
+            -1.5672144465012112,
+            -1.5071428571428573,
+            -0.6931471805599453,
+            0.0
+          ],
+          "featureMax": [
+            1.0,
+            3.2419169252134936,
+            2.2597301587301586,
+            0.4054651081081644,
+            0.4
+          ],
+          "races": 93,
+          "samples": 93,
+          "ordered": true
+        },
+        "calibration": {
+          "status": "diagnostic-only",
+          "heldoutSamples": 56,
+          "heldoutRaces": 56,
+          "logResidualP10": -0.9486039683228853,
+          "logResidualP90": 1.655905673604399,
+          "medianAbsoluteLogError": 0.675494794992558,
+          "medianMultiplicativeError": 1.9650050101105574,
+          "withinFactor2": 0.5178571428571429,
+          "notUnconditionalMarketQuoteError": true
+        }
+      },
+      "trifecta": {
+        "model": {
+          "coefficients": [
+            6.160623578105335,
+            -0.6344479072398477,
+            -0.5867385132621523,
+            -0.4560658751711848,
+            2.2963976651203333,
+            -0.29578444422149375
+          ],
+          "smearing": 1.945136619467356,
+          "featureMin": [
+            1.0,
+            -1.5672144465012112,
+            -1.5071428571428573,
+            -1.8413194444444443,
+            -0.6931471805599453,
+            0.0
+          ],
+          "featureMax": [
+            1.0,
+            3.2419169252134936,
+            2.2597301587301586,
+            2.4950599875731174,
+            0.4054651081081644,
+            0.4
+          ],
+          "races": 87,
+          "samples": 87,
+          "ordered": true
+        },
+        "calibration": {
+          "status": "diagnostic-only",
+          "heldoutSamples": 53,
+          "heldoutRaces": 53,
+          "logResidualP10": -1.3236073601431646,
+          "logResidualP90": 1.6064896356819003,
+          "medianAbsoluteLogError": 0.8565396072677258,
+          "medianMultiplicativeError": 2.3549973619289344,
+          "withinFactor2": 0.37735849056603776,
+          "notUnconditionalMarketQuoteError": true
+        }
       }
     },
     "shared-six-v2": {
@@ -433,6 +516,89 @@
           "medianAbsoluteLogError": 0.7954504890872818,
           "medianMultiplicativeError": 2.2154388030410996,
           "withinFactor2": 0.425,
+          "notUnconditionalMarketQuoteError": true
+        }
+      },
+      "exacta": {
+        "model": {
+          "coefficients": [
+            3.77079379353789,
+            -0.4725179152465509,
+            -0.46191957118493226,
+            1.4897344934462733,
+            -0.9143671107816849
+          ],
+          "smearing": 1.8779347480343433,
+          "featureMin": [
+            1.0,
+            -1.1790521978021977,
+            -0.999236804861805,
+            -0.5389965007326869,
+            0.0
+          ],
+          "featureMax": [
+            1.0,
+            2.3767579873829874,
+            2.27705846140742,
+            0.4054651081081644,
+            0.5
+          ],
+          "races": 124,
+          "samples": 125,
+          "ordered": true
+        },
+        "calibration": {
+          "status": "diagnostic-only",
+          "heldoutSamples": 92,
+          "heldoutRaces": 91,
+          "logResidualP10": -1.6119052993465406,
+          "logResidualP90": 1.2559108500226994,
+          "medianAbsoluteLogError": 1.1746509964383762,
+          "medianMultiplicativeError": 3.2370130176031235,
+          "withinFactor2": 0.31521739130434784,
+          "notUnconditionalMarketQuoteError": true
+        }
+      },
+      "trifecta": {
+        "model": {
+          "coefficients": [
+            5.70698582266108,
+            -0.4966164823807251,
+            -0.404624055537691,
+            -0.4639329807064423,
+            2.6834777738554036,
+            -1.082333247360479
+          ],
+          "smearing": 2.0580157208709418,
+          "featureMin": [
+            1.0,
+            -1.1790521978021977,
+            -0.9921875,
+            -1.0286465080823997,
+            -0.5389965007326869,
+            0.0
+          ],
+          "featureMax": [
+            1.0,
+            2.3767579873829874,
+            2.27705846140742,
+            2.090414154298083,
+            0.4054651081081644,
+            0.5
+          ],
+          "races": 110,
+          "samples": 110,
+          "ordered": true
+        },
+        "calibration": {
+          "status": "diagnostic-only",
+          "heldoutSamples": 79,
+          "heldoutRaces": 79,
+          "logResidualP10": -1.4650932370936316,
+          "logResidualP90": 1.5675806179148473,
+          "medianAbsoluteLogError": 1.2155471088097212,
+          "medianMultiplicativeError": 3.372138486399325,
+          "withinFactor2": 0.31645569620253167,
           "notUnconditionalMarketQuoteError": true
         }
       }

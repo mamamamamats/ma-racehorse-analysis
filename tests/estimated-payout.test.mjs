@@ -8,3 +8,17 @@ test('joint states preserve mutually exclusive wins and wide correlation',()=>{c
 test('unsupported high payouts are held instead of invented lower bounds',()=>{const m={model:{coefficients:[10,0,0,0,0,0],smearing:1,featureMin:[-100,-100,-100,-100,-100,-100],featureMax:[100,100,100,100,100,100]},calibration:{heldoutSamples:30,logResidualP10:-1,logResidualP90:1}};assert.ok(M.estimate(rows,[1],m).held);});
 test('missing score and unsupported budgets are rejected',()=>{assert.equal(M.features([{num:1,score:null}],[1]),null);assert.throws(()=>M.allocate(rows,[],{bankroll:NaN}));});
 test('browser payout estimates match Python-generated training artifact',()=>{const fs=require('fs'),root=new URL('../maintenance/prediction-research/20261229-estimated-market/',import.meta.url),input=JSON.parse(fs.readFileSync(new URL('example-input.json',root))),expected=JSON.parse(fs.readFileSync(new URL('example-estimates.json',root))),catalog=JSON.parse(fs.readFileSync(new URL('../estimated-payout-catalog.json',import.meta.url)));for(const t of expected){const e=M.estimate(input.race.runners,t.nums,catalog.models[input.race.engine][t.type]);assert.equal(Boolean(e.held),Boolean(t.held));if(!e.held){assert.equal(e.central,t.conditionalPayoutEstimate);assert.equal(e.low,t.lowerScenario);assert.equal(e.high,t.upperScenario);}}});
+test('ordered bets respect finishing order and sum over unrestricted places',()=>{
+ const states=M.scenarios(rows);
+ for(const [type,nums,p] of [['exacta',[1,2],1/12],['trifecta',[1,2,3],1/24]]){
+  const hit=states.filter(s=>M.hit(type,nums,s.nums,4));
+  assert.ok(Math.abs(hit.reduce((v,s)=>v+s.p,0)-p)<1e-10);
+  assert.ok(hit.every(s=>!M.hit(type,[...nums].reverse(),s.nums,4)));
+  assert.notDeepEqual(M.features(rows,nums,true),M.features(rows,[...nums].reverse(),true));
+  for(const catalog of Object.values(require('../estimated-payout-catalog.json').models)){
+   const model=catalog[type].model;
+   assert.equal(model.ordered,true);
+   assert.equal(model.coefficients.length,M.features(rows,nums,true).length);
+  }
+ }
+});

@@ -3,10 +3,13 @@ from pathlib import Path
 import math,json,runpy,hashlib
 import numpy as np
 
-def features(runners,numbers):
+def features(runners,numbers,ordered=False):
  known=[h['score'] for h in runners if h.get('score') is not None]; selected=[h for h in runners if h['num'] in numbers]
  if not known or len(selected)!=len(numbers) or any(h.get('score') is None for h in selected):return None
  mean=float(np.mean(known));s=[(h['score']-mean)/2 for h in selected]
+ if ordered:
+  scores={h['num']:(h['score']-mean)/2 for h in selected}
+  return np.array([1,*[scores[num] for num in numbers],math.log(len(runners)/12),1-len(known)/len(runners)])
  return np.array([1,float(np.mean(s)),min(s),max(s)-min(s),math.log(len(runners)/12),1-len(known)/len(runners)])
 
 def samples(records,engine,kind):
@@ -16,7 +19,9 @@ def samples(records,engine,kind):
   pay=(r.get('payouts') or {}).get('types',{}).get(kind,{})
   if not pay.get('confirmed'):continue
   for p in pay.get('payouts',[]):
-   x=features(r['runners'],p['numbers'])
+   ordered=kind in ('exacta','trifecta')
+   if ordered and any(not any(h['num']==num and h['finish']==i+1 for h in r['runners']) for i,num in enumerate(p['numbers'])):continue
+   x=features(r['runners'],p['numbers'],ordered)
    if x is None or p['yen']<100:continue
    out.append({'raceId':r['raceId'],'date':r['date'],'numbers':p['numbers'],'features':x.tolist(),'odds':p['yen']/100})
  return out
@@ -37,7 +42,7 @@ def calibrate(rows):
  residual=np.array([r['logResidual'] for r in predictions]);ratio=np.array([r['predictedConditionalPayout']/r['odds'] for r in predictions]);return {'status':'diagnostic-only','heldoutSamples':len(predictions),'heldoutRaces':len({r['raceId'] for r in predictions}),'logResidualP10':float(np.quantile(residual,.1)),'logResidualP90':float(np.quantile(residual,.9)),'medianAbsoluteLogError':float(np.median(abs(np.log(ratio)))),'medianMultiplicativeError':float(np.exp(np.median(abs(np.log(ratio))))),'withinFactor2':float(np.mean((ratio>=.5)&(ratio<=2))),'notUnconditionalMarketQuoteError':True},predictions
 
 def estimate(runners,numbers,model,calibration):
- x=features(runners,numbers)
+ x=features(runners,numbers,model.get('ordered',False))
  if x is None:return {'held':'unscored selected horse'}
  if calibration.get('heldoutSamples',0)<20:return {'held':'too few chronological payout checks'}
  if np.any(x<np.array(model['featureMin'])-1e-9) or np.any(x>np.array(model['featureMax'])+1e-9):return {'held':'outside observed score/field feature range'}
@@ -50,10 +55,12 @@ def build_catalog(records):
  models={};diagnostics={};ledger=[]
  for engine in sorted({r['engine'] for r in records}):
   models[engine]={};diagnostics[engine]={}
-  for kind in ['win','place','wide','quinella','trio']:
+  for kind in ['win','place','wide','quinella','trio','exacta','trifecta']:
    rows=samples(records,engine,kind)
    if len({r['raceId'] for r in rows})<30:continue
-   model=fit(rows);cal,pred=calibrate(rows);models[engine][kind]={'model':model,'calibration':cal};diagnostics[engine][kind]={'trainRaces':model['races'],'trainSamples':model['samples'],**cal};ledger +=[{'engine':engine,'type':kind,**r} for r in pred]
+   model=fit(rows)
+   if kind in ('exacta','trifecta'):model['ordered']=True
+   cal,pred=calibrate(rows);models[engine][kind]={'model':model,'calibration':cal};diagnostics[engine][kind]={'trainRaces':model['races'],'trainSamples':model['samples'],**cal};ledger +=[{'engine':engine,'type':kind,**r} for r in pred]
  cat={'schemaVersion':1,'method':'conditional-on-hit-payout-regression','marketOddsModel':False,'features':['intercept','selectedMeanCenteredScore/2','selectedMinCenteredScore/2','selectedScoreRange/2','log(field/12)','missingFraction'],'ridge':1,'dataThrough':max(r['date'] for r in records),'models':models,'assumptions':['Only winning settled payouts observed; not all-combination market quotes','Historical snapshots not certified preoff','Payout uncertainty and outcome probability errors remain','1000x upper-tail censoring is a provisional display limit, not a learned cutoff'],'dbReads':0,'dbWrites':0}
  return cat,diagnostics,ledger
 

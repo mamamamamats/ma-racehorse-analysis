@@ -1,18 +1,21 @@
 (()=>{
  'use strict';let catalog=null,pending=null,error='',context=null,loadedAt=0,payoutCatalog=null;
  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),pct=v=>(100*v).toFixed(1)+'%',price=v=>v.toLocaleString('ja-JP',{minimumFractionDigits:1,maximumFractionDigits:1});
- const types={win:'単勝',place:'複勝',wide:'ワイド',quinella:'馬連',trio:'三連複',trifecta:'三連単'};
- const count={win:1,place:1,wide:2,quinella:2,trio:3,trifecta:3};
- const id=t=>t.type+':'+(t.type==='trifecta'?t.nums:[...t.nums].sort((a,b)=>a-b)).join('-');
+ const types={win:'単勝',place:'複勝',wide:'ワイド',quinella:'馬連',exacta:'馬単',trio:'三連複',trifecta:'三連単'};
+ const count={win:1,place:1,wide:2,quinella:2,exacta:2,trio:3,trifecta:3};
+ const isOrdered=type=>type==='exacta'||type==='trifecta';
+ const id=t=>t.type+':'+(isOrdered(t.type)?t.nums:[...t.nums].sort((a,b)=>a-b)).join('-');
  const get=name=>document.getElementById('ta-'+name);
  let raceKey,rec,plans,rows=[],target=120,budget=1000,preparedGroups=[],previous;
  function prepare(r){
   const key=JSON.stringify([context.raceId,context.date,context.engineVersion,context.horses]);
   if(key!==raceKey){lastBatch.clear();rows=[];raceKey=key;}
   rec=r;
+  ordered=null;
+  for(const h of r.runners)h.mark=context.marks?.find(m=>Number(m.num)===h.num)?.mark??h.mark;
   const S=window.TicketStructureModel;
   const prepared=S.prepare(r,payoutCatalog,context.engineVersion,{includeTrio:false,includeCombined:true});
-  preparedGroups=prepared.prepared;
+  preparedGroups=[...prepared.prepared];
  }
  function settingsOK(){
   return Number.isSafeInteger(budget/100)&&budget>=100&&target>=100&&target<=500;
@@ -50,6 +53,48 @@
  }
  let lastBatch=new Set(),mode='normal',groups=[],page=0,ordered;
  const size=12;
+ function orderedTicket(t){
+  if(!ordered){
+   ordered=new Map();
+   for(const s of window.EstimatedPayoutModel.scenarios(rec.runners)){
+    ordered.set(s.nums.join('-'),s.p);
+    const pair=s.nums.slice(0,2).join('-');
+    ordered.set(pair,(ordered.get(pair)||0)+s.p);
+   }
+  }
+  return {...t,label:types[t.type]+' '+t.nums.join('→'),probability:ordered.get(t.nums.join('-'))};
+ }
+ let marked=[];
+ function markedOptions(){
+  marked=[];
+  const runners=rec.runners.filter(h=>h.num!=null);
+  const num=mark=>runners.find(h=>h.mark===mark)?.num;
+  const a=num('◎'),b=num('○')??num('◯'),c=num('▲');
+  if(!a||(!b&&!c))return '';
+  const options=[];
+  function offer(type,label,orders){
+   if(!orders.length)return;
+   const tickets=orders.map(nums=>({...orderedTicket({type,nums}),
+    estimate:window.EstimatedPayoutModel.estimate(runners,nums,payoutCatalog?.models?.[context.engineVersion]?.[type])}));
+   // Different exact orders within one ticket type are mutually exclusive.
+   const states=tickets.map((t,i)=>({winners:[i],p:t.probability}));
+   states.push({winners:[],p:1-states.reduce((s,v)=>s+v.p,0)});
+   const group={family:type,label:types[type]+' '+label,tickets,states};
+   marked.push(group);
+   if(tickets.every(t=>!t.estimate.held))preparedGroups.push(group);
+   options.push(`<button type="button" onclick="TicketAdvisorUI.marked(${marked.length-1})">${group.label} · ${tickets.length}点</button>`);
+  }
+  for(const [second,mark] of [[b,'○'],[c,'▲']]){
+   if(!second)continue;
+   offer('exacta','◎→'+mark,[[a,second]]);
+   const rest=[...new Set([b,c,...runners.filter(h=>h.mark==='△').map(h=>h.num)])].filter(n=>n&&n!==second&&n!==a);
+   offer('trifecta','◎→'+mark+'→相手',rest.map(n=>[a,second,n]));
+  }
+  if(b&&c)for(const type of ['exacta','trifecta'])offer(type,'◎○▲ BOX',combinations(type,[[a,b,c]]).map(t=>t.nums));
+  return `<h4>印から追加　◎${a} ${b?'○'+b:''} ${c?'▲'+c:''}</h4>
+   <p class="pa-muted">三連単の3着は残りの○・▲・△。BOXは全着順です。下の「各」の金額で追加します。馬単・三連単の推定配当は誤差が大きいため、実オッズを確認してください。</p>
+   <div class="ta-bar">${options.join('')}</div>`;
+ }
  function picker(){
   mode='normal';groups=[];ordered=null;activeRows=null;page=0;
   return `<div class="ta-builder"><div class="ta-bar">
@@ -64,7 +109,7 @@
   const horses=rec.runners.filter(h=>h.num!=null).sort((a,b)=>
    (b.score??-Infinity)-(a.score??-Infinity)||a.num-b.num);
   const scoreLabel=h=>h.score===null?'未評価':h.score.toFixed(2);
-  const n=count[type],ordered=type==='trifecta';
+  const n=count[type],ordered=isOrdered(type);
   const tabs=n===1?'':`<div class="ta-tabs">${Object.entries({normal:'通常',box:'BOX',form:'フォーメーション'}).map(([k,v])=>`<button type="button" aria-pressed="${mode===k}" onclick="TicketAdvisorUI.pick('${k}')">${v}</button>`).join('')}</div>`;
   const label=i=>(i+1)+(ordered?'着':'頭目');
   if(mode==='normal')return tabs+'<div class="ta-normal">'+Array.from({length:n},(_,i)=>`<label>${label(i)} · スコア順<select id="ta-h${i}" onchange="TicketAdvisorUI.preview()">${horses.map((h,j)=>`<option value="${h.num}" ${i===j?'selected':''}>${h.num}番 ${esc(h.name)}（${scoreLabel(h)}）</option>`).join('')}</select></label>`).join('')+'</div>';
@@ -103,17 +148,17 @@
   get('add').disabled=!n||!(unit>=100&&unit%100===0);
   get('add').textContent=!n?(picks.length?'すべて追加済み':'異なる馬を選択してください'):get('add').disabled?'100円単位で入力してください':`${n}点を追加 · ${(unit*n).toLocaleString()}円`;
  }
- function add(index){
+ function add(index,manual){
   const unit=Number(get('unit').value);
   const note=get('note');
-  let tickets=plans[index]?.tickets;
+  let tickets=manual??plans[index]?.tickets;
+  if(manual&&!(unit>=100&&unit%100===0)){note.textContent='各金額を100円単位で指定してください。';return;}
   if(!tickets){
    if(!(unit>=100&&unit%100===0)){preview();return;}
    const picks=selected();
    if(!picks.length){preview();return;}
-   if(picks[0].type==='trifecta'){
-    ordered??=new Map(window.EstimatedPayoutModel.scenarios(rec.runners).map(s=>[s.nums.join('-'),s.p]));
-    tickets=picks.map(t=>({...t,label:'三連単 '+t.nums.join('→'),probability:ordered.get(t.nums.join('-'))}));
+   if(isOrdered(picks[0].type)){
+    tickets=picks.map(orderedTicket);
    }else{
     const lookup=new Map(rec.tickets.map(t=>[id(t),t]));
     tickets=picks.map(t=>lookup.get(id(t)));
@@ -124,7 +169,7 @@
   const batch=[];
   for(const t of tickets){
    if(existing.has(id(t)))continue;
-   const estimate=t.estimate||(t.type==='trifecta'?{}:window.EstimatedPayoutModel.estimate(rec.runners,t.nums,payoutCatalog?.models?.[context.engineVersion]?.[t.type]));
+   const estimate=t.estimate||(window.EstimatedPayoutModel.estimate(rec.runners,t.nums,payoutCatalog?.models?.[context.engineVersion]?.[t.type]));
    batch.push({...t,unscored:rec.runners.some(h=>h.score===null&&t.nums.includes(h.num)),amount:t.amount||unit,central:estimate.central,odds:estimate.central??''});
   }
   if(batch.length)lastBatch=new Set(batch);
@@ -170,7 +215,7 @@
    include('win',a);
    include('place',a);include('place',b);
    if(rec.runners.length>=8)include('place',c);
-   include('quinella',a,b);
+   include('quinella',a,b);include('exacta',a,b);
    include('wide',a,b);include('wide',a,c);include('wide',b,c);
    include('trio',a,b,c);
    include('trifecta',a,b,c);
@@ -234,15 +279,16 @@
   const r=window.TicketAdvisorModel.lookup({...context,includeUnscored:true},catalog);
   if(r.held)return heading+esc(r.held);
   prepare(r);
+  const shortcuts=markedOptions();
   return heading+`<div class="ta-bar">
    <label>予算 <input type="number" step="100" min="100" value="${budget}" oninput="TicketAdvisorUI.budget(this.value)"> 円</label>
    <label>目標期待回収率 <input type="number" min="100" max="500" step="1" list="ta-targets" value="${target}" oninput="TicketAdvisorUI.goal(this.value)"> %</label>
    <datalist id="ta-targets">${[100,110,120,130,150,200,250,300,400,500].map(x=>'<option value="'+x+'"></option>').join('')}</datalist></div>
-   <p class="pa-muted">目標は100〜500%。上位馬の単複・1頭軸・馬連＋ワイド・BOXから、目標を満たし、的中時に予算を回収できる案を回収確率順に表示します。</p>
+   <p class="pa-muted">目標は100〜500%。上位馬の単複・1頭軸・馬連＋ワイド・BOXと印の馬単・三連単から、目標を満たし、的中時に予算を回収できる案を回収確率順に表示します。</p>
    <div id="ta-plans">${recommendations()}</div>
    <h3>配当シミュレーション</h3>
    <p class="ta-help"><b>推定オッズ</b> は過去の配当からの予測です。試算欄は実オッズに書き換えられます。</p>
-   ${picker()}<h4>購入予定</h4><div id="ta-total" aria-live="polite"></div>
+   ${shortcuts}${picker()}<h4>購入予定</h4><div id="ta-total" aria-live="polite"></div>
    <div id="ta-risk"></div>
    <button type="button" class="ta-action" onclick="TicketAdvisorUI.optimize()">全点を残して予算を自動配分</button>
    <div id="ta-status" role="status"></div><p id="ta-hint" class="pa-muted"></p><div id="ta-rows"></div>`;
@@ -263,8 +309,9 @@
   const el=document.getElementById('ticketAdvisorPanel');
   if(el&&context){el.innerHTML=body();if(get('rows')){renderRows();}}
  }
- function load(){if(pending||catalog&&Date.now()-loadedAt<6*60*60*1000)return;pending=(async()=>{try{const q=await fetch(new URL('ticket-advisor-catalog.json?v=20261228-whole1',document.baseURI),{cache:'no-store'});if(!q.ok)throw Error('catalog unavailable');const data=await q.json();if(data.schemaVersion!==4||!data.competitionModels)throw Error('invalid model');catalog=data;loadedAt=Date.now();error='';try{const p=await fetch(new URL('estimated-payout-catalog.json?v=20261229-est1',document.baseURI),{cache:'no-store'});if(p.ok)payoutCatalog=await p.json();}catch{payoutCatalog=null;}}catch(e){error=e.message;}finally{pending=null;refresh();}})();}
+ function load(){if(pending||catalog&&Date.now()-loadedAt<6*60*60*1000)return;pending=(async()=>{try{const q=await fetch(new URL('ticket-advisor-catalog.json?v=20261228-whole1',document.baseURI),{cache:'no-store'});if(!q.ok)throw Error('catalog unavailable');const data=await q.json();if(data.schemaVersion!==4||!data.competitionModels)throw Error('invalid model');catalog=data;loadedAt=Date.now();error='';try{const p=await fetch(new URL('estimated-payout-catalog.json?v=20261229-order1',document.baseURI),{cache:'no-store'});if(p.ok)payoutCatalog=await p.json();}catch{payoutCatalog=null;}}catch(e){error=e.message;}finally{pending=null;refresh();}})();}
  window.TicketAdvisorUI={winOddsHTML,pick,add,preview,
+  marked(i){add(undefined,marked[i].tickets);},
   undo(){
    rows=rows.filter(t=>!lastBatch.has(t));
    lastBatch.clear();
