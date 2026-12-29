@@ -1,0 +1,33 @@
+/* Experimental complete ticket structures. No result/odds fetching or score changes. */
+(function(root){
+'use strict';const M=typeof module==='object'&&module.exports?require('./estimated-payout-model'):root.EstimatedPayoutModel,finite=Number.isFinite;
+const key=t=>t.type+':'+[...t.nums].sort((a,b)=>a-b).join('-');
+function choose(a,k){if(k===0)return [[]];if(a.length<k)return [];return a.flatMap((x,i)=>choose(a.slice(i+1),k-1).map(xs=>[x,...xs]));}
+function shapes(rec,{includeTrio=true}={}){
+ if(rec.held)return {groups:[],pool:[],axes:[]};const known=rec.runners.filter(h=>h.score!==null&&h.num!==null).sort((a,b)=>b.score-a.score||a.num-b.num),threshold=known[Math.min(4,known.length-1)]?.score,pool=known.filter(h=>h.score>=threshold-1e-9);if(pool.length>6)return {groups:[],pool:[],axes:[],held:'候補境界の同点が多いため保留'};
+ const axes=known.slice(0,2).filter(h=>known.filter(x=>Math.abs(x.score-h.score)<1e-9).length===1),tickets=new Map(rec.tickets.map(t=>[key(t),t])),groups=[],seen=new Set();
+ function ticket(type,nums){return tickets.get(key({type,nums}));}
+ function add(family,label,anchor,ts){if(ts.some(t=>!t)||!ts.length)return;const ks=ts.map(key).sort();if(new Set(ks).size!==ks.length)return;const sig=ks.join('|');if(seen.has(sig))return;seen.add(sig);groups.push({family,label,anchors:anchor.map(h=>({num:h.num,name:h.name,score:h.score,winProbability:h.winProbability,placeProbability:h.placeProbability,top3Probability:h.top3Probability})),tickets:ts});}
+ for(const a of axes){add('single','単勝 '+a.num,[a],[ticket('win',[a.num])]);add('single','複勝 '+a.num,[a],[ticket('place',[a.num])]);add('single','単勝＋複勝 '+a.num,[a],[ticket('win',[a.num]),ticket('place',[a.num])]);const others=pool.filter(h=>h.num!==a.num);
+  for(const n of [1,2,3])for(const partners of choose(others,n))for(const type of ['wide','quinella']){const base=partners.map(h=>ticket(type,[a.num,h.num])),label=(type==='wide'?'ワイド':'馬連')+' '+a.num+'軸→'+partners.map(h=>h.num).join('・');add('one-axis',label,[a],base);for(const single of ['win','place'])add('one-axis',label+'＋'+(single==='win'?'単勝':'複勝'),[a],[...base,ticket(single,[a.num])]);}
+ }
+ for(const n of [3,4])for(const hs of choose(pool,n))for(const type of ['wide','quinella'])add(type==='wide'?'wide-box':'quinella-box',(type==='wide'?'ワイド':'馬連')+' '+hs.map(h=>h.num).join('・')+' BOX',[],choose(hs,2).map(pair=>ticket(type,pair.map(h=>h.num))));
+ if(includeTrio&&axes.length===2){const others=pool.filter(h=>!axes.some(a=>a.num===h.num));for(const n of [2,3])for(const ps of choose(others,n))add('two-axis','三連複 '+axes.map(a=>a.num).join('・')+' 2頭軸→'+ps.map(h=>h.num).join('・'),axes,ps.map(h=>ticket('trio',[...axes.map(a=>a.num),h.num])));}
+ return {groups,pool:pool.map(h=>h.num),axes:axes.map(h=>h.num),fixedShapeRules:true};
+}
+function prepare(rec,catalog,engine,options={}){
+ if(rec.held||!Array.isArray(rec.runners))return {prepared:[],groups:[],held:rec.held||'出走馬不足'};const built=shapes(rec,options),entries=catalog?.models?.[engine];if(!entries)return {...built,prepared:[],held:'推定配当資料なし'};const needed=new Map();for(const g of built.groups)for(const t of g.tickets)needed.set(key(t),t);
+ const states=M.scenarios(rec.runners),cache=new Map();for(const [k,t]of needed){const estimate=M.estimate(rec.runners,t.nums,entries[t.type]),hits=Uint8Array.from(states,s=>Number(M.hit(t.type,t.nums,s.nums,rec.runners.length)));cache.set(k,{...t,estimate,hits});}
+ const prepared=[];for(const g of built.groups){const ts=g.tickets.map(t=>cache.get(key(t)));if(ts.some(t=>t.estimate.held))continue;const masks=new Map();for(let i=0;i<states.length;i++){let mask=0;for(let j=0;j<ts.length;j++)mask|=ts[j].hits[i]<<j;masks.set(mask,(masks.get(mask)||0)+states[i].p);}prepared.push({...g,tickets:ts.map(({hits,...t})=>t),states:[...masks].map(([mask,p])=>({mask,p}))});}
+ return {...built,prepared,allGenerated:built.groups.length,unsupportedGroups:built.groups.length-prepared.length};
+}
+function bundle(group,{mode='central',factor=1,bankroll=50000,raceCap=1000,fraction=.25}={}){
+ if(![bankroll,raceCap,fraction,factor].every(finite)||bankroll<=0||raceCap<100||fraction<=0||fraction>1||factor<=0||factor>1||!['central','low'].includes(mode))throw Error('Invalid trial settings');const k=group.tickets.length;if(!k||k*100>raceCap)return null;
+ const prices=group.tickets.map(t=>mode==='low'?t.estimate.low:Math.max(1,Math.floor(t.estimate.central*factor*10+1e-8)/10)),outcomes=group.states.map(s=>{let multiple=0;for(let j=0;j<k;j++)if(s.mask&(1<<j))multiple+=prices[j];return {...s,multiple:multiple/k,gain:multiple/k-1};}),expected=outcomes.reduce((a,s)=>a+s.p*s.multiple,0);if(expected<=1+1e-10)return null;
+ const derivative=f=>outcomes.reduce((a,s)=>a+s.p*s.gain/(1+f*s.gain),0),cap=Math.min(.95,raceCap/(bankroll*fraction));let f=cap;if(derivative(cap)<0){let lo=0,hi=cap;for(let i=0;i<65;i++){const mid=(lo+hi)/2;if(derivative(mid)>0)lo=mid;else hi=mid;}f=(lo+hi)/2;}
+ const each=Math.floor(f*bankroll*fraction/(k*100)+1e-9)*100,spent=each*k;if(!spent)return null;if(spent>raceCap+1e-6)throw Error('Budget exceeded');let log=0,loss=0,allMiss=0,profit=0;for(const s of outcomes){const paid=s.multiple*spent;log+=s.p*Math.log(1+(paid-spent)/bankroll);if(paid<spent-1e-7)loss+=s.p;if(paid>spent+1e-7)profit+=s.p;if(s.mask===0)allMiss+=s.p;}
+ return {family:group.family,label:group.label,anchors:group.anchors,tickets:group.tickets.map((t,j)=>({...t,amount:each,scenarioOdds:prices[j],individualExpectedReturn:t.probability*prices[j]})),spent,unspent:raceCap-spent,expectedLogGrowth:log,scenarioReturnPercent:expected*100,scenarioLossProbability:loss,scenarioProfitProbability:profit,scenarioAllMissProbability:allMiss,fullShapePreserved:true,individualBelowBreakEven:group.tickets.filter((t,j)=>t.probability*prices[j]<=1).length,estimatedPricesOnly:true};
+}
+function select(prepared,options={}){const evaluated=prepared.prepared.map(g=>bundle(g,options)).filter(Boolean).sort((a,b)=>b.expectedLogGrowth-a.expectedLogGrowth||a.spent-b.spent||a.label.localeCompare(b.label));const byFamily={};for(const g of evaluated)if(!byFamily[g.family])byFamily[g.family]=g;return {best:evaluated[0]||null,byFamily,evaluatedGroups:evaluated.length,allGenerated:prepared.allGenerated,unsupportedGroups:prepared.unsupportedGroups,alternatives:evaluated.filter(g=>g.family!==evaluated[0]?.family).filter((g,i,a)=>a.findIndex(x=>x.family===g.family)===i).slice(0,2),policy:'complete equal-stake bundles; quarter Kelly; maximum expected log-growth among fixed shapes'};}
+const api={choose,shapes,prepare,bundle,select};if(typeof module==='object'&&module.exports)module.exports=api;else root.TicketStructureModel=api;
+})(typeof window==='undefined'?globalThis:window);
