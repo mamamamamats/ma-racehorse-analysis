@@ -1,0 +1,39 @@
+✔ joint quarter Kelly matches single-ticket closed form after rounding (11.656658ms)
+✔ no price candidate never spends the budget (0.266357ms)
+✔ negative EV rejected by log-wealth optimizer (0.921493ms)
+✔ same-event bets do not multiply exposure and budget stays bounded (5.828764ms)
+✔ joint states preserve mutually exclusive wins and wide correlation (0.618857ms)
+✔ unsupported high payouts are held instead of invented lower bounds (0.394681ms)
+✔ missing score and unsupported budgets are rejected (1.086205ms)
+✔ browser payout estimates match Python-generated training artifact (43.995221ms)
+✔ one coherent ranking distribution sums to 100% and respects event containment (9.319585ms)
+✔ a horse unchanged at seven points becomes less likely when its competitor strengthens (3.711283ms)
+✔ missing-score runners keep probability mass without being treated as zero score (9.505079ms)
+✔ marks do not change probability and all ranks including lower-ranked triples are enumerated (19.694898ms)
+✔ small fields use top two for place; unknown placeholders and known cancellations are handled (2.973987ms)
+✔ extreme strengths remain finite and equal-score runners are exchangeable (1.252006ms)
+✔ published parameters are explicitly fitted without odds or prospective profit claims (11.483169ms)
+✔ one coherent ranking distribution sums to 100% and respects event containment (9.633495ms)
+✔ a horse unchanged at seven points becomes less likely when its competitor strengthens (6.378228ms)
+✔ missing-score runners keep probability mass without being treated as zero score (7.340088ms)
+✔ marks do not change probability and all ranks including lower-ranked triples are enumerated (22.396556ms)
+✔ small fields use top two for place; unknown placeholders and known cancellations are handled (4.355291ms)
+✔ extreme strengths remain finite and equal-score runners are exchangeable (1.504768ms)
+✔ published parameters are explicitly fitted without odds or prospective profit claims (16.735563ms)
+✔ all horse ranks are candidates; pair rates are simultaneous events, not products (17.603335ms)
+✔ odds at/below break-even are held; missing odds never trigger another ticket (1.964898ms)
+✔ raising the target and using the lower probability increases required odds (4.227672ms)
+✔ date/self exclusion, unsupported engines, ties, low coverage and sparse hits cannot qualify (0.891865ms)
+✔ portfolio budget and correlation use the same scenarios, and inputs remain immutable (2.197174ms)
+✔ small fields use top two for place, and two second-place finishers do not form a quinella (0.100223ms)
+✔ archived compatibility reference has unique cases and well-defined complete score/finish pairs (1.484983ms)
+✔ band lookup falls back without a matching score arrangement, and historical dates are marked retrospective (42.489016ms)
+✔ ties use shared ranks and low coverage falls back to absolute score statistics (12.273057ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 812.325482

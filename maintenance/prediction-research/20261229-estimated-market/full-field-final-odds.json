@@ -1,0 +1,241 @@
+[
+  {
+    "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+    "date": "20261122",
+    "engine": "shared-six-v2",
+    "runners": [
+      {
+        "num": 1,
+        "name": "メリディアンスター",
+        "score": 7.6375,
+        "finish": 6,
+        "odds": 5.3
+      },
+      {
+        "num": 2,
+        "name": "スマートジュリアス",
+        "score": 7.750833333333334,
+        "finish": 9,
+        "odds": 60.3
+      },
+      {
+        "num": 3,
+        "name": "ワイワイレジェンド",
+        "score": 5.330902777777777,
+        "finish": 14,
+        "odds": 24.3
+      },
+      {
+        "num": 4,
+        "name": "サトノカルナバル",
+        "score": 1.6666666666666667,
+        "finish": 16,
+        "odds": 24.1
+      },
+      {
+        "num": 5,
+        "name": "スナッピードレッサ",
+        "score": 7.322916666666667,
+        "finish": 2,
+        "odds": 4.0
+      },
+      {
+        "num": 6,
+        "name": "サトノボヤージュ",
+        "score": 5.266666666666667,
+        "finish": 3,
+        "odds": 3.2
+      },
+      {
+        "num": 7,
+        "name": "ペイシャケイプ",
+        "score": 6.965,
+        "finish": 4,
+        "odds": 9.4
+      },
+      {
+        "num": 8,
+        "name": "ヤマニンアストロン",
+        "score": 4.44375,
+        "finish": 5,
+        "odds": 12.6
+      },
+      {
+        "num": 9,
+        "name": "マーゴットゲイン",
+        "score": 3.3083333333333336,
+        "finish": 1,
+        "odds": 25.8
+      },
+      {
+        "num": 10,
+        "name": "マピュース",
+        "score": 1.6893939393939394,
+        "finish": 10,
+        "odds": 30.4
+      },
+      {
+        "num": 11,
+        "name": "アスクアイルビゼア",
+        "score": null,
+        "finish": 11,
+        "odds": 74.7
+      },
+      {
+        "num": 12,
+        "name": "キタノズエッジ",
+        "score": null,
+        "finish": 13,
+        "odds": 17.2
+      },
+      {
+        "num": 13,
+        "name": "ブレーザー",
+        "score": 3.6458333333333335,
+        "finish": 12,
+        "odds": 67.6
+      },
+      {
+        "num": 14,
+        "name": "ユキマル",
+        "score": null,
+        "finish": 8,
+        "odds": 21.6
+      },
+      {
+        "num": 15,
+        "name": "ブラウンラチェット",
+        "score": 1.8125,
+        "finish": 15,
+        "odds": 150.6
+      },
+      {
+        "num": 16,
+        "name": "ヴィヴァン",
+        "score": 4.324999999999999,
+        "finish": 7,
+        "odds": 99.6
+      }
+    ],
+    "payouts": {
+      "schemaVersion": 1,
+      "source": "JRA-transcribed",
+      "sourceUrl": "https://app.jra.jp/JRADB/accessS.html?CNAME=sw01sde0105202605051120261122/4D",
+      "types": {
+        "exacta": {
+          "confirmed": true,
+          "payouts": [
+            {
+              "numbers": [
+                9,
+                5
+              ],
+              "yen": 17030
+            }
+          ]
+        },
+        "place": {
+          "confirmed": true,
+          "payouts": [
+            {
+              "numbers": [
+                9
+              ],
+              "yen": 500
+            },
+            {
+              "numbers": [
+                5
+              ],
+              "yen": 150
+            },
+            {
+              "numbers": [
+                6
+              ],
+              "yen": 170
+            }
+          ]
+        },
+        "quinella": {
+          "confirmed": true,
+          "payouts": [
+            {
+              "numbers": [
+                5,
+                9
+              ],
+              "yen": 6510
+            }
+          ]
+        },
+        "trifecta": {
+          "confirmed": true,
+          "payouts": [
+            {
+              "numbers": [
+                9,
+                5,
+                6
+              ],
+              "yen": 97700
+            }
+          ]
+        },
+        "trio": {
+          "confirmed": true,
+          "payouts": [
+            {
+              "numbers": [
+                5,
+                6,
+                9
+              ],
+              "yen": 8250
+            }
+          ]
+        },
+        "wide": {
+          "confirmed": true,
+          "payouts": [
+            {
+              "numbers": [
+                5,
+                9
+              ],
+              "yen": 1850
+            },
+            {
+              "numbers": [
+                6,
+                9
+              ],
+              "yen": 1710
+            },
+            {
+              "numbers": [
+                5,
+                6
+              ],
+              "yen": 370
+            }
+          ]
+        },
+        "win": {
+          "confirmed": true,
+          "payouts": [
+            {
+              "numbers": [
+                9
+              ],
+              "yen": 2580
+            }
+          ]
+        }
+      }
+    },
+    "file": "maintenance/historical-review-links/daily-maintenance/20261221-1500/shimotsuki-result.html.gz",
+    "sha256": "6245235609710745e3abe877437ef990c0920805414f5c6d2c3997aa35de423e",
+    "timing": "post-race-final-not-preoff"
+  }
+]

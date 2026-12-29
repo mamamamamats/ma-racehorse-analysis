@@ -113,16 +113,22 @@ def main():
  if (ROOT/'maintenance/prediction-research/ticket-calibration-latest.json').exists():
   prior=json.loads((ROOT/'maintenance/prediction-research/ticket-calibration-latest.json').read_text());old_ids=set(prior.get('raceIds',[]))
  dump(report/'catalog-candidate.json',catalog);dump(report/'source-provenance.json',meta)
+ payout_fitter=runpy.run_path(str(pathlib.Path(__file__).with_name('fit-estimated-payouts.py')));payout_catalog,payout_diagnostics,_=payout_fitter['build_catalog'](records);payout_catalog['sourceSha256']=catalog['sourceSha256'];dump(report/'estimated-payout-candidate.json',payout_catalog);dump(report/'estimated-payout-diagnostics.json',payout_diagnostics)
  with gzip.GzipFile(str(report/'horse-ledger.json.gz'),'wb',mtime=0) as f:f.write(json.dumps(ledger,ensure_ascii=False,separators=(',',':')).encode())
  ids={r['raceId'] for r in records};summary={'schemaVersion':4,'sourceExportedAt':meta['exportedAt'],'dataThrough':catalog['dataThrough'],'races':len(records),'starts':sum(len(r['horses']) for r in records),'newRaces':len(ids-old_ids) if old_ids else None,'initialBaseline':not bool(old_ids),'engines':{e:{'races':v['races'],'starts':v['starts']} for e,v in catalog['engines'].items()},'held':len(meta['held']),'catalogSha256':sha(report/'catalog-candidate.json'),'published':False,'publicationRequested':args.publish,'dbReads':0,'dbWrites':0};dump(report/'summary.json',summary)
  if args.publish:
+  payout_dest=ROOT/'estimated-payout-catalog.json';payout_before=payout_dest.read_bytes() if payout_dest.exists() else None
   before=dest.read_bytes() if dest.exists() else None;latest=ROOT/'maintenance/prediction-research/ticket-calibration-latest.json'
   if before is not None:
    with gzip.GzipFile(str(report/'previous-catalog.json.gz'),'wb',mtime=0) as f:f.write(before)
-  pointer={'report':str(report.relative_to(ROOT)),'dataThrough':catalog['dataThrough'],'sourceExportedAt':meta['exportedAt'],'catalogSha256':sha(report/'catalog-candidate.json'),'raceIds':sorted(ids),'engines':summary['engines']}
+  if payout_before is not None:
+   with gzip.GzipFile(str(report/'previous-estimated-payout-catalog.json.gz'),'wb',mtime=0) as f:f.write(payout_before)
+  pointer={'estimatedPayoutSha256':sha(report/'estimated-payout-candidate.json'),'report':str(report.relative_to(ROOT)),'dataThrough':catalog['dataThrough'],'sourceExportedAt':meta['exportedAt'],'catalogSha256':sha(report/'catalog-candidate.json'),'raceIds':sorted(ids),'engines':summary['engines']}
   try:
-   atomic_bytes(dest,(report/'catalog-candidate.json').read_bytes());atomic_bytes(latest,(json.dumps(pointer,ensure_ascii=False,separators=(',',':'))+'\n').encode())
+   atomic_bytes(dest,(report/'catalog-candidate.json').read_bytes());atomic_bytes(payout_dest,(report/'estimated-payout-candidate.json').read_bytes());atomic_bytes(latest,(json.dumps(pointer,ensure_ascii=False,separators=(',',':'))+'\n').encode())
   except Exception:
+   if payout_before is not None:atomic_bytes(payout_dest,payout_before)
+   elif payout_dest.exists():payout_dest.unlink()
    if before is not None:atomic_bytes(dest,before)
    elif dest.exists():dest.unlink()
    raise

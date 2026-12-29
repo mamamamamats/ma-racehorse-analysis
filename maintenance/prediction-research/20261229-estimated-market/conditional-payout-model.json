@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "method": "conditional-on-hit-payout-regression",
+  "marketOddsModel": false,
+  "features": [
+    "intercept",
+    "selectedMeanCenteredScore/2",
+    "selectedMinCenteredScore/2",
+    "selectedScoreRange/2",
+    "log(field/12)",
+    "missingFraction"
+  ],
+  "ridge": 1,
+  "dataThrough": "20261227",
+  "models": {
+    "shared-six-race-level-v3": {
+      "win": {
+        "model": {
+          "coefficients": [
+            1.795302965632632,
+            -0.25167931435863483,
+            -0.2516793143586332,
+            0.0,
+            0.828546815792684,
+            0.3563182115138253
+          ],
+          "smearing": 1.3695907535041583,
+          "featureMin": [
+            1.0,
+            -1.5672144465012112,
+            -1.5672144465012112,
+            0.0,
+            -0.6931471805599453,
+            0.0
+          ],
+          "featureMax": [
+            1.0,
+            3.2419169252134936,
+            3.2419169252134936,
+            0.0,
+            0.4054651081081644,
+            0.4
+          ],
+          "races": 99,
+          "samples": 99
+        },
+        "calibration": {
+          "status": "diagnostic-only",
+          "heldoutSamples": 59,
+          "heldoutRaces": 59,
+          "logResidualP10": -0.7304746684541983,
+          "logResidualP90": 1.4104462589637956,
+          "medianAbsoluteLogError": 0.5366617472780688,
+          "medianMultiplicativeError": 1.710287948506824,
+          "withinFactor2": 0.6271186440677966,
+          "notUnconditionalMarketQuoteError": true
+        }
+      },
+      "place": {
+        "model": {
+          "coefficients": [
+            1.0648510858335187,
+            -0.20734581517434583,
+            -0.2073458151743429,
+            0.0,
+            0.5471647686022788,
+            -0.39534953934161926
+          ],
+          "smearing": 1.2173897431275582,
+          "featureMin": [
+            1.0,
+            -1.8413194444444443,
+            -1.8413194444444443,
+            0.0,
+            -0.6931471805599453,
+            0.0
+          ],
+          "featureMax": [
+            1.0,
+            3.2419169252134936,
+            3.2419169252134936,
+            0.0,
+            0.4054651081081644,
+            0.4
+          ],
+          "races": 103,
+          "samples": 290
+        },
+        "calibration": {
+          "status": "diagnostic-only",
+          "heldoutSamples": 175,
+          "heldoutRaces": 62,
+          "logResidualP10": -0.6573749760796371,
+          "logResidualP90": 0.9414201521174372,
+          "medianAbsoluteLogError": 0.41957521231801614,
+          "medianMultiplicativeError": 1.5213151823927658,
+          "withinFactor2": 0.7257142857142858,
+          "notUnconditionalMarketQuoteError": true
+        }
+      },
+      "wide": {
+        "model": {
+          "coefficients": [
+            2.3944287247244063,
+            -0.49047267797685945,
+            -0.44181066720004375,
+            -0.09732402155458984,
+            1.5882389108769872,
+            -0.49741181876499063
+          ],
+          "smearing": 1.4301958093879361,
+          "featureMin": [
+            1.0,
+            -0.7621527777777777,
+            -1.8413194444444443,
+            0.0,
+            -0.6931471805599453,
+            0.0
+          ],
+          "featureMax": [
+            1.0,
+            2.008115969225038,
+            1.406552060918289,
+            4.34580357142857,
+            0.4054651081081644,
+            0.4
+          ],
+          "races": 102,
+          "samples": 276
+        },
+        "calibration": {
+          "status": "diagnostic-only",
+          "heldoutSamples": 167,
+          "heldoutRaces": 61,
+          "logResidualP10": -1.023600678310812,
+          "logResidualP90": 1.0871826921693666,
+          "medianAbsoluteLogError": 0.6078615354600538,
+          "medianMultiplicativeError": 1.8364999066736065,
+          "withinFactor2": 0.562874251497006,
+          "notUnconditionalMarketQuoteError": true
+        }
+      },
+      "quinella": {
+        "model": {
+          "coefficients": [
+            3.1640040310545645,
+            -0.5200677626305666,
+            -0.5290838857917372,
+            0.01803224632243062,
+            1.7085109556923903,
+            -0.7649527500580634
+          ],
+          "smearing": 1.6947265696132456,
+          "featureMin": [
+            1.0,
+            -0.6211111111111112,
+            -1.5672144465012112,
+            0.0,
+            -0.6931471805599453,
+            0.0
+          ],
+          "featureMax": [
+            1.0,
+            1.6234595959595957,
+            1.406552060918289,
+            4.34580357142857,
+            0.4054651081081644,
+            0.4
+          ],
+          "races": 93,
+          "samples": 93
+        },
+        "calibration": {
+          "status": "diagnostic-only",
+          "heldoutSamples": 56,
+          "heldoutRaces": 56,
+          "logResidualP10": -0.935754738904353,
+          "logResidualP90": 1.3174462992198352,
+          "medianAbsoluteLogError": 0.6247037265541702,
+          "medianMultiplicativeError": 1.8676925277520637,
+          "withinFactor2": 0.5357142857142857,
+          "notUnconditionalMarketQuoteError": true
+        }
+      },
+      "trio": {
+        "model": {
+          "coefficients": [
+            4.307085411748519,
+            -0.5851955430517466,
+            -0.9599997693246192,
+            -0.3050825195802654,
+            2.171413264406464,
+            -0.5658440893521877
+          ],
+          "smearing": 1.6203598031073159,
+          "featureMin": [
+            1.0,
+            -0.4544444444444445,
+            -1.8413194444444443,
+            0.19999999999999996,
+            -0.6931471805599453,
+            0.0
+          ],
+          "featureMax": [
+            1.0,
+            1.3745837970969272,
+            0.8011314161445457,
+            4.34580357142857,
+            0.4054651081081644,
+            0.4
+          ],
+          "races": 87,
+          "samples": 87
+        },
+        "calibration": {
+          "status": "diagnostic-only",
+          "heldoutSamples": 53,
+          "heldoutRaces": 53,
+          "logResidualP10": -1.459619249023937,
+          "logResidualP90": 1.6147220658212784,
+          "medianAbsoluteLogError": 0.7457055741622487,
+          "medianMultiplicativeError": 2.107928210084908,
+          "withinFactor2": 0.4716981132075472,
+          "notUnconditionalMarketQuoteError": true
+        }
+      }
+    },
+    "shared-six-v2": {
+      "win": {
+        "model": {
+          "coefficients": [
+            1.7163996421656404,
+            -0.19599284481632945,
+            -0.19599284481632828,
+            0.0,
+            0.776299672767064,
+            -0.4285730100007468
+          ],
+          "smearing": 1.364508202580182,
+          "featureMin": [
+            1.0,
+            -1.1790521978021977,
+            -1.1790521978021977,
+            0.0,
+            -0.5389965007326869,
+            0.0
+          ],
+          "featureMax": [
+            1.0,
+            2.3767579873829874,
+            2.3767579873829874,
+            0.0,
+            0.4054651081081644,
+            0.5
+          ],
+          "races": 139,
+          "samples": 139
+        },
+        "calibration": {
+          "status": "diagnostic-only",
+          "heldoutSamples": 102,
+          "heldoutRaces": 102,
+          "logResidualP10": -1.0393043192126474,
+          "logResidualP90": 1.2252944790101747,
+          "medianAbsoluteLogError": 0.6429527673562833,
+          "medianMultiplicativeError": 1.9020890218325657,
+          "withinFactor2": 0.5196078431372549,
+          "notUnconditionalMarketQuoteError": true
+        }
+      },
+      "place": {
+        "model": {
+          "coefficients": [
+            0.8656610515221888,
+            -0.16359814143440293,
+            -0.1635981414344022,
+            0.0,
+            0.7801196851702096,
+            -0.22856284836091467
+          ],
+          "smearing": 1.2282041034385844,
+          "featureMin": [
+            1.0,
+            -1.1790521978021977,
+            -1.1790521978021977,
+            0.0,
+            -0.5389965007326869,
+            0.0
+          ],
+          "featureMax": [
+            1.0,
+            2.3767579873829874,
+            2.3767579873829874,
+            0.0,
+            0.4054651081081644,
+            0.5714285714285714
+          ],
+          "races": 152,
+          "samples": 409
+        },
+        "calibration": {
+          "status": "diagnostic-only",
+          "heldoutSamples": 299,
+          "heldoutRaces": 112,
+          "logResidualP10": -0.6349377717211533,
+          "logResidualP90": 0.7463744710544432,
+          "medianAbsoluteLogError": 0.47718015788552554,
+          "medianMultiplicativeError": 1.611523746613972,
+          "withinFactor2": 0.7290969899665551,
+          "notUnconditionalMarketQuoteError": true
+        }
+      },
+      "wide": {
+        "model": {
+          "coefficients": [
+            2.0960482711927093,
+            -0.4099222839360777,
+            -0.3906934209288499,
+            -0.03845772601347148,
+            1.7669309623137408,
+            -0.4959452570467722
+          ],
+          "smearing": 1.5333249229775165,
+          "featureMin": [
+            1.0,
+            -0.8412767682654044,
+            -1.1790521978021977,
+            0.0,
+            -0.5389965007326869,
+            0.0
+          ],
+          "featureMax": [
+            1.0,
+            1.61003623434179,
+            1.561765782914196,
+            3.0874999999999995,
+            0.4054651081081644,
+            0.5714285714285714
+          ],
+          "races": 147,
+          "samples": 369
+        },
+        "calibration": {
+          "status": "diagnostic-only",
+          "heldoutSamples": 268,
+          "heldoutRaces": 108,
+          "logResidualP10": -1.000032165103073,
+          "logResidualP90": 1.1241976825181619,
+          "medianAbsoluteLogError": 0.7744288619467767,
+          "medianMultiplicativeError": 2.169352773376331,
+          "withinFactor2": 0.4552238805970149,
+          "notUnconditionalMarketQuoteError": true
+        }
+      },
+      "quinella": {
+        "model": {
+          "coefficients": [
+            3.0050325814623453,
+            -0.4981724382951608,
+            -0.4891218060892653,
+            -0.018101264411765693,
+            1.3855026297270545,
+            -0.8300777496695265
+          ],
+          "smearing": 1.8135155454722816,
+          "featureMin": [
+            1.0,
+            -0.6790521978021977,
+            -1.1790521978021977,
+            0.0,
+            -0.5389965007326869,
+            0.0
+          ],
+          "featureMax": [
+            1.0,
+            1.61003623434179,
+            1.561765782914196,
+            2.711011904761905,
+            0.4054651081081644,
+            0.5
+          ],
+          "races": 124,
+          "samples": 125
+        },
+        "calibration": {
+          "status": "diagnostic-only",
+          "heldoutSamples": 92,
+          "heldoutRaces": 91,
+          "logResidualP10": -1.3869088468720814,
+          "logResidualP90": 1.107850293220735,
+          "medianAbsoluteLogError": 1.0763168599814592,
+          "medianMultiplicativeError": 2.9338538325258465,
+          "withinFactor2": 0.32608695652173914,
+          "notUnconditionalMarketQuoteError": true
+        }
+      },
+      "trio": {
+        "model": {
+          "coefficients": [
+            3.8494433825409144,
+            -1.1398919544635664,
+            -0.11306133180788953,
+            0.12617915232285967,
+            2.5347917750664295,
+            -0.7899149142398556
+          ],
+          "smearing": 1.8433767494461173,
+          "featureMin": [
+            1.0,
+            -0.4787665748603249,
+            -1.1790521978021977,
+            0.0,
+            -0.5389965007326869,
+            0.0
+          ],
+          "featureMax": [
+            1.0,
+            1.3826784813268944,
+            0.9509622114856247,
+            3.0874999999999995,
+            0.4054651081081644,
+            0.5
+          ],
+          "races": 111,
+          "samples": 111
+        },
+        "calibration": {
+          "status": "diagnostic-only",
+          "heldoutSamples": 80,
+          "heldoutRaces": 80,
+          "logResidualP10": -1.3599200746670606,
+          "logResidualP90": 1.5365147343450123,
+          "medianAbsoluteLogError": 0.7954504890872818,
+          "medianMultiplicativeError": 2.2154388030410996,
+          "withinFactor2": 0.425,
+          "notUnconditionalMarketQuoteError": true
+        }
+      }
+    }
+  },
+  "assumptions": [
+    "Only winning settled payouts observed; not all-combination market quotes",
+    "Historical snapshots not certified preoff",
+    "Payout uncertainty and outcome probability errors remain",
+    "1000x upper-tail censoring is a provisional display limit, not a learned cutoff"
+  ],
+  "dbReads": 0,
+  "dbWrites": 0,
+  "sourceSha256": "c5bcaeeeb6f19332a3b41daef7f5b39e2945c267e7e915d8669686a7d67f0812"
+}
