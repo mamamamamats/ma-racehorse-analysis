@@ -462,12 +462,14 @@
   breadth=3;selectedType='mix';
   return heading+`<div class="ta-bar">
    <label>予算 <input type="number" step="100" min="100" value="${budget}" oninput="TicketAdvisorUI.budget(this.value)"> 円</label>
-   <label>目標期待回収率 <input type="number" min="100" max="500" step="1" list="ta-targets" value="${target}" oninput="TicketAdvisorUI.goal(this.value)"> %</label>
-   <datalist id="ta-targets">${[100,110,120,130,150,200,250,300,400,500].map(x=>'<option value="'+x+'"></option>').join('')}</datalist></div>
+</div>
    <p class="pa-muted">的中率と期待回収率のバランスで比較。目標未達も表示します。的中時に予算を回収できる配分を試算し、入力済みのオッズを優先します。</p>
    <div id="ta-plans">${recommendations()}</div>
    <h3>配当シミュレーション</h3>
-   <p class="ta-help"><b>推定オッズ</b> は過去の配当からの予測です。特に馬単・三連単は推定誤差が大きいため、実オッズでご確認ください。</p>
+   <div class="ta-bar">
+   <label>目標期待回収率 <input type="number" min="100" max="500" step="1" list="ta-targets" value="${target}" oninput="TicketAdvisorUI.goal(this.value)"> %</label>
+   <datalist id="ta-targets">${[100,110,120,130,150,200,250,300,400,500].map(x=>'<option value="'+x+'"></option>').join('')}</datalist></div>
+   <p class="ta-help"><b>推定オッズ</b> は過去に的中した馬券の確定配当からの予測です。特に馬単・三連単は推定誤差が大きいため、実オッズでご確認ください。</p>
    ${picker()}<h4>購入予定</h4><div id="ta-total" aria-live="polite"></div>
    <div id="ta-risk"></div>
    <button type="button" class="ta-action" onclick="TicketAdvisorUI.optimize()">全点を残して予算を自動配分</button>
