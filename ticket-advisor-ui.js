@@ -5,15 +5,48 @@
  const count={win:1,place:1,wide:2,quinella:2,trio:3,trifecta:3};
  const id=t=>t.type+':'+(t.type==='trifecta'?t.nums:[...t.nums].sort((a,b)=>a-b)).join('-');
  const get=name=>document.getElementById('ta-'+name);
- let raceKey,rec,plans,rows=[],target=100;
+ let raceKey,rec,plans,rows=[],target=120,budget=1000,preparedGroups=[],previous;
  function prepare(r){
   const key=JSON.stringify([context.raceId,context.date,context.engineVersion,context.horses]);
   if(key!==raceKey){lastBatch.clear();rows=[];raceKey=key;}
   rec=r;
   const S=window.TicketStructureModel;
-  const prepared=S.prepare(r,payoutCatalog,context.engineVersion,{includeTrio:false});
-  const best=S.select(prepared,{mode:'central'}).byFamily;
-  plans=[best['one-axis'],best.single,best['wide-box'],best['quinella-box']].filter(Boolean);
+  const prepared=S.prepare(r,payoutCatalog,context.engineVersion,{includeTrio:false,includeCombined:true});
+  preparedGroups=prepared.prepared;
+ }
+ function settingsOK(){
+  return Number.isSafeInteger(budget/100)&&budget>=100&&target>=100&&target<=500;
+ }
+ function recommendations(){
+  plans=[];
+  if(!settingsOK())return '予算は100円単位、目標は100〜500%で指定してください。';
+  const result=window.TicketStructureModel.recommendPlans(preparedGroups,+budget,+target);
+  plans=result.plans;
+  const cards=plans.map((g,i)=>`<article class="ta-card">
+   <div class="ta-bar"><strong>${i?'別案':'推奨'}　${esc(g.label)}</strong><b>期待回収率 ${pct(g.rate)}</b></div>
+   <p>推定的中率 ${chance(g.hit,g.all)} ／ 購入額回収確率 ${chance(g.hit,g.all)}<br>期待払戻額 ${Math.round(g.expected).toLocaleString()}円</p>
+   ${g.tickets.map(t=>`<div class="ta-bar"><span>${esc(t.label)} · 推定 ${price(t.estimate.central)}倍</span><strong>${t.amount}円</strong></div>`).join('')}
+   <button type="button" class="ta-action" onclick="TicketAdvisorUI.add(${i})">購入予定に追加</button></article>`).join('');
+  return (cards||'<p>見送り目安 · 推定オッズで目標とトリガミ回避を両立する案は見つかりませんでした。</p>')+
+   (result.limited?'一部の候補は探索上限のため除外しました。':'');
+ }
+ function settingsChanged(){
+  get('plans').innerHTML=recommendations();
+  calculate();
+ }
+ function optimize(){
+  const status=get('status');
+  if(!rows.length){status.textContent='買い目を追加してください。';return;}
+  const result=window.TicketStructureModel.allocate(rows,selectedOutcomes(),+budget,+target);
+  if(result.error){status.textContent=result.error;return;}
+  if(!result.met){
+   status.textContent='見送り目安 · トリガミを避けると最高でも期待回収率 '+pct(result.rate)+' です。金額は変更していません。';
+   return;
+  }
+  previous=rows.map(t=>t.amount);
+  rows.forEach((t,i)=>t.amount=result.amounts[i]);
+  renderRows();
+  status.innerHTML='全点を残して配分しました。 <button type="button" onclick="TicketAdvisorUI.restore()">金額を元に戻す</button>';
  }
  let lastBatch=new Set(),mode='normal',groups=[],page=0,ordered;
  const size=12;
@@ -154,39 +187,46 @@
   const panel=get('risk');
   if(!rows.length){panel.innerHTML='';return;}
   const payouts=rows.map(t=>Math.round(t.amount*t.odds));
-  let hit=0,covered=0,alwaysHit=true,alwaysCovered=true;
+  let hit=0,covered=0,alwaysHit=true,alwaysCovered=true,loss=false;
+  const floors=rows.map(()=>1);
   for(const {p,winners} of selectedOutcomes()){
    if(!winners.length){alwaysHit=alwaysCovered=false;continue;}
    hit+=p;
-   if(ready&&winners.reduce((sum,i)=>sum+payouts[i],0)>=stake)covered+=p;
-   else alwaysCovered=false;
+   const paid=winners.reduce((sum,i)=>sum+payouts[i],0);
+   for(const i of winners)floors[i]=Math.max(floors[i],minimum((stake-paid+payouts[i])/rows[i].amount));
+   if(ready&&paid>=stake)covered+=p;
+   else {alwaysCovered=false;loss=true;}
   }
-  panel.innerHTML=`<div>${rows.length===1?'この馬券の的中率':'1点以上の的中率'}<strong>${chance(hit,alwaysHit)}</strong></div>
-   <div>購入額を回収する確率<strong>${ready?chance(covered,alwaysCovered):'—'}</strong></div>`;
+  panel.innerHTML=`<div>${rows.length===1?'推定的中率':'推定的中率（1点以上）'}<strong>${chance(hit,alwaysHit)}</strong></div>
+   <div>推定購入額回収確率<strong>${ready?chance(covered,alwaysCovered):'—'}</strong></div>`;
+  return {loss,floors};
  }
  function calculate(){
   const total=get('total');
-  const validTarget=Number.isFinite(+target)&&target>0;
+  get('status').textContent='';
+  const validTarget=target>=100&&target<=500;
   const validAmounts=rows.every(t=>t.amount>=100&&t.amount%100===0);
   const stake=rows.reduce((s,t)=>s+Number(t.amount),0);
   const returns=rows.map(t=>t.odds>=1&&Number.isInteger(t.odds*10)?t.amount*t.probability*t.odds:null);
   const missing=returns.filter(v=>v===null).length;
   const sum=returns.reduce((s,v)=>s+(v??0),0);
+  const risk=showRisk(stake,validAmounts&&!missing);
   rows.slice(page*size,page*size+size).forEach((t,j)=>{
    const i=page*size+j;
    const available=validAmounts&&missing===Number(returns[i]===null);
-   const required=rows.length===1?minimum(target/100/t.probability):
+   const expectedMinimum=rows.length===1?minimum(target/100/t.probability):
     minimum((stake*target/100-(sum-(returns[i]??0)))/(t.amount*t.probability));
-   const label=rows.length===1?'この馬券で目標達成':'この組み合わせで目標達成';
-   const candidate=returns[i]!==null&&t.odds>=required;
+   const required=Math.max(expectedMinimum,risk.floors[i]);
+   const label=rows.length===1?'この馬券':'この組み合わせ';
+   const candidate=!risk.loss&&stake<=budget&&settingsOK()&&t.odds>=required;
    get('result'+i).textContent=!validTarget||!validAmounts?'':!available?'ほかのオッズを入力すると必要倍率を表示':
-    label+'に必要なオッズ '+price(required)+'倍以上'+(candidate?' ✓ 購入候補':'');
+    label+'で必要なオッズ '+price(required)+'倍以上'+(candidate?' ✓ 購入候補':'');
   });
-  showRisk(stake,validAmounts&&!missing);
-  get('hint').textContent=!rows.length?'':(rows.length>1?'必要オッズは、ほかの買い目の倍率を固定して計算します。':'')+
+
+  get('hint').textContent=!rows.length?'':(rows.length>1?'必要オッズは他の倍率を固定し、目標達成とこの馬券の的中時の元本回収を両立する最低倍率です。':'')+
    '期待払戻は的中率を織り込んだ平均額です。購入額の回収には収支ゼロを含みます。';
   total.textContent=!rows.length?'買い目を追加してください。':!validTarget?'目標回収率を入力してください。':!validAmounts?'金額は100円単位で入力してください。':missing?rows.length+'点 · '+stake.toLocaleString()+'円 ／ あと'+missing+'点のオッズを入力（1.0倍以上、0.1倍単位）':
-   `${rows.length}点 合計 ${stake.toLocaleString()}円 ／ 期待払戻 ${Math.round(sum).toLocaleString()}円 ／ 期待回収率 ${pct(sum/stake)}（${sum+1e-9>=stake*target/100?'目標達成':'目標未満'}）`;
+   `${rows.length}点 合計 ${stake.toLocaleString()}円 ／ 期待払戻額 ${Math.round(sum).toLocaleString()}円 ／ 期待回収率 ${pct(sum/stake)}（${sum+1e-9>=stake*target/100?'目標達成':'目標未満'}）${risk.loss?' · トリガミあり':' · 的中時は購入額を回収'}${stake>budget?' · 予算超過':''}`;
  }
  function body(){
   const heading='<h3>推定推奨馬券</h3>';
@@ -194,15 +234,18 @@
   const r=window.TicketAdvisorModel.lookup({...context,includeUnscored:true},catalog);
   if(r.held)return heading+esc(r.held);
   prepare(r);
-  const recommendations=plans.map((g,i)=>`<div class="ta-card"><strong>${esc(g.label)}</strong>　${g.tickets.length}点 各${g.tickets[0].amount}円
-    <button type="button" onclick="TicketAdvisorUI.add(${i})">購入予定に追加</button>
-    <div class="pa-muted">推定オッズ　${g.tickets.map(t=>esc(t.label)+' '+price(t.scenarioOdds)+'倍').join(' ／ ')}</div></div>`).join('');
-  return heading+(recommendations||'<p>推奨馬券はありません。</p>')+
-   `<h3>配当シミュレーション</h3>
-   <label>目標回収率 <input style="width:5em" type="number" min="1" value="${target}" oninput="TicketAdvisorUI.goal(this.value)"> %</label>
+  return heading+`<div class="ta-bar">
+   <label>予算 <input type="number" step="100" min="100" value="${budget}" oninput="TicketAdvisorUI.budget(this.value)"> 円</label>
+   <label>目標期待回収率 <input type="number" min="100" max="500" step="1" list="ta-targets" value="${target}" oninput="TicketAdvisorUI.goal(this.value)"> %</label>
+   <datalist id="ta-targets">${[100,110,120,130,150,200,250,300,400,500].map(x=>'<option value="'+x+'"></option>').join('')}</datalist></div>
+   <p class="pa-muted">目標は100〜500%。上位馬の単複・1頭軸・馬連＋ワイド・BOXから、目標を満たし、的中時に予算を回収できる案を回収確率順に表示します。</p>
+   <div id="ta-plans">${recommendations()}</div>
+   <h3>配当シミュレーション</h3>
    <p class="ta-help"><b>推定オッズ</b> は過去の配当からの予測です。試算欄は実オッズに書き換えられます。</p>
    ${picker()}<h4>購入予定</h4><div id="ta-total" aria-live="polite"></div>
-   <div id="ta-risk"></div><p id="ta-hint" class="pa-muted"></p><div id="ta-rows"></div>`;
+   <div id="ta-risk"></div>
+   <button type="button" class="ta-action" onclick="TicketAdvisorUI.optimize()">全点を残して予算を自動配分</button>
+   <div id="ta-status" role="status"></div><p id="ta-hint" class="pa-muted"></p><div id="ta-rows"></div>`;
 
  }
  function winOddsText(input,num){
@@ -237,7 +280,10 @@
   },
   remove(i){rows.splice(i,1);renderRows();},
   edit(i,key,value){rows[i][key]=value;calculate();},
-  goal(value){target=value;calculate();},
+  goal(value){target=value;settingsChanged();},
+  budget(value){budget=value;settingsChanged();},
+  optimize,
+  restore(){rows.forEach((t,i)=>t.amount=previous[i]);renderRows();},
   html(input){
    context=input;
    if(!error)load();

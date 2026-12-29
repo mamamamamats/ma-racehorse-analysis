@@ -13,12 +13,13 @@ test('mixed stakes, threshold rounding, missing odds and removal',async()=>{
  const script=readFileSync(new URL('../ticket-advisor-ui.js',import.meta.url),'utf8');
  const rec={runners:[{num:1,score:5}],tickets:[{type:'win',nums:[1],probability:.25,label:'単勝 1'}]};
  window.TicketAdvisorModel={lookup:()=>rec};
- window.TicketStructureModel={prepare:()=>({}),select:()=>({byFamily:{}})};
+ window.TicketStructureModel={prepare:()=>({prepared:[]}),recommendPlans:()=>({plans:[]})};
  const fetch=async()=>({ok:true,json:async()=>({schemaVersion:4,competitionModels:{}})});
  vm.runInNewContext(script,{window,document,fetch,URL,queueMicrotask});
  const ui=window.TicketAdvisorUI;
  ui.html({raceId:1});
  await new Promise(resolve=>setImmediate(resolve));
+ ui.goal(100);
  ui.add();
  ui.edit(0,'amount','300');
  ui.edit(0,'odds','5');

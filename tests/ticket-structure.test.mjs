@@ -8,3 +8,49 @@ test('equal stakes preserve full boxes, unused cash and budget',()=>{const g={fa
 test('coherent multi-ticket payout expectation equals summed individual expectations',()=>{const ss=M.scenarios(rec.runners),ts=rec.tickets.filter(t=>t.type==='wide').slice(0,3),ms=new Map();for(const state of ss){const mask=ts.reduce((a,t,j)=>a|(Number(M.hit(t.type,t.nums,state.nums,5))<<j),0);ms.set(mask,(ms.get(mask)||0)+state.p);}const g={family:'wide-box',label:'test',anchors:[],tickets:ts.map(t=>({...t,estimate:{central:20,low:1}})),states:[...ms].map(([mask,p])=>({mask,p}))};const p=S.bundle(g);assert.ok(p);assert.ok(Math.abs(p.scenarioReturnPercent-100*ts.reduce((a,t)=>a+20*t.probability,0)/ts.length)<1e-8);});
 test('unsupported source or invalid bankroll cannot allocate',()=>{assert.deepEqual(S.prepare({held:'no'},null,'test').prepared,[]);assert.throws(()=>S.bundle({tickets:[]},{bankroll:NaN}));});
 test('very rare high payout does not force a minimum 100 yen purchase',()=>{const g={family:'single',label:'rare',anchors:[],tickets:[{nums:[1],probability:.003,estimate:{central:500,low:100}}],states:[{mask:1,p:.003},{mask:0,p:.997}]};assert.equal(S.bundle(g),null);});
+test('joint payout covers the stake and target without requiring the pair to cover alone',()=>{
+ const tickets=[{odds:7,probability:.2},{odds:3.5,probability:.35}];
+ const states=[{winners:[0,1],p:.2},{winners:[1],p:.15},{winners:[],p:.65}];
+ const plan=S.allocate(tickets,states,1000,120);
+ assert.deepEqual(plan.amounts,[700,300]);
+ assert.equal(plan.hit,.35);
+ assert.equal(plan.met,true);
+ assert.equal(S.allocate(tickets,states,1000,500).met,false);
+ assert.ok(S.allocate(tickets,states,100,120).error);
+ assert.ok(S.allocate(tickets,states,1000,501).error);
+ assert.ok(S.allocate(tickets,states,1000,120,0).limited);
+ const groups=[{family:'pair',label:'pair',tickets,states}];
+ assert.equal(S.recommendPlans(groups,1000,120).plans.length,1);
+ assert.equal(S.recommendPlans(groups,1000,500).plans.length,0);
+});
+test('allocation agrees with exhaustive search for overlapping winners',()=>{
+ const states=[{winners:[0,1],p:.2},{winners:[1,2],p:.3},{winners:[0,2],p:.1},{winners:[],p:.4}];
+ for(const odds of [[1.1,1.2,1.3],[1.8,2.3,3],[10,2,4]]){
+  const tickets=odds.map((v,i)=>({odds:v,probability:[.3,.5,.4][i]}));
+  for(let n=3;n<=15;n++){
+   let best=0;
+   for(let a=1;a<n;a++)for(let b=1;b<n-a;b++){
+    const paid=[a,b,n-a-b].map((x,i)=>Math.round(x*100*odds[i]));
+    const totals=states.map(s=>s.winners.reduce((v,i)=>v+paid[i],0));
+    if(totals.slice(0,3).every(v=>v>=100*n))best=Math.max(best,totals.reduce((s,v,i)=>s+v*states[i].p,0));
+   }
+   const plan=S.allocate(tickets,states,100*n,120);
+   assert.ok(Math.abs((plan.expected||0)-best)<1e-6);
+  }
+ }
+});
+test('manual optimization accepts thousands of ordered finishes without expanding the stake search',()=>{
+ const count=18*17*16;
+ const tickets=Array.from({length:count},()=>({odds:6000,probability:1/count}));
+ const states=tickets.map((_,i)=>({winners:[i],p:1/count}));
+ assert.match(S.allocate(tickets,states,1000,120).error,/点数/);
+ const result=S.allocate(tickets,states,count*100,120);
+ assert.ok(result.met&&result.all);
+ assert.ok(result.amounts.every(v=>v===100));
+});
+test('automatic plans prefer higher coverage to higher expected returns',()=>{
+ const group=(p,odds)=>({family:'single',tickets:[{probability:p,estimate:{central:odds}}],states:[{mask:1,p},{mask:0,p:1-p}]});
+ const options=[group(.25,20),group(.5,2.5)];
+ assert.equal(S.recommendPlans(options,1000,120).plans[0].hit,.5);
+ assert.equal(S.recommendPlans(options,1000,500).plans[0].hit,.25);
+});
