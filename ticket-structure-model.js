@@ -95,5 +95,13 @@ function recommendPlans(groups,budget,target){
  }
  return {limited,plans:[...byFamily.values()].sort((a,b)=>b.hit-a.hit||b.expected-a.expected)};
 }
-const api={allocate,recommendPlans,choose,shapes,prepare,bundle,select};if(typeof module==='object'&&module.exports)module.exports=api;else root.TicketStructureModel=api;
+function trifectaMulti(axes,partners){
+ if(![1,2].includes(axes.length)||new Set(axes).size!==axes.length)return [];
+ const others=[...new Set(partners)].filter(n=>!axes.includes(n));
+ return choose(others,3-axes.length).flatMap(group=>{
+  const [a,b,c]=[...axes,...group];
+  return [[a,b,c],[a,c,b],[b,a,c],[b,c,a],[c,a,b],[c,b,a]].map(nums=>({type:'trifecta',nums}));
+ });
+}
+const api={trifectaMulti,allocate,recommendPlans,choose,shapes,prepare,bundle,select};if(typeof module==='object'&&module.exports)module.exports=api;else root.TicketStructureModel=api;
 })(typeof window==='undefined'?globalThis:window);

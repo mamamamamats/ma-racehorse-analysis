@@ -54,3 +54,11 @@ test('automatic plans prefer higher coverage to higher expected returns',()=>{
  assert.equal(S.recommendPlans(options,1000,120).plans[0].hit,.5);
  assert.equal(S.recommendPlans(options,1000,500).plans[0].hit,.25);
 });
+test('trifecta multi covers each order exactly once, keeping anchors and partners distinct',()=>{
+ for(const [axes,partners,n] of [[[1],[2,3,4],18],[[1,2],[1,3,4,4],12],[[1],[2],0],[[1,1],[3],0]]){
+  const tickets=S.trifectaMulti(axes,partners);
+  assert.equal(tickets.length,n);
+  assert.equal(new Set(tickets.map(t=>t.nums.join('-'))).size,n);
+  assert.ok(tickets.every(t=>new Set(t.nums).size===3&&axes.every(a=>t.nums.includes(a))));
+ }
+});
