@@ -1,0 +1,16 @@
+✔ joint quarter Kelly matches single-ticket closed form after rounding (8.128031ms)
+✔ no price candidate never spends the budget (0.262129ms)
+✔ negative EV rejected by log-wealth optimizer (0.560888ms)
+✔ same-event bets do not multiply exposure and budget stays bounded (4.02522ms)
+✔ joint states preserve mutually exclusive wins and wide correlation (1.552641ms)
+✔ unsupported high payouts are held instead of invented lower bounds (0.457582ms)
+✔ missing score and unsupported budgets are rejected (1.095176ms)
+✔ browser payout estimates match Python-generated training artifact (63.832916ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 221.308313

@@ -1,0 +1,13 @@
+{
+  "runs": 30,
+  "budgetAndSettlementAssertions": true,
+  "chronologicalFoldDisjointAssertions": true,
+  "allFourPayoutTypesConfirmed": true,
+  "modelsRefitBeforeEachTargetDate": true,
+  "preoffSnapshotVerified": false,
+  "productionDefaultsChanged": false,
+  "dbReads": 0,
+  "dbWrites": 0,
+  "existingPayoutTestsPassed": 8,
+  "productionCodeHashesUnchanged": true
+}

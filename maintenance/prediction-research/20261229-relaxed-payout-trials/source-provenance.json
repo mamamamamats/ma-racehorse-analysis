@@ -1,0 +1,2276 @@
+{
+  "gitHead": "7d8cac6ff2256dda5deb9bb2d2a2cbd33d052cdd",
+  "publicSources": {
+    "exportedAt": "2026-12-28T14:56:30.986Z",
+    "sources": [
+      {
+        "path": "prediction-data/manifest.json",
+        "sha256": "7dc4c70f6cf4fe7a18d1c27ae3ac86cd6997da6ebfa6e8ab168ab2df7725f75a"
+      },
+      {
+        "path": "prediction-data/predictions/2026-10-07f5b388b00b150b.json",
+        "sha256": "07f5b388b00b150b0b9b233887eaf62bac9d0272b4748c7e9065b4fe0df8863b"
+      },
+      {
+        "path": "prediction-data/predictions/2026-11-90f8488af7b56892.json",
+        "sha256": "90f8488af7b56892607a8603d660724d416b0b2ca704dd8355d19c06f5d6966e"
+      },
+      {
+        "path": "prediction-data/predictions/2026-12-80672800d735a4af.json",
+        "sha256": "80672800d735a4aff811841ca6cee8710a01381929238b193081c5c512da95cb"
+      },
+      {
+        "path": "prediction-data/raceResults/2026-10-257540e56a28f828.json",
+        "sha256": "257540e56a28f828c760f916b7c8ae0814dedb28cbe6bc9b3acfa44a4ef42d90"
+      },
+      {
+        "path": "prediction-data/raceResults/2026-11-781e439621a7eeb9.json",
+        "sha256": "781e439621a7eeb9730964ee8527f94d8850ba273a3c745e1cf1440c2282c466"
+      },
+      {
+        "path": "prediction-data/raceResults/2026-12-40c3eab233afb3c6.json",
+        "sha256": "40c3eab233afb3c6b5ab0f634e1c28ebc0befcbceb9c1e36152292471234cabb"
+      },
+      {
+        "path": "prediction-data/raceDays/2023-12-6dc6b7819aa0f054.json",
+        "sha256": "6dc6b7819aa0f0541239d5bcb47a9a7ee646edb106378909dec184d8c1ed813e"
+      },
+      {
+        "path": "prediction-data/raceDays/2024-01-9ccd2de2c8271c9a.json",
+        "sha256": "9ccd2de2c8271c9af3ed965f00d759322da024590758104c2d1261902a59408d"
+      },
+      {
+        "path": "prediction-data/raceDays/2024-02-cf4ebda596292df8.json",
+        "sha256": "cf4ebda596292df8f30135b3788136139df4445ba9da3b86a2364bedba8d47e5"
+      },
+      {
+        "path": "prediction-data/raceDays/2024-03-bb204b08ec88f04a.json",
+        "sha256": "bb204b08ec88f04a2c37accd34c1de8c9307987895bf53d4bad993fa4409a6c8"
+      },
+      {
+        "path": "prediction-data/raceDays/2024-04-52db4d8bac069521.json",
+        "sha256": "52db4d8bac069521cfa967f583446f3ebf9fc79eef8a1ff8d33364d3cdc9a193"
+      },
+      {
+        "path": "prediction-data/raceDays/2024-05-01c29fc9c21e4e3b.json",
+        "sha256": "01c29fc9c21e4e3bd3611037eac5b661b3ec115766dc4ed5d10d7e3b028627e5"
+      },
+      {
+        "path": "prediction-data/raceDays/2024-06-4686d6278f0f32eb.json",
+        "sha256": "4686d6278f0f32ebdf86c57c0676f0ad75f3b5a668bc6446cdc689de196e329c"
+      },
+      {
+        "path": "prediction-data/raceDays/2024-07-4b96ae0a64d93b63.json",
+        "sha256": "4b96ae0a64d93b631162b951329a1feb213e616e1e11edf6dd39d992e02340a4"
+      },
+      {
+        "path": "prediction-data/raceDays/2024-08-9d8b92d4c92196ca.json",
+        "sha256": "9d8b92d4c92196ca855f9ad08a5ed7eb86fedcf001a8471af941a3f794706a91"
+      },
+      {
+        "path": "prediction-data/raceDays/2024-09-6257b55736986ee6.json",
+        "sha256": "6257b55736986ee622427c6739b7ed7181cf3c5881024e230819c0706bd361ad"
+      },
+      {
+        "path": "prediction-data/raceDays/2024-10-5a732cb729c2fb83.json",
+        "sha256": "5a732cb729c2fb836e568d118a6ec5d3e792cd0f3fdcede3d3651a0bc29eaff8"
+      },
+      {
+        "path": "prediction-data/raceDays/2024-11-1883f00d34a9ca8e.json",
+        "sha256": "1883f00d34a9ca8e3a067394f4427ae89a69a0fc22c3d46884e6293244eefb02"
+      },
+      {
+        "path": "prediction-data/raceDays/2024-12-53eb153b25d13ccb.json",
+        "sha256": "53eb153b25d13ccbb8b3c8b2543a67cf54e566a3c9a2bac2084c87487e3dff75"
+      },
+      {
+        "path": "prediction-data/raceDays/2025-01-65acdbe7627b9b78.json",
+        "sha256": "65acdbe7627b9b78bf80da497825ea12ee96baeae99efa1f8d890fce0650e856"
+      },
+      {
+        "path": "prediction-data/raceDays/2025-02-ef36845bf055eb27.json",
+        "sha256": "ef36845bf055eb2789df398997407f3c35449ea4b9cdb74fc3c040c858538b8b"
+      },
+      {
+        "path": "prediction-data/raceDays/2025-03-21b68c3b1bd1f162.json",
+        "sha256": "21b68c3b1bd1f162168c38c9cb320cb74315dab8f556fbc351c2519a62beacd6"
+      },
+      {
+        "path": "prediction-data/raceDays/2025-04-5ca3b4d109f10359.json",
+        "sha256": "5ca3b4d109f10359df651e23d8e6c302ff59df78b4a9af6fd78ed8d4eb9b1b11"
+      },
+      {
+        "path": "prediction-data/raceDays/2025-05-d40e1399efc3c302.json",
+        "sha256": "d40e1399efc3c3022e898a4dce6ffc9212c12b64be1356745902716e2b2351fc"
+      },
+      {
+        "path": "prediction-data/raceDays/2025-06-1551ea82e598f370.json",
+        "sha256": "1551ea82e598f370ff6df112828734d7132b201953a8d727d180d7606512752c"
+      },
+      {
+        "path": "prediction-data/raceDays/2025-07-6e2285956207e347.json",
+        "sha256": "6e2285956207e347fd39adeeb940785b94a59c93abcefd24b5bbf3d56089e79c"
+      },
+      {
+        "path": "prediction-data/raceDays/2025-08-63301658a7d4364c.json",
+        "sha256": "63301658a7d4364c4e065984d759728b11816b6d5dd8ad7dfd1e008bd633e2d0"
+      },
+      {
+        "path": "prediction-data/raceDays/2025-09-22acd4c2c8f2671d.json",
+        "sha256": "22acd4c2c8f2671dfcec4e0d375adc206388747bfbe220f26aefa8a6fdc8f81a"
+      },
+      {
+        "path": "prediction-data/raceDays/2025-10-52840508f85e00d9.json",
+        "sha256": "52840508f85e00d9690f66fb249e470102748d303a9702118a47e224fe5d8438"
+      },
+      {
+        "path": "prediction-data/raceDays/2025-11-e6fe3f595ed5b39a.json",
+        "sha256": "e6fe3f595ed5b39a79f5662ff1c598234679a740bec386b9a107ea000309c1c1"
+      },
+      {
+        "path": "prediction-data/raceDays/2025-12-84e16fd32d097406.json",
+        "sha256": "84e16fd32d097406996470352035c5c85f1d1dec9fe61e9faf41b52fba1815c4"
+      },
+      {
+        "path": "prediction-data/raceDays/2026-01-e67f7d566e857d19.json",
+        "sha256": "e67f7d566e857d19926cef7ee44bb87e0afe3b5eaea76ef04b8377b30a00f0f7"
+      },
+      {
+        "path": "prediction-data/raceDays/2026-02-b5aeeda628c1d685.json",
+        "sha256": "b5aeeda628c1d685c28f123d6176f458f753a9dd5fec6aad038121be932431a5"
+      },
+      {
+        "path": "prediction-data/raceDays/2026-03-c2ea547f5e09e1ef.json",
+        "sha256": "c2ea547f5e09e1ef18a2511c1e14bae1d2a7f3f8408ea3be682a0af514a0a0c2"
+      },
+      {
+        "path": "prediction-data/raceDays/2026-04-ffa9bde920148a96.json",
+        "sha256": "ffa9bde920148a960e83b824c3f4f3011987007b36a377fa4fba47ca98a5fdc7"
+      },
+      {
+        "path": "prediction-data/raceDays/2026-05-3c7dcf1f1104d9c0.json",
+        "sha256": "3c7dcf1f1104d9c03cb2ef7edfb9ad8aff2606a681740f91f1ecc86690606091"
+      },
+      {
+        "path": "prediction-data/raceDays/2026-06-b7f60cf6fab5493a.json",
+        "sha256": "b7f60cf6fab5493a95ef3e1ba2ae11779f772571194a2edd924880e4f49a74c9"
+      },
+      {
+        "path": "prediction-data/raceDays/2026-07-2b25a4f48f38398d.json",
+        "sha256": "2b25a4f48f38398dc618e0a17b0b5a23b0f56778f633e662ee289f949d35a754"
+      },
+      {
+        "path": "prediction-data/raceDays/2026-08-e93a46779f951102.json",
+        "sha256": "e93a46779f95110261f10a767d3aaa495f8403cfc9d2638e0b5543db4d3e4947"
+      },
+      {
+        "path": "prediction-data/raceDays/2026-09-e256bd394dc0618b.json",
+        "sha256": "e256bd394dc0618bb6b65be9942a21b1cd441e5980b0512f21513c1ed9a79047"
+      },
+      {
+        "path": "prediction-data/raceDays/2026-10-922f62339168424c.json",
+        "sha256": "922f62339168424ca81cf1dfd731baca4698f5a6eca1abf4d10038b072efd9e1"
+      },
+      {
+        "path": "prediction-data/raceDays/2026-11-dde0f2ab357b0a4a.json",
+        "sha256": "dde0f2ab357b0a4a3acffe4ae157d27f68a4dd0e0d83afe1a0e5fb557f904a3c"
+      },
+      {
+        "path": "prediction-data/raceDays/2026-12-aa6329be0404ac37.json",
+        "sha256": "aa6329be0404ac3759eb1240d8c84fd0774d4306739ab1bee1dd2ee7c6127044"
+      },
+      {
+        "path": "keiba-data.json.zip",
+        "sha256": "d8906025f56a67dc0285abcb8ea598d8e0826a87bc898871f2fce3244225be66"
+      }
+    ],
+    "canonical": [
+      {
+        "raceId": "race_day-2026-10-03_%E4%BA%AC%E9%83%BD_10",
+        "predictionId": "pred_by_race_race_day-2026-10-03_%E4%BA%AC%E9%83%BD_10",
+        "date": "20261003"
+      },
+      {
+        "raceId": "race_day-2026-10-03_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "pred_by_race_race_day-2026-10-03_%E4%BA%AC%E9%83%BD_11",
+        "date": "20261003"
+      },
+      {
+        "raceId": "race_day-2026-10-03_%E4%BA%AC%E9%83%BD_12",
+        "predictionId": "pred_by_race_race_day-2026-10-03_%E4%BA%AC%E9%83%BD_12",
+        "date": "20261003"
+      },
+      {
+        "raceId": "race_day-2026-10-03_%E4%BA%AC%E9%83%BD_3",
+        "predictionId": "pred_1791284990692_r8z8rp",
+        "date": "20261003"
+      },
+      {
+        "raceId": "race_day-2026-10-03_%E4%BA%AC%E9%83%BD_6",
+        "predictionId": "pred_1791289456950_fvjszv",
+        "date": "20261003"
+      },
+      {
+        "raceId": "race_day-2026-10-03_%E4%BA%AC%E9%83%BD_7",
+        "predictionId": "pred_1791291505903_8cwzs3",
+        "date": "20261003"
+      },
+      {
+        "raceId": "race_day-2026-10-03_%E4%BA%AC%E9%83%BD_8",
+        "predictionId": "pred_1791291692592_g8bx4e",
+        "date": "20261003"
+      },
+      {
+        "raceId": "race_day-2026-10-03_%E4%BA%AC%E9%83%BD_9",
+        "predictionId": "pred_1791291964753_j6kmds",
+        "date": "20261003"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "pred_1791105758034_fh66y5",
+        "date": "20261004"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E4%BA%AC%E9%83%BD_6",
+        "predictionId": "pred_by_race_race_day-2026-10-04_%E4%BA%AC%E9%83%BD_6",
+        "date": "20261004"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E4%BA%AC%E9%83%BD_7",
+        "predictionId": "pred_by_race_race_day-2026-10-04_%E4%BA%AC%E9%83%BD_7",
+        "date": "20261004"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E4%BA%AC%E9%83%BD_8",
+        "predictionId": "pred_by_race_race_day-2026-10-04_%E4%BA%AC%E9%83%BD_8",
+        "date": "20261004"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E4%BA%AC%E9%83%BD_9",
+        "predictionId": "pred_1791126945405_lthlrs",
+        "date": "20261004"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "pred_by_race_race_day-2026-10-04_%E6%9D%B1%E4%BA%AC_10",
+        "date": "20261004"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E6%9D%B1%E4%BA%AC_11",
+        "predictionId": "pred_1791284765733_jhnlfb",
+        "date": "20261004"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E6%9D%B1%E4%BA%AC_12",
+        "predictionId": "pred_by_race_race_day-2026-10-04_%E6%9D%B1%E4%BA%AC_12",
+        "date": "20261004"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E6%9D%B1%E4%BA%AC_8",
+        "predictionId": "pred_by_race_race_day-2026-10-04_%E6%9D%B1%E4%BA%AC_8",
+        "date": "20261004"
+      },
+      {
+        "raceId": "race_day-2026-10-10_%E4%BA%AC%E9%83%BD_10",
+        "predictionId": "pred_by_race_race_day-2026-10-10_%E4%BA%AC%E9%83%BD_10",
+        "date": "20261010"
+      },
+      {
+        "raceId": "race_day-2026-10-10_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "pred_by_race_race_day-2026-10-10_%E4%BA%AC%E9%83%BD_11",
+        "date": "20261010"
+      },
+      {
+        "raceId": "race_day-2026-10-10_%E4%BA%AC%E9%83%BD_9",
+        "predictionId": "pred_by_race_race_day-2026-10-10_%E4%BA%AC%E9%83%BD_9",
+        "date": "20261010"
+      },
+      {
+        "raceId": "race_day-2026-10-10_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "pred_by_race_race_day-2026-10-10_%E6%9D%B1%E4%BA%AC_10",
+        "date": "20261010"
+      },
+      {
+        "raceId": "race_day-2026-10-10_%E6%9D%B1%E4%BA%AC_12",
+        "predictionId": "pred_by_race_race_day-2026-10-10_%E6%9D%B1%E4%BA%AC_12",
+        "date": "20261010"
+      },
+      {
+        "raceId": "race_day-2026-10-10_%E6%9D%B1%E4%BA%AC_7",
+        "predictionId": "pred_by_race_race_day-2026-10-10_%E6%9D%B1%E4%BA%AC_7",
+        "date": "20261010"
+      },
+      {
+        "raceId": "race_day-2026-10-10_%E6%9D%B1%E4%BA%AC_8",
+        "predictionId": "pred_by_race_race_day-2026-10-10_%E6%9D%B1%E4%BA%AC_8",
+        "date": "20261010"
+      },
+      {
+        "raceId": "race_day-2026-10-10_%E6%9D%B1%E4%BA%AC_9",
+        "predictionId": "pred_by_race_race_day-2026-10-10_%E6%9D%B1%E4%BA%AC_9",
+        "date": "20261010"
+      },
+      {
+        "raceId": "race_day-2026-10-11_%E4%BA%AC%E9%83%BD_9",
+        "predictionId": "pred_by_race_race_day-2026-10-11_%E4%BA%AC%E9%83%BD_9",
+        "date": "20261011"
+      },
+      {
+        "raceId": "race_day-2026-10-11_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "pred_by_race_race_day-2026-10-11_%E6%9D%B1%E4%BA%AC_10",
+        "date": "20261011"
+      },
+      {
+        "raceId": "race_day-2026-10-11_%E6%9D%B1%E4%BA%AC_6",
+        "predictionId": "pred_by_race_race_day-2026-10-11_%E6%9D%B1%E4%BA%AC_6",
+        "date": "20261011"
+      },
+      {
+        "raceId": "race_day-2026-10-11_%E6%9D%B1%E4%BA%AC_8",
+        "predictionId": "pred_by_race_race_day-2026-10-11_%E6%9D%B1%E4%BA%AC_8",
+        "date": "20261011"
+      },
+      {
+        "raceId": "race_day-2026-10-11_%E6%9D%B1%E4%BA%AC_9",
+        "predictionId": "pred_by_race_race_day-2026-10-11_%E6%9D%B1%E4%BA%AC_9",
+        "date": "20261011"
+      },
+      {
+        "raceId": "race_day-2026-10-12_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "pred_by_race_race_day-2026-10-12_%E6%9D%B1%E4%BA%AC_10",
+        "date": "20261012"
+      },
+      {
+        "raceId": "race_day-2026-10-12_%E6%9D%B1%E4%BA%AC_9",
+        "predictionId": "pred_by_race_race_day-2026-10-12_%E6%9D%B1%E4%BA%AC_9",
+        "date": "20261012"
+      },
+      {
+        "raceId": "race_day-2026-10-17_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "pred_1792160637117_81dsb5",
+        "date": "20261017"
+      },
+      {
+        "raceId": "race_day-2026-10-17_%E4%BA%AC%E9%83%BD_7",
+        "predictionId": "pred_1792155372592_qg3jn2",
+        "date": "20261017"
+      },
+      {
+        "raceId": "race_day-2026-10-17_%E6%96%B0%E6%BD%9F_10",
+        "predictionId": "pred_1792163435009_pdbydy",
+        "date": "20261017"
+      },
+      {
+        "raceId": "race_day-2026-10-17_%E6%96%B0%E6%BD%9F_11",
+        "predictionId": "pred_1792163486904_2pkd35",
+        "date": "20261017"
+      },
+      {
+        "raceId": "race_day-2026-10-17_%E6%96%B0%E6%BD%9F_9",
+        "predictionId": "pred_1792163412252_c3lao9",
+        "date": "20261017"
+      },
+      {
+        "raceId": "race_day-2026-10-17_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "pred_1792160602145_qp6sng",
+        "date": "20261017"
+      },
+      {
+        "raceId": "race_day-2026-10-17_%E6%9D%B1%E4%BA%AC_11",
+        "predictionId": "pred_1792160586881_43jvxi",
+        "date": "20261017"
+      },
+      {
+        "raceId": "race_day-2026-10-17_%E6%9D%B1%E4%BA%AC_8",
+        "predictionId": "pred_1792160623272_v6kspe",
+        "date": "20261017"
+      },
+      {
+        "raceId": "race_day-2026-10-18_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "pred_1792296753525_t7yc76",
+        "date": "20261018"
+      },
+      {
+        "raceId": "race_day-2026-10-24_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "pred_1792813305067_4fayvw",
+        "date": "20261024"
+      },
+      {
+        "raceId": "race_day-2026-10-24_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "pred_1792811445278_k1qtng",
+        "date": "20261024"
+      },
+      {
+        "raceId": "race_day-2026-10-25_%E4%BA%AC%E9%83%BD_10",
+        "predictionId": "pred_1792837952620_a2lqvm",
+        "date": "20261025"
+      },
+      {
+        "raceId": "race_day-2026-10-25_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "pred_1792836925343_63h0p5",
+        "date": "20261025"
+      },
+      {
+        "raceId": "race_day-2026-10-25_%E6%96%B0%E6%BD%9F_10",
+        "predictionId": "pred_1792860048036_gv74u3",
+        "date": "20261025"
+      },
+      {
+        "raceId": "race_day-2026-10-25_%E6%96%B0%E6%BD%9F_11",
+        "predictionId": "pred_1792860320412_1wpw9x",
+        "date": "20261025"
+      },
+      {
+        "raceId": "race_day-2026-10-25_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "pred_1792853266540_fgjyif",
+        "date": "20261025"
+      },
+      {
+        "raceId": "race_day-2026-10-25_%E6%9D%B1%E4%BA%AC_11",
+        "predictionId": "pred_1792854351980_x6bkp4",
+        "date": "20261025"
+      },
+      {
+        "raceId": "race_day-2026-10-25_%E6%9D%B1%E4%BA%AC_8",
+        "predictionId": "pred_1792850120201_5ktigk",
+        "date": "20261025"
+      },
+      {
+        "raceId": "race_day-2026-10-25_%E6%9D%B1%E4%BA%AC_9",
+        "predictionId": "pred_1792852778915_xhz0uf",
+        "date": "20261025"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_10",
+        "predictionId": "pred_1793436713060_qkrl6b",
+        "date": "20261031"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "pred_1793425525576_1z66yn",
+        "date": "20261031"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_12",
+        "predictionId": "pred_1793438926594_qbtzji",
+        "date": "20261031"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_7",
+        "predictionId": "pred_1793425605447_5dfn82",
+        "date": "20261031"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_8",
+        "predictionId": "pred_1793424165885_mqsla9",
+        "date": "20261031"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_9",
+        "predictionId": "pred_1793430982858_axzhqu",
+        "date": "20261031"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "pred_1793452603368_31iwz2",
+        "date": "20261031"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E6%9D%B1%E4%BA%AC_11",
+        "predictionId": "pred_1793414866946_jw0dzw",
+        "date": "20261031"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E6%9D%B1%E4%BA%AC_6",
+        "predictionId": "pred_1793412458976_6ute0b",
+        "date": "20261031"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E6%9D%B1%E4%BA%AC_7",
+        "predictionId": "pred_1793412692593_ka8bxw",
+        "date": "20261031"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E6%9D%B1%E4%BA%AC_8",
+        "predictionId": "pred_1793412958394_rwmxjv",
+        "date": "20261031"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E4%BA%AC%E9%83%BD_10",
+        "predictionId": "pred_1793497991284_eleh8s",
+        "date": "20261101"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "pred_1793701755246_er3990",
+        "date": "20261101"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E4%BA%AC%E9%83%BD_8",
+        "predictionId": "pred_1793496629124_yzttw0",
+        "date": "20261101"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E4%BA%AC%E9%83%BD_9",
+        "predictionId": "pred_1793625176863_pfmhfm",
+        "date": "20261101"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "pred_1793496045179_7mv1zu",
+        "date": "20261101"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E6%9D%B1%E4%BA%AC_11",
+        "predictionId": "pred_1793499793731_h3g6m0",
+        "date": "20261101"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E6%9D%B1%E4%BA%AC_12",
+        "predictionId": "pred_1793619898053_l2o3r1",
+        "date": "20261101"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E6%9D%B1%E4%BA%AC_6",
+        "predictionId": "pred_1793464459396_bn6jmh",
+        "date": "20261101"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E6%9D%B1%E4%BA%AC_7",
+        "predictionId": "pred_1793466947610_ihb7w5",
+        "date": "20261101"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E4%BA%AC%E9%83%BD_10",
+        "predictionId": "pred_1794012959037_v6u0y2",
+        "date": "20261107"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "pred_1793968335059_l27edj",
+        "date": "20261107"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E4%BA%AC%E9%83%BD_12",
+        "predictionId": "pred_1794013049310_p7lisj",
+        "date": "20261107"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E4%BA%AC%E9%83%BD_7",
+        "predictionId": "pred_1793969601691_1p6kl4",
+        "date": "20261107"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E4%BA%AC%E9%83%BD_9",
+        "predictionId": "pred_1793969859544_42f5jw",
+        "date": "20261107"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "pred_1793976920027_wrx267",
+        "date": "20261107"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E6%9D%B1%E4%BA%AC_11",
+        "predictionId": "pred_1793977337472_hmgka9",
+        "date": "20261107"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E6%9D%B1%E4%BA%AC_5",
+        "predictionId": "pred_1793976637936_qmvtc6",
+        "date": "20261107"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E6%9D%B1%E4%BA%AC_8",
+        "predictionId": "pred_1793976625282_pu0rkt",
+        "date": "20261107"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E6%9D%B1%E4%BA%AC_9",
+        "predictionId": "pred_1793976615413_zprf7s",
+        "date": "20261107"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E7%A6%8F%E5%B3%B6_11",
+        "predictionId": "pred_1794013967180_ymotat",
+        "date": "20261107"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E7%A6%8F%E5%B3%B6_6",
+        "predictionId": "pred_1794013245160_iikp6p",
+        "date": "20261107"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E7%A6%8F%E5%B3%B6_7",
+        "predictionId": "pred_1794013547776_v3h48p",
+        "date": "20261107"
+      },
+      {
+        "raceId": "race_day-2026-11-08_%E4%BA%AC%E9%83%BD_10",
+        "predictionId": "pred_1794127125133_9rkbvd",
+        "date": "20261108"
+      },
+      {
+        "raceId": "race_day-2026-11-08_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "pred_1794107998183_sodjul",
+        "date": "20261108"
+      },
+      {
+        "raceId": "race_day-2026-11-08_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "pred_1794104315614_6tmhzn",
+        "date": "20261108"
+      },
+      {
+        "raceId": "race_day-2026-11-08_%E6%9D%B1%E4%BA%AC_11",
+        "predictionId": "pred_1794127007272_ferads",
+        "date": "20261108"
+      },
+      {
+        "raceId": "race_day-2026-11-08_%E7%A6%8F%E5%B3%B6_11",
+        "predictionId": "pred_1794109570498_cp9lm4",
+        "date": "20261108"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E4%BA%AC%E9%83%BD_10",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E4%25BA%25AC%25E9%2583%25BD_10_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E4%25BA%25AC%25E9%2583%25BD_11_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E4%BA%AC%E9%83%BD_12",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E4%25BA%25AC%25E9%2583%25BD_12_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E4%BA%AC%E9%83%BD_7",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E4%25BA%25AC%25E9%2583%25BD_7_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E4%BA%AC%E9%83%BD_8",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E4%25BA%25AC%25E9%2583%25BD_8_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E4%BA%AC%E9%83%BD_9",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E4%25BA%25AC%25E9%2583%25BD_9_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E6%259D%25B1%25E4%25BA%25AC_10_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E6%9D%B1%E4%BA%AC_11",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E6%259D%25B1%25E4%25BA%25AC_11_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E6%9D%B1%E4%BA%AC_12",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E6%259D%25B1%25E4%25BA%25AC_12_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E6%9D%B1%E4%BA%AC_7",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E6%259D%25B1%25E4%25BA%25AC_7_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E6%9D%B1%E4%BA%AC_9",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E6%259D%25B1%25E4%25BA%25AC_9_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_10",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E7%25A6%258F%25E5%25B3%25B6_10_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_11",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E7%25A6%258F%25E5%25B3%25B6_11_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_12",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E7%25A6%258F%25E5%25B3%25B6_12_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_4",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E7%25A6%258F%25E5%25B3%25B6_4_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_6",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E7%25A6%258F%25E5%25B3%25B6_6_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_7",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E7%25A6%258F%25E5%25B3%25B6_7_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_8",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E7%25A6%258F%25E5%25B3%25B6_8_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-14_%E7%A6%8F%E5%B3%B6_9",
+        "predictionId": "daystd_v2_race_day-2026-11-14_%25E7%25A6%258F%25E5%25B3%25B6_9_%E8%89%AF",
+        "date": "20261114"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_10",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E4%25BA%25AC%25E9%2583%25BD_10_%E4%B8%8D%E8%89%AF",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E4%25BA%25AC%25E9%2583%25BD_11_%E9%87%8D",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_12",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E4%25BA%25AC%25E9%2583%25BD_12_%E9%87%8D",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_6",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E4%25BA%25AC%25E9%2583%25BD_6_%E4%B8%8D%E8%89%AF",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_7",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E4%25BA%25AC%25E9%2583%25BD_7_%E9%87%8D",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_8",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E4%25BA%25AC%25E9%2583%25BD_8_%E4%B8%8D%E8%89%AF",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E4%BA%AC%E9%83%BD_9",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E4%25BA%25AC%25E9%2583%25BD_9_%E9%87%8D",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E6%259D%25B1%25E4%25BA%25AC_10_%E8%89%AF",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E6%9D%B1%E4%BA%AC_11",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E6%259D%25B1%25E4%25BA%25AC_11_%E8%89%AF",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E6%9D%B1%E4%BA%AC_12",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E6%259D%25B1%25E4%25BA%25AC_12_%E8%89%AF",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E6%9D%B1%E4%BA%AC_6",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E6%259D%25B1%25E4%25BA%25AC_6_%E8%89%AF",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E6%9D%B1%E4%BA%AC_7",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E6%259D%25B1%25E4%25BA%25AC_7_%E8%89%AF",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E6%9D%B1%E4%BA%AC_8",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E6%259D%25B1%25E4%25BA%25AC_8_%E8%89%AF",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E6%9D%B1%E4%BA%AC_9",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E6%259D%25B1%25E4%25BA%25AC_9_%E8%89%AF",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E7%A6%8F%E5%B3%B6_10",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E7%25A6%258F%25E5%25B3%25B6_10_%E7%A8%8D%E9%87%8D",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E7%A6%8F%E5%B3%B6_11",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E7%25A6%258F%25E5%25B3%25B6_11_%E7%A8%8D%E9%87%8D",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E7%A6%8F%E5%B3%B6_12",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E7%25A6%258F%25E5%25B3%25B6_12_%E9%87%8D",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E7%A6%8F%E5%B3%B6_3",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E7%25A6%258F%25E5%25B3%25B6_3_%E8%89%AF",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E7%A6%8F%E5%B3%B6_7",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E7%25A6%258F%25E5%25B3%25B6_7_%E7%A8%8D%E9%87%8D",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E7%A6%8F%E5%B3%B6_8",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E7%25A6%258F%25E5%25B3%25B6_8_%E7%A8%8D%E9%87%8D",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-15_%E7%A6%8F%E5%B3%B6_9",
+        "predictionId": "daystd_v2_race_day-2026-11-15_%25E7%25A6%258F%25E5%25B3%25B6_9_%E7%A8%8D%E9%87%8D",
+        "date": "20261115"
+      },
+      {
+        "raceId": "race_day-2026-11-21_%E4%BA%AC%E9%83%BD_10",
+        "predictionId": "daystd_v2_race_day-2026-11-21_%25E4%25BA%25AC%25E9%2583%25BD_10_%E8%89%AF",
+        "date": "20261121"
+      },
+      {
+        "raceId": "race_day-2026-11-21_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "daystd_v2_race_day-2026-11-21_%25E4%25BA%25AC%25E9%2583%25BD_11_%E8%89%AF",
+        "date": "20261121"
+      },
+      {
+        "raceId": "race_day-2026-11-21_%E4%BA%AC%E9%83%BD_12",
+        "predictionId": "daystd_v2_race_day-2026-11-21_%25E4%25BA%25AC%25E9%2583%25BD_12_%E8%89%AF",
+        "date": "20261121"
+      },
+      {
+        "raceId": "race_day-2026-11-21_%E4%BA%AC%E9%83%BD_7",
+        "predictionId": "daystd_v2_race_day-2026-11-21_%25E4%25BA%25AC%25E9%2583%25BD_7_%E8%89%AF",
+        "date": "20261121"
+      },
+      {
+        "raceId": "race_day-2026-11-21_%E4%BA%AC%E9%83%BD_8",
+        "predictionId": "daystd_v2_race_day-2026-11-21_%25E4%25BA%25AC%25E9%2583%25BD_8_%E8%89%AF",
+        "date": "20261121"
+      },
+      {
+        "raceId": "race_day-2026-11-21_%E4%BA%AC%E9%83%BD_9",
+        "predictionId": "daystd_v2_race_day-2026-11-21_%25E4%25BA%25AC%25E9%2583%25BD_9_%E8%89%AF",
+        "date": "20261121"
+      },
+      {
+        "raceId": "race_day-2026-11-21_%E7%A6%8F%E5%B3%B6_10",
+        "predictionId": "daystd_v2_race_day-2026-11-21_%25E7%25A6%258F%25E5%25B3%25B6_10_%E4%B8%8D%E8%89%AF",
+        "date": "20261121"
+      },
+      {
+        "raceId": "race_day-2026-11-21_%E7%A6%8F%E5%B3%B6_11",
+        "predictionId": "daystd_v2_race_day-2026-11-21_%25E7%25A6%258F%25E5%25B3%25B6_11_%E7%A8%8D%E9%87%8D",
+        "date": "20261121"
+      },
+      {
+        "raceId": "race_day-2026-11-21_%E7%A6%8F%E5%B3%B6_12",
+        "predictionId": "daystd_v2_race_day-2026-11-21_%25E7%25A6%258F%25E5%25B3%25B6_12_%E7%A8%8D%E9%87%8D",
+        "date": "20261121"
+      },
+      {
+        "raceId": "race_day-2026-11-21_%E7%A6%8F%E5%B3%B6_2",
+        "predictionId": "daystd_v2_race_day-2026-11-21_%25E7%25A6%258F%25E5%25B3%25B6_2_%E4%B8%8D%E8%89%AF",
+        "date": "20261121"
+      },
+      {
+        "raceId": "race_day-2026-11-21_%E7%A6%8F%E5%B3%B6_6",
+        "predictionId": "daystd_v2_race_day-2026-11-21_%25E7%25A6%258F%25E5%25B3%25B6_6_%E4%B8%8D%E8%89%AF",
+        "date": "20261121"
+      },
+      {
+        "raceId": "race_day-2026-11-21_%E7%A6%8F%E5%B3%B6_8",
+        "predictionId": "daystd_v2_race_day-2026-11-21_%25E7%25A6%258F%25E5%25B3%25B6_8_%E7%A8%8D%E9%87%8D",
+        "date": "20261121"
+      },
+      {
+        "raceId": "race_day-2026-11-21_%E7%A6%8F%E5%B3%B6_9",
+        "predictionId": "daystd_v2_race_day-2026-11-21_%25E7%25A6%258F%25E5%25B3%25B6_9_%E7%A8%8D%E9%87%8D",
+        "date": "20261121"
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_10",
+        "predictionId": "daystd_v2_race_day-2026-11-22_%25E4%25BA%25AC%25E9%2583%25BD_10_%E8%89%AF",
+        "date": "20261122"
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "daystd_v2_race_day-2026-11-22_%25E4%25BA%25AC%25E9%2583%25BD_11_%E8%89%AF",
+        "date": "20261122"
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_12",
+        "predictionId": "daystd_v2_race_day-2026-11-22_%25E4%25BA%25AC%25E9%2583%25BD_12_%E8%89%AF",
+        "date": "20261122"
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_6",
+        "predictionId": "daystd_v2_race_day-2026-11-22_%25E4%25BA%25AC%25E9%2583%25BD_6_%E8%89%AF",
+        "date": "20261122"
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_7",
+        "predictionId": "daystd_v2_race_day-2026-11-22_%25E4%25BA%25AC%25E9%2583%25BD_7_%E8%89%AF",
+        "date": "20261122"
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_8",
+        "predictionId": "daystd_v2_race_day-2026-11-22_%25E4%25BA%25AC%25E9%2583%25BD_8_%E8%89%AF",
+        "date": "20261122"
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E4%BA%AC%E9%83%BD_9",
+        "predictionId": "daystd_v2_race_day-2026-11-22_%25E4%25BA%25AC%25E9%2583%25BD_9_%E8%89%AF",
+        "date": "20261122"
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "daystd_v2_race_day-2026-11-22_%25E6%259D%25B1%25E4%25BA%25AC_10_%E8%89%AF",
+        "date": "20261122"
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_11",
+        "predictionId": "daystd_v2_race_day-2026-11-22_%25E6%259D%25B1%25E4%25BA%25AC_11_%E8%89%AF",
+        "date": "20261122"
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_12",
+        "predictionId": "daystd_v2_race_day-2026-11-22_%25E6%259D%25B1%25E4%25BA%25AC_12_%E8%89%AF",
+        "date": "20261122"
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_7",
+        "predictionId": "daystd_v2_race_day-2026-11-22_%25E6%259D%25B1%25E4%25BA%25AC_7_%E8%89%AF",
+        "date": "20261122"
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_8",
+        "predictionId": "daystd_v2_race_day-2026-11-22_%25E6%259D%25B1%25E4%25BA%25AC_8_%E8%89%AF",
+        "date": "20261122"
+      },
+      {
+        "raceId": "race_day-2026-11-22_%E6%9D%B1%E4%BA%AC_9",
+        "predictionId": "daystd_v2_race_day-2026-11-22_%25E6%259D%25B1%25E4%25BA%25AC_9_%E8%89%AF",
+        "date": "20261122"
+      },
+      {
+        "raceId": "race_day-2026-11-23_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "daystd_v2_race_day-2026-11-23_%25E6%259D%25B1%25E4%25BA%25AC_10_%E8%89%AF",
+        "date": "20261123"
+      },
+      {
+        "raceId": "race_day-2026-11-23_%E6%9D%B1%E4%BA%AC_11",
+        "predictionId": "daystd_v2_race_day-2026-11-23_%25E6%259D%25B1%25E4%25BA%25AC_11_%E8%89%AF",
+        "date": "20261123"
+      },
+      {
+        "raceId": "race_day-2026-11-23_%E6%9D%B1%E4%BA%AC_12",
+        "predictionId": "daystd_v2_race_day-2026-11-23_%25E6%259D%25B1%25E4%25BA%25AC_12_%E8%89%AF",
+        "date": "20261123"
+      },
+      {
+        "raceId": "race_day-2026-11-23_%E6%9D%B1%E4%BA%AC_7",
+        "predictionId": "daystd_v2_race_day-2026-11-23_%25E6%259D%25B1%25E4%25BA%25AC_7_%E8%89%AF",
+        "date": "20261123"
+      },
+      {
+        "raceId": "race_day-2026-11-23_%E6%9D%B1%E4%BA%AC_8",
+        "predictionId": "daystd_v2_race_day-2026-11-23_%25E6%259D%25B1%25E4%25BA%25AC_8_%E8%89%AF",
+        "date": "20261123"
+      },
+      {
+        "raceId": "race_day-2026-11-23_%E6%9D%B1%E4%BA%AC_9",
+        "predictionId": "daystd_v2_race_day-2026-11-23_%25E6%259D%25B1%25E4%25BA%25AC_9_%E8%89%AF",
+        "date": "20261123"
+      },
+      {
+        "raceId": "race_day-2026-11-23_%E7%A6%8F%E5%B3%B6_10",
+        "predictionId": "daystd_v2_race_day-2026-11-23_%25E7%25A6%258F%25E5%25B3%25B6_10_%E8%89%AF",
+        "date": "20261123"
+      },
+      {
+        "raceId": "race_day-2026-11-23_%E7%A6%8F%E5%B3%B6_11",
+        "predictionId": "daystd_v2_race_day-2026-11-23_%25E7%25A6%258F%25E5%25B3%25B6_11_%E8%89%AF",
+        "date": "20261123"
+      },
+      {
+        "raceId": "race_day-2026-11-23_%E7%A6%8F%E5%B3%B6_12",
+        "predictionId": "daystd_v2_race_day-2026-11-23_%25E7%25A6%258F%25E5%25B3%25B6_12_%E8%89%AF",
+        "date": "20261123"
+      },
+      {
+        "raceId": "race_day-2026-11-23_%E7%A6%8F%E5%B3%B6_2",
+        "predictionId": "daystd_v2_race_day-2026-11-23_%25E7%25A6%258F%25E5%25B3%25B6_2_%E8%89%AF",
+        "date": "20261123"
+      },
+      {
+        "raceId": "race_day-2026-11-23_%E7%A6%8F%E5%B3%B6_3",
+        "predictionId": "daystd_v2_race_day-2026-11-23_%25E7%25A6%258F%25E5%25B3%25B6_3_%E8%89%AF",
+        "date": "20261123"
+      },
+      {
+        "raceId": "race_day-2026-11-23_%E7%A6%8F%E5%B3%B6_7",
+        "predictionId": "daystd_v2_race_day-2026-11-23_%25E7%25A6%258F%25E5%25B3%25B6_7_%E8%89%AF",
+        "date": "20261123"
+      },
+      {
+        "raceId": "race_day-2026-11-23_%E7%A6%8F%E5%B3%B6_8",
+        "predictionId": "daystd_v2_race_day-2026-11-23_%25E7%25A6%258F%25E5%25B3%25B6_8_%E8%89%AF",
+        "date": "20261123"
+      },
+      {
+        "raceId": "race_day-2026-11-23_%E7%A6%8F%E5%B3%B6_9",
+        "predictionId": "daystd_v2_race_day-2026-11-23_%25E7%25A6%258F%25E5%25B3%25B6_9_%E8%89%AF",
+        "date": "20261123"
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E4%BA%AC%E9%83%BD_10",
+        "predictionId": "daystd_v2_race_day-2026-11-28_%25E4%25BA%25AC%25E9%2583%25BD_10_%E8%89%AF",
+        "date": "20261128"
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "daystd_v2_race_day-2026-11-28_%25E4%25BA%25AC%25E9%2583%25BD_11_%E8%89%AF",
+        "date": "20261128"
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E4%BA%AC%E9%83%BD_12",
+        "predictionId": "daystd_v2_race_day-2026-11-28_%25E4%25BA%25AC%25E9%2583%25BD_12_%E8%89%AF",
+        "date": "20261128"
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E4%BA%AC%E9%83%BD_7",
+        "predictionId": "daystd_v2_race_day-2026-11-28_%25E4%25BA%25AC%25E9%2583%25BD_7_%E8%89%AF",
+        "date": "20261128"
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E4%BA%AC%E9%83%BD_8",
+        "predictionId": "daystd_v2_race_day-2026-11-28_%25E4%25BA%25AC%25E9%2583%25BD_8_%E7%A8%8D%E9%87%8D",
+        "date": "20261128"
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E4%BA%AC%E9%83%BD_9",
+        "predictionId": "daystd_v2_race_day-2026-11-28_%25E4%25BA%25AC%25E9%2583%25BD_9_%E7%A8%8D%E9%87%8D",
+        "date": "20261128"
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "daystd_v2_race_day-2026-11-28_%25E6%259D%25B1%25E4%25BA%25AC_10_%E7%A8%8D%E9%87%8D",
+        "date": "20261128"
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E6%9D%B1%E4%BA%AC_11",
+        "predictionId": "daystd_v2_race_day-2026-11-28_%25E6%259D%25B1%25E4%25BA%25AC_11_%E8%89%AF",
+        "date": "20261128"
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E6%9D%B1%E4%BA%AC_12",
+        "predictionId": "daystd_v2_race_day-2026-11-28_%25E6%259D%25B1%25E4%25BA%25AC_12_%E8%89%AF",
+        "date": "20261128"
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E6%9D%B1%E4%BA%AC_7",
+        "predictionId": "daystd_v2_race_day-2026-11-28_%25E6%259D%25B1%25E4%25BA%25AC_7_%E7%A8%8D%E9%87%8D",
+        "date": "20261128"
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E6%9D%B1%E4%BA%AC_8",
+        "predictionId": "daystd_v2_race_day-2026-11-28_%25E6%259D%25B1%25E4%25BA%25AC_8_%E8%89%AF",
+        "date": "20261128"
+      },
+      {
+        "raceId": "race_day-2026-11-28_%E6%9D%B1%E4%BA%AC_9",
+        "predictionId": "daystd_v2_race_day-2026-11-28_%25E6%259D%25B1%25E4%25BA%25AC_9_%E7%A8%8D%E9%87%8D",
+        "date": "20261128"
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_10",
+        "predictionId": "daystd_v2_race_day-2026-11-29_%25E4%25BA%25AC%25E9%2583%25BD_10_%E8%89%AF",
+        "date": "20261129"
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_11",
+        "predictionId": "daystd_v2_race_day-2026-11-29_%25E4%25BA%25AC%25E9%2583%25BD_11_%E8%89%AF",
+        "date": "20261129"
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_12",
+        "predictionId": "daystd_v2_race_day-2026-11-29_%25E4%25BA%25AC%25E9%2583%25BD_12_%E8%89%AF",
+        "date": "20261129"
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_4",
+        "predictionId": "daystd_v2_race_day-2026-11-29_%25E4%25BA%25AC%25E9%2583%25BD_4_%E8%89%AF",
+        "date": "20261129"
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_7",
+        "predictionId": "daystd_v2_race_day-2026-11-29_%25E4%25BA%25AC%25E9%2583%25BD_7_%E8%89%AF",
+        "date": "20261129"
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_8",
+        "predictionId": "daystd_v2_race_day-2026-11-29_%25E4%25BA%25AC%25E9%2583%25BD_8_%E8%89%AF",
+        "date": "20261129"
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E4%BA%AC%E9%83%BD_9",
+        "predictionId": "daystd_v2_race_day-2026-11-29_%25E4%25BA%25AC%25E9%2583%25BD_9_%E8%89%AF",
+        "date": "20261129"
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "daystd_v2_race_day-2026-11-29_%25E6%259D%25B1%25E4%25BA%25AC_10_%E8%89%AF",
+        "date": "20261129"
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E6%9D%B1%E4%BA%AC_11",
+        "predictionId": "daystd_v2_race_day-2026-11-29_%25E6%259D%25B1%25E4%25BA%25AC_11_%E8%89%AF",
+        "date": "20261129"
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E6%9D%B1%E4%BA%AC_12",
+        "predictionId": "daystd_v2_race_day-2026-11-29_%25E6%259D%25B1%25E4%25BA%25AC_12_%E8%89%AF",
+        "date": "20261129"
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E6%9D%B1%E4%BA%AC_7",
+        "predictionId": "daystd_v2_race_day-2026-11-29_%25E6%259D%25B1%25E4%25BA%25AC_7_%E8%89%AF",
+        "date": "20261129"
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E6%9D%B1%E4%BA%AC_8",
+        "predictionId": "daystd_v2_race_day-2026-11-29_%25E6%259D%25B1%25E4%25BA%25AC_8_%E8%89%AF",
+        "date": "20261129"
+      },
+      {
+        "raceId": "race_day-2026-11-29_%E6%9D%B1%E4%BA%AC_9",
+        "predictionId": "daystd_v2_race_day-2026-11-29_%25E6%259D%25B1%25E4%25BA%25AC_9_%E8%89%AF",
+        "date": "20261129"
+      },
+      {
+        "raceId": "race_day-2026-11-30_%E6%9D%B1%E4%BA%AC_10",
+        "predictionId": "daystd_v2_race_day-2026-11-30_%25E6%259D%25B1%25E4%25BA%25AC_10_%E8%89%AF",
+        "date": "20261130"
+      },
+      {
+        "raceId": "race_day-2026-11-30_%E6%9D%B1%E4%BA%AC_11",
+        "predictionId": "daystd_v2_race_day-2026-11-30_%25E6%259D%25B1%25E4%25BA%25AC_11_%E8%89%AF",
+        "date": "20261130"
+      },
+      {
+        "raceId": "race_day-2026-11-30_%E6%9D%B1%E4%BA%AC_12",
+        "predictionId": "daystd_v2_race_day-2026-11-30_%25E6%259D%25B1%25E4%25BA%25AC_12_%E8%89%AF",
+        "date": "20261130"
+      },
+      {
+        "raceId": "race_day-2026-11-30_%E6%9D%B1%E4%BA%AC_7",
+        "predictionId": "daystd_v2_race_day-2026-11-30_%25E6%259D%25B1%25E4%25BA%25AC_7_%E8%89%AF",
+        "date": "20261130"
+      },
+      {
+        "raceId": "race_day-2026-11-30_%E6%9D%B1%E4%BA%AC_8",
+        "predictionId": "daystd_v2_race_day-2026-11-30_%25E6%259D%25B1%25E4%25BA%25AC_8_%E8%89%AF",
+        "date": "20261130"
+      },
+      {
+        "raceId": "race_day-2026-11-30_%E6%9D%B1%E4%BA%AC_9",
+        "predictionId": "daystd_v2_race_day-2026-11-30_%25E6%259D%25B1%25E4%25BA%25AC_9_%E8%89%AF",
+        "date": "20261130"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E4%B8%AD%E4%BA%AC_10",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E4%25B8%25AD%25E4%25BA%25AC_10_%E8%89%AF",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E4%B8%AD%E4%BA%AC_11",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E4%25B8%25AD%25E4%25BA%25AC_11_%E8%89%AF",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E4%B8%AD%E4%BA%AC_12",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E4%25B8%25AD%25E4%25BA%25AC_12_%E8%89%AF",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E4%B8%AD%E4%BA%AC_2",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E4%25B8%25AD%25E4%25BA%25AC_2_%E7%A8%8D%E9%87%8D",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E4%B8%AD%E4%BA%AC_3",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E4%25B8%25AD%25E4%25BA%25AC_3_%E7%A8%8D%E9%87%8D",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E4%B8%AD%E4%BA%AC_6",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E4%25B8%25AD%25E4%25BA%25AC_6_%E8%89%AF",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E4%B8%AD%E4%BA%AC_7",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E4%25B8%25AD%25E4%25BA%25AC_7_%E8%89%AF",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E4%B8%AD%E4%BA%AC_8",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E4%25B8%25AD%25E4%25BA%25AC_8_%E8%89%AF",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E4%B8%AD%E4%BA%AC_9",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E4%25B8%25AD%25E4%25BA%25AC_9_%E8%89%AF",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E4%B8%AD%E5%B1%B1_10",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E4%25B8%25AD%25E5%25B1%25B1_10_%E8%89%AF",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E4%B8%AD%E5%B1%B1_11",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E4%25B8%25AD%25E5%25B1%25B1_11_%E8%89%AF",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E4%B8%AD%E5%B1%B1_12",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E4%25B8%25AD%25E5%25B1%25B1_12_%E8%89%AF",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E4%B8%AD%E5%B1%B1_7",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E4%25B8%25AD%25E5%25B1%25B1_7_%E8%89%AF",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E4%B8%AD%E5%B1%B1_9",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E4%25B8%25AD%25E5%25B1%25B1_9_%E8%89%AF",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E9%98%AA%E7%A5%9E_10",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E9%2598%25AA%25E7%25A5%259E_10_%E7%A8%8D%E9%87%8D",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E9%98%AA%E7%A5%9E_11",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E9%2598%25AA%25E7%25A5%259E_11_%E8%89%AF",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E9%98%AA%E7%A5%9E_12",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E9%2598%25AA%25E7%25A5%259E_12_%E8%89%AF",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E9%98%AA%E7%A5%9E_7",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E9%2598%25AA%25E7%25A5%259E_7_%E7%A8%8D%E9%87%8D",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E9%98%AA%E7%A5%9E_8",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E9%2598%25AA%25E7%25A5%259E_8_%E8%89%AF",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-05_%E9%98%AA%E7%A5%9E_9",
+        "predictionId": "daystd_v2_race_day-2026-12-05_%25E9%2598%25AA%25E7%25A5%259E_9_%E7%A8%8D%E9%87%8D",
+        "date": "20261205"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E4%B8%AD%E4%BA%AC_10",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E4%25B8%25AD%25E4%25BA%25AC_10_%E9%87%8D",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E4%B8%AD%E4%BA%AC_11",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E4%25B8%25AD%25E4%25BA%25AC_11_%E9%87%8D",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E4%B8%AD%E4%BA%AC_12",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E4%25B8%25AD%25E4%25BA%25AC_12_%E9%87%8D",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E4%B8%AD%E4%BA%AC_2",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E4%25B8%25AD%25E4%25BA%25AC_2_%E7%A8%8D%E9%87%8D",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E4%B8%AD%E4%BA%AC_3",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E4%25B8%25AD%25E4%25BA%25AC_3_%E7%A8%8D%E9%87%8D",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E4%B8%AD%E4%BA%AC_6",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E4%25B8%25AD%25E4%25BA%25AC_6_%E9%87%8D",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E4%B8%AD%E4%BA%AC_7",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E4%25B8%25AD%25E4%25BA%25AC_7_%E9%87%8D",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E4%B8%AD%E4%BA%AC_8",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E4%25B8%25AD%25E4%25BA%25AC_8_%E9%87%8D",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E4%B8%AD%E4%BA%AC_9",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E4%25B8%25AD%25E4%25BA%25AC_9_%E9%87%8D",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E4%B8%AD%E5%B1%B1_10",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E4%25B8%25AD%25E5%25B1%25B1_10_%E8%89%AF",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E4%B8%AD%E5%B1%B1_11",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E4%25B8%25AD%25E5%25B1%25B1_11_%E8%89%AF",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E4%B8%AD%E5%B1%B1_12",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E4%25B8%25AD%25E5%25B1%25B1_12_%E8%89%AF",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E4%B8%AD%E5%B1%B1_7",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E4%25B8%25AD%25E5%25B1%25B1_7_%E8%89%AF",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E4%B8%AD%E5%B1%B1_8",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E4%25B8%25AD%25E5%25B1%25B1_8_%E8%89%AF",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E4%B8%AD%E5%B1%B1_9",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E4%25B8%25AD%25E5%25B1%25B1_9_%E8%89%AF",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E9%98%AA%E7%A5%9E_10",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E9%2598%25AA%25E7%25A5%259E_10_%E7%A8%8D%E9%87%8D",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E9%98%AA%E7%A5%9E_11",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E9%2598%25AA%25E7%25A5%259E_11_%E9%87%8D",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E9%98%AA%E7%A5%9E_12",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E9%2598%25AA%25E7%25A5%259E_12_%E7%A8%8D%E9%87%8D",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E9%98%AA%E7%A5%9E_7",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E9%2598%25AA%25E7%25A5%259E_7_%E9%87%8D",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E9%98%AA%E7%A5%9E_8",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E9%2598%25AA%25E7%25A5%259E_8_%E9%87%8D",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-06_%E9%98%AA%E7%A5%9E_9",
+        "predictionId": "daystd_v2_race_day-2026-12-06_%25E9%2598%25AA%25E7%25A5%259E_9_%E7%A8%8D%E9%87%8D",
+        "date": "20261206"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_10",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E4%25B8%25AD%25E4%25BA%25AC_10_%E8%89%AF",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_11",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E4%25B8%25AD%25E4%25BA%25AC_11_%E8%89%AF",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_12",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E4%25B8%25AD%25E4%25BA%25AC_12_%E7%A8%8D%E9%87%8D",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_2",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E4%25B8%25AD%25E4%25BA%25AC_2_%E7%A8%8D%E9%87%8D",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_3",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E4%25B8%25AD%25E4%25BA%25AC_3_%E7%A8%8D%E9%87%8D",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_6",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E4%25B8%25AD%25E4%25BA%25AC_6_%E7%A8%8D%E9%87%8D",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_7",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E4%25B8%25AD%25E4%25BA%25AC_7_%E7%A8%8D%E9%87%8D",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_8",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E4%25B8%25AD%25E4%25BA%25AC_8_%E7%A8%8D%E9%87%8D",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E4%B8%AD%E4%BA%AC_9",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E4%25B8%25AD%25E4%25BA%25AC_9_%E7%A8%8D%E9%87%8D",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E4%B8%AD%E5%B1%B1_10",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E4%25B8%25AD%25E5%25B1%25B1_10_%E9%87%8D",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E4%B8%AD%E5%B1%B1_11",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E4%25B8%25AD%25E5%25B1%25B1_11_%E8%89%AF",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E4%B8%AD%E5%B1%B1_12",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E4%25B8%25AD%25E5%25B1%25B1_12_%E9%87%8D",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E4%B8%AD%E5%B1%B1_7",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E4%25B8%25AD%25E5%25B1%25B1_7_%E9%87%8D",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E4%B8%AD%E5%B1%B1_8",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E4%25B8%25AD%25E5%25B1%25B1_8_%E9%87%8D",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E4%B8%AD%E5%B1%B1_9",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E4%25B8%25AD%25E5%25B1%25B1_9_%E8%89%AF",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_10",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E9%2598%25AA%25E7%25A5%259E_10_%E8%89%AF",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_11",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E9%2598%25AA%25E7%25A5%259E_11_%E8%89%AF",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_12",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E9%2598%25AA%25E7%25A5%259E_12_%E8%89%AF",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_7",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E9%2598%25AA%25E7%25A5%259E_7_%E8%89%AF",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_8",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E9%2598%25AA%25E7%25A5%259E_8_%E8%89%AF",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_9",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-12_%25E9%2598%25AA%25E7%25A5%259E_9_%E8%89%AF",
+        "date": "20261212"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_10",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E4%25B8%25AD%25E4%25BA%25AC_10_%E7%A8%8D%E9%87%8D",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_11",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E4%25B8%25AD%25E4%25BA%25AC_11_%E8%89%AF",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_12",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E4%25B8%25AD%25E4%25BA%25AC_12_%E8%89%AF",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_3",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E4%25B8%25AD%25E4%25BA%25AC_3_%E7%A8%8D%E9%87%8D",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_6",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E4%25B8%25AD%25E4%25BA%25AC_6_%E7%A8%8D%E9%87%8D",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_7",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E4%25B8%25AD%25E4%25BA%25AC_7_%E7%A8%8D%E9%87%8D",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_8",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E4%25B8%25AD%25E4%25BA%25AC_8_%E8%89%AF",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E4%B8%AD%E4%BA%AC_9",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E4%25B8%25AD%25E4%25BA%25AC_9_%E8%89%AF",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_10",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E4%25B8%25AD%25E5%25B1%25B1_10_%E7%A8%8D%E9%87%8D",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_11",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E4%25B8%25AD%25E5%25B1%25B1_11_%E7%A8%8D%E9%87%8D",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_12",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E4%25B8%25AD%25E5%25B1%25B1_12_%E8%89%AF",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_7",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E4%25B8%25AD%25E5%25B1%25B1_7_%E7%A8%8D%E9%87%8D",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_8",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E4%25B8%25AD%25E5%25B1%25B1_8_%E7%A8%8D%E9%87%8D",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E4%B8%AD%E5%B1%B1_9",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E4%25B8%25AD%25E5%25B1%25B1_9_%E8%89%AF",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_10",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E9%2598%25AA%25E7%25A5%259E_10_%E8%89%AF",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_11",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E9%2598%25AA%25E7%25A5%259E_11_%E8%89%AF",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_12",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E9%2598%25AA%25E7%25A5%259E_12_%E8%89%AF",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_7",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E9%2598%25AA%25E7%25A5%259E_7_%E8%89%AF",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_8",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E9%2598%25AA%25E7%25A5%259E_8_%E8%89%AF",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-13_%E9%98%AA%E7%A5%9E_9",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-13_%25E9%2598%25AA%25E7%25A5%259E_9_%E8%89%AF",
+        "date": "20261213"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_10",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E4%25BA%25AC_10_%E7%A8%8D%E9%87%8D",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_11",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E4%25BA%25AC_11_%E7%A8%8D%E9%87%8D",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_12",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E4%25BA%25AC_12_%E8%89%AF",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_2",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E4%25BA%25AC_2_%E7%A8%8D%E9%87%8D",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_3",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E4%25BA%25AC_3_%E7%A8%8D%E9%87%8D",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_7",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E4%25BA%25AC_7_%E7%A8%8D%E9%87%8D",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_8",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E4%25BA%25AC_8_%E8%89%AF",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E4%BA%AC_9",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E4%25BA%25AC_9_%E8%89%AF",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_10",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E5%25B1%25B1_10_%E7%A8%8D%E9%87%8D",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E5%25B1%25B1_11_%E8%89%AF",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_12",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E5%25B1%25B1_12_%E7%A8%8D%E9%87%8D",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_8",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E5%25B1%25B1_8_%E7%A8%8D%E9%87%8D",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_9",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E4%25B8%25AD%25E5%25B1%25B1_9_%E8%89%AF",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_10",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E9%2598%25AA%25E7%25A5%259E_10_%E8%89%AF",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_11",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E9%2598%25AA%25E7%25A5%259E_11_%E8%89%AF",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_12",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E9%2598%25AA%25E7%25A5%259E_12_%E8%89%AF",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_8",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E9%2598%25AA%25E7%25A5%259E_8_%E7%A8%8D%E9%87%8D",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-19_%E9%98%AA%E7%A5%9E_9",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-19_%25E9%2598%25AA%25E7%25A5%259E_9_%E7%A8%8D%E9%87%8D",
+        "date": "20261219"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_10",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E4%25BA%25AC_10_%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_11",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E4%25BA%25AC_11_%E7%A8%8D%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_12",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E4%25BA%25AC_12_%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_2",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E4%25BA%25AC_2_%E7%A8%8D%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_3",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E4%25BA%25AC_3_%E7%A8%8D%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_6",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E4%25BA%25AC_6_%E7%A8%8D%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_7",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E4%25BA%25AC_7_%E7%A8%8D%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_8",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E4%25BA%25AC_8_%E7%A8%8D%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E4%BA%AC_9",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E4%25BA%25AC_9_%E7%A8%8D%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_10",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E5%25B1%25B1_10_%E4%B8%8D%E8%89%AF",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_11",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E5%25B1%25B1_11_%E4%B8%8D%E8%89%AF",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_12",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E5%25B1%25B1_12_%E4%B8%8D%E8%89%AF",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_8",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E5%25B1%25B1_8_%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E4%B8%AD%E5%B1%B1_9",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E4%25B8%25AD%25E5%25B1%25B1_9_%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_10",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E9%2598%25AA%25E7%25A5%259E_10_%E7%A8%8D%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_11",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E9%2598%25AA%25E7%25A5%259E_11_%E7%A8%8D%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_12",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E9%2598%25AA%25E7%25A5%259E_12_%E7%A8%8D%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_7",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E9%2598%25AA%25E7%25A5%259E_7_%E7%A8%8D%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_8",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E9%2598%25AA%25E7%25A5%259E_8_%E7%A8%8D%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-20_%E9%98%AA%E7%A5%9E_9",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-20_%25E9%2598%25AA%25E7%25A5%259E_9_%E7%A8%8D%E9%87%8D",
+        "date": "20261220"
+      },
+      {
+        "raceId": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_11",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-26_%25E4%25B8%25AD%25E5%25B1%25B1_11_%E7%A8%8D%E9%87%8D",
+        "date": "20261226"
+      },
+      {
+        "raceId": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_12",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-26_%25E4%25B8%25AD%25E5%25B1%25B1_12_%E7%A8%8D%E9%87%8D",
+        "date": "20261226"
+      },
+      {
+        "raceId": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_7",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-26_%25E4%25B8%25AD%25E5%25B1%25B1_7_%E9%87%8D",
+        "date": "20261226"
+      },
+      {
+        "raceId": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_8",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-26_%25E4%25B8%25AD%25E5%25B1%25B1_8_%E9%87%8D",
+        "date": "20261226"
+      },
+      {
+        "raceId": "race_day-2026-12-26_%E4%B8%AD%E5%B1%B1_9",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-26_%25E4%25B8%25AD%25E5%25B1%25B1_9_%E7%A8%8D%E9%87%8D",
+        "date": "20261226"
+      },
+      {
+        "raceId": "race_day-2026-12-26_%E9%98%AA%E7%A5%9E_10",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-26_%25E9%2598%25AA%25E7%25A5%259E_10_%E9%87%8D",
+        "date": "20261226"
+      },
+      {
+        "raceId": "race_day-2026-12-26_%E9%98%AA%E7%A5%9E_11",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-26_%25E9%2598%25AA%25E7%25A5%259E_11_%E7%A8%8D%E9%87%8D",
+        "date": "20261226"
+      },
+      {
+        "raceId": "race_day-2026-12-26_%E9%98%AA%E7%A5%9E_12",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-26_%25E9%2598%25AA%25E7%25A5%259E_12_%E7%A8%8D%E9%87%8D",
+        "date": "20261226"
+      },
+      {
+        "raceId": "race_day-2026-12-26_%E9%98%AA%E7%A5%9E_7",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-26_%25E9%2598%25AA%25E7%25A5%259E_7_%E9%87%8D",
+        "date": "20261226"
+      },
+      {
+        "raceId": "race_day-2026-12-26_%E9%98%AA%E7%A5%9E_8",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-26_%25E9%2598%25AA%25E7%25A5%259E_8_%E7%A8%8D%E9%87%8D",
+        "date": "20261226"
+      },
+      {
+        "raceId": "race_day-2026-12-26_%E9%98%AA%E7%A5%9E_9",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-26_%25E9%2598%25AA%25E7%25A5%259E_9_%E9%87%8D",
+        "date": "20261226"
+      },
+      {
+        "raceId": "race_day-2026-12-27_%E4%B8%AD%E5%B1%B1_10",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-27_%25E4%25B8%25AD%25E5%25B1%25B1_10_%E7%A8%8D%E9%87%8D",
+        "date": "20261227"
+      },
+      {
+        "raceId": "race_day-2026-12-27_%E4%B8%AD%E5%B1%B1_11",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-27_%25E4%25B8%25AD%25E5%25B1%25B1_11_%E7%A8%8D%E9%87%8D",
+        "date": "20261227"
+      },
+      {
+        "raceId": "race_day-2026-12-27_%E4%B8%AD%E5%B1%B1_12",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-27_%25E4%25B8%25AD%25E5%25B1%25B1_12_%E7%A8%8D%E9%87%8D",
+        "date": "20261227"
+      },
+      {
+        "raceId": "race_day-2026-12-27_%E4%B8%AD%E5%B1%B1_4",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-27_%25E4%25B8%25AD%25E5%25B1%25B1_4_%E9%87%8D",
+        "date": "20261227"
+      },
+      {
+        "raceId": "race_day-2026-12-27_%E4%B8%AD%E5%B1%B1_7",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-27_%25E4%25B8%25AD%25E5%25B1%25B1_7_%E7%A8%8D%E9%87%8D",
+        "date": "20261227"
+      },
+      {
+        "raceId": "race_day-2026-12-27_%E4%B8%AD%E5%B1%B1_8",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-27_%25E4%25B8%25AD%25E5%25B1%25B1_8_%E7%A8%8D%E9%87%8D",
+        "date": "20261227"
+      },
+      {
+        "raceId": "race_day-2026-12-27_%E4%B8%AD%E5%B1%B1_9",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-27_%25E4%25B8%25AD%25E5%25B1%25B1_9_%E7%A8%8D%E9%87%8D",
+        "date": "20261227"
+      },
+      {
+        "raceId": "race_day-2026-12-27_%E9%98%AA%E7%A5%9E_10",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-27_%25E9%2598%25AA%25E7%25A5%259E_10_%E8%89%AF",
+        "date": "20261227"
+      },
+      {
+        "raceId": "race_day-2026-12-27_%E9%98%AA%E7%A5%9E_11",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-27_%25E9%2598%25AA%25E7%25A5%259E_11_%E7%A8%8D%E9%87%8D",
+        "date": "20261227"
+      },
+      {
+        "raceId": "race_day-2026-12-27_%E9%98%AA%E7%A5%9E_12",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-27_%25E9%2598%25AA%25E7%25A5%259E_12_%E8%89%AF",
+        "date": "20261227"
+      },
+      {
+        "raceId": "race_day-2026-12-27_%E9%98%AA%E7%A5%9E_7",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-27_%25E9%2598%25AA%25E7%25A5%259E_7_%E7%A8%8D%E9%87%8D",
+        "date": "20261227"
+      },
+      {
+        "raceId": "race_day-2026-12-27_%E9%98%AA%E7%A5%9E_8",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-27_%25E9%2598%25AA%25E7%25A5%259E_8_%E8%89%AF",
+        "date": "20261227"
+      },
+      {
+        "raceId": "race_day-2026-12-27_%E9%98%AA%E7%A5%9E_9",
+        "predictionId": "daystd_race_level_v3_race_day-2026-12-27_%25E9%2598%25AA%25E7%25A5%259E_9_%E8%89%AF",
+        "date": "20261227"
+      }
+    ],
+    "held": [
+      {
+        "raceId": "race_day-2026-10-03_%E4%BA%AC%E9%83%BD_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-03_%E4%BA%AC%E9%83%BD_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-03_%E4%BA%AC%E9%83%BD_12",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-03_%E4%BA%AC%E9%83%BD_3",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-03_%E4%BA%AC%E9%83%BD_6",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-03_%E4%BA%AC%E9%83%BD_7",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-03_%E4%BA%AC%E9%83%BD_8",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-03_%E4%BA%AC%E9%83%BD_9",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E4%BA%AC%E9%83%BD_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E4%BA%AC%E9%83%BD_6",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E4%BA%AC%E9%83%BD_7",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E4%BA%AC%E9%83%BD_8",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E4%BA%AC%E9%83%BD_9",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E6%9D%B1%E4%BA%AC_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E6%9D%B1%E4%BA%AC_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E6%9D%B1%E4%BA%AC_12",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-04_%E6%9D%B1%E4%BA%AC_8",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-10_%E4%BA%AC%E9%83%BD_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-10_%E4%BA%AC%E9%83%BD_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-10_%E4%BA%AC%E9%83%BD_9",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-10_%E6%9D%B1%E4%BA%AC_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-10_%E6%9D%B1%E4%BA%AC_12",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-10_%E6%9D%B1%E4%BA%AC_7",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-10_%E6%9D%B1%E4%BA%AC_8",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-10_%E6%9D%B1%E4%BA%AC_9",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-11_%E4%BA%AC%E9%83%BD_9",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-11_%E6%9D%B1%E4%BA%AC_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-11_%E6%9D%B1%E4%BA%AC_6",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-11_%E6%9D%B1%E4%BA%AC_8",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-11_%E6%9D%B1%E4%BA%AC_9",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-12_%E6%9D%B1%E4%BA%AC_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-12_%E6%9D%B1%E4%BA%AC_9",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-17_%E4%BA%AC%E9%83%BD_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-17_%E4%BA%AC%E9%83%BD_7",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-17_%E6%96%B0%E6%BD%9F_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-17_%E6%96%B0%E6%BD%9F_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-17_%E6%96%B0%E6%BD%9F_9",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-17_%E6%9D%B1%E4%BA%AC_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-17_%E6%9D%B1%E4%BA%AC_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-17_%E6%9D%B1%E4%BA%AC_8",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-18_%E4%BA%AC%E9%83%BD_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-24_%E4%BA%AC%E9%83%BD_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-24_%E6%9D%B1%E4%BA%AC_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-25_%E4%BA%AC%E9%83%BD_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-25_%E4%BA%AC%E9%83%BD_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-25_%E6%96%B0%E6%BD%9F_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-25_%E6%96%B0%E6%BD%9F_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-25_%E6%9D%B1%E4%BA%AC_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-25_%E6%9D%B1%E4%BA%AC_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-25_%E6%9D%B1%E4%BA%AC_8",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-25_%E6%9D%B1%E4%BA%AC_9",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_12",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_7",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_8",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_9",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E6%9D%B1%E4%BA%AC_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E6%9D%B1%E4%BA%AC_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E6%9D%B1%E4%BA%AC_6",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E6%9D%B1%E4%BA%AC_7",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-10-31_%E6%9D%B1%E4%BA%AC_8",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E4%BA%AC%E9%83%BD_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E4%BA%AC%E9%83%BD_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E4%BA%AC%E9%83%BD_8",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E4%BA%AC%E9%83%BD_9",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E6%9D%B1%E4%BA%AC_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E6%9D%B1%E4%BA%AC_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E6%9D%B1%E4%BA%AC_12",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E6%9D%B1%E4%BA%AC_6",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-01_%E6%9D%B1%E4%BA%AC_7",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E4%BA%AC%E9%83%BD_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E4%BA%AC%E9%83%BD_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E4%BA%AC%E9%83%BD_12",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E4%BA%AC%E9%83%BD_7",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E4%BA%AC%E9%83%BD_9",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E6%9D%B1%E4%BA%AC_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E6%9D%B1%E4%BA%AC_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E6%9D%B1%E4%BA%AC_5",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E6%9D%B1%E4%BA%AC_8",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E6%9D%B1%E4%BA%AC_9",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E7%A6%8F%E5%B3%B6_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E7%A6%8F%E5%B3%B6_6",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-07_%E7%A6%8F%E5%B3%B6_7",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-08_%E4%BA%AC%E9%83%BD_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-08_%E4%BA%AC%E9%83%BD_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-08_%E6%9D%B1%E4%BA%AC_10",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-08_%E6%9D%B1%E4%BA%AC_11",
+        "reason": "nonstandard scoring configuration"
+      },
+      {
+        "raceId": "race_day-2026-11-08_%E7%A6%8F%E5%B3%B6_11",
+        "reason": "nonstandard scoring configuration"
+      }
+    ],
+    "publicPredictions": 414,
+    "publicResults": 576
+  },
+  "codeHashes": {
+    "estimated-payout-model.js": "875297e53d8d7d0eb59241f4e8b1ccff592c990e0d19790b33a7f459505c3f05",
+    "race-competition-model.js": "198eebf3ab4391b086e5eea63b77a8bcc5f83456c29aae5aace0f8189ba503f3",
+    "scripts/fit-estimated-payouts.py": "1264cff58492cb45c9a6252487582cacc96e57d322e8070064c9e5dcb423b411",
+    "scripts/fit-race-competition.py": "6369a1123f25137f3fda35538096b1ef905f47afb25b6c58bf4562fa3f4a0118"
+  }
+}
