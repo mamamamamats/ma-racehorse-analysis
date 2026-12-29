@@ -20,21 +20,116 @@
  function settingsOK(){
   return Number.isSafeInteger(budget/100)&&budget>=100&&target>=100&&target<=500;
  }
+ // A triple can overlap a base bet. Compress the joint distribution once
+ // per group, retaining all simultaneous payouts for the allocator.
+ function tripleOptions(){
+  const M=window.EstimatedPayoutModel;
+  const nums=rec.runners.filter(h=>h.num!=null&&h.score!=null).sort((a,b)=>b.score-a.score).slice(0,7).map(h=>h.num);
+  const top=new Set(nums.slice(0,3));
+  const candidates=[...rec.tickets.filter(t=>t.type==='trio'&&t.nums.every(n=>nums.includes(n))),
+   ...combinations('trifecta',[nums]).map(orderedTicket)];
+  const extras=[];
+  for(const t of candidates){
+   if(!t.nums.some(n=>top.has(n)))continue;
+   const estimate=M.estimate(rec.runners,t.nums,payoutCatalog?.models?.[context.engineVersion]?.[t.type]);
+   if(!estimate.held)extras.push({...t,estimate});
+  }
+  return extras;
+ }
+ let extras=[],jointCache,selectedType='wide',breadth=3;
+ function joint(tickets){
+  const key=tickets.map(id).join('|');
+  if(jointCache.has(key))return jointCache.get(key);
+  const M=window.EstimatedPayoutModel,weights=new Map();
+  for(const {nums,p} of finishes){
+   let mask=0;
+   tickets.forEach((t,i)=>{if(M.hit(t.type,t.nums,nums,rec.runners.length))mask|=1<<i;});
+   weights.set(mask,(weights.get(mask)||0)+p);
+  }
+  const states=Array.from(weights,([mask,p])=>({mask,p}));
+  if(jointCache.size>500)jointCache.clear();
+  jointCache.set(key,states);
+  return states;
+ }
+ let finishes=[];
  function recommendations(){
   plans=[];
   if(!settingsOK())return '予算は100円単位、目標は100〜500%で指定してください。';
-  const result=window.TicketStructureModel.recommendPlans(preparedGroups,+budget,+target);
-  plans=result.plans;
-  const cards=plans.map((g,i)=>`<article class="ta-card">
-   <div class="ta-bar"><strong>${i?'別案':'推奨'}　${esc(g.label)}</strong><b>期待回収率 ${pct(g.rate)}</b></div>
-   <p>推定的中率 ${chance(g.hit,g.all)} ／ 購入額回収確率 ${chance(g.hit,g.all)}<br>期待払戻額 ${Math.round(g.expected).toLocaleString()}円</p>
-   ${g.tickets.map(t=>`<div class="ta-bar"><span>${esc(t.label)} · 推定 ${price(t.estimate.central)}倍</span><strong>${t.amount}円</strong></div>`).join('')}
-   <button type="button" class="ta-action" onclick="TicketAdvisorUI.add(${i})">購入予定に追加</button></article>`).join('');
-  return (cards||'<p>見送り目安 · 推定オッズで目標とトリガミ回避を両立する案は見つかりませんでした。</p>')+
-   (result.limited?'一部の候補は探索上限のため除外しました。':'');
+  const S=window.TicketStructureModel;
+  if(!S.allocate)return '';
+  const inputs=new Map(rows.map(t=>[id(t),t]));
+  const priced=t=>{
+   const input=inputs.get(id(t));
+   return {...t,odds:input?+input.odds:t.estimate.central,edited:input&&+input.odds!==t.estimate.central};
+  };
+  const candidates=[],seen=new Set();
+  let limited=false;
+  function evaluate(tickets,states,label){
+   if(tickets.length>budget/100)return;
+   const key=tickets.map(id).sort().join('|');
+   if(seen.has(key))return;
+   seen.add(key);
+   const result=S.allocate(tickets,states,+budget,+target,1000);
+   if(result.limited)limited=true;
+   if(result.error)return;
+   const plan={...result,label,tickets:tickets.map((t,i)=>({...t,amount:result.amounts[i]}))};
+   candidates.push(plan);
+  }
+  for(const g of preparedGroups)evaluate(g.tickets.map(priced),g.states,g.label);
+  const singles=extras.map(priced).filter(t=>t.odds>=1);
+  for(const t of singles)evaluate([t],[{mask:1,p:t.probability},{mask:0,p:1-t.probability}],t.label);
+  const byReturn=(a,b)=>b.rate-a.rate||b.hit-a.hit;
+  const high=(a,b)=>b.probability*b.odds-a.probability*a.odds;
+  const bases=candidates.filter(g=>g.tickets.length<budget/100&&g.tickets.every(t=>count[t.type]<3));
+  const shortlist=new Set([...bases.sort((a,b)=>b.hit-a.hit).slice(0,6),...bases.sort(byReturn).slice(0,4)]);
+  for(const kind of ['win','wide','quinella','place']){
+   const one=bases.find(g=>g.tickets.length===1&&g.tickets[0].type===kind);
+   if(one)shortlist.add(one);
+  }
+  for(const type of ['trio','trifecta']){
+   const ts=singles.filter(t=>t.type===type);
+   const picks=new Set([...ts.sort(high).slice(0,4),...ts.sort((a,b)=>b.probability-a.probability).slice(0,3),...ts.sort((a,b)=>b.odds-a.odds).slice(0,2)]);
+   for(const base of shortlist)for(const t of picks){
+    const tickets=[...base.tickets,t];
+    evaluate(tickets,joint(tickets),base.label+' ＋ '+t.label);
+   }
+  }
+  if(!candidates.length)return '<p>この予算とオッズでトリガミを避けられる候補が見つかりません。</p>';
+  const maxHit=Math.max(...candidates.map(g=>g.hit));
+  for(const g of candidates){
+   const h=g.hit/maxHit,r=Math.min(1,g.rate*100/target);
+   g.balance=2*h*r/(h+r);
+  }
+  candidates.sort((a,b)=>b.balance-a.balance||byReturn(a,b));
+  function card(g,title){
+   const i=plans.push(g)-1;
+   return `<article class="ta-card">
+   <div class="ta-bar"><strong>${title}</strong><span>${g.met?'目標達成':g.rate>=1?'目標未達':'期待回収率100%未満'}</span></div>
+   <div class="ta-need">${esc(g.label)}</div>
+   <div class="ta-bar"><b>推定的中率 ${chance(g.hit,g.all)}</b><b>期待回収率 ${pct(g.rate)}</b></div>
+   <p>購入額回収確率 ${chance(g.hit,g.all)} ／ 期待払戻額 ${Math.round(g.expected).toLocaleString()}円</p>
+   ${g.tickets.map(t=>`<div class="ta-bar"><span>${esc(t.label)} · ${t.edited?'入力':'推定'} ${price(t.odds)}倍</span><strong>${t.amount}円</strong></div>`).join('')}
+   <button class="ta-action" type="button" onclick="TicketAdvisorUI.add(${i})">購入予定に追加</button></article>`;
+  }
+  const main=card(candidates[0],'バランス型');
+  const others=candidates.slice(1).sort(byReturn);
+  const highPlan=others.find(g=>g.rate>candidates[0].rate+1e-9);
+  const matching=candidates.filter(g=>g!==candidates[0]&&g!==highPlan).filter(g=>selectedType==='mix'?
+   g.tickets.some(t=>count[t.type]===3)&&g.tickets.some(t=>count[t.type]<3):
+   g.tickets.some(t=>t.type===selectedType));
+  return main+`<details id="ta-other"><summary style="cursor:pointer;padding:12px 0;color:var(--pa-mint)">別案を見る　回収率重視・券種別・三連系ミックス</summary>
+   ${highPlan?card(highPlan,'期待回収率重視'):'<p>バランス型が期待回収率でも最高です。</p>'}
+   <label>含めたい券種 <select id="ta-kind" onchange="TicketAdvisorUI.kind(this.value)">${Object.entries({mix:'三連系ミックス',...types}).map(([v,name])=>`<option value="${v}" ${selectedType===v?'selected':''}>${name}</option>`).join('')}</select></label>
+   ${matching.slice(0,breadth).map(g=>card(g,'券種別')).join('')||'<p>この券種のほかの案はありません。</p>'}
+   ${matching.length>breadth?'<button type="button" onclick="TicketAdvisorUI.more()">さらに3件表示</button>':''}
+   <p class="pa-muted">バランス型は候補内の最高的中率に対する比率と、目標達成度（最大100%）の調和平均で比較。三連系は上位7頭のうち上位3頭のいずれかを含む推定可能な買い目から選びます。${limited?'探索上限に達した候補は除外しました。':''}</p></details>`;
+ }
+ function refreshPlans(){
+  const open=get('other')?.open;
+  get('plans').innerHTML=recommendations();
+  if(open&&get('other'))get('other').open=true;
  }
  function settingsChanged(){
-  get('plans').innerHTML=recommendations();
   calculate();
  }
  function optimize(){
@@ -247,6 +342,7 @@
   return {loss,floors};
  }
  function calculate(){
+  refreshPlans();
   const total=get('total');
   get('status').textContent='';
   const validTarget=target>=100&&target<=500;
@@ -280,11 +376,15 @@
   if(r.held)return heading+esc(r.held);
   prepare(r);
   const shortcuts=markedOptions();
+  jointCache=new Map();
+  finishes=window.EstimatedPayoutModel.scenarios(rec.runners);
+  extras=tripleOptions();
+  breadth=3;selectedType='mix';
   return heading+`<div class="ta-bar">
    <label>予算 <input type="number" step="100" min="100" value="${budget}" oninput="TicketAdvisorUI.budget(this.value)"> 円</label>
    <label>目標期待回収率 <input type="number" min="100" max="500" step="1" list="ta-targets" value="${target}" oninput="TicketAdvisorUI.goal(this.value)"> %</label>
    <datalist id="ta-targets">${[100,110,120,130,150,200,250,300,400,500].map(x=>'<option value="'+x+'"></option>').join('')}</datalist></div>
-   <p class="pa-muted">目標は100〜500%。上位馬の単複・1頭軸・馬連＋ワイド・BOXと印の馬単・三連単から、目標を満たし、的中時に予算を回収できる案を回収確率順に表示します。</p>
+   <p class="pa-muted">的中率と期待回収率のバランスで比較。目標未達も表示します。的中時に予算を回収できる配分を試算し、入力済みのオッズを優先します。</p>
    <div id="ta-plans">${recommendations()}</div>
    <h3>配当シミュレーション</h3>
    <p class="ta-help"><b>推定オッズ</b> は過去の配当からの予測です。試算欄は実オッズに書き換えられます。</p>
@@ -311,6 +411,8 @@
  }
  function load(){if(pending||catalog&&Date.now()-loadedAt<6*60*60*1000)return;pending=(async()=>{try{const q=await fetch(new URL('ticket-advisor-catalog.json?v=20261228-whole1',document.baseURI),{cache:'no-store'});if(!q.ok)throw Error('catalog unavailable');const data=await q.json();if(data.schemaVersion!==4||!data.competitionModels)throw Error('invalid model');catalog=data;loadedAt=Date.now();error='';try{const p=await fetch(new URL('estimated-payout-catalog.json?v=20261229-order1',document.baseURI),{cache:'no-store'});if(p.ok)payoutCatalog=await p.json();}catch{payoutCatalog=null;}}catch(e){error=e.message;}finally{pending=null;refresh();}})();}
  window.TicketAdvisorUI={winOddsHTML,pick,add,preview,
+  kind(value){selectedType=value;breadth=3;refreshPlans();},
+  more(){breadth+=3;refreshPlans();},
   marked(i){add(undefined,marked[i].tickets);},
   undo(){
    rows=rows.filter(t=>!lastBatch.has(t));
