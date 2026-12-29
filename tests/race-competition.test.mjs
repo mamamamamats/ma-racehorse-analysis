@@ -7,3 +7,17 @@ test('marks do not change probability and all ranks including lower-ranked tripl
 test('small fields use top two for place; unknown placeholders and known cancellations are handled',()=>{const a=input([7,6,5,4,3,2,1]),r=C.distribution(a,model);near(r.place2.reduce((a,b)=>a+b,0),2);near(r.horses.reduce((a,b)=>a+b.placeProbability,0),2);const b=input([7,6,5,4,3,2,1,0]);b.horses[7].status='取消';assert.equal(C.distribution(b,model).horses.length,7);const p={...input([7,6,5,4]),fieldSize:8};const d=C.distribution(p,model);assert.equal(d.horses.length,8);assert.ok(d.unknownWinProbability>0);});
 test('extreme strengths remain finite and equal-score runners are exchangeable',()=>{const r=C.distribution(input([100,0,0,0]),{...model,coefficients:[10,5,-5]});for(const p of [...r.win,...r.trio.values()])assert.ok(Number.isFinite(p));near(sum(r.trio),1);const same=C.distribution(input([5,5,5,5]),model);same.win.forEach(p=>near(p,.25));});
 test('published parameters are explicitly fitted without odds or prospective profit claims',()=>{const c=JSON.parse(fs.readFileSync(new URL('../ticket-advisor-catalog.json',import.meta.url)));assert.equal(c.schemaVersion,4);const m=c.competitionModels['shared-six-race-level-v3'];assert.equal(m.status,'fitted');assert.ok(m.races>=30);assert.equal(m.oddsUsed,false);assert.equal(m.marksUsed,false);assert.equal(m.productionEVValidated,false);});
+test('manual simulation includes numbered unscored runners without changing the default pool',()=>{
+ const data=input([8,null,6,5,4,3,2,null]);
+ data.horses[2].status='除外';
+ data.fieldSize=9;
+ const catalog={competitionModels:{test:model}};
+ const normal=C.recommend(data,catalog);
+ const sim=C.recommend({...data,includeUnscored:true},catalog);
+ assert.ok(normal.tickets.every(t=>!t.nums.includes(2)));
+ assert.ok(sim.tickets.every(t=>!t.nums.includes(null)&&!t.nums.includes(3)));
+ for(const type of ['win','place','wide','quinella','trio']){
+  assert.ok(sim.tickets.some(t=>t.type===type&&t.nums.includes(2)&&t.probability>0));
+ }
+ near(sim.tickets.find(t=>t.type==='win'&&t.nums.includes(2)).probability,normal.runners[1].winProbability);
+});

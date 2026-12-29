@@ -22,19 +22,22 @@
   return `<div class="ta-builder"><div class="ta-bar">
    <label>券種 <select id="ta-type" onchange="TicketAdvisorUI.pick('normal')">${Object.entries(types).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select></label>
    <label>各 <input id="ta-unit" type="number" min="100" step="100" value="100" oninput="TicketAdvisorUI.preview()"> 円</label></div>
+   ${rec.runners.some(h=>h.num!=null&&h.score===null)?'<p class="pa-muted">未評価馬は共通の推定勝率で試算します。該当する買い目はオッズを入力してください。</p>':''}
    <div id="ta-select">${selection('win')}</div>
    <button class="ta-action" type="button" id="ta-add" onclick="TicketAdvisorUI.add()">購入予定に追加</button>
    <div id="ta-note" role="status"></div></div>`;
  }
  function selection(type){
-  const horses=rec.runners.filter(h=>h.score!==null&&h.num!=null).sort((a,b)=>b.score-a.score);
+  const horses=rec.runners.filter(h=>h.num!=null).sort((a,b)=>
+   (b.score??-Infinity)-(a.score??-Infinity)||a.num-b.num);
+  const scoreLabel=h=>h.score===null?'未評価':h.score.toFixed(2);
   const n=count[type],ordered=type==='trifecta';
   const tabs=n===1?'':`<div class="ta-tabs">${Object.entries({normal:'通常',box:'BOX',form:'フォーメーション'}).map(([k,v])=>`<button type="button" aria-pressed="${mode===k}" onclick="TicketAdvisorUI.pick('${k}')">${v}</button>`).join('')}</div>`;
   const label=i=>(i+1)+(ordered?'着':'頭目');
-  if(mode==='normal')return tabs+'<div class="ta-normal">'+Array.from({length:n},(_,i)=>`<label>${label(i)} · スコア順<select id="ta-h${i}" onchange="TicketAdvisorUI.preview()">${horses.map((h,j)=>`<option value="${h.num}" ${i===j?'selected':''}>${h.num}番 ${esc(h.name)}（${h.score.toFixed(2)}）</option>`).join('')}</select></label>`).join('')+'</div>';
+  if(mode==='normal')return tabs+'<div class="ta-normal">'+Array.from({length:n},(_,i)=>`<label>${label(i)} · スコア順<select id="ta-h${i}" onchange="TicketAdvisorUI.preview()">${horses.map((h,j)=>`<option value="${h.num}" ${i===j?'selected':''}>${h.num}番 ${esc(h.name)}（${scoreLabel(h)}）</option>`).join('')}</select></label>`).join('')+'</div>';
   groups=Array.from({length:mode==='box'?1:n},()=>new Set());
   return tabs+`<div class="ta-grid" style="--cols:${groups.length}"><span>スコア順</span>${groups.map((_,i)=>`<span>${mode==='box'?'選択':ordered?label(i):(i+1)+'列目'}</span>`).join('')}
-   ${horses.map(h=>`<span><b>${h.num}</b> ${esc(h.name)} <small>${h.score.toFixed(2)}</small></span>`+groups.map((_,i)=>`<button type="button" aria-label="${h.num}番 ${label(i)}" aria-pressed="false" onclick="TicketAdvisorUI.toggle(this,${i},${h.num})">${h.num}</button>`).join('')).join('')}</div>`;
+   ${horses.map(h=>`<span><b>${h.num}</b> ${esc(h.name)} <small>${scoreLabel(h)}</small></span>`+groups.map((_,i)=>`<button type="button" aria-label="${h.num}番 ${label(i)}" aria-pressed="false" onclick="TicketAdvisorUI.toggle(this,${i},${h.num})">${h.num}</button>`).join('')).join('')}</div>`;
  }
  function pick(next){
   get('note').textContent='';
@@ -89,7 +92,7 @@
   for(const t of tickets){
    if(existing.has(id(t)))continue;
    const estimate=t.estimate||(t.type==='trifecta'?{}:window.EstimatedPayoutModel.estimate(rec.runners,t.nums,payoutCatalog?.models?.[context.engineVersion]?.[t.type]));
-   batch.push({...t,amount:t.amount||unit,central:estimate.central,odds:estimate.central??''});
+   batch.push({...t,unscored:rec.runners.some(h=>h.score===null&&t.nums.includes(h.num)),amount:t.amount||unit,central:estimate.central,odds:estimate.central??''});
   }
   if(batch.length)lastBatch=new Set(batch);
   rows.unshift(...batch);
@@ -107,7 +110,7 @@
   get('rows').innerHTML=undo+nav+rows.slice(start,start+size).map((t,j)=>{
    const i=start+j;
    return `<article class="ta-card">
-   <div class="ta-bar"><strong>${esc(t.label)}</strong><button type="button" onclick="TicketAdvisorUI.remove(${i})">削除</button></div>
+   <div class="ta-bar"><strong>${esc(t.label)}${t.unscored?'（未評価含む）':''}</strong><button type="button" onclick="TicketAdvisorUI.remove(${i})">削除</button></div>
    <div class="ta-need" id="ta-result${i}"></div>
    ${rows.length>1?'<small>この馬券の的中率 '+chance(t.probability,false)+'</small>':''}
    <div class="ta-bar"><label>金額 <input type="number" min="100" step="100" value="${t.amount}" oninput="TicketAdvisorUI.edit(${i},'amount',this.value)"> 円</label>
@@ -188,7 +191,7 @@
  function body(){
   const heading='<h3>推定推奨馬券</h3>';
   if(!catalog)return heading+(error?'読み込みに失敗しました。':'読み込み中…');
-  const r=window.TicketAdvisorModel.lookup(context,catalog);
+  const r=window.TicketAdvisorModel.lookup({...context,includeUnscored:true},catalog);
   if(r.held)return heading+esc(r.held);
   prepare(r);
   const recommendations=plans.map((g,i)=>`<div class="ta-card"><strong>${esc(g.label)}</strong>　${g.tickets.length}点 各${g.tickets[0].amount}円

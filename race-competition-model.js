@@ -28,8 +28,8 @@
   if(input.standard===false)return {held:'変更した採点条件は学習資料の対象外です。',tickets:[]};
   const model=catalog.competitionModels?.[input.engineVersion],d=distribution(input,model);if(d.held)return {...d,tickets:[]};
   const top=Math.max(...d.horses.filter(h=>h.score!==null).map(h=>h.score)),tickets=[],target=catalog.targetPercent||100;
-  function add(type,indices,p){const hs=indices.map(i=>d.horses[i]);if(hs.some(h=>h.score===null||h.num==null))return;
-   tickets.push({type,nums:hs.map(h=>h.num),horses:hs.map(h=>({...h,gap:top-h.score,rank:h.scoreRank})),probability:p,requiredOdds:(Math.floor(target/100/p*10+1e-8)+1)/10,label:labels[type]+' '+hs.map(h=>h.num).join('－'),basis:'全出走馬を同時評価する順位モデル',basisId:'whole-field-plackett-luce',sampleRaces:model.races,estimated:true,includesLowerRank:hs.some(h=>h.scoreRank>5)});
+  function add(type,indices,p){const hs=indices.map(i=>d.horses[i]);if(hs.some(h=>h.num==null||(h.score===null&&!input.includeUnscored)))return;
+   tickets.push({type,nums:hs.map(h=>h.num),horses:hs.map(h=>({...h,gap:h.score===null?null:top-h.score,rank:h.scoreRank})),probability:p,requiredOdds:(Math.floor(target/100/p*10+1e-8)+1)/10,label:labels[type]+' '+hs.map(h=>h.num).join('－'),basis:'全出走馬を同時評価する順位モデル',basisId:'whole-field-plackett-luce',sampleRaces:model.races,estimated:true,includesLowerRank:hs.some(h=>h.scoreRank>5)});
   }
   d.horses.forEach((h,i)=>{add('win',[i],h.winProbability);add('place',[i],h.placeProbability);});
   for(const [key,p]of d.wide)add('wide',key.split(',').map(Number),p);
