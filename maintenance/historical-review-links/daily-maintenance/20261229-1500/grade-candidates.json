@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-705ef7d004a5",
+      "horseName": "ショーモッシュ",
+      "sourceIndex": 5,
+      "original": {
+        "name": "1勝クラス",
+        "comment": "後方まま。追っていない。",
+        "eval": "D",
+        "track": "福島ダ1150"
+      },
+      "proposedGrade": "F",
+      "reason": "「後方まま。追っていない」と明記し、能力を出し切ったか評価しにくい。単純な能力不足を表すDより、能力評価困難としてFを提案。",
+      "confidence": "中"
+    },
+    {
+      "id": "RG-e5b968436999",
+      "horseName": "ロイヤルカスタマー",
+      "sourceIndex": 1,
+      "original": {
+        "comment": "後方から伸びきれず11着。流石に後ろすぎた。",
+        "track": "中山ダ1800",
+        "name": "3歳未勝利",
+        "eval": "A"
+      },
+      "proposedGrade": "B",
+      "reason": "後方から11着で位置取りの不利は示唆されるが、伸びや不利の程度を裏付ける記述がなく、Aを積極的に支持する根拠は薄い。後ろすぎたという留保を残し、DではなくBを提案。",
+      "confidence": "低"
+    }
+  ]
+}

@@ -1,0 +1,737 @@
+[
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+    "record": {
+      "horseName": "トーアジョウトウ",
+      "sourceIndex": 5,
+      "original": {
+        "linkVerification": {
+          "officialFinish": 1,
+          "officialDate": "2026/2/14",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105905/79",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFieldSize": 14,
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-27T00:27:13.970Z"
+        },
+        "comment": "先行して番手から伸びて1着。スムーズに走れたがハイペースを押し切り。やはり前走が成長分。",
+        "raceId": "race_day-2026-02-14_%E5%B0%8F%E5%80%89_10",
+        "eval": "S",
+        "raceRef": {
+          "raceNumber": 10,
+          "name": "伊万里特別",
+          "surface": "ダート",
+          "raceName": "伊万里特別",
+          "grade": "op",
+          "track": "ダート1000",
+          "distance": 1000,
+          "date": "2026/2/14",
+          "dayId": "day-2026-02-14",
+          "trackCondition": "良",
+          "venue": "小倉",
+          "r": 10
+        },
+        "name": "伊万里特別",
+        "track": "小倉ダ1000"
+      },
+      "reason": "1着。今回の直接変更条件なし。S維持の例外根拠は追加確認対象。",
+      "id": "RG-9f06c98eed43"
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+    "record": {
+      "horseName": "トーアジョウトウ",
+      "sourceIndex": 6,
+      "original": {
+        "comment": "番手から早めに抜け出して押し切って1着。位置取れたがプラス22キロで馬変わった？",
+        "name": "1勝クラス",
+        "track": "小倉ダ1000",
+        "eval": "S"
+      },
+      "reason": "1着。今回の直接変更条件なし。S維持の例外根拠は追加確認対象。",
+      "id": "RG-bdd82aeefa20"
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+    "record": {
+      "horseName": "トーアジョウトウ",
+      "sourceIndex": 10,
+      "original": {
+        "eval": "S",
+        "raceId": "race_day-2025-06-15_%E5%87%BD%E9%A4%A8_3",
+        "name": "3歳未勝利",
+        "comment": "逃げて押し切って1着。スムーズな競馬。3着以下とは差はある。",
+        "raceRef": {
+          "r": 3,
+          "name": "3歳未勝利",
+          "raceName": "3歳未勝利",
+          "trackCondition": "良",
+          "surface": "ダート",
+          "grade": "un",
+          "track": "ダート1000",
+          "raceNumber": 3,
+          "dayId": "day-2025-06-15",
+          "date": "2025/6/15",
+          "distance": 1000,
+          "venue": "函館"
+        },
+        "linkVerification": {
+          "verifiedAt": "2026-11-27T00:27:13.970Z",
+          "officialDate": "2025/6/15",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105905/79",
+          "source": "jra-official-history",
+          "officialFinish": 1,
+          "officialFieldSize": 12
+        },
+        "track": "函館ダ1000"
+      },
+      "reason": "1着。今回の直接変更条件なし。S維持の例外根拠は追加確認対象。",
+      "id": "RG-f87d82bdddb5"
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/plan.json",
+    "record": {
+      "id": "RG-9be56f6456ac",
+      "horseName": "ショーモッシュ",
+      "sourceIndex": 2,
+      "original": {
+        "track": "中山ダ1200",
+        "name": "1勝クラス",
+        "eval": "S",
+        "comment": "行き足つかず中団後方から伸びきれず11着。後ろすぎた。休み明けプラス12キロ。着差ある。"
+      },
+      "status": "apply",
+      "proposedGrade": "A",
+      "rule": "nonwinner-cap-A",
+      "reason": "本人が1着ではないことを確認。S禁止の指示に従い、追加のB条件が確定しないものは上限Aへ抑える。A評価の根拠を新たに認定したという意味ではない。",
+      "finishEvidence": {
+        "fromText": 11,
+        "fromSavedOfficial": null,
+        "used": 11
+      },
+      "approval": {
+        "type": "user-explicit",
+        "dateJST": "2026-12-16",
+        "scope": "着差以上に評価できないはB。非勝利で悲観不要はA、スムーズ記載ならB。非勝利Sは原則禁止。"
+      }
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/plan.json",
+    "record": {
+      "id": "RG-718a1512833d",
+      "horseName": "ショーモッシュ",
+      "sourceIndex": 6,
+      "original": {
+        "linkVerification": {
+          "officialDate": "2025/3/30",
+          "officialFieldSize": 15,
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialGoing": "稍重",
+          "officialFinish": 2,
+          "verifiedAt": "2026-11-27T05:19:54.461Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022103846/04"
+        },
+        "eval": "S",
+        "name": "未勝利",
+        "track": "中京ダ1200稍重",
+        "raceRef": {
+          "raceNumber": 2,
+          "raceName": "3歳未勝利",
+          "grade": "un",
+          "date": "2025/3/30",
+          "trackCondition": "稍重",
+          "venue": "中京",
+          "name": "3歳未勝利",
+          "surface": "ダート",
+          "r": 2,
+          "dayId": "day-2025-03-30",
+          "distance": 1200,
+          "track": "ダート1200"
+        },
+        "comment": "逃げて粘って2着。マイペースで走れた。展開は完璧だった",
+        "raceId": "race_day-2025-03-30_%E4%B8%AD%E4%BA%AC_2"
+      },
+      "status": "apply",
+      "proposedGrade": "A",
+      "rule": "nonwinner-cap-A",
+      "reason": "本人が1着ではないことを確認。S禁止の指示に従い、追加のB条件が確定しないものは上限Aへ抑える。A評価の根拠を新たに認定したという意味ではない。",
+      "finishEvidence": {
+        "fromText": 2,
+        "fromSavedOfficial": 2,
+        "used": 2
+      },
+      "approval": {
+        "type": "user-explicit",
+        "dateJST": "2026-12-16",
+        "scope": "着差以上に評価できないはB。非勝利で悲観不要はA、スムーズ記載ならB。非勝利Sは原則禁止。"
+      }
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+    "record": {
+      "id": "RG-43c4ed37a5d0",
+      "horseName": "ショーモッシュ",
+      "sourceIndices": [
+        5
+      ],
+      "original": {
+        "raceId": "race_day-2025-04-19_%E4%B8%AD%E5%B1%B1_3",
+        "track": "中山ダ1200",
+        "eval": "S",
+        "raceRef": {
+          "surface": "ダート",
+          "raceNumber": 3,
+          "trackCondition": "良",
+          "distance": 1200,
+          "grade": "un",
+          "name": "3歳未勝利",
+          "raceName": "3歳未勝利",
+          "dayId": "day-2025-04-19",
+          "r": 3,
+          "track": "ダート1200",
+          "venue": "中山",
+          "date": "2025/4/19"
+        },
+        "name": "未勝利",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022103846/04",
+          "officialFieldSize": 16,
+          "officialDate": "2025/4/19",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-27T05:19:54.461Z",
+          "officialGoing": "良",
+          "officialFinish": 1
+        },
+        "comment": "スタートよく逃げて押し切って1着。マイペースの競馬で前有利の展開が向いた。"
+      },
+      "originals": [
+        {
+          "raceId": "race_day-2025-04-19_%E4%B8%AD%E5%B1%B1_3",
+          "track": "中山ダ1200",
+          "eval": "S",
+          "raceRef": {
+            "surface": "ダート",
+            "raceNumber": 3,
+            "trackCondition": "良",
+            "distance": 1200,
+            "grade": "un",
+            "name": "3歳未勝利",
+            "raceName": "3歳未勝利",
+            "dayId": "day-2025-04-19",
+            "r": 3,
+            "track": "ダート1200",
+            "venue": "中山",
+            "date": "2025/4/19"
+          },
+          "name": "未勝利",
+          "linkVerification": {
+            "source": "jra-official-history",
+            "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022103846/04",
+            "officialFieldSize": 16,
+            "officialDate": "2025/4/19",
+            "evidence": [
+              "official-horse-history",
+              "app-starting-list",
+              "race-name",
+              "course",
+              "own-finish"
+            ],
+            "verifiedAt": "2026-11-27T05:19:54.461Z",
+            "officialGoing": "良",
+            "officialFinish": 1
+          },
+          "comment": "スタートよく逃げて押し切って1着。マイペースの競馬で前有利の展開が向いた。"
+        }
+      ],
+      "proposedGrade": null,
+      "reviewDirection": "原則A以下で再検討。例外的Sを残すには具体的根拠を確認。",
+      "status": "extracted-awaiting-review-not-approved",
+      "classification": "未勝利表記",
+      "screeningGroup": "有利条件・時計の記述あり",
+      "matchedFavorablePhrases": [
+        "展開が向いた",
+        "前有利",
+        "マイペース"
+      ],
+      "matchedStrongPhrases": [],
+      "screeningIsGradeDecision": false,
+      "date": "2025/4/19",
+      "previousDecisions": []
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+    "record": {
+      "id": "RG-718a1512833d",
+      "horseName": "ショーモッシュ",
+      "sourceIndices": [
+        6
+      ],
+      "original": {
+        "raceId": "race_day-2025-03-30_%E4%B8%AD%E4%BA%AC_2",
+        "eval": "S",
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "verifiedAt": "2026-11-27T05:19:54.461Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022103846/04",
+          "source": "jra-official-history",
+          "officialFinish": 2,
+          "officialDate": "2025/3/30",
+          "officialFieldSize": 15,
+          "officialGoing": "稍重"
+        },
+        "track": "中京ダ1200稍重",
+        "name": "未勝利",
+        "comment": "逃げて粘って2着。マイペースで走れた。展開は完璧だった",
+        "raceRef": {
+          "raceName": "3歳未勝利",
+          "distance": 1200,
+          "trackCondition": "稍重",
+          "date": "2025/3/30",
+          "name": "3歳未勝利",
+          "surface": "ダート",
+          "r": 2,
+          "raceNumber": 2,
+          "track": "ダート1200",
+          "venue": "中京",
+          "dayId": "day-2025-03-30",
+          "grade": "un"
+        }
+      },
+      "originals": [
+        {
+          "raceId": "race_day-2025-03-30_%E4%B8%AD%E4%BA%AC_2",
+          "eval": "S",
+          "linkVerification": {
+            "evidence": [
+              "official-horse-history",
+              "app-starting-list",
+              "race-name",
+              "course",
+              "own-finish",
+              "going"
+            ],
+            "verifiedAt": "2026-11-27T05:19:54.461Z",
+            "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022103846/04",
+            "source": "jra-official-history",
+            "officialFinish": 2,
+            "officialDate": "2025/3/30",
+            "officialFieldSize": 15,
+            "officialGoing": "稍重"
+          },
+          "track": "中京ダ1200稍重",
+          "name": "未勝利",
+          "comment": "逃げて粘って2着。マイペースで走れた。展開は完璧だった",
+          "raceRef": {
+            "raceName": "3歳未勝利",
+            "distance": 1200,
+            "trackCondition": "稍重",
+            "date": "2025/3/30",
+            "name": "3歳未勝利",
+            "surface": "ダート",
+            "r": 2,
+            "raceNumber": 2,
+            "track": "ダート1200",
+            "venue": "中京",
+            "dayId": "day-2025-03-30",
+            "grade": "un"
+          }
+        }
+      ],
+      "proposedGrade": null,
+      "reviewDirection": "原則A以下で再検討。例外的Sを残すには具体的根拠を確認。",
+      "status": "extracted-awaiting-review-not-approved",
+      "classification": "未勝利表記",
+      "screeningGroup": "有利条件・時計の記述あり",
+      "matchedFavorablePhrases": [
+        "マイペース"
+      ],
+      "matchedStrongPhrases": [],
+      "screeningIsGradeDecision": false,
+      "date": "2025/3/30",
+      "previousDecisions": []
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+    "record": {
+      "id": "RG-f87d82bdddb5",
+      "horseName": "トーアジョウトウ",
+      "sourceIndices": [
+        9
+      ],
+      "original": {
+        "raceRef": {
+          "trackCondition": "良",
+          "surface": "ダート",
+          "raceNumber": 3,
+          "dayId": "day-2025-06-15",
+          "date": "2025/6/15",
+          "grade": "un",
+          "distance": 1000,
+          "name": "3歳未勝利",
+          "venue": "函館",
+          "track": "ダート1000",
+          "r": 3,
+          "raceName": "3歳未勝利"
+        },
+        "linkVerification": {
+          "officialDate": "2025/6/15",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105905/79",
+          "officialFieldSize": 12,
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-27T00:27:13.970Z",
+          "officialFinish": 1
+        },
+        "raceId": "race_day-2025-06-15_%E5%87%BD%E9%A4%A8_3",
+        "name": "3歳未勝利",
+        "eval": "S",
+        "track": "函館ダ1000",
+        "comment": "逃げて押し切って1着。スムーズな競馬。3着以下とは差はある。"
+      },
+      "originals": [
+        {
+          "raceRef": {
+            "trackCondition": "良",
+            "surface": "ダート",
+            "raceNumber": 3,
+            "dayId": "day-2025-06-15",
+            "date": "2025/6/15",
+            "grade": "un",
+            "distance": 1000,
+            "name": "3歳未勝利",
+            "venue": "函館",
+            "track": "ダート1000",
+            "r": 3,
+            "raceName": "3歳未勝利"
+          },
+          "linkVerification": {
+            "officialDate": "2025/6/15",
+            "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105905/79",
+            "officialFieldSize": 12,
+            "source": "jra-official-history",
+            "evidence": [
+              "official-horse-history",
+              "app-starting-list",
+              "race-name",
+              "course",
+              "own-finish"
+            ],
+            "verifiedAt": "2026-11-27T00:27:13.970Z",
+            "officialFinish": 1
+          },
+          "raceId": "race_day-2025-06-15_%E5%87%BD%E9%A4%A8_3",
+          "name": "3歳未勝利",
+          "eval": "S",
+          "track": "函館ダ1000",
+          "comment": "逃げて押し切って1着。スムーズな競馬。3着以下とは差はある。"
+        }
+      ],
+      "proposedGrade": null,
+      "reviewDirection": "原則A以下で再検討。例外的Sを残すには具体的根拠を確認。",
+      "status": "extracted-awaiting-review-not-approved",
+      "classification": "未勝利表記",
+      "screeningGroup": "原文の個別確認",
+      "matchedFavorablePhrases": [],
+      "matchedStrongPhrases": [],
+      "screeningIsGradeDecision": false,
+      "date": "2025/6/15",
+      "previousDecisions": []
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+    "record": {
+      "id": "RG-718a1512833d",
+      "horseName": "ショーモッシュ",
+      "sourceIndices": [
+        6
+      ],
+      "original": {
+        "raceId": "race_day-2025-03-30_%E4%B8%AD%E4%BA%AC_2",
+        "eval": "S",
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "verifiedAt": "2026-11-27T05:19:54.461Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022103846/04",
+          "source": "jra-official-history",
+          "officialFinish": 2,
+          "officialDate": "2025/3/30",
+          "officialFieldSize": 15,
+          "officialGoing": "稍重"
+        },
+        "track": "中京ダ1200稍重",
+        "name": "未勝利",
+        "comment": "逃げて粘って2着。マイペースで走れた。展開は完璧だった",
+        "raceRef": {
+          "raceName": "3歳未勝利",
+          "distance": 1200,
+          "trackCondition": "稍重",
+          "date": "2025/3/30",
+          "name": "3歳未勝利",
+          "surface": "ダート",
+          "r": 2,
+          "raceNumber": 2,
+          "track": "ダート1200",
+          "venue": "中京",
+          "dayId": "day-2025-03-30",
+          "grade": "un"
+        }
+      },
+      "originals": [
+        {
+          "raceId": "race_day-2025-03-30_%E4%B8%AD%E4%BA%AC_2",
+          "eval": "S",
+          "linkVerification": {
+            "evidence": [
+              "official-horse-history",
+              "app-starting-list",
+              "race-name",
+              "course",
+              "own-finish",
+              "going"
+            ],
+            "verifiedAt": "2026-11-27T05:19:54.461Z",
+            "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022103846/04",
+            "source": "jra-official-history",
+            "officialFinish": 2,
+            "officialDate": "2025/3/30",
+            "officialFieldSize": 15,
+            "officialGoing": "稍重"
+          },
+          "track": "中京ダ1200稍重",
+          "name": "未勝利",
+          "comment": "逃げて粘って2着。マイペースで走れた。展開は完璧だった",
+          "raceRef": {
+            "raceName": "3歳未勝利",
+            "distance": 1200,
+            "trackCondition": "稍重",
+            "date": "2025/3/30",
+            "name": "3歳未勝利",
+            "surface": "ダート",
+            "r": 2,
+            "raceNumber": 2,
+            "track": "ダート1200",
+            "venue": "中京",
+            "dayId": "day-2025-03-30",
+            "grade": "un"
+          }
+        }
+      ],
+      "proposedGrade": null,
+      "reviewDirection": "原則A以下で再検討。例外的Sを残すには具体的根拠を確認。",
+      "status": "extracted-awaiting-review-not-approved",
+      "classification": "未勝利表記",
+      "screeningGroup": "有利条件・時計の記述あり",
+      "matchedFavorablePhrases": [
+        "マイペース"
+      ],
+      "matchedStrongPhrases": [],
+      "screeningIsGradeDecision": false,
+      "date": "2025/3/30",
+      "previousDecisions": [],
+      "holdReason": "対象馬の有利展開等の明記が不足"
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+    "record": {
+      "id": "RG-f87d82bdddb5",
+      "horseName": "トーアジョウトウ",
+      "sourceIndices": [
+        9
+      ],
+      "original": {
+        "raceRef": {
+          "trackCondition": "良",
+          "surface": "ダート",
+          "raceNumber": 3,
+          "dayId": "day-2025-06-15",
+          "date": "2025/6/15",
+          "grade": "un",
+          "distance": 1000,
+          "name": "3歳未勝利",
+          "venue": "函館",
+          "track": "ダート1000",
+          "r": 3,
+          "raceName": "3歳未勝利"
+        },
+        "linkVerification": {
+          "officialDate": "2025/6/15",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105905/79",
+          "officialFieldSize": 12,
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "verifiedAt": "2026-11-27T00:27:13.970Z",
+          "officialFinish": 1
+        },
+        "raceId": "race_day-2025-06-15_%E5%87%BD%E9%A4%A8_3",
+        "name": "3歳未勝利",
+        "eval": "S",
+        "track": "函館ダ1000",
+        "comment": "逃げて押し切って1着。スムーズな競馬。3着以下とは差はある。"
+      },
+      "originals": [
+        {
+          "raceRef": {
+            "trackCondition": "良",
+            "surface": "ダート",
+            "raceNumber": 3,
+            "dayId": "day-2025-06-15",
+            "date": "2025/6/15",
+            "grade": "un",
+            "distance": 1000,
+            "name": "3歳未勝利",
+            "venue": "函館",
+            "track": "ダート1000",
+            "r": 3,
+            "raceName": "3歳未勝利"
+          },
+          "linkVerification": {
+            "officialDate": "2025/6/15",
+            "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105905/79",
+            "officialFieldSize": 12,
+            "source": "jra-official-history",
+            "evidence": [
+              "official-horse-history",
+              "app-starting-list",
+              "race-name",
+              "course",
+              "own-finish"
+            ],
+            "verifiedAt": "2026-11-27T00:27:13.970Z",
+            "officialFinish": 1
+          },
+          "raceId": "race_day-2025-06-15_%E5%87%BD%E9%A4%A8_3",
+          "name": "3歳未勝利",
+          "eval": "S",
+          "track": "函館ダ1000",
+          "comment": "逃げて押し切って1着。スムーズな競馬。3着以下とは差はある。"
+        }
+      ],
+      "proposedGrade": null,
+      "reviewDirection": "原則A以下で再検討。例外的Sを残すには具体的根拠を確認。",
+      "status": "extracted-awaiting-review-not-approved",
+      "classification": "未勝利表記",
+      "screeningGroup": "原文の個別確認",
+      "matchedFavorablePhrases": [],
+      "matchedStrongPhrases": [],
+      "screeningIsGradeDecision": false,
+      "date": "2025/6/15",
+      "previousDecisions": [],
+      "holdReason": "対象馬の有利展開等の明記が不足"
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/plan.json",
+    "record": {
+      "id": "RG-43c4ed37a5d0",
+      "horseName": "ショーモッシュ",
+      "original": {
+        "eval": "S",
+        "linkVerification": {
+          "verifiedAt": "2026-11-27T05:19:54.461Z",
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022103846/04",
+          "source": "jra-official-history",
+          "officialDate": "2025/4/19",
+          "officialFieldSize": 16,
+          "officialGoing": "良"
+        },
+        "raceId": "race_day-2025-04-19_%E4%B8%AD%E5%B1%B1_3",
+        "raceRef": {
+          "trackCondition": "良",
+          "venue": "中山",
+          "r": 3,
+          "raceNumber": 3,
+          "name": "3歳未勝利",
+          "distance": 1200,
+          "grade": "un",
+          "dayId": "day-2025-04-19",
+          "raceName": "3歳未勝利",
+          "date": "2025/4/19",
+          "track": "ダート1200",
+          "surface": "ダート"
+        },
+        "name": "未勝利",
+        "comment": "スタートよく逃げて押し切って1着。マイペースの競馬で前有利の展開が向いた。",
+        "track": "中山ダ1200"
+      },
+      "status": "apply",
+      "proposedGrade": "B",
+      "reason": "対象馬に有利な展開・馬場/完璧な競馬が明記され、強い時計・不利克服等の例外根拠が見つからないため、ユーザー指示に従いS→B。",
+      "approval": {
+        "type": "user-explicit",
+        "scope": "基本展開向いたと書いてあるのはSから下げる。判断に迷うもの以外は更新して大体B。",
+        "dateJST": "2026-12-16"
+      }
+    }
+  }
+]
