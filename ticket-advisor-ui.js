@@ -1,4 +1,4 @@
-(()=>{
+window.TicketAdvisorUI=(function createAdvisor(){
  'use strict';let catalog=null,pending=null,error='',context=null,loadedAt=0,payoutCatalog=null;
  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),pct=v=>(100*v).toFixed(1)+'%',price=v=>v.toLocaleString('ja-JP',{minimumFractionDigits:1,maximumFractionDigits:1});
  const types={win:'単勝',place:'複勝',wide:'ワイド',quinella:'馬連',exacta:'馬単',trio:'三連複',trifecta:'三連単'};
@@ -111,7 +111,9 @@
   return result;
  }
  let formations=[];
+ let strategies={};
  function recommendations(){
+  strategies={};
   plans=[];
   if(!settingsOK())return '予算は100円単位、目標は100〜500%で指定してください。';
   const S=window.TicketStructureModel;
@@ -121,6 +123,7 @@
    const input=inputs.get(id(t));
    return {...t,odds:input?+input.odds:t.estimate.central,edited:input&&+input.odds!==t.estimate.central};
   };
+  const hitOptions=[];
   const candidates=[],seen=new Set();
   let limited=false;
   function evaluate(tickets,states,label,formation=false,multi=false){
@@ -129,6 +132,10 @@
    if(seen.has(key))return;
    seen.add(key);
    const result=S.allocate(tickets,states,+budget,+target,1000,minReturn);
+   if(tickets.every(t=>['win','place','wide'].includes(t.type))){
+    const h=+minReturn===100?result:S.allocate(tickets,states,+budget,+target,1000,100);
+    if(!h.error&&h.rate>=1-1e-12)hitOptions.push({...h,label,tickets:tickets.map((t,i)=>({...t,amount:h.amounts[i]}))});
+   }
    if(result.limited)limited=true;
    if(result.error)return;
    const plan={...result,label,formation,multi,tickets:tickets.map((t,i)=>({...t,amount:result.amounts[i]}))};
@@ -166,7 +173,6 @@
   }
   // Keep low-EV components during combination generation only.
   for(let i=candidates.length-1;i>=0;i--)if(candidates[i].rate<1-1e-12)candidates.splice(i,1);
-  if(!candidates.length)return `<p>見送り目安 · 的中時最低回収率${minReturn}%と期待回収率100%以上を両立する案が見つかりません。${limited?'一部の候補は探索上限に達しました。':''}</p>`;
 
   for(const g of candidates){
    g.balance=g.hit;
@@ -192,7 +198,6 @@
     if(g!==single||(best?g.balance<=best.balance:g!==candidates[0]))candidates.splice(i,1);
    }
   }
-  if(!candidates.length)return '<p>予算に合う候補がありません。</p>';
   function card(g,title){
    const i=plans.push(g)-1;
    return `<article class="ta-card">
@@ -203,9 +208,16 @@
    ${g.tickets.map(t=>`<div class="ta-bar"><span>${esc(t.label)} ${t.nums.map(n=>currentMarks?.get(n)||'').join('')} · ${t.edited?'入力':'推定'} ${price(t.odds)}倍</span><strong>${t.amount}円</strong></div>`).join('')}
    <button class="ta-action" type="button" onclick="TicketAdvisorUI.add(${i})">購入予定に追加</button></article>`;
   }
-  const main=card(candidates[0],'バランス型');
-  const others=candidates.slice(1).sort(byReturn);
-  const highPlan=others.find(g=>g.rate>candidates[0].rate+1e-9);
+  const balanced=candidates[0];
+  const hit=hitOptions.sort((a,b)=>b.hit-a.hit||byReturn(a,b))[0];
+  const highPlan=candidates.filter(g=>g.hit>=.08-1e-12).sort(byReturn)[0];
+  strategies={balanced,hit,value:highPlan};
+  function show(plan,title,reason){
+   return plan?card(plan,title):`<article class="ta-card"><strong>${title}</strong><p>見送り目安 · ${reason}</p></article>`;
+  }
+  const main=show(balanced,'バランス型（推奨）','最低回収率'+minReturn+'%と期待回収率100%以上を両立する案なし')
+   +show(hit,'的中率重視','単勝・複勝・ワイドで最低・期待回収率とも100%以上の案なし')
+   +show(highPlan,'期待値重視','最低・期待回収率の条件と的中率8%以上を満たす案なし');
   const matching=candidates.filter(g=>g!==candidates[0]&&g!==highPlan).filter(g=>selectedType==='multi'?g.multi:selectedType==='mix'?
    g.tickets.some(t=>count[t.type]===3)&&g.tickets.some(t=>count[t.type]<3):
    g.tickets.some(t=>t.type===selectedType));
@@ -213,8 +225,7 @@
    const priority=g=>g.formation?(g.tickets[0].type===selectedType?2:1):0;
    matching.sort((a,b)=>priority(b)-priority(a));
   }
-  return main+`<details id="ta-other"><summary style="cursor:pointer;padding:12px 0;color:var(--pa-mint)">別案を見る　回収率重視・券種別・三連系ミックス</summary>
-   ${highPlan?card(highPlan,'期待回収率重視'):'<p>バランス型が期待回収率でも最高です。</p>'}
+  return main+`<details id="ta-other"><summary style="cursor:pointer;padding:12px 0;color:var(--pa-mint)">別案を見る　券種別・三連系ミックス</summary>
    <label>含めたい券種 <select id="ta-kind" onchange="TicketAdvisorUI.kind(this.value)">${Object.entries({mix:'三連系ミックス',...types,multi:'三連単マルチ'}).map(([v,name])=>`<option value="${v}" ${selectedType===v?'selected':''}>${name}</option>`).join('')}</select></label>
    ${matching.slice(0,breadth).map(g=>card(g,'券種別')).join('')||(selectedType==='multi'?'<p>ほかに予算と推定オッズが揃うマルチ案はありません。下の三連単から手動で選べます。</p>':'<p>この券種のほかの案はありません。</p>')}
    ${matching.length>breadth?'<button type="button" onclick="TicketAdvisorUI.more()">さらに3件表示</button>':''}
@@ -484,7 +495,7 @@
   return heading+`<div class="ta-bar">
    <label>予算 <input type="number" step="100" min="100" value="${budget}" oninput="TicketAdvisorUI.budget(this.value)"> 円</label>
 </div>
-   <p class="pa-muted">下の的中時最低回収率と期待回収率100%以上を満たす案から、的中率を優先します。</p>
+   <p class="pa-muted">各案は同じ予算での別々の選択肢です。期待回収率100%以上が共通条件です。<br>バランス型は設定した最低回収率を守り的中率を優先。的中率重視は単複・ワイドで最低回収率を100%に固定。期待値重視は設定した最低回収率と的中率8%以上を守り期待回収率を優先します。</p>
    <p class="ta-help">推定オッズ前後かそれ以上で、必要オッズも満たせば購入候補。推定を下回る場合は見送りを検討するか、配当シミュレーションで実オッズを確認してください。</p>
    <div id="ta-plans">${recommendations()}</div>
    <h3>配当シミュレーション</h3>
@@ -516,7 +527,61 @@
   if(el&&context){el.innerHTML=body();refreshMarks();if(get('rows')){renderRows();}}
  }
  function load(){if(pending||catalog&&Date.now()-loadedAt<6*60*60*1000)return;pending=(async()=>{try{const q=await fetch(new URL('ticket-advisor-catalog.json?v=20261228-whole1',document.baseURI),{cache:'no-store'});if(!q.ok)throw Error('catalog unavailable');const data=await q.json();if(data.schemaVersion!==4||!data.competitionModels)throw Error('invalid model');catalog=data;loadedAt=Date.now();error='';try{const p=await fetch(new URL('estimated-payout-catalog.json?v=20261229-order1',document.baseURI),{cache:'no-store'});if(p.ok)payoutCatalog=await p.json();}catch{payoutCatalog=null;}}catch(e){error=e.message;}finally{pending=null;refresh();}})();}
- window.TicketAdvisorUI={winOddsHTML,pick,add,preview,
+ // Results are evaluated against frozen tickets only.
+ function summarize(records){
+  const totals={};
+  for(const key of ['balanced','hit','value']){
+   const x=totals[key]={bought:0,hits:0,recovered:0,stake:0,paid:0,skip:0,unknown:0};
+   for(const {p,resultDoc} of records){
+    const saved=p.ticketStrategies;
+    if(saved?.version!==1)continue;
+    const plan=saved.picks[key];
+    if(!plan){x.skip++;continue;}
+    const result=resultDoc.result;
+    const scratched=new Set(result.horses.filter(h=>h.status==='取消').map(h=>Number(h.num)));
+    let paid=0,stake=0,hit=false;
+    for(const t of plan.tickets){
+     if(t.nums.some(n=>scratched.has(n)))continue;
+     const table=result.payouts?.types?.[t.type];
+     if(!table?.confirmed){stake=-1;break;}
+     if(table.refundAll)continue;
+     const win=table.payouts?.find(row=>id({type:t.type,nums:row.numbers})===id(t));
+     hit ||= !!win;
+     stake+=t.amount;
+     paid+=(win?.yen??table.specialPayout??0)*t.amount/100;
+    }
+    if(stake<=0){x.unknown++;continue;}
+    x.bought++;x.stake+=stake;x.paid+=paid;
+    if(hit)x.hits++;
+    if(paid>=stake)x.recovered++;
+   }
+  }
+  return totals;
+ }
+ function replay(input,c,p){
+  catalog=c;payoutCatalog=p;context=input;strategies={};
+  body();
+  if(!Object.hasOwn(strategies,'balanced'))return null;
+  const picks={};
+  for(const [key,g] of Object.entries(strategies)){
+   picks[key]=g?{hit:g.hit,rate:g.rate,tickets:g.tickets.map(({type,nums,amount,odds})=>({type,nums,amount,odds}))}:null;
+  }
+  return {version:1,budget,target,minReturn,picks};
+ }
+ async function snapshot(record){
+  if(!payoutCatalog){load();await pending;}
+  if(!catalog||!payoutCatalog)return null;
+  const horses=record.horses.map(({num,name,score})=>({num:Number(num),name,score}));
+  return createAdvisor().replay({raceId:record.raceId,date:record.raceSnapshot?.date||record.raceRef?.date,engineVersion:record.engineVersion,standard:true,fieldSize:horses.length,horses},catalog,payoutCatalog);
+ }
+ async function attach(record){
+  if(record.surfaceFilterEnabled||(record.lapClass||'auto')!=='auto'||!['overall','venue','distance','condition','form','lap'].every(k=>Number(record.weights?.[k])===3))return;
+  try{
+   const saved=await snapshot(record);
+   if(saved)record.ticketStrategies={...saved,savedAt:new Date().toISOString()};
+  }catch(e){console.warn('推奨馬券を保存対象から除外しました',e);}
+ }
+ return {summarize,replay,snapshot,attach,winOddsHTML,pick,add,preview,
   kind(value){selectedType=value;breadth=3;refreshPlans();},
   more(){breadth+=3;refreshPlans();},
   undo(){

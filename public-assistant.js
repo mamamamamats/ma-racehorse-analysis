@@ -403,6 +403,18 @@
     if(state.verifyPane==='profile')return `<div class="pa">${body}</div>`;
     const rows=records.map(r=>AnalysisArchiveModel.rawRow(r.p,[r.resultDoc],state.verifyDays||[],state.verifyStyles||new Map())),summary=WeeklyReviewModel.summarize(rows),marks=WeeklyReviewModel.markStats(rows);
     body+=panel('選択したモデルの予想実績',`<div class="pa-stats">${stat('結果確定・本命出走',summary.total,'レース')}${stat('◎1着率',pct(summary.wins,summary.total),'')}${stat('◎3着内率',pct(summary.places,summary.total),'')}</div><details><summary>印別成績と馬券回収率を見る</summary><div class="pa-scroll"><table class="pa-table"><thead><tr><th>印</th><th>対象</th><th>平均着順</th><th>1着率</th><th>3着内率</th></tr></thead><tbody>${marks.map(m=>`<tr><th>${m.mark}</th><td>${m.count}</td><td>${num(m.average,2)}</td><td>${pct(m.wins,m.count)}</td><td>${pct(m.places,m.count)}</td></tr>`).join('')}</tbody></table><table class="pa-table"><thead><tr><th>印5頭BOX・100円/点</th><th>集計R</th><th>回収率</th><th>結果・払戻不足</th></tr></thead><tbody>${RaceBettingModel.simulate(rows).map(b=>`<tr><th>${E(b.label)}</th><td>${b.races}</td><td>${b.roi==null?'—':num(b.roi)+'%'}</td><td>${b.missing}R</td></tr>`).join('')}</tbody></table></div><p class="pa-muted">確定払戻が揃うレースのみ。払戻未登録を外れとして数えません。本命取消・中止 ${summary.excluded}Rは率の分母から除外。</p></details>`);
+    const saved=records.filter(r=>r.p.ticketStrategies?.version===1);
+    if(window.TicketAdvisorUI?.summarize){
+      const totals=window.TicketAdvisorUI.summarize(saved);
+      const cards=Object.entries({balanced:'バランス型（推奨）',hit:'的中率重視',value:'期待値重視'}).map(([key,title])=>{
+        const t=totals[key];
+        return `<article class="ta-card"><strong>${title}</strong>
+         <div class="ta-bar"><b>的中率 ${pct(t.hits,t.bought)}</b><b>回収率 ${pct(t.paid,t.stake)}</b></div>
+         <p>的中 ${t.hits} / ${t.bought}戦 · 購入額回収確率 ${pct(t.recovered,t.bought)}<br>購入 ${t.stake.toLocaleString()}円 ／ 払戻 ${t.paid.toLocaleString()}円 ／ 収支 ${(t.paid-t.stake).toLocaleString()}円</p>
+         <small>見送り ${t.skip}戦 · 払戻未確定・全額返還 ${t.unknown}戦</small></article>`;
+      }).join('');
+      body+=panel('推奨馬券の成績比較',note('標準予想と一緒に保存した3案のみ。保存済み '+saved.length+'戦 ／ 対象 '+records.length+'戦。発走前の保存は保証されません。')+(saved.length?cards+note('各案1,000円・目標120%。最低回収率は的中率重視100%、ほか300%。見送り・未確定・返還分は購入額から除外。'):''));
+    }
     body+=panel('スコア帯別・3着内率',rateChart(groups,'スコア帯別の3着内率')+note('線は95% Wilson区間の参考表示です。少数例や同一レース内の相関、対象の偏りを考慮し、次走の的中確率としては扱いません。'));
     body+=`<div class="pa-grid">${panel('予想順位別・3着内率',rateChart(ranks,'順位別の3着内率'))}${panel('1位と2位の点差・本命3着内率',rateChart(gaps,'点差別の本命3着内率'))}</div>`;
     return `<div class="pa">${body}</div>`;

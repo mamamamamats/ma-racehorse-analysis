@@ -51,6 +51,7 @@
      const targetId=previous?baseId+'_r'+nextRevision+'_'+await digest(content):baseId;
      record.predictionId=targetId;record.method={type:'custom',source:'day-bulk-standard',version:2};record.standardRevision=nextRevision;
      if(previous){record.standardRevisionOf=previous._docId;record.standardRootId=previous.standardRootId||previous._docId;}
+     await window.TicketAdvisorUI?.attach?.(record);
      record.createdAtServer=serverTimestamp();
      const created=await runTransaction(window._fbDb,async tx=>{const target=doc(window._fbDb,'predictions',targetId),snap=await tx.get(target);if(snap.exists())return false;tx.set(target,record);return true;});
      if(created){if(previous)revised++;else saved++;}else existing++;
