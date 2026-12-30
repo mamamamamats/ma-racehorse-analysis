@@ -1,0 +1,98 @@
+[
+  {
+    "horseName": "スタートレイン",
+    "source": "sportsnavi",
+    "date": "2025/09/13",
+    "venue": "中山",
+    "r": 5,
+    "formalRaceName": "サラ系2歳新馬",
+    "surface": "芝",
+    "distance": 1600,
+    "going": "稍重",
+    "num": 3,
+    "finish": 1,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "2歳新馬",
+        "track": "芝1600",
+        "matchingHorseRows": [
+          {
+            "num": 3,
+            "name": "スタートレイン",
+            "frame": 2
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-1.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2506040305",
+    "rawSha256": "1f3c91a3f464f9b8520a3500238f10fbdec75f9375669671c399333be7f5b2dd",
+    "status": "third-party-held-not-apply-ready"
+  },
+  {
+    "horseName": "タナハシ",
+    "source": "sportsnavi",
+    "date": "2024/11/17",
+    "venue": "東京",
+    "r": 4,
+    "formalRaceName": "サラ系2歳新馬",
+    "surface": "ダート",
+    "distance": 1600,
+    "going": "良",
+    "num": 6,
+    "finish": 8,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "2歳新馬",
+        "track": "ダート1600",
+        "matchingHorseRows": [
+          {
+            "num": 6,
+            "frame": 3,
+            "name": "タナハシ"
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-3.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2405050604",
+    "rawSha256": "a86bbc926b96aa179e789771a0c510c73dae5c0db887c69f3c44751e0343f19d",
+    "status": "third-party-held-not-apply-ready"
+  },
+  {
+    "horseName": "ナデシコ",
+    "source": "sportsnavi",
+    "date": "2025/09/20",
+    "venue": "中山",
+    "r": 4,
+    "formalRaceName": "サラ系2歳新馬",
+    "surface": "芝",
+    "distance": 1200,
+    "going": "良",
+    "num": 1,
+    "finish": 10,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "2歳新馬",
+        "track": "芝1200",
+        "matchingHorseRows": [
+          {
+            "frame": 1,
+            "name": "ナデシコ",
+            "num": 1
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-2.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2506040604",
+    "rawSha256": "7bd49aa0be018d255100aed0bdcd69b6aafed321b3a473d65b8ab815bd116668",
+    "status": "third-party-held-not-apply-ready"
+  }
+]

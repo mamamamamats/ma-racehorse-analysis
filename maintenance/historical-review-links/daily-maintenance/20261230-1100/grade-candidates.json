@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-8cdb49e98a3b",
+      "horseName": "タナハシ",
+      "sourceIndex": 3,
+      "original": {
+        "track": "中京ダ1800",
+        "comment": "中団前目からズルズル後退。",
+        "name": "2歳未勝利",
+        "eval": "C"
+      },
+      "proposedGrade": "D",
+      "reason": "中団前目からズルズル後退と記され、位置取りの不利や能力を評価しにくい事情の記述がない。Cより失速を反映するDを提案。短文のため確信度は中として承認待ち。",
+      "confidence": "中"
+    },
+    {
+      "id": "RG-1313ac68c20c",
+      "horseName": "ナデシコ",
+      "sourceIndex": 2,
+      "original": {
+        "eval": "B",
+        "name": "2歳未勝利",
+        "comment": "後方から伸びきれず。後ろすぎたがじり足。",
+        "track": "東京芝1800"
+      },
+      "proposedGrade": "C",
+      "reason": "後ろすぎたという留保はあるが、末脚はジリ足と明記。Bを支持する伸びや具体的な不利の根拠が乏しくCを提案。短文のため断定しない。",
+      "confidence": "中"
+    }
+  ]
+}
