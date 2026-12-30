@@ -1,0 +1,690 @@
+[
+  {
+    "id": "RG-26e6b68d4df1",
+    "horseName": "マリンディーゼル",
+    "sourceIndex": 0,
+    "original": {
+      "name": "2歳未勝利",
+      "track": "中山ダ1200",
+      "comment": "競走中止",
+      "eval": "F"
+    },
+    "decision": "keep",
+    "reason": "能力評価が難しい回顧としてFを保持。"
+  },
+  {
+    "id": "RG-dc58b2e74a37",
+    "horseName": "マリンディーゼル",
+    "sourceIndex": 1,
+    "original": {
+      "eval": "D",
+      "comment": "先行して伸びきれず9着。ジリ足。",
+      "name": "2歳未勝利",
+      "track": "東京ダ1300"
+    },
+    "decision": "keep",
+    "reason": "Dの先行伸び負け/ジリ足は維持。中団から伸びずのCは短文で降格を断定せず据置。"
+  },
+  {
+    "id": "RG-c58b9c8d9ae2",
+    "horseName": "マリンディーゼル",
+    "sourceIndex": 2,
+    "original": {
+      "track": "東京ダ1300",
+      "comment": "中団から伸びず。じり足",
+      "name": "2歳未勝利",
+      "eval": "C"
+    },
+    "decision": "keep",
+    "reason": "Dの先行伸び負け/ジリ足は維持。中団から伸びずのCは短文で降格を断定せず据置。"
+  },
+  {
+    "id": "RG-1ad9f0dfd475",
+    "horseName": "マリンディーゼル",
+    "sourceIndex": 3,
+    "original": {
+      "name": "新馬2025/9/20",
+      "comment": "先行して伸びきれず5着。どスローペース向いて伸び負け。",
+      "track": "中山芝1200",
+      "eval": "D"
+    },
+    "decision": "keep",
+    "reason": "Dの先行伸び負け/ジリ足は維持。中団から伸びずのCは短文で降格を断定せず据置。"
+  },
+  {
+    "id": "RG-4db5933ee0ab",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 0,
+    "original": {
+      "name": "シャングリラS",
+      "comment": "7着。4角4〜6番手の集団から上がり35.7秒。勝ち馬から0.6秒差。通過順位は(4〜7)-(4〜6)。過去の同馬場・距離差400m以内の3着以内2走は4角先行。今回は好走時と同じ位置取りの範囲。位置取れてスムーズな競馬も伸び負け。ベストな位置に見えたが上位と差をつけられた。牝馬限定戦で",
+      "track": "東京ダ1400稍重",
+      "eval": "C",
+      "raceId": "race_day-2026-11-28_%E6%9D%B1%E4%BA%AC_10"
+    },
+    "decision": "keep",
+    "reason": "上位との差、スムーズさ、追出し遅れ、末脚の記載を確認。Aは僅差/外ロス/追出し遅れ等の評価余地あり、C/Dは伸び負けの留保を反映して据置。"
+  },
+  {
+    "id": "RG-b3296f442980",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 1,
+    "original": {
+      "raceId": "race_day-2026-10-18_%E4%BA%AC%E9%83%BD_12",
+      "comment": "中団から伸びきれず6着。揉まれず走れてスムーズな競馬も上位にきれ負けの印象。ペース早くなく評価はできないが休み明けでベストは東京。",
+      "name": "桂川S",
+      "raceRef": {
+        "raceNumber": 12,
+        "venue": "京都",
+        "track": "ダート1400",
+        "name": "桂川S",
+        "r": 12,
+        "grade": "3s",
+        "date": "2026/10/18",
+        "trackCondition": "良",
+        "raceName": "桂川S",
+        "distance": 1400,
+        "surface": "ダート",
+        "dayId": "day-2026-10-18"
+      },
+      "eval": "F",
+      "linkVerification": {
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106639/D1",
+        "officialFieldSize": 12,
+        "verifiedAt": "2026-11-26T10:56:48.068Z",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFinish": 6,
+        "officialDate": "2026/10/18"
+      },
+      "track": "京都ダ1400"
+    },
+    "decision": "keep",
+    "reason": "能力評価が難しい回顧としてFを保持。"
+  },
+  {
+    "id": "RG-b5857d13c5f0",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 2,
+    "original": {
+      "comment": "スタート五分で中団から伸びきれず4着。スムーズな競馬も勝ち馬に完敗。上位2頭は強かった印象でそれ以外は差はない。",
+      "eval": "C",
+      "name": "麦秋S",
+      "track": "東京ダ1400"
+    },
+    "decision": "keep",
+    "reason": "上位との差、スムーズさ、追出し遅れ、末脚の記載を確認。Aは僅差/外ロス/追出し遅れ等の評価余地あり、C/Dは伸び負けの留保を反映して据置。"
+  },
+  {
+    "id": "RG-9eda7b6a39d7",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 3,
+    "original": {
+      "comment": "スタートよく先行して伸びて1着。いつもより位置取れてスムーズな競馬で前有利の展開が向いた。完璧な競馬ができた。",
+      "name": "2勝クラス",
+      "track": "東京ダ1400",
+      "eval": "S",
+      "raceRef": {
+        "raceNumber": 12,
+        "grade": "2s",
+        "surface": "ダート",
+        "track": "ダート1400",
+        "r": 12,
+        "venue": "東京",
+        "dayId": "day-2026-05-09",
+        "distance": 1400,
+        "date": "2026/5/9",
+        "raceName": "4歳以上2勝クラス",
+        "trackCondition": "良",
+        "name": "4歳以上2勝クラス"
+      },
+      "raceId": "race_day-2026-05-09_%E6%9D%B1%E4%BA%AC_12",
+      "linkVerification": {
+        "verifiedAt": "2026-11-26T10:56:48.068Z",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106639/D1",
+        "officialDate": "2026/5/9",
+        "officialFinish": 1,
+        "officialFieldSize": 16,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "source": "jra-official-history"
+      }
+    },
+    "decision": "prior-decision-preserved",
+    "reason": "既承認/保留の履歴を保持し再提案しない。"
+  },
+  {
+    "id": "RG-1f37bd7f6e42",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 4,
+    "original": {
+      "raceRef": {
+        "grade": "2s",
+        "track": "ダート1400",
+        "trackCondition": "良",
+        "venue": "阪神",
+        "dayId": "day-2026-03-15",
+        "raceNumber": 12,
+        "date": "2026/3/15",
+        "distance": 1400,
+        "r": 12,
+        "name": "4歳以上2勝クラス",
+        "surface": "ダート",
+        "raceName": "4歳以上2勝クラス"
+      },
+      "name": "2勝クラス",
+      "track": "阪神ダ1400",
+      "raceId": "race_day-2026-03-15_%E9%98%AA%E7%A5%9E_12",
+      "comment": "行き足つかず中団後ろから早めに仕掛けて伸びて2着。外回すロスがあり勝ち馬のマイペース。最後まで足は使えている。マイナス14キロでこれ以上は減らしたくない",
+      "eval": "A",
+      "linkVerification": {
+        "officialFinish": 2,
+        "officialDate": "2026/3/15",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106639/D1",
+        "officialFieldSize": 13,
+        "source": "jra-official-history",
+        "verifiedAt": "2026-11-26T10:56:48.068Z"
+      }
+    },
+    "decision": "prior-decision-preserved",
+    "reason": "既承認/保留の履歴を保持し再提案しない。"
+  },
+  {
+    "id": "RG-4aa9a61a22fb",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 5,
+    "original": {
+      "eval": "A",
+      "comment": "スタート五分で中断から伸びて2着。砂を被らずスムーズな競馬。勝ち馬にマークされており少しだけ競り負け。差はない。マイナス10キロ",
+      "track": "東京ダ1400",
+      "name": "2勝クラス"
+    },
+    "decision": "keep",
+    "reason": "上位との差、スムーズさ、追出し遅れ、末脚の記載を確認。Aは僅差/外ロス/追出し遅れ等の評価余地あり、C/Dは伸び負けの留保を反映して据置。"
+  },
+  {
+    "id": "RG-c61f98f3ec76",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 6,
+    "original": {
+      "name": "2勝クラス",
+      "comment": "先行して伸びきれず4着。スムーズな競馬で前有利の展開が向いて伸び負け。休み明けプラス12キロでキレ負け？状態あがれば",
+      "raceRef": {
+        "name": "4歳以上2勝クラス",
+        "distance": 1400,
+        "surface": "ダート",
+        "date": "2026/1/31",
+        "dayId": "day-2026-01-31",
+        "trackCondition": "良",
+        "raceName": "4歳以上2勝クラス",
+        "venue": "東京",
+        "track": "ダート1400",
+        "raceNumber": 8,
+        "grade": "2s",
+        "r": 8
+      },
+      "raceId": "race_day-2026-01-31_%E6%9D%B1%E4%BA%AC_8",
+      "track": "東京ダ1400",
+      "linkVerification": {
+        "officialDate": "2026/1/31",
+        "officialFieldSize": 16,
+        "source": "jra-official-history",
+        "verifiedAt": "2026-11-26T10:56:48.068Z",
+        "officialFinish": 4,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106639/D1",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ]
+      },
+      "eval": "C"
+    },
+    "decision": "keep",
+    "reason": "上位との差、スムーズさ、追出し遅れ、末脚の記載を確認。Aは僅差/外ロス/追出し遅れ等の評価余地あり、C/Dは伸び負けの留保を反映して据置。"
+  },
+  {
+    "id": "RG-f47cd34e707c",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 7,
+    "original": {
+      "track": "東京ダ1400",
+      "comment": "中断後ろから伸びて2着。いい足使えたが勝ち馬にやや届かず。時計はやくペース上がっても力出せた。このクラスでもチャンスあり。",
+      "eval": "A",
+      "name": "2勝クラス"
+    },
+    "decision": "prior-decision-preserved",
+    "reason": "既承認/保留の履歴を保持し再提案しない。"
+  },
+  {
+    "id": "RG-f29b8a1d4b58",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 8,
+    "original": {
+      "name": "1勝クラス",
+      "raceRef": {
+        "venue": "東京",
+        "r": 6,
+        "track": "ダート1400",
+        "name": "3歳以上1勝クラス",
+        "grade": "1s",
+        "raceNumber": 6,
+        "surface": "ダート",
+        "date": "2025/10/12",
+        "trackCondition": "良",
+        "distance": 1400,
+        "raceName": "3歳以上1勝クラス",
+        "dayId": "day-2025-10-12"
+      },
+      "raceId": "race_day-2025-10-12_%E6%9D%B1%E4%BA%AC_6",
+      "linkVerification": {
+        "verifiedAt": "2026-11-26T10:56:48.068Z",
+        "source": "jra-official-history",
+        "officialFinish": 1,
+        "officialDate": "2025/10/12",
+        "officialFieldSize": 15,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106639/D1"
+      },
+      "track": "東京ダ1400",
+      "eval": "A",
+      "comment": "中団から伸びて1着。スムーズな競馬で外から差しきれた。いい上がり使えているがペース上がっても足使えるか。"
+    },
+    "decision": "keep",
+    "reason": "上位との差、スムーズさ、追出し遅れ、末脚の記載を確認。Aは僅差/外ロス/追出し遅れ等の評価余地あり、C/Dは伸び負けの留保を反映して据置。"
+  },
+  {
+    "id": "RG-8c267f228ac7",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 9,
+    "original": {
+      "linkVerification": {
+        "officialDate": "2025/6/14",
+        "source": "jra-official-history",
+        "officialFinish": 2,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106639/D1",
+        "verifiedAt": "2026-11-26T10:56:48.068Z",
+        "officialFieldSize": 16,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ]
+      },
+      "name": "1勝クラス",
+      "raceRef": {
+        "dayId": "day-2025-06-14",
+        "r": 12,
+        "surface": "ダート",
+        "distance": 1400,
+        "raceName": "3歳以上1勝クラス",
+        "trackCondition": "良",
+        "date": "2025/6/14",
+        "raceNumber": 12,
+        "grade": "1s",
+        "track": "ダート1400",
+        "name": "3歳以上1勝クラス",
+        "venue": "東京"
+      },
+      "track": "東京ダ1400",
+      "eval": "A",
+      "comment": "中団から伸びて2着。外を回すロスはあったが前に馬を置いて走れてスムーズな競馬。勝ち馬がマイペースで強かった。良馬場でも足は使えたがやや雨は降っていたか。",
+      "raceId": "race_day-2025-06-14_%E6%9D%B1%E4%BA%AC_12"
+    },
+    "decision": "keep",
+    "reason": "上位との差、スムーズさ、追出し遅れ、末脚の記載を確認。Aは僅差/外ロス/追出し遅れ等の評価余地あり、C/Dは伸び負けの留保を反映して据置。"
+  },
+  {
+    "id": "RG-d95d41262b49",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 10,
+    "original": {
+      "raceRef": {
+        "raceName": "3歳未勝利",
+        "raceNumber": 1,
+        "track": "ダート1400",
+        "date": "2025/5/3",
+        "venue": "東京",
+        "trackCondition": "不良",
+        "name": "3歳未勝利",
+        "surface": "ダート",
+        "distance": 1400,
+        "grade": "un",
+        "r": 1,
+        "dayId": "day-2025-05-03"
+      },
+      "linkVerification": {
+        "verifiedAt": "2026-11-26T10:56:48.068Z",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFinish": 1,
+        "officialFieldSize": 16,
+        "officialDate": "2025/5/3",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106639/D1",
+        "source": "jra-official-history"
+      },
+      "raceId": "race_day-2025-05-03_%E6%9D%B1%E4%BA%AC_1",
+      "name": "3歳未勝利",
+      "eval": "A",
+      "comment": "先行して伸びて1着。直線追い出し遅れるロスあるも内で足ためることはできた。",
+      "track": "東京ダ1400"
+    },
+    "decision": "keep",
+    "reason": "上位との差、スムーズさ、追出し遅れ、末脚の記載を確認。Aは僅差/外ロス/追出し遅れ等の評価余地あり、C/Dは伸び負けの留保を反映して据置。"
+  },
+  {
+    "id": "RG-106936cb04f1",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 11,
+    "original": {
+      "track": "中山ダ1800稍重",
+      "raceRef": {
+        "venue": "中山",
+        "trackCondition": "稍重",
+        "name": "3歳未勝利",
+        "track": "ダート1800",
+        "grade": "un",
+        "raceNumber": 1,
+        "surface": "ダート",
+        "date": "2025/4/12",
+        "r": 1,
+        "raceName": "3歳未勝利",
+        "distance": 1800,
+        "dayId": "day-2025-04-12"
+      },
+      "raceId": "race_day-2025-04-12_%E4%B8%AD%E5%B1%B1_1",
+      "eval": "A",
+      "comment": "スタート五分で中団から早めに仕掛けてのびて3着。スムーズな競馬も勝ち馬には完敗。ペース早くなく2着馬とは大きな差はないか。ペース上がっても対応できればチャンスありそう。",
+      "name": "未勝利",
+      "linkVerification": {
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "going"
+        ],
+        "verifiedAt": "2026-11-26T10:56:48.068Z",
+        "officialDate": "2025/4/12",
+        "officialFinish": 3,
+        "source": "jra-official-history",
+        "officialFieldSize": 14,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106639/D1"
+      }
+    },
+    "decision": "keep",
+    "reason": "上位との差、スムーズさ、追出し遅れ、末脚の記載を確認。Aは僅差/外ロス/追出し遅れ等の評価余地あり、C/Dは伸び負けの留保を反映して据置。"
+  },
+  {
+    "id": "RG-07e0ac0701a9",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 12,
+    "original": {
+      "eval": "D",
+      "linkVerification": {
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106639/D1",
+        "officialDate": "2025/3/16",
+        "verifiedAt": "2026-11-26T10:56:48.068Z",
+        "officialFieldSize": 16,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "going"
+        ],
+        "officialFinish": 5
+      },
+      "comment": "先行して伸びきれず5着。スムーズな競馬で上位と着差ある。",
+      "track": "中山ダ1800不良",
+      "raceId": "race_day-2025-03-16_%E4%B8%AD%E5%B1%B1_1",
+      "name": "未勝利",
+      "raceRef": {
+        "track": "ダート1800",
+        "date": "2025/3/16",
+        "raceNumber": 1,
+        "venue": "中山",
+        "surface": "ダート",
+        "grade": "un",
+        "r": 1,
+        "name": "3歳未勝利",
+        "distance": 1800,
+        "trackCondition": "不良",
+        "raceName": "3歳未勝利",
+        "dayId": "day-2025-03-16"
+      }
+    },
+    "decision": "keep",
+    "reason": "上位との差、スムーズさ、追出し遅れ、末脚の記載を確認。Aは僅差/外ロス/追出し遅れ等の評価余地あり、C/Dは伸び負けの留保を反映して据置。"
+  },
+  {
+    "id": "RG-8e70ea239289",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 13,
+    "original": {
+      "name": "3歳未勝利",
+      "raceId": "race_day-2025-03-01_%E4%B8%AD%E5%B1%B1_1",
+      "comment": "中団前目から伸びて2着。スムーズな競馬で前が競り合っている中一つ後ろで足ためれた。時計早くない。",
+      "linkVerification": {
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFieldSize": 15,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106639/D1",
+        "officialFinish": 2,
+        "officialDate": "2025/3/1",
+        "verifiedAt": "2026-11-26T10:56:48.068Z",
+        "source": "jra-official-history"
+      },
+      "track": "中山ダ1800",
+      "raceRef": {
+        "date": "2025/3/1",
+        "trackCondition": "良",
+        "name": "3歳未勝利",
+        "dayId": "day-2025-03-01",
+        "track": "ダート1800",
+        "raceName": "3歳未勝利",
+        "venue": "中山",
+        "raceNumber": 1,
+        "r": 1,
+        "grade": "un",
+        "distance": 1800,
+        "surface": "ダート"
+      },
+      "eval": "B"
+    },
+    "decision": "keep",
+    "reason": "上位との差、スムーズさ、追出し遅れ、末脚の記載を確認。Aは僅差/外ロス/追出し遅れ等の評価余地あり、C/Dは伸び負けの留保を反映して据置。"
+  },
+  {
+    "id": "RG-aaa5aada37d4",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 14,
+    "original": {
+      "linkVerification": {
+        "officialFieldSize": 16,
+        "source": "jra-official-history",
+        "officialDate": "2025/1/13",
+        "verifiedAt": "2026-11-26T10:56:48.068Z",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106639/D1",
+        "officialFinish": 7
+      },
+      "eval": "D",
+      "raceRef": {
+        "distance": 1800,
+        "track": "ダート1800",
+        "surface": "ダート",
+        "r": 3,
+        "date": "2025/1/13",
+        "venue": "中山",
+        "raceName": "3歳未勝利",
+        "grade": "un",
+        "name": "3歳未勝利",
+        "trackCondition": "良",
+        "raceNumber": 3,
+        "dayId": "day-2025-01-13"
+      },
+      "track": "中山ダ1800",
+      "raceId": "race_day-2025-01-13_%E4%B8%AD%E5%B1%B1_3",
+      "name": "3歳未勝利",
+      "comment": "中断前目から伸びきれず7着。ジリ足。"
+    },
+    "decision": "keep",
+    "reason": "上位との差、スムーズさ、追出し遅れ、末脚の記載を確認。Aは僅差/外ロス/追出し遅れ等の評価余地あり、C/Dは伸び負けの留保を反映して据置。"
+  },
+  {
+    "id": "RG-6b9a85a44035",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 15,
+    "original": {
+      "raceId": "race_day-2024-12-15_%E4%B8%AD%E5%B1%B1_2",
+      "eval": "C",
+      "comment": "スタート早くなく中団後ろから伸びきれず4着。直線時点で前と離れすぎていた。もう少し前につけたい。",
+      "raceRef": {
+        "r": 2,
+        "dayId": "day-2024-12-15",
+        "name": "2歳未勝利",
+        "grade": "un",
+        "raceName": "2歳未勝利",
+        "trackCondition": "良",
+        "surface": "ダート",
+        "venue": "中山",
+        "date": "2024/12/15",
+        "raceNumber": 2,
+        "track": "ダート1800",
+        "distance": 1800
+      },
+      "track": "中山ダ1800",
+      "linkVerification": {
+        "source": "jra-official-history",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106639/D1",
+        "verifiedAt": "2026-11-26T10:56:48.068Z",
+        "officialDate": "2024/12/15",
+        "officialFinish": 4,
+        "officialFieldSize": 16
+      },
+      "name": "2歳未勝利"
+    },
+    "decision": "keep",
+    "reason": "上位との差、スムーズさ、追出し遅れ、末脚の記載を確認。Aは僅差/外ロス/追出し遅れ等の評価余地あり、C/Dは伸び負けの留保を反映して据置。"
+  },
+  {
+    "id": "RG-ac0d49278075",
+    "horseName": "モーニングマジック",
+    "sourceIndex": 16,
+    "original": {
+      "track": "東京ダ1600",
+      "name": "新馬11/17",
+      "comment": "大きく出遅れて後方から伸びて3着。上位とは離されているが致命的な出遅れから巻き返した。スタート",
+      "eval": "B"
+    },
+    "decision": "keep",
+    "reason": "上位との差、スムーズさ、追出し遅れ、末脚の記載を確認。Aは僅差/外ロス/追出し遅れ等の評価余地あり、C/Dは伸び負けの留保を反映して据置。"
+  },
+  {
+    "id": "RG-7a82755d3610",
+    "horseName": "リトルエンジェル",
+    "sourceIndex": 0,
+    "original": {
+      "eval": "D",
+      "name": "3歳1勝クラス",
+      "track": "中山芝1800稍重",
+      "comment": "後方まま。"
+    },
+    "decision": "keep",
+    "reason": "後方まま/ジリ足のDを維持。位置取りだけで好走根拠を補完しない。"
+  },
+  {
+    "id": "RG-c0074a30f33c",
+    "horseName": "リトルエンジェル",
+    "sourceIndex": 1,
+    "original": {
+      "eval": "D",
+      "comment": "出遅れて後方から伸びきれず9着。後ろすぎたがジリ足。",
+      "name": "3歳1勝クラス",
+      "track": "中山芝1600"
+    },
+    "decision": "keep",
+    "reason": "後方まま/ジリ足のDを維持。位置取りだけで好走根拠を補完しない。"
+  },
+  {
+    "id": "RG-8d663d59b90e",
+    "horseName": "リトルエンジェル",
+    "sourceIndex": 2,
+    "original": {
+      "name": "2歳未勝利",
+      "comment": "中断後ろまま。ジリ足。",
+      "track": "東京芝1400",
+      "eval": "D"
+    },
+    "decision": "keep",
+    "reason": "後方まま/ジリ足のDを維持。位置取りだけで好走根拠を補完しない。"
+  },
+  {
+    "id": "RG-84557cc13500",
+    "horseName": "リトルエンジェル",
+    "sourceIndex": 3,
+    "original": {
+      "comment": "後方から伸びきれず8着。後ろすぎ。",
+      "name": "新馬2025/9/20",
+      "eval": "D",
+      "track": "中山芝1200"
+    },
+    "decision": "keep",
+    "reason": "後方まま/ジリ足のDを維持。位置取りだけで好走根拠を補完しない。"
+  }
+]
