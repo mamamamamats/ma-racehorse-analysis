@@ -1,13 +1,13 @@
 {
-  "run": "20261229-1500",
-  "report": "maintenance/historical-review-links/daily-maintenance/20261229-1500/README.md",
-  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261229-1500/grade-candidates.json",
-  "pendingGradeCandidates": 22,
+  "run": "20261230-0900",
+  "report": "maintenance/historical-review-links/daily-maintenance/20261230-0900/README.md",
+  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261230-0900/grade-candidates.json",
+  "pendingGradeCandidates": 23,
   "newPreparedReviews": 0,
   "nextBatch": "batch-108",
   "dbReads": 0,
   "dbWrites": 0,
-  "updatedAt": "2026-12-29T06:00:22.071608+00:00",
+  "updatedAt": "2026-12-30T00:01:43.274803+00:00",
   "lastGradeApprovalReport": "maintenance/review-grade-audit/20261219-runners-approved/README.md",
   "lastApplyRun": "20261229-1630",
   "applyReport": "maintenance/historical-review-links/daily-maintenance/20261228-1630/README.md",
@@ -100,7 +100,7 @@
     "maintenance/historical-review-links/daily-maintenance/20261228-1300/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261228-1500/grade-candidates.json"
   ],
-  "newGradeCandidates": 2,
+  "newGradeCandidates": 1,
   "applyHandoff": "New apply-ready0; saved25630; old pending5/2horses. Sportsnavi stage434 (new17), not official apply-ready. Grade pending20, public-original changed2 and Notion-edited2 held. DB0.",
   "lastApplyResult": "no-applicable-confirmed-links",
   "lastApplyDbReads": 0,
@@ -121,7 +121,7 @@
   "cachedOfficialHistories": "maintenance/historical-review-links/batch-102/official-histories.json",
   "officialAcquisitionResumed": true,
   "officialAcquisitionAutomationUpdatedAt": "2026-12-09T15:37:17.018345+00:00",
-  "nextPreparationScheduledAt": "2026-12-30T09:00:00+09:00",
+  "nextPreparationScheduledAt": "2026-12-30T11:00:00+09:00",
   "lastApplyDbErrors": 0,
   "lastApplySavedReviews": 0,
   "lastManualApplyReport": "maintenance/historical-review-links/daily-maintenance/20261218-manual-dec19/README.md",
@@ -147,7 +147,8 @@
     "maintenance/review-grade-audit/notion-approvals/run-KUX6xr/pending-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261229-0900/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261229-1100/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261229-1500/grade-candidates.json"
+    "maintenance/historical-review-links/daily-maintenance/20261229-1500/grade-candidates.json",
+    "maintenance/historical-review-links/daily-maintenance/20261230-0900/grade-candidates.json"
   ],
   "lastPublicScheduleRefresh": {
     "date": "2026/12/13",
@@ -197,8 +198,8 @@
   "latestSourceInvestigation": "maintenance/historical-review-links/daily-maintenance/20261220-source-investigation/README.md",
   "preferredHistorySource": "sportsnavi",
   "sourcePolicy": "スポーツナビ優先。取得可能な馬から準備し、取得元を区別。拒否時は同一サイトを反復しない。",
-  "sportsnaviPreparationReport": "maintenance/historical-review-links/daily-maintenance/20261229-1500/README.md",
-  "nextSportsnaviHorseQueue": "maintenance/historical-review-links/daily-maintenance/20261229-1500/next-horses.json",
+  "sportsnaviPreparationReport": "maintenance/historical-review-links/daily-maintenance/20261230-0900/README.md",
+  "nextSportsnaviHorseQueue": "maintenance/historical-review-links/daily-maintenance/20261230-0900/next-horses.json",
   "preparationAutomationSourcePolicyUpdated": true,
   "lastManualGradeApprovalReport": "maintenance/review-grade-audit/20261227-twenty-approved/README.md",
   "approvedUnappliedGradeFile": "maintenance/review-grade-audit/20261227-twenty-approved/approved-unapplied.json",
@@ -219,8 +220,8 @@
     "RG-e9afeb8e08fd",
     "RG-5e029451c094"
   ],
-  "stagedUnlinkedReviewsCumulative": 450,
-  "sportsnaviLastAccessStatus": "4 HTTP200; 2 saved result pages reused; no retries",
+  "stagedUnlinkedReviewsCumulative": 462,
+  "sportsnaviLastAccessStatus": "3 HTTP200 profiles; 3 saved result cases reused; no retries",
   "officialAccessPreviousStatus": "HTTP403-this-run-additional-fetches-stopped",
   "lastApplyReport": "maintenance/historical-review-links/daily-maintenance/20261229-1630/README.md"
 }

@@ -1,0 +1,300 @@
+{
+  "source": "sportsnavi",
+  "horseName": "クールフィールド",
+  "title": "競馬 - クールフィールド データベース - スポーツナビ",
+  "complete": false,
+  "status": "raw-extracted-requires-coverage-and-result-check",
+  "headers": [
+    {
+      "text": "日付",
+      "links": []
+    },
+    {
+      "text": "レース",
+      "links": []
+    },
+    {
+      "text": "着順",
+      "links": []
+    },
+    {
+      "text": "馬番",
+      "links": []
+    },
+    {
+      "text": "騎手(斤量)",
+      "links": []
+    },
+    {
+      "text": "人気(オッズ)",
+      "links": []
+    },
+    {
+      "text": "馬体重",
+      "links": []
+    },
+    {
+      "text": "タイム差",
+      "links": []
+    },
+    {
+      "text": "通過順位上3F",
+      "links": []
+    }
+  ],
+  "rows": [
+    [
+      {
+        "text": "2026/05/16",
+        "links": []
+      },
+      {
+        "text": "未勝利 新潟 芝1000m 16頭",
+        "links": [
+          "/keiba/race/index/2604010506"
+        ]
+      },
+      {
+        "text": "中止",
+        "links": []
+      },
+      {
+        "text": "14",
+        "links": []
+      },
+      {
+        "text": "荻野 極(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01160/"
+        ]
+      },
+      {
+        "text": "4(8.5)",
+        "links": []
+      },
+      {
+        "text": "440(+2)",
+        "links": []
+      },
+      {
+        "text": "",
+        "links": []
+      },
+      {
+        "text": "-",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/01/12",
+        "links": []
+      },
+      {
+        "text": "未勝利 中山 ダ1200m 16頭",
+        "links": [
+          "/keiba/race/index/2606010501"
+        ]
+      },
+      {
+        "text": "14",
+        "links": []
+      },
+      {
+        "text": "13",
+        "links": []
+      },
+      {
+        "text": "石橋 脩(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01077/"
+        ]
+      },
+      {
+        "text": "8(64.4)",
+        "links": []
+      },
+      {
+        "text": "438(-4)",
+        "links": []
+      },
+      {
+        "text": "1:15.4(+2.6)",
+        "links": []
+      },
+      {
+        "text": "05-0840.0",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/12/21",
+        "links": []
+      },
+      {
+        "text": "未勝利 中山 ダ1200m 16頭",
+        "links": [
+          "/keiba/race/index/2506050601"
+        ]
+      },
+      {
+        "text": "4",
+        "links": []
+      },
+      {
+        "text": "7",
+        "links": []
+      },
+      {
+        "text": "石橋 脩(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01077/"
+        ]
+      },
+      {
+        "text": "5(8.6)",
+        "links": []
+      },
+      {
+        "text": "442(+2)",
+        "links": []
+      },
+      {
+        "text": "1:12.5(+1.2)",
+        "links": []
+      },
+      {
+        "text": "03-0337.8",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/12/13",
+        "links": []
+      },
+      {
+        "text": "未勝利 中山 ダ1200m 14頭",
+        "links": [
+          "/keiba/race/index/2506050301"
+        ]
+      },
+      {
+        "text": "4",
+        "links": []
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "石橋 脩(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01077/"
+        ]
+      },
+      {
+        "text": "8(91.4)",
+        "links": []
+      },
+      {
+        "text": "440(0)",
+        "links": []
+      },
+      {
+        "text": "1:14.3(+0.8)",
+        "links": []
+      },
+      {
+        "text": "03-0439.8",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/10/11",
+        "links": []
+      },
+      {
+        "text": "未勝利 東京 ダ1300m 16頭",
+        "links": [
+          "/keiba/race/index/2505040302"
+        ]
+      },
+      {
+        "text": "11",
+        "links": []
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "石橋 脩(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01077/"
+        ]
+      },
+      {
+        "text": "8(34.9)",
+        "links": []
+      },
+      {
+        "text": "440(0)",
+        "links": []
+      },
+      {
+        "text": "1:22.5(+2.4)",
+        "links": []
+      },
+      {
+        "text": "16-1338.4",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/09/20",
+        "links": []
+      },
+      {
+        "text": "新馬 中山 芝1200m 11頭",
+        "links": [
+          "/keiba/race/index/2506040604"
+        ]
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "10",
+        "links": []
+      },
+      {
+        "text": "石田 拓郎(▲52.0)",
+        "links": [
+          "/keiba/directory/jockey/01203/"
+        ]
+      },
+      {
+        "text": "4(7.6)",
+        "links": []
+      },
+      {
+        "text": "440",
+        "links": []
+      },
+      {
+        "text": "1:11.7(+2.6)",
+        "links": []
+      },
+      {
+        "text": "07-0835.4",
+        "links": []
+      }
+    ]
+  ],
+  "rowCount": 6
+}
