@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-d51c6cad0291",
+      "horseName": "ダンシングドール",
+      "sourceIndex": 5,
+      "original": {
+        "raceId": "race_day-2026-02-01_%E4%BA%AC%E9%83%BD_6",
+        "name": "1勝クラス",
+        "track": "京都ダ1400",
+        "raceRef": {
+          "raceNumber": 6,
+          "date": "2026/2/1",
+          "grade": "1s",
+          "track": "ダート1400",
+          "name": "3歳1勝クラス",
+          "r": 6,
+          "raceName": "3歳1勝クラス",
+          "distance": 1400,
+          "dayId": "day-2026-02-01",
+          "venue": "京都",
+          "surface": "ダート",
+          "trackCondition": "良"
+        },
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 4,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106127/59",
+          "officialDate": "2026/2/1",
+          "officialFieldSize": 16,
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-27T05:08:57.516Z",
+          "officialGoing": "良"
+        },
+        "comment": "後方から伸びきれず4着。直線時点で流石に後ろすぎた。足使えているが展開待ち",
+        "eval": "C"
+      },
+      "proposedGrade": "B",
+      "reason": "後方から4着で直線時点の位置が後ろすぎた一方、足は使えていると明記。展開待ちの課題は残すが、明確な伸び負けより位置取りの影響が中心と読めるためCよりBを提案。短文のため承認待ち。",
+      "confidence": "中"
+    }
+  ]
+}

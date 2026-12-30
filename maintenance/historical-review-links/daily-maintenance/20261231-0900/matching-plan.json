@@ -1,0 +1,86 @@
+{
+  "report": {
+    "masterExportedAt": "2026-12-30T15:03:05.656Z",
+    "officialHorses": 2,
+    "updates": 0,
+    "counts": {
+      "no-official-match": 2,
+      "missing-app-race": 1,
+      "official-history-not-current": 3
+    }
+  },
+  "updates": [],
+  "cases": [
+    {
+      "horse": "クランフォード",
+      "index": 0,
+      "run": {
+        "comment": "スタートよく先行して粘れず16着。逃げれずハイペースの展開向かず。距離も長いか",
+        "name": "アイルランドT",
+        "track": "東京芝1800",
+        "eval": "D"
+      },
+      "status": "no-official-match",
+      "candidateDates": []
+    },
+    {
+      "horse": "クランフォード",
+      "index": 4,
+      "run": {
+        "track": "京都芝1600",
+        "comment": "行き足ついて先行して伸びきれず12着。内をロスなく走れてジリ足。大逃げ馬がおり後続はどスローペースの展開。持続力展開の方が合う？1400で見直し",
+        "eval": "D",
+        "name": "睦月S"
+      },
+      "status": "missing-app-race",
+      "candidateDates": [
+        "2026/1/24"
+      ]
+    },
+    {
+      "horse": "クランフォード",
+      "index": 8,
+      "run": {
+        "eval": "D",
+        "track": "京都芝1400",
+        "comment": "スタートよく先行して伸びきれず13着。外差し有利の馬場と展開が向いていないため評価を下げる必要はないが重賞ではハマる必要ありか。OPから出直し",
+        "name": "スワンS"
+      },
+      "status": "no-official-match",
+      "candidateDates": []
+    },
+    {
+      "horse": "ダンシングドール",
+      "index": 4,
+      "run": {
+        "eval": "B",
+        "comment": "中団後方から伸びきれず9着。どスローペースの展開が向かず後ろすぎた。この馬の足は使えていたがダートの方が伸びがいい？",
+        "track": "阪神芝1600",
+        "name": "チューリップ賞"
+      },
+      "status": "official-history-not-current"
+    },
+    {
+      "horse": "ダンシングドール",
+      "index": 9,
+      "run": {
+        "name": "2歳未勝利",
+        "track": "中京芝1600",
+        "comment": "先行してズルズル後退。伸びにかける。時計早かった？",
+        "eval": "C"
+      },
+      "status": "official-history-not-current"
+    },
+    {
+      "horse": "ダンシングドール",
+      "index": 10,
+      "run": {
+        "track": "中京芝1600",
+        "name": "新馬2025/8/2",
+        "eval": "B",
+        "comment": "後方から伸びて3着。スローペースで位置悪かった。スタート改善必須。"
+      },
+      "status": "official-history-not-current"
+    }
+  ]
+}

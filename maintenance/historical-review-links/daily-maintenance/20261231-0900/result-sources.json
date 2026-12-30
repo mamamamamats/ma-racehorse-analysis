@@ -1,0 +1,170 @@
+[
+  {
+    "source": "sportsnavi",
+    "horseName": "クランフォード",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2605040411",
+    "historyFile": "horse-1.json",
+    "historyRow": [
+      {
+        "text": "2026/10/11",
+        "links": []
+      },
+      {
+        "text": "アイル GII 東京 芝1800m 16頭",
+        "links": [
+          "/keiba/race/index/2605040411"
+        ]
+      },
+      {
+        "text": "16",
+        "links": []
+      },
+      {
+        "text": "4",
+        "links": []
+      },
+      {
+        "text": "菊沢 一樹(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01161/"
+        ]
+      },
+      {
+        "text": "14(74.6)",
+        "links": []
+      },
+      {
+        "text": "470(-2)",
+        "links": []
+      },
+      {
+        "text": "1:46.4(+2.0)",
+        "links": []
+      },
+      {
+        "text": "01-02-0236.0",
+        "links": []
+      }
+    ],
+    "observedAt": "2026-12-30T23:55:58.827331+00:00",
+    "reused": {
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261221-0900/ireland-index.html.gz",
+      "sourceRequestRecord": "maintenance/historical-review-links/daily-maintenance/20261221-0900/requests.json",
+      "url": "https://sports.yahoo.co.jp/keiba/race/index/2605040411",
+      "sha256": "8cfc8c1efe66142175b27783f4aff45646bf682a57516c97aa6fba0a6f61f72a"
+    },
+    "status": 200,
+    "file": "maintenance/historical-review-links/daily-maintenance/20261221-0900/ireland-index.html.gz"
+  },
+  {
+    "source": "sportsnavi",
+    "horseName": "ジーティーラピッド",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2405050604",
+    "historyFile": "horse-2.json",
+    "historyRow": [
+      {
+        "text": "2024/11/17",
+        "links": []
+      },
+      {
+        "text": "新馬 東京 ダ1600m 16頭",
+        "links": [
+          "/keiba/race/index/2405050604"
+        ]
+      },
+      {
+        "text": "10",
+        "links": []
+      },
+      {
+        "text": "14",
+        "links": []
+      },
+      {
+        "text": "丸田 恭介(56.0)",
+        "links": [
+          "/keiba/directory/jockey/01117/"
+        ]
+      },
+      {
+        "text": "12(64.9)",
+        "links": []
+      },
+      {
+        "text": "464",
+        "links": []
+      },
+      {
+        "text": "1:42.0(+2.6)",
+        "links": []
+      },
+      {
+        "text": "02-0239.4",
+        "links": []
+      }
+    ],
+    "observedAt": "2026-12-30T23:55:58.854132+00:00",
+    "reused": {
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-3.html.gz",
+      "sourceRequestRecord": "maintenance/historical-review-links/daily-maintenance/20261229-0900/requests.json",
+      "url": "https://sports.yahoo.co.jp/keiba/race/index/2405050604",
+      "sha256": "a86bbc926b96aa179e789771a0c510c73dae5c0db887c69f3c44751e0343f19d"
+    },
+    "status": 200,
+    "file": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-3.html.gz"
+  },
+  {
+    "source": "sportsnavi",
+    "horseName": "ダンシングドール",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2607040602",
+    "historyFile": "horse-3.json",
+    "historyRow": [
+      {
+        "text": "2026/12/20",
+        "links": []
+      },
+      {
+        "text": "3歳上 中京 ダ1400m 16頭",
+        "links": [
+          "/keiba/race/index/2607040602"
+        ]
+      },
+      {
+        "text": "3",
+        "links": []
+      },
+      {
+        "text": "3",
+        "links": []
+      },
+      {
+        "text": "森田 誠也(▲52.0)",
+        "links": [
+          "/keiba/directory/jockey/01222/"
+        ]
+      },
+      {
+        "text": "3(5.9)",
+        "links": []
+      },
+      {
+        "text": "478(-2)",
+        "links": []
+      },
+      {
+        "text": "1:24.9(+0.2)",
+        "links": []
+      },
+      {
+        "text": "06-0437.3",
+        "links": []
+      }
+    ],
+    "observedAt": "2026-12-30T23:55:58.862086+00:00",
+    "status": 200,
+    "finalUrl": "https://sports.yahoo.co.jp/keiba/race/result/2607040602",
+    "file": "result-3.html.gz",
+    "sha256": "0997f2019824a05ab11b26e492e7f0c9d423678959dae220b0465d2fcadb4870",
+    "fetchedAt": "2026-12-30T23:55:58.862086+00:00"
+  }
+]

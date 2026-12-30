@@ -1,0 +1,76 @@
+{
+  "candidatesToRegister": [
+    {
+      "id": "RG-d51c6cad0291",
+      "horseName": "ダンシングドール",
+      "original": {
+        "raceId": "race_day-2026-02-01_%E4%BA%AC%E9%83%BD_6",
+        "name": "1勝クラス",
+        "track": "京都ダ1400",
+        "raceRef": {
+          "raceNumber": 6,
+          "date": "2026/2/1",
+          "grade": "1s",
+          "track": "ダート1400",
+          "name": "3歳1勝クラス",
+          "r": 6,
+          "raceName": "3歳1勝クラス",
+          "distance": 1400,
+          "dayId": "day-2026-02-01",
+          "venue": "京都",
+          "surface": "ダート",
+          "trackCondition": "良"
+        },
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 4,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106127/59",
+          "officialDate": "2026/2/1",
+          "officialFieldSize": 16,
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-27T05:08:57.516Z",
+          "officialGoing": "良"
+        },
+        "comment": "後方から伸びきれず4着。直線時点で流石に後ろすぎた。足使えているが展開待ち",
+        "eval": "C"
+      },
+      "proposedGrade": "B",
+      "reason": "後方から4着で直線時点の位置が後ろすぎた一方、足は使えていると明記。展開待ちの課題は残すが、明確な伸び負けより位置取りの影響が中心と読めるためCよりBを提案。短文のため承認待ち。",
+      "confidence": "中",
+      "contentSha256": "21961ada858ce474839b3ccf67582f39af5b88a5674b5ea6aaec03c94f8193b7",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261231-0900/grade-candidates.json"
+    }
+  ],
+  "createPages": {
+    "parent": {
+      "data_source_id": "collection://443814eb-f369-81ad-b7c2-000b2dc60ad6"
+    },
+    "pages": [
+      {
+        "properties": {
+          "候補": "ダンシングドール｜1勝クラス C→B",
+          "候補ID": "RG-d51c6cad0291",
+          "馬名": "ダンシングドール",
+          "対象レース": "1勝クラス",
+          "コース": "京都ダ1400",
+          "現在評価": "C",
+          "提案評価": "B",
+          "回顧原文": "後方から伸びきれず4着。直線時点で流石に後ろすぎた。足使えているが展開待ち",
+          "理由": "後方から4着で直線時点の位置が後ろすぎた一方、足は使えていると明記。展開待ちの課題は残すが、明確な伸び負けより位置取りの影響が中心と読めるためCよりBを提案。短文のため承認待ち。",
+          "確信度": "中",
+          "内容SHA256": "21961ada858ce474839b3ccf67582f39af5b88a5674b5ea6aaec03c94f8193b7",
+          "承認してDB更新": "__NO__",
+          "反映状態": "承認待ち",
+          "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261231-0900/grade-candidates.json"
+        },
+        "content": "## 回顧原文\n\n後方から伸びきれず4着。直線時点で流石に後ろすぎた。足使えているが展開待ち\n\n## 提案\n\nC → B\n\n後方から4着で直線時点の位置が後ろすぎた一方、足は使えていると明記。展開待ちの課題は残すが、明確な伸び負けより位置取りの影響が中心と読めるためCよりBを提案。短文のため承認待ち。"
+      }
+    ]
+  }
+}

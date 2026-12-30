@@ -1,0 +1,98 @@
+[
+  {
+    "horseName": "クランフォード",
+    "source": "sportsnavi",
+    "date": "2026/10/11",
+    "venue": "東京",
+    "r": 11,
+    "formalRaceName": "アイルランドトロフィー GII",
+    "surface": "芝",
+    "distance": 1800,
+    "going": "良",
+    "num": 4,
+    "finish": 16,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "アイルランドT",
+        "track": "芝1800",
+        "matchingHorseRows": [
+          {
+            "frame": 2,
+            "name": "クランフォード",
+            "num": 4
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20261221-0900/ireland-index.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2605040411",
+    "rawSha256": "8cfc8c1efe66142175b27783f4aff45646bf682a57516c97aa6fba0a6f61f72a",
+    "status": "third-party-held-not-apply-ready"
+  },
+  {
+    "horseName": "ジーティーラピッド",
+    "source": "sportsnavi",
+    "date": "2024/11/17",
+    "venue": "東京",
+    "r": 4,
+    "formalRaceName": "サラ系2歳新馬",
+    "surface": "ダート",
+    "distance": 1600,
+    "going": "良",
+    "num": 14,
+    "finish": 10,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "2歳新馬",
+        "track": "ダート1600",
+        "matchingHorseRows": [
+          {
+            "frame": 7,
+            "num": 14,
+            "name": "ジーティーラピッド"
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-3.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2405050604",
+    "rawSha256": "a86bbc926b96aa179e789771a0c510c73dae5c0db887c69f3c44751e0343f19d",
+    "status": "third-party-held-not-apply-ready"
+  },
+  {
+    "horseName": "ダンシングドール",
+    "source": "sportsnavi",
+    "date": "2026/12/20",
+    "venue": "中京",
+    "r": 2,
+    "formalRaceName": "サラ系3歳上500万円以下",
+    "surface": "ダート",
+    "distance": 1400,
+    "going": "稍重",
+    "num": 3,
+    "finish": 3,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "3歳以上1勝クラス",
+        "track": "ダ1400稍重",
+        "matchingHorseRows": [
+          {
+            "frame": 2,
+            "name": "ダンシングドール",
+            "num": 3
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20261231-0900/result-3.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2607040602",
+    "rawSha256": "0997f2019824a05ab11b26e492e7f0c9d423678959dae220b0465d2fcadb4870",
+    "status": "third-party-held-not-apply-ready"
+  }
+]

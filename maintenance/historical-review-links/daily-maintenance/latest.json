@@ -1,13 +1,13 @@
 {
-  "run": "20261230-1612",
-  "report": "maintenance/historical-review-links/daily-maintenance/20261230-1612/README.md",
-  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261230-1612/grade-candidates.json",
-  "pendingGradeCandidates": 26,
+  "run": "20261231-0900",
+  "report": "maintenance/historical-review-links/daily-maintenance/20261231-0900/README.md",
+  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20261231-0900/grade-candidates.json",
+  "pendingGradeCandidates": 27,
   "newPreparedReviews": 0,
   "nextBatch": "batch-108",
   "dbReads": 0,
   "dbWrites": 0,
-  "updatedAt": "2026-12-30T07:13:04.981255+00:00",
+  "updatedAt": "2026-12-30T23:56:17.194053+00:00",
   "lastGradeApprovalReport": "maintenance/review-grade-audit/20261219-runners-approved/README.md",
   "lastApplyRun": "20261230-1630",
   "applyReport": "maintenance/historical-review-links/daily-maintenance/20261228-1630/README.md",
@@ -121,7 +121,7 @@
   "cachedOfficialHistories": "maintenance/historical-review-links/batch-102/official-histories.json",
   "officialAcquisitionResumed": true,
   "officialAcquisitionAutomationUpdatedAt": "2026-12-09T15:37:17.018345+00:00",
-  "nextPreparationScheduledAt": "2026-12-31T09:00:00+09:00",
+  "nextPreparationScheduledAt": "2026-12-31T11:00:00+09:00",
   "lastApplyDbErrors": 0,
   "lastApplySavedReviews": 0,
   "lastManualApplyReport": "maintenance/historical-review-links/daily-maintenance/20261218-manual-dec19/README.md",
@@ -151,7 +151,8 @@
     "maintenance/historical-review-links/daily-maintenance/20261230-0900/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261230-1100/grade-candidates.json",
     "maintenance/historical-review-links/daily-maintenance/20261230-1300/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261230-1612/grade-candidates.json"
+    "maintenance/historical-review-links/daily-maintenance/20261230-1612/grade-candidates.json",
+    "maintenance/historical-review-links/daily-maintenance/20261231-0900/grade-candidates.json"
   ],
   "lastPublicScheduleRefresh": {
     "date": "2026/12/13",
@@ -201,8 +202,8 @@
   "latestSourceInvestigation": "maintenance/historical-review-links/daily-maintenance/20261220-source-investigation/README.md",
   "preferredHistorySource": "sportsnavi",
   "sourcePolicy": "スポーツナビ優先。取得可能な馬から準備し、取得元を区別。拒否時は同一サイトを反復しない。",
-  "sportsnaviPreparationReport": "maintenance/historical-review-links/daily-maintenance/20261230-1612/README.md",
-  "nextSportsnaviHorseQueue": "maintenance/historical-review-links/daily-maintenance/20261230-1612/next-horses.json",
+  "sportsnaviPreparationReport": "maintenance/historical-review-links/daily-maintenance/20261231-0900/README.md",
+  "nextSportsnaviHorseQueue": "maintenance/historical-review-links/daily-maintenance/20261231-0900/next-horses.json",
   "preparationAutomationSourcePolicyUpdated": true,
   "lastManualGradeApprovalReport": "maintenance/review-grade-audit/20261227-twenty-approved/README.md",
   "approvedUnappliedGradeFile": "maintenance/review-grade-audit/20261227-twenty-approved/approved-unapplied.json",
@@ -223,8 +224,8 @@
     "RG-e9afeb8e08fd",
     "RG-5e029451c094"
   ],
-  "stagedUnlinkedReviewsCumulative": 490,
-  "sportsnaviLastAccessStatus": "1 HTTP200 profile; 1 saved result reused; no retries",
+  "stagedUnlinkedReviewsCumulative": 499,
+  "sportsnaviLastAccessStatus": "4 HTTP200; 2 saved result cases reused; no retries",
   "officialAccessPreviousStatus": "HTTP403-this-run-additional-fetches-stopped",
   "lastApplyReport": "maintenance/historical-review-links/daily-maintenance/20261230-1630/README.md"
 }
