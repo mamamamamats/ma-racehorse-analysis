@@ -93,11 +93,25 @@ test('value marks can move off the score leader without modifying scores or rank
  assert.equal(marks.get(4),'▲');
  assert.equal(marks.get(6),'☆');
  assert.equal(JSON.stringify(runners),original);
- assert.equal(S.valueMarks({runners,tickets},()=>undefined),null);
+ const fallback=S.valueMarks({runners,tickets},()=>undefined);
+ assert.deepEqual([...fallback.values()],['◎','○','▲','△']);
 });
 test('marked axes and outsider enter combinations while score order is preserved',()=>{
  const marked={...rec,runners:rec.runners.map((h,i)=>({...h,mark:['○','△','◎','▲','☆'][i]}))};
  const s=S.shapes(marked,{useMarks:true});
  assert.deepEqual(s.axes,[3,1,4]);
  assert.ok(s.groups.some(g=>g.family==='one-axis'&&g.anchors[0].num===3&&g.tickets.some(t=>t.nums.includes(5))));
+});
+test('▲ ignores tiny win chances and △ includes qualified partners beyond seventh',()=>{
+ const runners=[.22,.19,.14,.13,.11,.10,.07,.03,.01].map((p,i)=>({num:i+1,score:10-i,winProbability:p,top3Probability:p*2.5}));
+ const tickets=runners.map(h=>({type:'win',nums:[h.num],probability:h.winProbability}));
+ for(let i=2;i<=9;i++)tickets.push({type:'wide',nums:[1,i],probability:.1});
+ const marks=S.valueMarks({runners,tickets},t=>t.type==='wide'?11:t.nums[0]===6?16:t.nums[0]===9?300:1);
+ assert.equal(marks.get(6),'▲');
+ assert.equal(marks.get(9),'☆');
+ assert.equal(marks.get(8),'△');
+ assert.ok([...marks.values()].filter(m=>m==='△').length>2);
+ const low=S.valueMarks({runners,tickets},t=>t.nums[0]===9?300:1);
+ assert.equal(low.get(3),'▲');
+ assert.equal(low.get(9),'☆');
 });

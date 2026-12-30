@@ -31,18 +31,21 @@ function valueMarks(rec,estimate){
   return horse;
  }
  const eligible=main.filter(h=>h.value!=null);
- if(eligible.length<2)return null;
+
  const maxValue=Math.max(...eligible.map(h=>h.value));
- const first=take('◎',eligible,h=>{
+ const first=take('◎',eligible.length>=2&&maxValue>0?eligible:[],h=>{
   const chance=h.top3Probability/main[0].top3Probability,value=h.value/maxValue;
   return 2*chance*value/(chance+value);
- });
+ })||take('◎',main,h=>h.top3Probability);
  const second=take('○',main,h=>h.top3Probability);
- const third=take('▲',main,h=>h.winEV*Math.sqrt(h.winProbability));
+ // Only let price influence ▲ above both probability floors.
+ const contenders=metrics.filter(h=>h.winProbability>=.08&&h.top3Probability>=.20&&h.winEV>=1.10);
+ const third=take('▲',contenders,h=>h.winEV*Math.sqrt(h.winProbability))
+  ||take('▲',metrics,h=>h.winProbability);
  const axes=[first,second,third].filter(Boolean);
- function partner(h){
+ function pairValue(h){
   const pairs=h.pairs.filter(t=>axes.some(a=>t.nums.includes(a.num)));
-  return pairs.length?avg(pairs.map(t=>t.ev))*Math.sqrt(h.top3Probability):NaN;
+  return pairs.length?avg(pairs.map(t=>t.ev)):NaN;
  }
  // An outsider needs a specific value case for a win or a high-paying
  // combination with a principal pick. Do not assign a star by rank alone.
@@ -56,13 +59,18 @@ function valueMarks(rec,estimate){
   if(finite(odds)&&odds>=10&&odds*t.probability>1)
    outsider.set(other[0],Math.max(outsider.get(other[0]),Math.min(2,odds*t.probability)));
  }
+ // Reserve one partner before considering an optional outsider.
+ const partner=h=>pairValue(h)*Math.sqrt(h.top3Probability);
+ take('△',metrics,partner)||take('△',metrics,h=>h.top3Probability);
  take('☆',metrics.filter(h=>outsider.get(h.num)>0),h=>outsider.get(h.num));
- for(let i=0;i<2;i++)take('△',metrics.slice(0,7),partner);
+ for(const h of metrics){
+  if(!marks.has(h.num)&&pairValue(h)>=1)marks.set(h.num,'△');
+ }
  return marks;
 }
 function shapes(rec,{includeTrio=true,includeCombined=false,useMarks=false}={}){
  if(rec.held)return {groups:[],pool:[],axes:[]};const known=rec.runners.filter(h=>h.score!==null&&h.num!==null).sort((a,b)=>b.score-a.score||a.num-b.num),threshold=known[Math.min(4,known.length-1)]?.score,pool=known.filter(h=>h.score>=threshold-1e-9);if(pool.length>6)return {groups:[],pool:[],axes:[],held:'候補境界の同点が多いため保留'};
- const marked=useMarks?['◎','○','▲','△','☆'].flatMap(mark=>known.filter(h=>h.mark===mark)):[];
+ const marked=useMarks?['◎','○','▲','☆','△'].flatMap(mark=>known.filter(h=>h.mark===mark)):[];
  if(marked.length)pool.splice(0,pool.length,...[...new Set([...marked,...pool])].slice(0,6));
  const axes=marked.length?marked.filter(h=>['◎','○','▲'].includes(h.mark)):known.slice(0,2).filter(h=>known.filter(x=>Math.abs(x.score-h.score)<1e-9).length===1),tickets=new Map(rec.tickets.map(t=>[key(t),t])),groups=[],seen=new Set();
  function ticket(type,nums){return tickets.get(key({type,nums}));}

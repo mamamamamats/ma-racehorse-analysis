@@ -13,7 +13,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
   document.querySelectorAll('[data-value-race]').forEach(el=>{
    if(el.dataset.valueRace!==String(context.raceId))return;
    el.textContent=el.dataset.valueNum?currentMarks.get(+el.dataset.valueNum)||'':
-    '◎ 確率と期待値のバランス　○ 3着内重視　▲ 単勝候補　△ 相手　☆ 穴候補';
+    '◎ 確率と期待値のバランス　○ 3着内重視　▲ 勝率と単勝妙味　△ 相手　☆ 穴候補';
   });
  }
  function prepare(r){
@@ -37,7 +37,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
  function triplePool(){
   const sorted=rec.runners.filter(h=>h.num!=null&&h.score!=null).sort((a,b)=>b.score-a.score||a.num-b.num);
   if(!currentMarks)return sorted.slice(0,7).map(h=>h.num);
-  const marked=['◎','○','▲','△','☆'].flatMap(mark=>sorted.filter(h=>h.mark===mark));
+  const marked=['◎','○','▲','☆','△'].flatMap(mark=>sorted.filter(h=>h.mark===mark));
   return [...new Set([...marked,...sorted])].slice(0,7).map(h=>h.num);
  }
  function tripleOptions(){
