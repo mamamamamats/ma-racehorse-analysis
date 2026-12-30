@@ -22,13 +22,28 @@ test('ordered bets respect finishing order and sum over unrestricted places',()=
   }
  }
 });
-test('win market uses recent finishes consistently and leaves place unchanged',()=>{
+test('win market uses recent finishes consistently and preserves the legacy fallback',()=>{
  const entry=require('../estimated-payout-catalog.json').models['shared-six-v2'].win;
  const field=rows.map((h,i)=>({...h,score:4,recentReviews:[{evaluation:'B',comment:(i+1)+'着。'}]}));
  const price=n=>M.estimate(field,[n],entry,'win').central;
  assert.ok(price(1)<price(4));
  const saved=field.map(({recentReviews:[r],...h})=>({...h,recentForm:{races:[{eval:r.evaluation,comment:r.comment}]}}));
  assert.equal(M.estimate(saved,[1],entry,'win').central,price(1));
- assert.deepEqual(M.estimate(field,[1],entry,'place'),M.estimate(field,[1],entry));
+ assert.deepEqual(M.estimate(rows,[1],entry,'place'),M.estimate(rows,[1],entry));
  assert.ok(Math.abs(field.reduce((s,h)=>s+.8/price(h.num),0)-1)<.03);
+});
+test('market estimates respect finish order and recent form for all six payout types',()=>{
+ const entries=require('../estimated-payout-catalog.json').models['shared-six-v2'];
+ const field=rows.map(h=>({...h,recentReviews:[{evaluation:'B',comment:'5着。'}]}));
+ for(const type of ['place','wide','quinella','exacta','trio','trifecta']){
+  const ns=[1,2,3].slice(0,type==='place'?1:type.startsWith('tri')?3:2);
+  const estimate=nums=>M.estimate(field,nums,entries[type],type);
+  const a=estimate(ns),b=estimate([...ns].reverse());
+  assert.ok(a.low<=a.central&&a.central<=a.high&&!a.actualOdds);
+  assert.equal(a.central!==b.central,['exacta','trifecta'].includes(type));
+  field[0].recentReviews[0].comment='1着。';
+  assert.ok(estimate(ns).central<a.central,type);
+  field[0].recentReviews[0].comment='5着。';
+  assert.ok(estimate([99]).held);
+ }
 });

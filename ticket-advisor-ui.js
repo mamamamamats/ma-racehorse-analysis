@@ -504,7 +504,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
    <label>的中時最低回収率 <select id="ta-floor" onchange="TicketAdvisorUI.floor(this.value)">${[100,150,200,250,300,350,400,450,500].map(n=>`<option value="${n}" ${n===minReturn?'selected':''}>${n}%</option>`).join('')}</select></label>
    <datalist id="ta-targets">${[100,110,120,130,150,200,250,300,400,500].map(x=>'<option value="'+x+'"></option>').join('')}</datalist></div>
    <p class="ta-help">1点以上当たる全着順で、同時的中分を含む払戻合計を購入総額と比較します。全点外れは0円です。</p>
-   <p class="ta-help"><b>推定オッズ</b> は、単勝では過去の確定単勝オッズと各馬のスコア・近3走から、他の券種では過去の的中配当から推定します。特に馬単・三連単は推定誤差が大きいため、実オッズでご確認ください。</p>
+   <p class="ta-help"><b>推定オッズ</b> は、各馬のスコアと近3走の着順・評価から人気を予測し、単勝は過去の確定オッズ、他の券種は券種別の的中配当をもとに算出します。特に馬単・三連単は推定誤差が大きいため、実オッズでご確認ください。</p>
    ${picker()}<h4>購入予定</h4><div id="ta-total" style="white-space:pre-line" aria-live="polite"></div>
    <div id="ta-risk"></div>
    <button type="button" class="ta-action" onclick="TicketAdvisorUI.optimize()">全点を残して予算を自動配分</button>
