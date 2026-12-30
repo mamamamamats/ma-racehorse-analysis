@@ -1,0 +1,57 @@
+{
+  "report": {
+    "masterExportedAt": "2026-12-29T14:59:33.392Z",
+    "officialHorses": 1,
+    "updates": 0,
+    "counts": {
+      "generic-without-own-finish": 2,
+      "ambiguous-official-races": 1
+    }
+  },
+  "updates": [],
+  "cases": [
+    {
+      "horse": "ルグランシャリオ",
+      "index": 0,
+      "run": {
+        "track": "中京ダ1800稍重",
+        "name": "1勝クラス",
+        "eval": "D",
+        "comment": "逃げて粘れず。負けすぎ"
+      },
+      "status": "generic-without-own-finish",
+      "candidateDates": [
+        "2025/12/14"
+      ]
+    },
+    {
+      "horse": "ルグランシャリオ",
+      "index": 2,
+      "run": {
+        "name": "1勝クラス",
+        "track": "札幌ダ1700",
+        "comment": "先行してズルズル後退。伸びに欠ける",
+        "eval": "C"
+      },
+      "status": "ambiguous-official-races",
+      "candidateDates": [
+        "2025/8/30",
+        "2025/8/16"
+      ]
+    },
+    {
+      "horse": "ルグランシャリオ",
+      "index": 5,
+      "run": {
+        "track": "中京ダ1800",
+        "eval": "F",
+        "comment": "後ろすぎたため度外視可能。",
+        "name": "2歳未勝利"
+      },
+      "status": "generic-without-own-finish",
+      "candidateDates": [
+        "2024/12/8"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "horseName": "ルグランシャリオ",
+    "source": "sportsnavi",
+    "date": "2024/11/17",
+    "venue": "東京",
+    "r": 4,
+    "formalRaceName": "サラ系2歳新馬",
+    "surface": "ダート",
+    "distance": 1600,
+    "going": "良",
+    "num": 3,
+    "finish": 15,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "2歳新馬",
+        "track": "ダート1600",
+        "matchingHorseRows": [
+          {
+            "name": "ルグランシャリオ",
+            "num": 3,
+            "frame": 2
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-3.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2405050604",
+    "rawSha256": "a86bbc926b96aa179e789771a0c510c73dae5c0db887c69f3c44751e0343f19d",
+    "status": "third-party-held-not-apply-ready"
+  }
+]
