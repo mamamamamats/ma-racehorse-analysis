@@ -86,7 +86,7 @@ function shapes(rec,{includeTrio=true,includeCombined=false,useMarks=false}={}){
 }
 function prepare(rec,catalog,engine,options={}){
  if(rec.held||!Array.isArray(rec.runners))return {prepared:[],groups:[],held:rec.held||'出走馬不足'};const built=shapes(rec,options),entries=catalog?.models?.[engine];if(!entries)return {...built,prepared:[],held:'推定配当資料なし'};const needed=new Map();for(const g of built.groups)for(const t of g.tickets)needed.set(key(t),t);
- const states=M.scenarios(rec.runners),cache=new Map();for(const [k,t]of needed){const estimate=M.estimate(rec.runners,t.nums,entries[t.type]),hits=Uint8Array.from(states,s=>Number(M.hit(t.type,t.nums,s.nums,rec.runners.length)));cache.set(k,{...t,estimate,hits});}
+ const states=M.scenarios(rec.runners),cache=new Map();for(const [k,t]of needed){const estimate=M.estimate(rec.runners,t.nums,entries[t.type],t.type),hits=Uint8Array.from(states,s=>Number(M.hit(t.type,t.nums,s.nums,rec.runners.length)));cache.set(k,{...t,estimate,hits});}
  const prepared=[];for(const g of built.groups){const ts=g.tickets.map(t=>cache.get(key(t)));if(ts.some(t=>t.estimate.held))continue;const masks=new Map();for(let i=0;i<states.length;i++){let mask=0;for(let j=0;j<ts.length;j++)mask|=ts[j].hits[i]<<j;masks.set(mask,(masks.get(mask)||0)+states[i].p);}prepared.push({...g,tickets:ts.map(({hits,...t})=>t),states:[...masks].map(([mask,p])=>({mask,p}))});}
  return {...built,prepared,allGenerated:built.groups.length,unsupportedGroups:built.groups.length-prepared.length};
 }

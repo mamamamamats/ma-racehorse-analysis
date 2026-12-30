@@ -22,3 +22,13 @@ test('ordered bets respect finishing order and sum over unrestricted places',()=
   }
  }
 });
+test('win market uses recent finishes consistently and leaves place unchanged',()=>{
+ const entry=require('../estimated-payout-catalog.json').models['shared-six-v2'].win;
+ const field=rows.map((h,i)=>({...h,score:4,recentReviews:[{evaluation:'B',comment:(i+1)+'着。'}]}));
+ const price=n=>M.estimate(field,[n],entry,'win').central;
+ assert.ok(price(1)<price(4));
+ const saved=field.map(({recentReviews:[r],...h})=>({...h,recentForm:{races:[{eval:r.evaluation,comment:r.comment}]}}));
+ assert.equal(M.estimate(saved,[1],entry,'win').central,price(1));
+ assert.deepEqual(M.estimate(field,[1],entry,'place'),M.estimate(field,[1],entry));
+ assert.ok(Math.abs(field.reduce((s,h)=>s+.8/price(h.num),0)-1)<.03);
+});

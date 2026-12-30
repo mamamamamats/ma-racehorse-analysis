@@ -24,7 +24,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
   for(const h of r.runners)h.mark=context.marks?.find(m=>Number(m.num)===h.num)?.mark??h.mark;
   const S=window.TicketStructureModel;
   const entries=payoutCatalog?.models?.[context.engineVersion];
-  currentMarks=entries&&S.valueMarks?.(r,t=>window.EstimatedPayoutModel.estimate(r.runners,t.nums,entries[t.type]).central);
+  currentMarks=entries&&S.valueMarks?.(r,t=>window.EstimatedPayoutModel.estimate(r.runners,t.nums,entries[t.type],t.type).central);
   if(currentMarks)for(const h of r.runners)h.mark=currentMarks.get(h.num)||'';
   const prepared=S.prepare(r,payoutCatalog,context.engineVersion,{includeTrio:false,includeCombined:true,useMarks:!!currentMarks});
   preparedGroups=[...prepared.prepared];
@@ -49,7 +49,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
   const extras=[];
   for(const t of candidates){
    if(!t.nums.some(n=>top.has(n)))continue;
-   const estimate=M.estimate(rec.runners,t.nums,payoutCatalog?.models?.[context.engineVersion]?.[t.type]);
+   const estimate=M.estimate(rec.runners,t.nums,payoutCatalog?.models?.[context.engineVersion]?.[t.type],t.type);
    if(!estimate.held)extras.push({...t,estimate});
   }
   return extras;
@@ -274,7 +274,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
   function offer(type,label,orders){
    if(!orders.length)return;
    const tickets=orders.map(nums=>({...orderedTicket({type,nums}),
-    estimate:window.EstimatedPayoutModel.estimate(runners,nums,payoutCatalog?.models?.[context.engineVersion]?.[type])}));
+    estimate:window.EstimatedPayoutModel.estimate(runners,nums,payoutCatalog?.models?.[context.engineVersion]?.[type],type)}));
    // Different exact orders within one ticket type are mutually exclusive.
    const states=tickets.map((t,i)=>({winners:[i],p:t.probability}));
    states.push({winners:[],p:1-states.reduce((s,v)=>s+v.p,0)});
@@ -372,7 +372,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
   const batch=[];
   for(const t of tickets){
    if(existing.has(id(t)))continue;
-   const estimate=t.estimate||(window.EstimatedPayoutModel.estimate(rec.runners,t.nums,payoutCatalog?.models?.[context.engineVersion]?.[t.type]));
+   const estimate=t.estimate||(window.EstimatedPayoutModel.estimate(rec.runners,t.nums,payoutCatalog?.models?.[context.engineVersion]?.[t.type],t.type));
    batch.push({...t,unscored:rec.runners.some(h=>h.score===null&&t.nums.includes(h.num)),amount:t.amount||unit,central:estimate.central,odds:estimate.central??''});
   }
   if(batch.length)lastBatch=new Set(batch);
@@ -504,7 +504,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
    <label>的中時最低回収率 <select id="ta-floor" onchange="TicketAdvisorUI.floor(this.value)">${[100,150,200,250,300,350,400,450,500].map(n=>`<option value="${n}" ${n===minReturn?'selected':''}>${n}%</option>`).join('')}</select></label>
    <datalist id="ta-targets">${[100,110,120,130,150,200,250,300,400,500].map(x=>'<option value="'+x+'"></option>').join('')}</datalist></div>
    <p class="ta-help">1点以上当たる全着順で、同時的中分を含む払戻合計を購入総額と比較します。全点外れは0円です。</p>
-   <p class="ta-help"><b>推定オッズ</b> は過去に的中した馬券の確定配当からの予測です。特に馬単・三連単は推定誤差が大きいため、実オッズでご確認ください。</p>
+   <p class="ta-help"><b>推定オッズ</b> は、単勝では過去の確定単勝オッズと各馬のスコア・近3走から、他の券種では過去の的中配当から推定します。特に馬単・三連単は推定誤差が大きいため、実オッズでご確認ください。</p>
    ${picker()}<h4>購入予定</h4><div id="ta-total" style="white-space:pre-line" aria-live="polite"></div>
    <div id="ta-risk"></div>
    <button type="button" class="ta-action" onclick="TicketAdvisorUI.optimize()">全点を残して予算を自動配分</button>
@@ -516,10 +516,10 @@ window.TicketAdvisorUI=(function createAdvisor(){
   if(input?.standard===false||horse?.score==null||!Number.isFinite(horse.score)||!payoutCatalog||!window.EstimatedPayoutModel)return '想定単勝オッズ：—';
   const entry=payoutCatalog.models?.[input.engineVersion]?.win;
   if(!entry)return '想定単勝オッズ：—';
-  const estimate=window.EstimatedPayoutModel.estimate(input.horses,[Number(num)],entry);
+  const estimate=window.EstimatedPayoutModel.estimate(input.horses,[Number(num)],entry,'win');
   return '想定単勝オッズ：'+(estimate.held?'—':price(estimate.central)+'倍');
  }
- function winOddsHTML(input,num){return '<small class="pa-prediction-win-odds" data-win-odds-num="'+esc(num)+'" data-win-odds-race="'+esc(input.raceId)+'" title="過去の的中配当とスコア構成からの中心推定。実オッズではありません。推定対象外は—。">'+esc(winOddsText(input,num))+'</small>';}
+ function winOddsHTML(input,num){return '<small class="pa-prediction-win-odds" data-win-odds-num="'+esc(num)+'" data-win-odds-race="'+esc(input.raceId)+'" title="過去の確定単勝オッズと今回のスコア・近3走から推定。実オッズではありません。推定対象外は—。">'+esc(winOddsText(input,num))+'</small>';}
  function refreshWinOdds(){if(!context)return;document.querySelectorAll('[data-win-odds-num]').forEach(el=>{if(el.dataset.winOddsRace===String(context.raceId))el.textContent=winOddsText(context,Number(el.dataset.winOddsNum));});}
  function refresh(){
   refreshWinOdds();
@@ -571,7 +571,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
  async function snapshot(record){
   if(!payoutCatalog){load();await pending;}
   if(!catalog||!payoutCatalog)return null;
-  const horses=record.horses.map(({num,name,score})=>({num:Number(num),name,score}));
+  const horses=record.horses.map(({num,name,score,recentForm})=>({num:Number(num),name,score,recentForm}));
   return createAdvisor().replay({raceId:record.raceId,date:record.raceSnapshot?.date||record.raceRef?.date,engineVersion:record.engineVersion,standard:true,fieldSize:horses.length,horses},catalog,payoutCatalog);
  }
  async function attach(record){
