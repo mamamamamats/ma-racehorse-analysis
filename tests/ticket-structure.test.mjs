@@ -82,3 +82,22 @@ test('minimum applies to the sum even if no ticket can cover it alone',()=>{
  assert.equal(S.allocate(tickets,states,1000,120,30000,300).minimumPayout,3000);
  assert.ok(S.allocate(tickets,states,1000,120,30000,301).error);
 });
+test('value marks can move off the score leader without modifying scores or ranking',()=>{
+ const runners=[.55,.5,.36,.32,.25,.18].map((p,i)=>({num:i+1,score:7-i,top3Probability:p,winProbability:p/3}));
+ const tickets=runners.map(h=>({type:'win',nums:[h.num],probability:h.winProbability}));
+ const original=JSON.stringify(runners);
+ const odds=[3,9,6,13,7,20];
+ const marks=S.valueMarks({runners,tickets},t=>odds[t.nums[0]-1]);
+ assert.equal(marks.get(2),'◎');
+ assert.equal(marks.get(1),'○');
+ assert.equal(marks.get(4),'▲');
+ assert.equal(marks.get(6),'☆');
+ assert.equal(JSON.stringify(runners),original);
+ assert.equal(S.valueMarks({runners,tickets},()=>undefined),null);
+});
+test('marked axes and outsider enter combinations while score order is preserved',()=>{
+ const marked={...rec,runners:rec.runners.map((h,i)=>({...h,mark:['○','△','◎','▲','☆'][i]}))};
+ const s=S.shapes(marked,{useMarks:true});
+ assert.deepEqual(s.axes,[3,1,4]);
+ assert.ok(s.groups.some(g=>g.family==='one-axis'&&g.anchors[0].num===3&&g.tickets.some(t=>t.nums.includes(5))));
+});

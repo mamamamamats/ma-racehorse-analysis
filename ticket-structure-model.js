@@ -3,9 +3,68 @@
 'use strict';const M=typeof module==='object'&&module.exports?require('./estimated-payout-model'):root.EstimatedPayoutModel,finite=Number.isFinite;
 const key=t=>t.type+':'+[...t.nums].sort((a,b)=>a-b).join('-');
 function choose(a,k){if(k===0)return [[]];if(a.length<k)return [];return a.flatMap((x,i)=>choose(a.slice(i+1),k-1).map(xs=>[x,...xs]));}
-function shapes(rec,{includeTrio=true,includeCombined=false}={}){
+// Race-local comparisons only. Cap the effect of outlying estimates and
+// average within each bet type so the many pairs do not swamp singles.
+function valueMarks(rec,estimate){
+ const field=rec.runners.filter(h=>h.num!=null&&finite(h.score)&&finite(h.top3Probability)&&finite(h.winProbability))
+  .sort((a,b)=>b.top3Probability-a.top3Probability||b.score-a.score||a.num-b.num);
+ if(field.length<3)return null;
+ const top=field.slice(0,5),leaders=new Set(top.map(h=>h.num));
+ const rates=new Map(field.map(h=>[h.num,{win:[],place:[],wide:[],quinella:[]}]));
+ for(const t of rec.tickets){
+  if(!['win','place','wide','quinella'].includes(t.type)||!t.nums.every(n=>rates.has(n)))continue;
+  if(t.nums.length===2&&!t.nums.some(n=>leaders.has(n)))continue;
+  const odds=estimate(t);
+  if(!finite(odds)||odds<1)continue;
+  const ev=Math.min(2,t.probability*odds);
+  for(const n of t.nums)if(t.nums.every(m=>m===n||leaders.has(m)))rates.get(n)[t.type].push({nums:t.nums,ev});
+ }
+ const avg=xs=>xs.reduce((s,v)=>s+v,0)/xs.length;
+ const metrics=field.map(h=>{
+  const r=rates.get(h.num),values=Object.values(r).filter(xs=>xs.length).map(xs=>avg(xs.map(x=>x.ev)));
+  return {...h,winEV:r.win[0]?.ev,value:values.length?avg(values):null,pairs:[...r.wide,...r.quinella]};
+ });
+ const main=metrics.slice(0,5),marks=new Map();
+ function take(mark,pool,score){
+  const horse=pool.filter(h=>!marks.has(h.num)&&finite(score(h))).sort((a,b)=>score(b)-score(a))[0];
+  if(horse)marks.set(horse.num,mark);
+  return horse;
+ }
+ const eligible=main.filter(h=>h.value!=null);
+ if(eligible.length<2)return null;
+ const maxValue=Math.max(...eligible.map(h=>h.value));
+ const first=take('◎',eligible,h=>{
+  const chance=h.top3Probability/main[0].top3Probability,value=h.value/maxValue;
+  return 2*chance*value/(chance+value);
+ });
+ const second=take('○',main,h=>h.top3Probability);
+ const third=take('▲',main,h=>h.winEV*Math.sqrt(h.winProbability));
+ const axes=[first,second,third].filter(Boolean);
+ function partner(h){
+  const pairs=h.pairs.filter(t=>axes.some(a=>t.nums.includes(a.num)));
+  return pairs.length?avg(pairs.map(t=>t.ev))*Math.sqrt(h.top3Probability):NaN;
+ }
+ // An outsider needs a specific value case for a win or a high-paying
+ // combination with a principal pick. Do not assign a star by rank alone.
+ const outsider=new Map(metrics.slice(5).map(h=>[h.num,h.winEV>1?h.winEV:0]));
+ const core=new Set(axes.map(h=>h.num));
+ for(const t of rec.tickets){
+  if(!['quinella','trio'].includes(t.type))continue;
+  const other=t.nums.filter(n=>!core.has(n));
+  if(other.length!==1||!outsider.has(other[0]))continue;
+  const odds=estimate(t);
+  if(finite(odds)&&odds>=10&&odds*t.probability>1)
+   outsider.set(other[0],Math.max(outsider.get(other[0]),Math.min(2,odds*t.probability)));
+ }
+ take('☆',metrics.filter(h=>outsider.get(h.num)>0),h=>outsider.get(h.num));
+ for(let i=0;i<2;i++)take('△',metrics.slice(0,7),partner);
+ return marks;
+}
+function shapes(rec,{includeTrio=true,includeCombined=false,useMarks=false}={}){
  if(rec.held)return {groups:[],pool:[],axes:[]};const known=rec.runners.filter(h=>h.score!==null&&h.num!==null).sort((a,b)=>b.score-a.score||a.num-b.num),threshold=known[Math.min(4,known.length-1)]?.score,pool=known.filter(h=>h.score>=threshold-1e-9);if(pool.length>6)return {groups:[],pool:[],axes:[],held:'候補境界の同点が多いため保留'};
- const axes=known.slice(0,2).filter(h=>known.filter(x=>Math.abs(x.score-h.score)<1e-9).length===1),tickets=new Map(rec.tickets.map(t=>[key(t),t])),groups=[],seen=new Set();
+ const marked=useMarks?['◎','○','▲','△','☆'].flatMap(mark=>known.filter(h=>h.mark===mark)):[];
+ if(marked.length)pool.splice(0,pool.length,...[...new Set([...marked,...pool])].slice(0,6));
+ const axes=marked.length?marked.filter(h=>['◎','○','▲'].includes(h.mark)):known.slice(0,2).filter(h=>known.filter(x=>Math.abs(x.score-h.score)<1e-9).length===1),tickets=new Map(rec.tickets.map(t=>[key(t),t])),groups=[],seen=new Set();
  function ticket(type,nums){return tickets.get(key({type,nums}));}
  function add(family,label,anchor,ts){if(ts.some(t=>!t)||!ts.length)return;const ks=ts.map(key).sort();if(new Set(ks).size!==ks.length)return;const sig=ks.join('|');if(seen.has(sig))return;seen.add(sig);groups.push({family,label,anchors:anchor.map(h=>({num:h.num,name:h.name,score:h.score,winProbability:h.winProbability,placeProbability:h.placeProbability,top3Probability:h.top3Probability})),tickets:ts});}
  if(includeCombined){
@@ -112,5 +171,5 @@ function trifectaMulti(axes,partners){
   return [[a,b,c],[a,c,b],[b,a,c],[b,c,a],[c,a,b],[c,b,a]].map(nums=>({type:'trifecta',nums}));
  });
 }
-const api={trifectaMulti,allocate,recommendPlans,choose,shapes,prepare,bundle,select};if(typeof module==='object'&&module.exports)module.exports=api;else root.TicketStructureModel=api;
+const api={valueMarks,trifectaMulti,allocate,recommendPlans,choose,shapes,prepare,bundle,select};if(typeof module==='object'&&module.exports)module.exports=api;else root.TicketStructureModel=api;
 })(typeof window==='undefined'?globalThis:window);

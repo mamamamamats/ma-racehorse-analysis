@@ -262,12 +262,12 @@
       }).join('');
       const bar=`<span class="pa-prediction-bar" data-score-max="${scoreMax}"><span class="pa-prediction-track" role="img" aria-label="${E(scored?partsText+`。バー上限${scoreMax}点`:'未評価')}" title="${E(scored?partsText:'未評価')}">${segments}</span><small class="pa-prediction-bar-values">${E(partsText)}</small></span>`;
       return `<details data-horse-number="${key}" ${openHorses.has(id)?'open':''}>
-        <summary class="pa-prediction-row"><span class="pa-prediction-mark">${tag}</span><span class="pa-prediction-horse"><strong>${key}番 ${E(h.name)}</strong>${h.runningStyle?.label?`<span class="pa-prediction-style">${E(h.runningStyle.label)}</span>`:''}${window.TicketAdvisorUI?window.TicketAdvisorUI.winOddsHTML(advisorInput,Number(h.num)):''}</span>${bar}<span class="pa-prediction-points"><b>${num(h.customScore,2)}</b><small>${E(partsText)}</small></span></summary>
+        <summary class="pa-prediction-row"><span class="pa-prediction-mark" data-value-race="${E(advisorInput.raceId)}" data-value-num="${key}">${tag}</span><span class="pa-prediction-horse"><strong>${key}番 ${E(h.name)}</strong>${h.runningStyle?.label?`<span class="pa-prediction-style">${E(h.runningStyle.label)}</span>`:''}${window.TicketAdvisorUI?window.TicketAdvisorUI.winOddsHTML(advisorInput,Number(h.num)):''}</span>${bar}<span class="pa-prediction-points"><b>${num(h.customScore,2)}</b><small>${E(partsText)}</small></span></summary>
         <div class="pa-horse-body">${publicRadar(h)}${horseFoot(h)}</div>
       </details>`;
     }).join('');
     const basis=selection?.mainPattern?PacePredictionModel.labels[selection.mainPattern]+'想定':'スコア順を参考';
-    return panel('予想・全頭評価ランキング',`<div class="pa-prediction-controls"><span class="pa-muted">印の本線 ${E(basis)}</span><span class="pa-prediction-bar-legend"><span><i class="base"></i>基礎点</span><span><i class="aptitude"></i>適性加点</span><span><i class="race"></i>レースレベル加点</span><small>バー上限 ${scoreMax}点</small></span></div>
+    return panel('予想・全頭評価ランキング',`<div class="pa-prediction-controls"><span class="pa-muted" data-value-race="${E(advisorInput.raceId)}">参考印（${E(basis)}）</span><span class="pa-prediction-bar-legend"><span><i class="base"></i>基礎点</span><span><i class="aptitude"></i>適性加点</span><span><i class="race"></i>レースレベル加点</span><small>バー上限 ${scoreMax}点</small></span></div>
       ${analysis.allBelow?note('評価できた馬の基礎点はいずれも3.0未満です。'):''}
       <div class="pa-list" id="paHorseList">${list}</div>${list?'':empty('出走馬が登録されていません。')}`);
   }
@@ -347,7 +347,7 @@
     if(window.TicketAdvisorUI)body+=window.TicketAdvisorUI.html(advisorInput);
     const filters={venue:selected.venue,surface:selected.surface,distance:String(selected.distance),trackCondition:going};
     const records=matchingReviews(filters,selected.date);
-    body+=`<details class="pa-panel" id="paPredictionAnalysis" ${localOnly&&analysisOpen?'data-skip-initial-open="true"':''} ${analysisOpen?'open':''}><summary>展開・ラップ分析と印の判定ルール</summary>${window.renderPacePrediction(state.lapSelection,null,{summaryOnly:true})}${lapBriefing(records,selected,going,{localOnly:true})}<p class="pa-muted">共通採点 ${E(state.predictionEngine||window.SharedPredictionEngine.versionForDate(selected.date))}／入力識別 ${E(state.inputFingerprint)}</p></details>`;
+    body+=`<details class="pa-panel" id="paPredictionAnalysis" ${localOnly&&analysisOpen?'data-skip-initial-open="true"':''} ${analysisOpen?'open':''}><summary>展開・ラップ分析と参考順位</summary>${window.renderPacePrediction(state.lapSelection,null,{summaryOnly:true})}${lapBriefing(records,selected,going,{localOnly:true})}<p class="pa-muted">共通採点 ${E(state.predictionEngine||window.SharedPredictionEngine.versionForDate(selected.date))}／入力識別 ${E(state.inputFingerprint)}</p></details>`;
     body+=`<details class="pa-panel pa-weight" id="paPredictionWeights" ${weightsOpen?'open':''}><summary>重視する項目を調整する</summary><p class="pa-muted">初期値は各3。重みを変更後に再計算してください。</p>${Object.entries(publicLabels).map(([k,l])=>`<label>${E(l)} <b id="pa-w-${k}">${publicDraftWeights[k]}</b><input aria-label="${E(l)}の重み" type="range" min="0" max="6" step="1" value="${publicDraftWeights[k]}" oninput="publicSetWeight('${k}',this.value);document.getElementById('pa-w-${k}').textContent=this.value"></label>`).join('')}${btn('この重みで再計算','publicRecalculate()')}</details>`;
     el.innerHTML=`<div class="pa">${body}</div>`;
   };
