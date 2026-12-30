@@ -13,7 +13,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
   document.querySelectorAll('[data-value-race]').forEach(el=>{
    if(el.dataset.valueRace!==String(context.raceId))return;
    el.textContent=el.dataset.valueNum?currentMarks.get(+el.dataset.valueNum)||'':
-    '◎ 確率と期待値のバランス　○ 3着内重視　▲ 勝率と単勝妙味　△ 相手　☆ 穴候補';
+    '◎ 確率と期待値のバランス　○ 3着内重視　▲ 勝率と単勝妙味　△ 三連系の相手　☆ 穴候補';
   });
  }
  function prepare(r){
@@ -44,7 +44,10 @@ window.TicketAdvisorUI=(function createAdvisor(){
   const M=window.EstimatedPayoutModel;
   const nums=triplePool();
   const top=new Set(nums.slice(0,3));
-  const candidates=[...rec.tickets.filter(t=>t.type==='trio'&&t.nums.every(n=>nums.includes(n))),
+  const partners=rec.runners.filter(h=>currentMarks?.get(h.num)==='△').map(h=>h.num);
+  const withPartner=t=>t.nums.filter(n=>top.has(n)).length===2&&t.nums.some(n=>partners.includes(n));
+  const candidates=[...rec.tickets.filter(t=>t.type==='trio'&&(t.nums.every(n=>nums.includes(n))||withPartner(t))),
+   ...combinations('trifecta',[[...top],[...top],partners.filter(n=>!nums.includes(n))]).map(orderedTicket),
    ...combinations('trifecta',[nums]).map(orderedTicket)];
   const extras=[];
   for(const t of candidates){
@@ -91,6 +94,19 @@ window.TicketAdvisorUI=(function createAdvisor(){
     const description=multi?axes.length+'頭軸マルチ　軸 '+axes.join('・')+' ／ 相手 '+partners.join('・'):
      'フォーメーション '+columns.map(c=>c.join('・')).join(type==='trio'?' − ':' → ');
     result.push({tickets,states,multi,label:types[type]+' '+description+'（'+tickets.length+'点）'});
+   }
+   // Include every triangle even beyond the general seven-horse search pool.
+   const core=ranked.slice(0,3);
+   for(const a of core)for(const b of core){
+    if(a===b)continue;
+    const partners=rec.runners.filter(h=>currentMarks?.get(h.num)==='△'&&lookup.has(id({type,nums:[a,b,h.num]}))).map(h=>h.num);
+    const third=core.find(n=>n!==a&&n!==b);
+    if(third&&lookup.has(id({type,nums:[a,b,third]})))partners.unshift(third);
+    for(let j=0;j<partners.length;j+=10){
+     const group=partners.slice(j,j+10);
+     if(group.length===1&&j)group.unshift(partners[0]);
+     expand([[a],[b],group]);
+    }
    }
    for(const a of ranked.slice(0,3)){
     const others=ranked.filter(n=>n!==a);
@@ -175,7 +191,10 @@ window.TicketAdvisorUI=(function createAdvisor(){
   for(let i=candidates.length-1;i>=0;i--)if(candidates[i].rate<1-1e-12)candidates.splice(i,1);
 
   for(const g of candidates){
-   g.balance=g.hit;
+   // Soft preference only for balanced plans. Never change reported hit/return.
+   const pairs=g.tickets.filter(t=>['wide','quinella'].includes(t.type));
+   const corePairs=pairs.length&&pairs.every(t=>t.nums.every(n=>['◎','○','▲'].includes(currentMarks?.get(n))));
+   g.balance=g.hit*(corePairs?1.05:1);
   }
   candidates.sort((a,b)=>b.balance-a.balance||Number(b.met)-Number(a.met)||byReturn(a,b));
   // Keep a standalone triple only if it beats the best comparable

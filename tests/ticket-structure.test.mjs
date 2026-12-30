@@ -106,11 +106,14 @@ test('▲ ignores tiny win chances and △ includes qualified partners beyond se
  const runners=[.22,.19,.14,.13,.11,.10,.07,.03,.01].map((p,i)=>({num:i+1,score:10-i,winProbability:p,top3Probability:p*2.5}));
  const tickets=runners.map(h=>({type:'win',nums:[h.num],probability:h.winProbability}));
  for(let i=2;i<=9;i++)tickets.push({type:'wide',nums:[1,i],probability:.1});
- const marks=S.valueMarks({runners,tickets},t=>t.type==='wide'?11:t.nums[0]===6?16:t.nums[0]===9?300:1);
+ for(let i=4;i<=8;i++)tickets.push({type:'trio',nums:[1,2,i],probability:.02});
+ const marks=S.valueMarks({runners,tickets},t=>t.type==='trio'?55:t.type==='wide'?11:t.nums[0]===6?16:t.nums[0]===9?300:1);
  assert.equal(marks.get(6),'▲');
  assert.equal(marks.get(9),'☆');
  assert.equal(marks.get(8),'△');
  assert.ok([...marks.values()].filter(m=>m==='△').length>2);
+ const weak=S.valueMarks({runners,tickets},t=>t.type==='wide'?20:1);
+ assert.equal([...weak.values()].filter(m=>m==='△').length,1);
  const low=S.valueMarks({runners,tickets},t=>t.nums[0]===9?300:1);
  assert.equal(low.get(3),'▲');
  assert.equal(low.get(9),'☆');

@@ -22,7 +22,7 @@ function valueMarks(rec,estimate){
  const avg=xs=>xs.reduce((s,v)=>s+v,0)/xs.length;
  const metrics=field.map(h=>{
   const r=rates.get(h.num),values=Object.values(r).filter(xs=>xs.length).map(xs=>avg(xs.map(x=>x.ev)));
-  return {...h,winEV:r.win[0]?.ev,value:values.length?avg(values):null,pairs:[...r.wide,...r.quinella]};
+  return {...h,winEV:r.win[0]?.ev,value:values.length?avg(values):null};
  });
  const main=metrics.slice(0,5),marks=new Map();
  function take(mark,pool,score){
@@ -43,10 +43,8 @@ function valueMarks(rec,estimate){
  const third=take('▲',contenders,h=>h.winEV*Math.sqrt(h.winProbability))
   ||take('▲',metrics,h=>h.winProbability);
  const axes=[first,second,third].filter(Boolean);
- function pairValue(h){
-  const pairs=h.pairs.filter(t=>axes.some(a=>t.nums.includes(a.num)));
-  return pairs.length?avg(pairs.map(t=>t.ev)):NaN;
- }
+ // Compare third partners across disjoint trifecta sets (unordered top three).
+ const support=new Map();
  // An outsider needs a specific value case for a win or a high-paying
  // combination with a principal pick. Do not assign a star by rank alone.
  const outsider=new Map(metrics.slice(5).map(h=>[h.num,h.winEV>1?h.winEV:0]));
@@ -54,17 +52,28 @@ function valueMarks(rec,estimate){
  for(const t of rec.tickets){
   if(!['quinella','trio'].includes(t.type))continue;
   const other=t.nums.filter(n=>!core.has(n));
-  if(other.length!==1||!outsider.has(other[0]))continue;
+  if(other.length!==1||(!outsider.has(other[0])&&t.type!=="trio"))continue;
   const odds=estimate(t);
-  if(finite(odds)&&odds>=10&&odds*t.probability>1)
+  if(t.type==='trio'&&finite(odds)&&odds>=1&&t.probability>0){
+   const v=support.get(other[0])||{hit:0,total:0,count:0};
+   v.hit+=t.probability;
+   v.total+=Math.min(2,t.probability*odds);
+   v.count++;
+   support.set(other[0],v);
+  }
+  if(outsider.has(other[0])&&finite(odds)&&odds>=10&&odds*t.probability>1)
    outsider.set(other[0],Math.max(outsider.get(other[0]),Math.min(2,odds*t.probability)));
  }
  // Reserve one partner before considering an optional outsider.
- const partner=h=>pairValue(h)*Math.sqrt(h.top3Probability);
+ const partner=h=>{
+  const v=support.get(h.num);
+  return v?Math.sqrt(v.hit)*v.total/v.count:NaN;
+ };
  take('△',metrics,partner)||take('△',metrics,h=>h.top3Probability);
  take('☆',metrics.filter(h=>outsider.get(h.num)>0),h=>outsider.get(h.num));
  for(const h of metrics){
-  if(!marks.has(h.num)&&pairValue(h)>=1)marks.set(h.num,'△');
+  const v=support.get(h.num);
+  if(!marks.has(h.num)&&v&&v.total/v.count>=1)marks.set(h.num,'△');
  }
  return marks;
 }
