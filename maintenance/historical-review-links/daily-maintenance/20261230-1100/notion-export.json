@@ -1,0 +1,79 @@
+{
+  "candidatesToRegister": [
+    {
+      "id": "RG-8cdb49e98a3b",
+      "horseName": "タナハシ",
+      "original": {
+        "track": "中京ダ1800",
+        "comment": "中団前目からズルズル後退。",
+        "name": "2歳未勝利",
+        "eval": "C"
+      },
+      "proposedGrade": "D",
+      "reason": "中団前目からズルズル後退と記され、位置取りの不利や能力を評価しにくい事情の記述がない。Cより失速を反映するDを提案。短文のため確信度は中として承認待ち。",
+      "confidence": "中",
+      "contentSha256": "4564bcafa5e29ebc15dab26f147e495bfc2fcd895ecb6544c53d7443bbc983a6",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261230-1100/grade-candidates.json"
+    },
+    {
+      "id": "RG-1313ac68c20c",
+      "horseName": "ナデシコ",
+      "original": {
+        "eval": "B",
+        "name": "2歳未勝利",
+        "comment": "後方から伸びきれず。後ろすぎたがじり足。",
+        "track": "東京芝1800"
+      },
+      "proposedGrade": "C",
+      "reason": "後ろすぎたという留保はあるが、末脚はジリ足と明記。Bを支持する伸びや具体的な不利の根拠が乏しくCを提案。短文のため断定しない。",
+      "confidence": "中",
+      "contentSha256": "caa613136e5d022db702951ae96c22ce7894f65b02e6703c5eeec2302f3245bc",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261230-1100/grade-candidates.json"
+    }
+  ],
+  "createPages": {
+    "parent": {
+      "data_source_id": "collection://443814eb-f369-81ad-b7c2-000b2dc60ad6"
+    },
+    "pages": [
+      {
+        "properties": {
+          "候補": "タナハシ｜2歳未勝利 C→D",
+          "候補ID": "RG-8cdb49e98a3b",
+          "馬名": "タナハシ",
+          "対象レース": "2歳未勝利",
+          "コース": "中京ダ1800",
+          "現在評価": "C",
+          "提案評価": "D",
+          "回顧原文": "中団前目からズルズル後退。",
+          "理由": "中団前目からズルズル後退と記され、位置取りの不利や能力を評価しにくい事情の記述がない。Cより失速を反映するDを提案。短文のため確信度は中として承認待ち。",
+          "確信度": "中",
+          "内容SHA256": "4564bcafa5e29ebc15dab26f147e495bfc2fcd895ecb6544c53d7443bbc983a6",
+          "承認してDB更新": "__NO__",
+          "反映状態": "承認待ち",
+          "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261230-1100/grade-candidates.json"
+        },
+        "content": "## 回顧原文\n\n中団前目からズルズル後退。\n\n## 提案\n\nC → D\n\n中団前目からズルズル後退と記され、位置取りの不利や能力を評価しにくい事情の記述がない。Cより失速を反映するDを提案。短文のため確信度は中として承認待ち。"
+      },
+      {
+        "properties": {
+          "候補": "ナデシコ｜2歳未勝利 B→C",
+          "候補ID": "RG-1313ac68c20c",
+          "馬名": "ナデシコ",
+          "対象レース": "2歳未勝利",
+          "コース": "東京芝1800",
+          "現在評価": "B",
+          "提案評価": "C",
+          "回顧原文": "後方から伸びきれず。後ろすぎたがじり足。",
+          "理由": "後ろすぎたという留保はあるが、末脚はジリ足と明記。Bを支持する伸びや具体的な不利の根拠が乏しくCを提案。短文のため断定しない。",
+          "確信度": "中",
+          "内容SHA256": "caa613136e5d022db702951ae96c22ce7894f65b02e6703c5eeec2302f3245bc",
+          "承認してDB更新": "__NO__",
+          "反映状態": "承認待ち",
+          "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20261230-1100/grade-candidates.json"
+        },
+        "content": "## 回顧原文\n\n後方から伸びきれず。後ろすぎたがじり足。\n\n## 提案\n\nB → C\n\n後ろすぎたという留保はあるが、末脚はジリ足と明記。Bを支持する伸びや具体的な不利の根拠が乏しくCを提案。短文のため断定しない。"
+      }
+    ]
+  }
+}
