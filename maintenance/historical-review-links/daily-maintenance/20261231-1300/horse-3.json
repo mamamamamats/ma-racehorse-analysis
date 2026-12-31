@@ -1,0 +1,174 @@
+{
+  "source": "sportsnavi",
+  "horseName": "ユナクイーン",
+  "title": "競馬 - ユナクイーン データベース - スポーツナビ",
+  "complete": false,
+  "status": "raw-extracted-requires-coverage-and-result-check",
+  "headers": [
+    {
+      "text": "日付",
+      "links": []
+    },
+    {
+      "text": "レース",
+      "links": []
+    },
+    {
+      "text": "着順",
+      "links": []
+    },
+    {
+      "text": "馬番",
+      "links": []
+    },
+    {
+      "text": "騎手(斤量)",
+      "links": []
+    },
+    {
+      "text": "人気(オッズ)",
+      "links": []
+    },
+    {
+      "text": "馬体重",
+      "links": []
+    },
+    {
+      "text": "タイム差",
+      "links": []
+    },
+    {
+      "text": "通過順位上3F",
+      "links": []
+    }
+  ],
+  "rows": [
+    [
+      {
+        "text": "2025/02/01",
+        "links": []
+      },
+      {
+        "text": "未勝利 東京 ダ1600m 16頭",
+        "links": [
+          "/keiba/race/index/2505010103"
+        ]
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "13",
+        "links": []
+      },
+      {
+        "text": "木幡 育也(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01167/"
+        ]
+      },
+      {
+        "text": "11(104.9)",
+        "links": []
+      },
+      {
+        "text": "492(+4)",
+        "links": []
+      },
+      {
+        "text": "1:41.2(+1.5)",
+        "links": []
+      },
+      {
+        "text": "04-0439.9",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2024/12/14",
+        "links": []
+      },
+      {
+        "text": "未勝利 中山 ダ1800m 16頭",
+        "links": [
+          "/keiba/race/index/2406050504"
+        ]
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "木幡 育也(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01167/"
+        ]
+      },
+      {
+        "text": "7(49.0)",
+        "links": []
+      },
+      {
+        "text": "488(-6)",
+        "links": []
+      },
+      {
+        "text": "1:59.3(+2.4)",
+        "links": []
+      },
+      {
+        "text": "11-12-12-1241.6",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2024/11/17",
+        "links": []
+      },
+      {
+        "text": "新馬 東京 ダ1600m 16頭",
+        "links": [
+          "/keiba/race/index/2405050604"
+        ]
+      },
+      {
+        "text": "5",
+        "links": []
+      },
+      {
+        "text": "16",
+        "links": []
+      },
+      {
+        "text": "木幡 育也(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01167/"
+        ]
+      },
+      {
+        "text": "11(61.7)",
+        "links": []
+      },
+      {
+        "text": "494",
+        "links": []
+      },
+      {
+        "text": "1:41.0(+1.6)",
+        "links": []
+      },
+      {
+        "text": "03-0338.2",
+        "links": []
+      }
+    ]
+  ],
+  "rowCount": 3
+}

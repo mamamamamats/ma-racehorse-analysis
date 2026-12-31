@@ -1,0 +1,174 @@
+{
+  "source": "sportsnavi",
+  "horseName": "プルプレア",
+  "title": "競馬 - プルプレア データベース - スポーツナビ",
+  "complete": false,
+  "status": "raw-extracted-requires-coverage-and-result-check",
+  "headers": [
+    {
+      "text": "日付",
+      "links": []
+    },
+    {
+      "text": "レース",
+      "links": []
+    },
+    {
+      "text": "着順",
+      "links": []
+    },
+    {
+      "text": "馬番",
+      "links": []
+    },
+    {
+      "text": "騎手(斤量)",
+      "links": []
+    },
+    {
+      "text": "人気(オッズ)",
+      "links": []
+    },
+    {
+      "text": "馬体重",
+      "links": []
+    },
+    {
+      "text": "タイム差",
+      "links": []
+    },
+    {
+      "text": "通過順位上3F",
+      "links": []
+    }
+  ],
+  "rows": [
+    [
+      {
+        "text": "2025/05/03",
+        "links": []
+      },
+      {
+        "text": "未勝利 東京 ダ1400m 16頭",
+        "links": [
+          "/keiba/race/index/2505020301"
+        ]
+      },
+      {
+        "text": "13",
+        "links": []
+      },
+      {
+        "text": "5",
+        "links": []
+      },
+      {
+        "text": "大野 拓弥(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01096/"
+        ]
+      },
+      {
+        "text": "10(52.1)",
+        "links": []
+      },
+      {
+        "text": "462(-4)",
+        "links": []
+      },
+      {
+        "text": "1:26.1(+2.4)",
+        "links": []
+      },
+      {
+        "text": "10-0937.0",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/03/02",
+        "links": []
+      },
+      {
+        "text": "未勝利 中山 ダ1800m 16頭",
+        "links": [
+          "/keiba/race/index/2506020204"
+        ]
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "14",
+        "links": []
+      },
+      {
+        "text": "原 優介(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01184/"
+        ]
+      },
+      {
+        "text": "10(59.7)",
+        "links": []
+      },
+      {
+        "text": "466(-2)",
+        "links": []
+      },
+      {
+        "text": "1:59.2(+3.3)",
+        "links": []
+      },
+      {
+        "text": "05-06-09-0741.9",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2024/11/17",
+        "links": []
+      },
+      {
+        "text": "新馬 東京 ダ1600m 16頭",
+        "links": [
+          "/keiba/race/index/2405050604"
+        ]
+      },
+      {
+        "text": "7",
+        "links": []
+      },
+      {
+        "text": "10",
+        "links": []
+      },
+      {
+        "text": "大野 拓弥(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01096/"
+        ]
+      },
+      {
+        "text": "6(15.0)",
+        "links": []
+      },
+      {
+        "text": "468",
+        "links": []
+      },
+      {
+        "text": "1:41.2(+1.8)",
+        "links": []
+      },
+      {
+        "text": "14-1337.6",
+        "links": []
+      }
+    ]
+  ],
+  "rowCount": 3
+}
