@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-12-31T14:28:03Z",
+  "observedAt": "2026-12-31T14:29:55.913909+00:00",
+  "slot": "23:30 JST",
+  "phase": "A",
+  "status": "held-existing-stop",
+  "reason": "Existing A stop record from prior Firestore missing-document error; no DB operations resumed. Current counts are Notion/public-data audit only.",
+  "body": {
+    "rowsRead": 654,
+    "eligible": 651,
+    "baselineSynced": 568,
+    "publishedExact": 568,
+    "excluded": 3,
+    "baselinePending": 83,
+    "missingPublishedRun": 83,
+    "saved": 0,
+    "liveEqualVerified": null,
+    "liveConflicts": null,
+    "unreflected": 83,
+    "heldForExistingStop": 83,
+    "baselineSyncedButRunMissing": 0
+  },
+  "check": {
+    "rowsRead": 1865,
+    "raceGroups": 124,
+    "matchedRaces": 123,
+    "bothConfirmed": 116,
+    "needsLatestDayBeforeAppCheck": 5,
+    "needsLatestDayForIncompleteRace": 2,
+    "rosterMismatch": 1,
+    "dbSaved": 0,
+    "notionUpdated": 0,
+    "liveVerification": "deferred-existing-stop"
+  },
+  "db": {
+    "readRequests": 0,
+    "returnedDocuments": 0,
+    "writes": 0
+  },
+  "notionWrites": 0,
+  "publication": {
+    "performed": false,
+    "reason": "23:30 A-only slot; public ZIP used for audit, not updated",
+    "zipCRC": "passed"
+  },
+  "publicComparison": {
+    "source": "downloaded public ZIP",
+    "exact": 568,
+    "unreflected": 83,
+    "reasonCounts": {
+      "runMissing": 83,
+      "ambiguousRun": 0,
+      "textOrGradeDifferent": 0
+    }
+  },
+  "finishedAt": "2026-12-31T14:30:05.549527+00:00"
+}
