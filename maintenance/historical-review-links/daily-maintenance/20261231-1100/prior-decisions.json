@@ -1,0 +1,102 @@
+[
+  {
+    "file": "maintenance/review-grade-audit/notion-approvals/candidates.json",
+    "record": {
+      "id": "RG-49e54638b22e",
+      "horseName": "フェーダーローター",
+      "original": {
+        "raceRef": {
+          "venue": "東京",
+          "distance": 1400,
+          "track": "芝1400",
+          "name": "2歳未勝利",
+          "r": 3,
+          "grade": "un",
+          "raceName": "2歳未勝利",
+          "surface": "芝",
+          "date": "2025/10/5",
+          "raceNumber": 3,
+          "trackCondition": "良",
+          "dayId": "day-2025-10-05"
+        },
+        "name": "2歳未勝利",
+        "eval": "A",
+        "raceId": "race_day-2025-10-05_%E6%9D%B1%E4%BA%AC_3",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-27T05:34:40.184Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106484/F3",
+          "officialDate": "2025/10/5",
+          "officialFieldSize": 17,
+          "officialGoing": "良",
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        },
+        "comment": "スタートよく先行して伸びて1着。内を走れてスムーズな競馬も馬が変わった？",
+        "track": "東京芝1400"
+      },
+      "proposedGrade": "B",
+      "reason": "好スタートから先行し、内を走れてスムーズな勝利と本文に明記。馬が変わったかという留保はあるが、不利を克服した等の追加根拠はなくAよりB案。未勝利勝ちという条件だけを理由にしない。",
+      "confidence": "中",
+      "contentSha256": "69d7f82d96b226f19354c0368d4904b0a64c4857fe88057c80ffec00352a1dde",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261228-1100/grade-candidates.json"
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/notion-approvals/run-KUX6xr/pending-candidates.json",
+    "record": {
+      "id": "RG-49e54638b22e",
+      "horseName": "フェーダーローター",
+      "sourceIndex": 7,
+      "original": {
+        "raceRef": {
+          "venue": "東京",
+          "distance": 1400,
+          "track": "芝1400",
+          "name": "2歳未勝利",
+          "r": 3,
+          "grade": "un",
+          "raceName": "2歳未勝利",
+          "surface": "芝",
+          "date": "2025/10/5",
+          "raceNumber": 3,
+          "trackCondition": "良",
+          "dayId": "day-2025-10-05"
+        },
+        "name": "2歳未勝利",
+        "eval": "A",
+        "raceId": "race_day-2025-10-05_%E6%9D%B1%E4%BA%AC_3",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-27T05:34:40.184Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106484/F3",
+          "officialDate": "2025/10/5",
+          "officialFieldSize": 17,
+          "officialGoing": "良",
+          "officialFinish": 1,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        },
+        "comment": "スタートよく先行して伸びて1着。内を走れてスムーズな競馬も馬が変わった？",
+        "track": "東京芝1400"
+      },
+      "proposedGrade": "B",
+      "confidence": "中",
+      "reason": "好スタートから先行し、内を走れてスムーズな勝利と本文に明記。馬が変わったかという留保はあるが、不利を克服した等の追加根拠はなくAよりB案。未勝利勝ちという条件だけを理由にしない。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-28",
+      "previousDecisions": []
+    }
+  }
+]

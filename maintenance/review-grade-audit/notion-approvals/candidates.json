@@ -1491,6 +1491,66 @@
       "confidence": "中",
       "contentSha256": "21961ada858ce474839b3ccf67582f39af5b88a5674b5ea6aaec03c94f8193b7",
       "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261231-0900/grade-candidates.json"
+    },
+    {
+      "id": "RG-20b07c0c6f88",
+      "horseName": "ノーブルオーク",
+      "original": {
+        "comment": "スタート悪くなかったがズルズル後退。",
+        "name": "新馬11/17",
+        "track": "東京ダ1600",
+        "eval": "C"
+      },
+      "proposedGrade": "D",
+      "reason": "スタートは悪くなかったがズルズル後退と明記。具体的な不利や能力を評価しにくい事情の記述がなく、Cより失速を反映するDを提案。短文のため断定せず承認待ち。",
+      "confidence": "中",
+      "contentSha256": "b4b20a3ae89806732541fc56c30b73df24f7fc0f9dc29cab51b64ebb525f3938",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261231-1100/grade-candidates.json"
+    },
+    {
+      "id": "RG-01b665cd679b",
+      "horseName": "フェーダーローター",
+      "original": {
+        "eval": "C",
+        "raceId": "race_day-2026-02-14_%E6%9D%B1%E4%BA%AC_11",
+        "name": "クイーンC",
+        "comment": "先行して伸びず。休み明けも負けすぎ。出直し。",
+        "raceRef": {
+          "surface": "芝",
+          "date": "2026/2/14",
+          "dayId": "day-2026-02-14",
+          "venue": "東京",
+          "r": 11,
+          "trackCondition": "良",
+          "name": "クイーンC",
+          "distance": 1600,
+          "raceName": "クイーンC",
+          "raceNumber": 11,
+          "track": "芝1600",
+          "grade": "op"
+        },
+        "track": "東京芝1600",
+        "linkVerification": {
+          "officialFinish": 16,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106484/F3",
+          "verifiedAt": "2026-11-27T05:34:40.184Z",
+          "officialGoing": "良",
+          "source": "jra-official-history",
+          "officialFieldSize": 16,
+          "officialDate": "2026/2/14",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course"
+          ]
+        }
+      },
+      "proposedGrade": "D",
+      "reason": "先行して伸びず、負けすぎ・出直しと本文に明記。休み明けの留保は残すが、見直せる末脚や大きな不利の記述はなく、Cより低評価のDを提案。休み明け自体を降格理由にはしない。",
+      "confidence": "中",
+      "contentSha256": "6bb8237a0d1c479f06fa011bab6840ea3b552aeb1716d77caadf042b7b59e3f3",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261231-1100/grade-candidates.json"
     }
   ]
 }

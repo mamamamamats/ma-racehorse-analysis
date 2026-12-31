@@ -1,0 +1,98 @@
+[
+  {
+    "horseName": "ニシノヒンメル",
+    "source": "sportsnavi",
+    "date": "2025/09/20",
+    "venue": "中山",
+    "r": 4,
+    "formalRaceName": "サラ系2歳新馬",
+    "surface": "芝",
+    "distance": 1200,
+    "going": "良",
+    "num": 5,
+    "finish": 6,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "2歳新馬",
+        "track": "芝1200",
+        "matchingHorseRows": [
+          {
+            "name": "ニシノヒンメル",
+            "num": 5,
+            "frame": 3
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-2.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2506040604",
+    "rawSha256": "7bd49aa0be018d255100aed0bdcd69b6aafed321b3a473d65b8ab815bd116668",
+    "status": "third-party-held-not-apply-ready"
+  },
+  {
+    "horseName": "ノーブルオーク",
+    "source": "sportsnavi",
+    "date": "2024/11/17",
+    "venue": "東京",
+    "r": 4,
+    "formalRaceName": "サラ系2歳新馬",
+    "surface": "ダート",
+    "distance": 1600,
+    "going": "良",
+    "num": 12,
+    "finish": 16,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "2歳新馬",
+        "track": "ダート1600",
+        "matchingHorseRows": [
+          {
+            "num": 12,
+            "frame": 6,
+            "name": "ノーブルオーク"
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-3.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2405050604",
+    "rawSha256": "a86bbc926b96aa179e789771a0c510c73dae5c0db887c69f3c44751e0343f19d",
+    "status": "third-party-held-not-apply-ready"
+  },
+  {
+    "horseName": "フェーダーローター",
+    "source": "sportsnavi",
+    "date": "2026/04/05",
+    "venue": "中山",
+    "r": 7,
+    "formalRaceName": "サラ系3歳500万円以下",
+    "surface": "芝",
+    "distance": 1200,
+    "going": "重",
+    "num": 12,
+    "finish": 4,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "3歳1勝クラス",
+        "track": "芝1200",
+        "matchingHorseRows": [
+          {
+            "name": "フェーダーローター",
+            "num": 12,
+            "frame": 6
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20261231-1100/result-3.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2606030407",
+    "rawSha256": "3d212c318f6bdb58b8aa13dd6dc02f8d1ea55d1f20527d150fad820e5314cedf",
+    "status": "third-party-held-not-apply-ready"
+  }
+]
