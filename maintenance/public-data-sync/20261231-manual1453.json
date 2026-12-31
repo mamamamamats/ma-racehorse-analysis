@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-12-31T05:53:50.940Z",
+  "status": "success",
+  "firestoreWrites": 0,
+  "measurement": "Observed returned documents and requests; not billed reads. Empty queries/missing docs may cost a minimum read; index reads and other clients are excluded.",
+  "mode": "delta",
+  "reason": "checkpoint valid",
+  "attemptedRequests": 9,
+  "collections": {
+    "horses": {
+      "before": 13651,
+      "after": 13723,
+      "received": 170
+    },
+    "raceDays": {
+      "before": 331,
+      "after": 331,
+      "received": 1
+    },
+    "predictions": {
+      "before": 414,
+      "after": 414,
+      "received": 0
+    },
+    "raceResults": {
+      "before": 576,
+      "after": 576,
+      "received": 0
+    },
+    "raceReviews": {
+      "before": 9092,
+      "after": 9092,
+      "received": 0
+    }
+  },
+  "masterChanged": true,
+  "archiveChanged": true,
+  "previousFullExportDocuments": 24470,
+  "reductionDocuments": 24296,
+  "reductionPercent": 99.28892521454843,
+  "minimumDocumentReadEstimate": 178,
+  "archiveSummary": {
+    "unchanged": false,
+    "generation": "924e337191ea772e5c2f00918057f517733f100eafebec3c21cdf5e83df59858",
+    "counts": {
+      "predictions": 414,
+      "raceResults": 576,
+      "raceReviews": 9092,
+      "raceDays": 331,
+      "positionRecords": 30623
+    },
+    "files": 119,
+    "bytes": 56323813
+  },
+  "finishedAt": "2026-12-31T05:54:12.267Z",
+  "reads": {
+    "requests": 9,
+    "returnedDocuments": 174,
+    "emptyQueries": 3,
+    "missingDocuments": 1,
+    "byCollection": {
+      "meta": {
+        "requests": 4,
+        "returnedDocuments": 3,
+        "emptyQueries": 0
+      },
+      "horses": {
+        "requests": 1,
+        "returnedDocuments": 170,
+        "emptyQueries": 0
+      },
+      "raceDays": {
+        "requests": 1,
+        "returnedDocuments": 1,
+        "emptyQueries": 0
+      },
+      "predictions": {
+        "requests": 1,
+        "returnedDocuments": 0,
+        "emptyQueries": 1
+      },
+      "raceResults": {
+        "requests": 1,
+        "returnedDocuments": 0,
+        "emptyQueries": 1
+      },
+      "raceReviews": {
+        "requests": 1,
+        "returnedDocuments": 0,
+        "emptyQueries": 1
+      }
+    }
+  }
+}
