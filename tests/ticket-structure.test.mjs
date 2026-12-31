@@ -145,3 +145,14 @@ test('simple plans allow a low paying quinella only with sufficient simultaneous
  assert.equal(g.tickets.length,2);
  assert.deepEqual(S.simplePlans(marks,states,5,price,1000,120,400).balanced,undefined);
 });
+test('hit strategy uses its own floor without relaxing other strategies',()=>{
+ const marks=new Map([[1,'◎'],[2,'○'],[3,'▲']]);
+ const states=[{nums:[1,2,4],p:.6},{nums:[3,4,5],p:.4}];
+ const price=t=>({...t,odds:2});
+ const run=f=>S.simplePlans(marks,states,5,price,1000,120,300,f);
+ const plans=run(200);
+ assert.equal(plans.hit.minimumPayout,2000);
+ assert.equal(plans.balanced,undefined);
+ assert.equal(plans.value,undefined);
+ assert.equal(run(201).hit,undefined);
+});

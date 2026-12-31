@@ -18,6 +18,7 @@ test('snapshot uses default budget and all three strategy slots',async()=>{
  assert.deepEqual(Object.keys(s.picks),['balanced','hit','value']);
  assert.equal(s.target,120);
  assert.equal(s.minReturn,300);
+ assert.equal(s.hitFloor,200);
  for(const [key,g] of Object.entries(s.picks)){
   if(!g)continue;
   assert.equal(g.tickets.reduce((n,t)=>n+t.amount,0),1000);

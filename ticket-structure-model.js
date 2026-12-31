@@ -190,9 +190,9 @@ function trifectaMulti(axes,partners){
 }
 // Evaluate complete bet sets. Each bit represents one ticket that pays in
 // the same finish, so a winning quinella can be covered by its wide.
-function simplePlans(marks,states,field,price,budget,target,floor){
+function simplePlans(marks,states,field,price,budget,target,floor,hitFloor=floor){
  const units=budget/100;
- if(!marks||!Number.isSafeInteger(units)||units<1||!finite(floor)||floor<100||!finite(target)||target<100)return {};
+ if(!marks||!Number.isSafeInteger(units)||units<1||!finite(floor)||floor<100||!finite(hitFloor)||hitFloor<100||!finite(target)||target<100)return {};
  const marked=m=>[...marks].filter(x=>x[1]===m).map(x=>x[0]);
  const core=['◎','○','▲'].flatMap(marked);
  if(core.length!==3)return {};
@@ -238,7 +238,7 @@ function simplePlans(marks,states,field,price,budget,target,floor){
    for(const [bits,prob]of ps){
     let y=0;
     for(let j=0;j<ts.length;j++)if(bits&(1<<j))y+=pay[j];
-    if(y<units*floor)return;
+    if(y<units*(mode==="hit"?hitFloor:floor))return;
     minimumPayout=Math.min(minimumPayout,y);
     rate+=prob*y/budget;
     soft+=prob*Math.min(1,y/budget/(mode==='value'?3:1.5));

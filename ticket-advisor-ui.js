@@ -6,7 +6,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
  const isOrdered=type=>type==='exacta'||type==='trifecta';
  const id=t=>t.type+':'+(isOrdered(t.type)?t.nums:[...t.nums].sort((a,b)=>a-b)).join('-');
  const get=name=>document.getElementById('ta-'+name);
- let raceKey,rec,plans,rows=[],target=120,minReturn=300,budget=1000,preparedGroups=[],previous;
+ let raceKey,rec,plans,rows=[],target=120,minReturn=300,hitFloor=200,budget=1000,preparedGroups=[],previous;
  let currentMarks=null;
  function refreshMarks(){
   if(!currentMarks||!context)return;
@@ -227,7 +227,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
    const estimate=window.EstimatedPayoutModel.estimate(rec.runners,t.nums,payoutCatalog?.models?.[context.engineVersion]?.[t.type],t.type);
    return priced({...t,estimate,label:types[t.type]+' '+t.nums.join(isOrdered(t.type)?'→':'－')});
   };
-  const {balanced,hit,value:highPlan}=S.simplePlans(currentMarks,finishes,rec.runners.length,quote,+budget,+target,minReturn);
+  const {balanced,hit,value:highPlan}=S.simplePlans(currentMarks,finishes,rec.runners.length,quote,+budget,+target,minReturn,hitFloor);
   for(const g of [balanced,hit,highPlan])if(g){
    const kinds=[...new Set(g.tickets.map(t=>types[t.type]))];
    g.label=kinds.join('＋')+'（'+g.tickets.length+'点）';
@@ -237,7 +237,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
    return plan?card(plan,title):`<article class="ta-card"><strong>${title}</strong><p>見送り目安 · ${reason}</p></article>`;
   }
   const main=show(balanced,'バランス型（推奨）','最低回収率'+minReturn+'%と期待回収率100%以上を両立する案なし')
-   +show(hit,'的中率重視','単勝・複勝・ワイドで最低・期待回収率とも100%以上の案なし')
+   +show(hit,'的中率重視','単勝・複勝・ワイドで最低回収率'+hitFloor+'%と期待回収率100%以上の案なし')
    +show(highPlan,'期待値重視','最低・期待回収率の条件と的中率8%以上を満たす案なし');
   const matching=candidates.filter(g=>!Object.values(strategies).some(plan=>plan&&plan.tickets.length===g.tickets.length&&plan.tickets.every(t=>g.tickets.some(u=>id(u)===id(t))))).filter(g=>selectedType==='multi'?g.multi:selectedType==='mix'?
    g.tickets.some(t=>count[t.type]===3)&&g.tickets.some(t=>count[t.type]<3):
@@ -522,7 +522,8 @@ window.TicketAdvisorUI=(function createAdvisor(){
    <h3>配当シミュレーション</h3>
    <div class="ta-bar">
    <label>目標期待回収率 <input type="number" min="100" max="500" step="1" list="ta-targets" value="${target}" oninput="TicketAdvisorUI.goal(this.value)"> %</label>
-   <label>的中時最低回収率 <select id="ta-floor" onchange="TicketAdvisorUI.floor(this.value)">${[100,150,200,250,300,350,400,450,500].map(n=>`<option value="${n}" ${n===minReturn?'selected':''}>${n}%</option>`).join('')}</select></label>
+   <label>的中時最低回収率（的中率重視以外） <select id="ta-floor" onchange="TicketAdvisorUI.floor(this.value)">${[100,150,200,250,300,350,400,450,500].map(n=>`<option value="${n}" ${n===minReturn?'selected':''}>${n}%</option>`).join('')}</select></label>
+   <label>的中率重視の最低回収率 <select id="ta-hit-floor" onchange="TicketAdvisorUI.hitFloor(this.value)">${[100,150,200,250,300,350,400,450,500].map(n=>`<option value="${n}" ${n===hitFloor?'selected':''}>${n}%</option>`).join('')}</select></label>
    <datalist id="ta-targets">${[100,110,120,130,150,200,250,300,400,500].map(x=>'<option value="'+x+'"></option>').join('')}</datalist></div>
    <p class="ta-help">1点以上当たる全着順で、同時的中分を含む払戻合計を購入総額と比較します。全点外れは0円です。</p>
    <p class="ta-help"><b>推定オッズ</b> は、各馬のスコアと近3走の着順・評価から人気を予測し、単勝は過去の確定オッズ、他の券種は券種別の的中配当をもとに算出します。特に馬単・三連単は推定誤差が大きいため、実オッズでご確認ください。</p>
@@ -587,7 +588,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
   for(const [key,g] of Object.entries(strategies)){
    picks[key]=g?{hit:g.hit,rate:g.rate,tickets:g.tickets.map(({type,nums,amount,odds})=>({type,nums,amount,odds}))}:null;
   }
-  return {version:1,budget,target,minReturn,picks};
+  return {version:1,budget,target,minReturn,hitFloor,picks};
  }
  async function snapshot(record){
   if(!payoutCatalog){load();await pending;}
@@ -631,6 +632,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
   },
   remove(i){rows.splice(i,1);renderRows();},
   edit(i,key,value){rows[i][key]=value;calculate();},
+  hitFloor(value){hitFloor=Number(value);settingsChanged();},
   floor(value){minReturn=Number(value);settingsChanged();},
   goal(value){target=value;settingsChanged();},
   budget(value){budget=value;settingsChanged();},
