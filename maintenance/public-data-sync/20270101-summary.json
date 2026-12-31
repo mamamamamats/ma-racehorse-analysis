@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-31T14:56:25.625519+00:00",
+  "A": {
+    "status": "held-existing-stop",
+    "saved": 0,
+    "dbReads": 0,
+    "dbWrites": 0,
+    "targets": 651,
+    "exact": 568,
+    "unreflected": 83
+  },
+  "B": {
+    "status": "success",
+    "dataChanges": 0,
+    "dbWrites": 0
+  },
+  "validation": {
+    "zipCRC": true,
+    "manifestFiles": 119
+  },
+  "C": {
+    "status": "pending-public-url-verification"
+  }
+}
