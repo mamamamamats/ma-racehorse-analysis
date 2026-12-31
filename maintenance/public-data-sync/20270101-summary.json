@@ -19,6 +19,12 @@
     "manifestFiles": 119
   },
   "C": {
-    "status": "pending-public-url-verification"
+    "status": "verified",
+    "checkedAt": "2026-12-31T14:57:35.838737+00:00",
+    "publicZipAndManifestAnd119FilesMatch": true,
+    "browserFirestoreBlocked": true,
+    "exact": 568,
+    "unreflected": 83,
+    "reason": "Target run absent in public ZIP; A existing stop prevents restoration or writes"
   }
 }
