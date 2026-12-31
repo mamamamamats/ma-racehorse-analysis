@@ -188,5 +188,98 @@ function trifectaMulti(axes,partners){
   return [[a,b,c],[a,c,b],[b,a,c],[b,c,a],[c,a,b],[c,b,a]].map(nums=>({type:'trifecta',nums}));
  });
 }
-const api={valueMarks,trifectaMulti,allocate,recommendPlans,choose,shapes,prepare,bundle,select};if(typeof module==='object'&&module.exports)module.exports=api;else root.TicketStructureModel=api;
+// Evaluate complete bet sets. Each bit represents one ticket that pays in
+// the same finish, so a winning quinella can be covered by its wide.
+function simplePlans(marks,states,field,price,budget,target,floor){
+ const units=budget/100;
+ if(!marks||!Number.isSafeInteger(units)||units<1||!finite(floor)||floor<100||!finite(target)||target<100)return {};
+ const marked=m=>[...marks].filter(x=>x[1]===m).map(x=>x[0]);
+ const core=['◎','○','▲'].flatMap(marked);
+ if(core.length!==3)return {};
+ const [a,b,c]=core,others=['△','☆'].flatMap(marked);
+ const cache=new Map(),best={};
+ function ticket(type,...nums){
+  if(!['exacta','trifecta'].includes(type))nums.sort((a,b)=>a-b);
+  const id=type+nums.join('-');
+  if(!cache.has(id)){
+   const t=price({type,nums}),ix=[];
+   let probability=0;
+   if(finite(t.odds)&&t.odds>=1)states.forEach((s,i)=>{
+    if(M.hit(type,nums,s.nums,field)){ix.push(i);probability+=s.p;}
+   });
+   cache.set(id,{...t,ix,probability});
+  }
+  return cache.get(id);
+ }
+ const W=n=>ticket('win',n),P=n=>ticket('place',n),Q=(a,b)=>ticket('quinella',a,b),V=(a,b)=>ticket('wide',a,b);
+ function group(mode,ts){
+  if(!ts.length||ts.length>Math.min(units,10)||ts.some(t=>!t.ix.length)||new Set(ts).size!==ts.length)return;
+  const mask=new Uint16Array(states.length),ps=new Map();
+  ts.forEach((t,j)=>{for(const i of t.ix)mask[i]|=1<<j;});
+  for(let i=0;i<mask.length;i++)if(mask[i])ps.set(mask[i],(ps.get(mask[i])||0)+states[i].p);
+  const hit=[...ps.values()].reduce((u,v)=>u+v,0);
+  if(!hit||(mode==='value'&&hit<.08))return;
+  // Exact 100-yen splits up to 1,000 yen. Scale the same grid for larger budgets.
+  const grid=Math.min(10,units);
+  function split(ar,left){
+   if(ar.length+1<ts.length){
+    for(let j=1;j<=left-(ts.length-ar.length-1);j++)split([...ar,j],left-j);
+    return;
+   }
+   let cumulative=0,allocated=0;
+   const amounts=[...ar,left].map(n=>{
+    cumulative+=n;
+    const next=Math.round(cumulative*units/grid),amount=(next-allocated)*100;
+    allocated=next;
+    return amount;
+   });
+   const pay=ts.map((t,j)=>Math.round(t.odds*amounts[j]));
+   let minimumPayout=Infinity,rate=0,soft=0,safe=0;
+   for(const [bits,prob]of ps){
+    let y=0;
+    for(let j=0;j<ts.length;j++)if(bits&(1<<j))y+=pay[j];
+    if(y<units*floor)return;
+    minimumPayout=Math.min(minimumPayout,y);
+    rate+=prob*y/budget;
+    soft+=prob*Math.min(1,y/budget/(mode==='value'?3:1.5));
+    safe+=prob*Math.min(30,y/budget);
+   }
+   if(!finite(rate)||rate<1-1e-9)return;
+   const ev=Math.min(1,rate*100/target),cover=.65*hit+.35*soft;
+   // Cap the ranking contribution of very long odds, never the displayed payout.
+   const score=mode==='hit'?hit*(.8+.2*ev):mode==='value'?
+    (.8*safe+.2*Math.min(rate,2))*(.75+.25*soft/hit):Math.sqrt(cover*ev)*(.7+.3*ev);
+   if(best[mode]&&best[mode].score>=score)return;
+   best[mode]={score,hit,rate,minimumPayout,expected:rate*budget,met:rate*100>=target,
+    all:mask.every(Boolean),tickets:ts.map(({ix,...t},j)=>({...t,amount:amounts[j]}))};
+  }
+  split([],grid);
+ }
+ const pairs=[[a,b],[a,c],[b,c]],wide=pairs.map(v=>V(...v)),quin=pairs.map(v=>Q(...v));
+ for(const ts of [wide,quin,wide.slice(0,2),quin.slice(0,2),[wide[0],quin[1]],[wide[1],quin[0]],...pairs.map((_,j)=>[wide[j],quin[j]])]){
+  group('balanced',ts);
+  for(const n of core)group('balanced',[W(n),...ts]);
+ }
+ for(const n of core){
+  for(const ts of [[W(n)],[P(n)],[W(n),P(n)]])group('hit',ts);
+  for(const t of wide){group('hit',[P(n),t]);group('hit',[W(n),t]);}
+  group('hit',[P(n),...wide.slice(0,2)]);
+ }
+ for(const ts of [wide,wide.slice(0,2),...wide.map(t=>[t])])group('hit',ts);
+ for(const [u,v] of pairs){
+  const rest=[core.find(n=>n!==u&&n!==v),...others];
+  for(let j=2;j<=Math.min(9,rest.length);j++){
+   const ps=rest.slice(0,j);
+   const trio=ps.map(n=>ticket('trio',u,v,n));
+   group('value',trio);
+   for(const t of [W(c),V(a,b)])group('value',[t,...trio]);
+   group('value',ps.map(n=>ticket('trifecta',u,v,n)));
+   group('value',ps.flatMap(n=>[ticket('trifecta',u,v,n),ticket('trifecta',v,u,n)]));
+  }
+ }
+ group('value',trifectaMulti([a,b],[c]).map(t=>ticket(t.type,...t.nums)));
+ group('value',[ticket('exacta',a,b),ticket('exacta',a,c)]);
+ return best;
+}
+const api={simplePlans,valueMarks,trifectaMulti,allocate,recommendPlans,choose,shapes,prepare,bundle,select};if(typeof module==='object'&&module.exports)module.exports=api;else root.TicketStructureModel=api;
 })(typeof window==='undefined'?globalThis:window);

@@ -139,7 +139,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
    const input=inputs.get(id(t));
    return {...t,odds:input?+input.odds:t.estimate.central,edited:input&&+input.odds!==t.estimate.central};
   };
-  const hitOptions=[];
+
   const candidates=[],seen=new Set();
   let limited=false;
   function evaluate(tickets,states,label,formation=false,multi=false){
@@ -148,10 +148,6 @@ window.TicketAdvisorUI=(function createAdvisor(){
    if(seen.has(key))return;
    seen.add(key);
    const result=S.allocate(tickets,states,+budget,+target,1000,minReturn);
-   if(tickets.every(t=>['win','place','wide'].includes(t.type))){
-    const h=+minReturn===100?result:S.allocate(tickets,states,+budget,+target,1000,100);
-    if(!h.error&&h.rate>=1-1e-12)hitOptions.push({...h,label,tickets:tickets.map((t,i)=>({...t,amount:h.amounts[i]}))});
-   }
    if(result.limited)limited=true;
    if(result.error)return;
    const plan={...result,label,formation,multi,tickets:tickets.map((t,i)=>({...t,amount:result.amounts[i]}))};
@@ -227,9 +223,15 @@ window.TicketAdvisorUI=(function createAdvisor(){
    ${g.tickets.map(t=>`<div class="ta-bar"><span>${esc(t.label)} ${t.nums.map(n=>currentMarks?.get(n)||'').join('')} · ${t.edited?'入力':'推定'} ${price(t.odds)}倍</span><strong>${t.amount}円</strong></div>`).join('')}
    <button class="ta-action" type="button" onclick="TicketAdvisorUI.add(${i})">購入予定に追加</button></article>`;
   }
-  const balanced=candidates[0];
-  const hit=hitOptions.sort((a,b)=>b.hit-a.hit||byReturn(a,b))[0];
-  const highPlan=candidates.filter(g=>g.hit>=.08-1e-12).sort(byReturn)[0];
+  const quote=t=>{
+   const estimate=window.EstimatedPayoutModel.estimate(rec.runners,t.nums,payoutCatalog?.models?.[context.engineVersion]?.[t.type],t.type);
+   return priced({...t,estimate,label:types[t.type]+' '+t.nums.join(isOrdered(t.type)?'→':'－')});
+  };
+  const {balanced,hit,value:highPlan}=S.simplePlans(currentMarks,finishes,rec.runners.length,quote,+budget,+target,minReturn);
+  for(const g of [balanced,hit,highPlan])if(g){
+   const kinds=[...new Set(g.tickets.map(t=>types[t.type]))];
+   g.label=kinds.join('＋')+'（'+g.tickets.length+'点）';
+  }
   strategies={balanced,hit,value:highPlan};
   function show(plan,title,reason){
    return plan?card(plan,title):`<article class="ta-card"><strong>${title}</strong><p>見送り目安 · ${reason}</p></article>`;
@@ -237,7 +239,7 @@ window.TicketAdvisorUI=(function createAdvisor(){
   const main=show(balanced,'バランス型（推奨）','最低回収率'+minReturn+'%と期待回収率100%以上を両立する案なし')
    +show(hit,'的中率重視','単勝・複勝・ワイドで最低・期待回収率とも100%以上の案なし')
    +show(highPlan,'期待値重視','最低・期待回収率の条件と的中率8%以上を満たす案なし');
-  const matching=candidates.filter(g=>g!==candidates[0]&&g!==highPlan).filter(g=>selectedType==='multi'?g.multi:selectedType==='mix'?
+  const matching=candidates.filter(g=>!Object.values(strategies).some(plan=>plan&&plan.tickets.length===g.tickets.length&&plan.tickets.every(t=>g.tickets.some(u=>id(u)===id(t))))).filter(g=>selectedType==='multi'?g.multi:selectedType==='mix'?
    g.tickets.some(t=>count[t.type]===3)&&g.tickets.some(t=>count[t.type]<3):
    g.tickets.some(t=>t.type===selectedType));
   if(count[selectedType]===3){
@@ -514,8 +516,8 @@ window.TicketAdvisorUI=(function createAdvisor(){
   return heading+`<div class="ta-bar">
    <label>予算 <input type="number" step="100" min="100" value="${budget}" oninput="TicketAdvisorUI.budget(this.value)"> 円</label>
 </div>
-   <p class="pa-muted">各案は同じ予算での別々の選択肢です。期待回収率100%以上が共通条件です。<br>バランス型は設定した最低回収率を守り的中率を優先。的中率重視は単複・ワイドで最低回収率を100%に固定。期待値重視は設定した最低回収率と的中率8%以上を守り期待回収率を優先します。</p>
-   <p class="ta-help">推定オッズ前後かそれ以上で、必要オッズも満たせば購入候補。推定を下回る場合は見送りを検討するか、配当シミュレーションで実オッズを確認してください。</p>
+   <p class="pa-muted">同時的中の払戻を合算し、どの的中パターンでも設定した最低回収率を満たし、期待回収率が100%以上の案を表示します。<br>バランス型は単勝・馬連・ワイド、的中率重視は単複・ワイド、期待値重視は三連系や馬単を含む推定的中率8%以上の案です。</p>
+   <p class="ta-help">実際の配当が推定を下回ると、的中しても購入額に届かないことがあります。購入前に実オッズで再計算してください。</p>
    <div id="ta-plans">${recommendations()}</div>
    <h3>配当シミュレーション</h3>
    <div class="ta-bar">

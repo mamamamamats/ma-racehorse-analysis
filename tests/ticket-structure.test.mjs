@@ -118,3 +118,30 @@ test('▲ ignores tiny win chances and △ includes qualified partners beyond se
  assert.equal(low.get(3),'▲');
  assert.equal(low.get(9),'☆');
 });
+test('simple plans check every joint payout after rounding and honor edited prices',()=>{
+ const marks=new Map([[1,'◎'],[2,'○'],[3,'▲'],[4,'△'],[5,'☆']]);
+ const states=M.scenarios(rec.runners);
+ for(const budget of [100,700,1000,1700,5000]){
+  const plans=S.simplePlans(marks,states,rows.length,t=>({...t,odds:t.type==='wide'?8:40}),budget,120,150);
+  assert.ok(plans.hit);
+  if(budget>=1000)assert.ok(plans.balanced&&plans.value);
+  for(const g of Object.values(plans)){
+   assert.equal(g.tickets.reduce((s,t)=>s+t.amount,0),budget);
+   assert.ok(g.tickets.every(t=>t.amount>=100&&t.amount%100===0));
+   const winning=states.map(s=>g.tickets.reduce((p,t)=>p+(M.hit(t.type,t.nums,s.nums,rows.length)?t.odds*t.amount:0),0)).filter(Boolean);
+   assert.equal(g.minimumPayout,Math.min(...winning));
+   assert.ok(g.minimumPayout>=budget*1.5&&g.rate>=1-1e-9);
+  }
+ }
+ assert.deepEqual(S.simplePlans(marks,states,5,t=>({...t,odds:1}),1000,120,150),{});
+});
+test('simple plans allow a low paying quinella only with sufficient simultaneous wide coverage',()=>{
+ const price=t=>({...t,odds:t.nums.join()!=='1,2'?0:t.type==='wide'?4:t.type==='quinella'?2:0});
+ const marks=new Map([[1,'◎'],[2,'○'],[3,'▲']]);
+ const states=[{nums:[1,2,4],p:.3},{nums:[1,4,2],p:.2},{nums:[3,4,5],p:.5}];
+ const {balanced:g}=S.simplePlans(marks,states,5,price,1000,120,200);
+ assert.ok(g&&g.minimumPayout>=2000);
+ assert.equal(g.hit,.5);
+ assert.equal(g.tickets.length,2);
+ assert.deepEqual(S.simplePlans(marks,states,5,price,1000,120,400).balanced,undefined);
+});
