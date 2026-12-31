@@ -1,0 +1,174 @@
+{
+  "source": "sportsnavi",
+  "horseName": "レディアエラ",
+  "title": "競馬 - レディアエラ データベース - スポーツナビ",
+  "complete": false,
+  "status": "raw-extracted-requires-coverage-and-result-check",
+  "headers": [
+    {
+      "text": "日付",
+      "links": []
+    },
+    {
+      "text": "レース",
+      "links": []
+    },
+    {
+      "text": "着順",
+      "links": []
+    },
+    {
+      "text": "馬番",
+      "links": []
+    },
+    {
+      "text": "騎手(斤量)",
+      "links": []
+    },
+    {
+      "text": "人気(オッズ)",
+      "links": []
+    },
+    {
+      "text": "馬体重",
+      "links": []
+    },
+    {
+      "text": "タイム差",
+      "links": []
+    },
+    {
+      "text": "通過順位上3F",
+      "links": []
+    }
+  ],
+  "rows": [
+    [
+      {
+        "text": "2025/10/18",
+        "links": []
+      },
+      {
+        "text": "未勝利 東京 ダ1400m 9頭",
+        "links": [
+          "/keiba/race/index/2505040602"
+        ]
+      },
+      {
+        "text": "8",
+        "links": []
+      },
+      {
+        "text": "8",
+        "links": []
+      },
+      {
+        "text": "原 優介(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01184/"
+        ]
+      },
+      {
+        "text": "8(97.6)",
+        "links": []
+      },
+      {
+        "text": "426(-4)",
+        "links": []
+      },
+      {
+        "text": "1:29.7(+4.2)",
+        "links": []
+      },
+      {
+        "text": "07-0739.5",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/10/05",
+        "links": []
+      },
+      {
+        "text": "未勝利 東京 芝1400m 17頭",
+        "links": [
+          "/keiba/race/index/2505040203"
+        ]
+      },
+      {
+        "text": "13",
+        "links": []
+      },
+      {
+        "text": "15",
+        "links": []
+      },
+      {
+        "text": "石橋 脩(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01077/"
+        ]
+      },
+      {
+        "text": "12(56.1)",
+        "links": []
+      },
+      {
+        "text": "430(-2)",
+        "links": []
+      },
+      {
+        "text": "1:23.1(+1.5)",
+        "links": []
+      },
+      {
+        "text": "10-0935.2",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/09/13",
+        "links": []
+      },
+      {
+        "text": "新馬 中山 芝1600m 16頭",
+        "links": [
+          "/keiba/race/index/2506040305"
+        ]
+      },
+      {
+        "text": "6",
+        "links": []
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "杉原 誠人(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01135/"
+        ]
+      },
+      {
+        "text": "14(211.9)",
+        "links": []
+      },
+      {
+        "text": "432",
+        "links": []
+      },
+      {
+        "text": "1:37.2(+1.2)",
+        "links": []
+      },
+      {
+        "text": "04-03-0335.6",
+        "links": []
+      }
+    ]
+  ],
+  "rowCount": 3
+}
