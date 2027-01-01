@@ -1,0 +1,397 @@
+[
+  {
+    "id": "RG-3037b1cb476f",
+    "horseName": "シシリアンキッス",
+    "sourceIndex": 0,
+    "original": {
+      "track": "東京芝1400",
+      "name": "2歳未勝利",
+      "comment": "後方まま。",
+      "eval": "D"
+    },
+    "decision": "keep",
+    "reason": "後方ままD、伸び不足Cと外枠/位置取り不利の留保を点検。短文から一律の変更を断定せず据置。"
+  },
+  {
+    "id": "RG-63d82bf0178b",
+    "horseName": "シシリアンキッス",
+    "sourceIndex": 1,
+    "original": {
+      "name": "新馬2025/9/13",
+      "eval": "D",
+      "track": "中山芝1600稍重",
+      "comment": "後方まま。"
+    },
+    "decision": "keep",
+    "reason": "後方ままD、伸び不足Cと外枠/位置取り不利の留保を点検。短文から一律の変更を断定せず据置。"
+  },
+  {
+    "id": "RG-509746f60cc2",
+    "horseName": "ジョイフルニュース",
+    "sourceIndex": 0,
+    "original": {
+      "raceId": "race_day-2026-12-19_%E4%B8%AD%E5%B1%B1_11",
+      "comment": "1着。4角6番手から上がり34.0秒。勝ち時計1:32.3。通過順位は5-6-6。4角から順位を5番手分上げた。前後半800mが46.3秒／46.0秒の流れを中団で運び、2着に5馬身差をつけた。同じ馬場種別・距離差400m以内の近走3着内1走は4角先行。今回は4角中団。スムーズな競馬も楽な手ごたえで圧勝。ここでは力が違った。東京でこの地から出せればさらに上のクラスでも？",
+      "eval": "S",
+      "name": "ターコイズステークス",
+      "track": "中山芝1600良"
+    },
+    "decision": "keep",
+    "reason": "最新重賞Sは5馬身差と楽な手応えの圧勝を評価し据置。福島牝馬Sの外ロス/タフな先行A、新馬の止まらない末脚Bを確認。既存のS保留/承認/候補は再提案しない。"
+  },
+  {
+    "id": "RG-14f15e5225a1",
+    "horseName": "ジョイフルニュース",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "中団後ろから伸びきれず5着。4コーナーで大外回されるロスあり流石に厳しかった。最後まで止まっておらず評価下げず。",
+      "eval": "F",
+      "name": "スワンS",
+      "track": "京都芝1400"
+    },
+    "decision": "keep",
+    "reason": "能力評価が難しい回顧としてFを保持。"
+  },
+  {
+    "id": "RG-6a675ea5fd9c",
+    "horseName": "ジョイフルニュース",
+    "sourceIndex": 2,
+    "original": {
+      "track": "福島芝1800",
+      "comment": "行き足ついて先行して伸びて2着。スムーズな競馬も外枠でやや外回すロスがありタフなペースで上位は差し馬。距離延長、重賞で力見せた。",
+      "eval": "A",
+      "name": "福島牝馬S",
+      "raceId": "race_day-2026-04-19_%E7%A6%8F%E5%B3%B6_11",
+      "raceRef": {
+        "dayId": "day-2026-04-19",
+        "r": 11,
+        "raceNumber": 11,
+        "date": "2026/4/19",
+        "trackCondition": "良",
+        "surface": "芝",
+        "raceName": "福島牝馬S",
+        "grade": "g3",
+        "name": "福島牝馬S",
+        "track": "芝1800",
+        "distance": 1800,
+        "venue": "福島"
+      },
+      "linkVerification": {
+        "officialFieldSize": 16,
+        "officialDate": "2026/4/19",
+        "verifiedAt": "2026-11-27T00:17:28.193Z",
+        "officialFinish": 2,
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105369/7F",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ]
+      }
+    },
+    "decision": "keep",
+    "reason": "最新重賞Sは5馬身差と楽な手応えの圧勝を評価し据置。福島牝馬Sの外ロス/タフな先行A、新馬の止まらない末脚Bを確認。既存のS保留/承認/候補は再提案しない。"
+  },
+  {
+    "id": "RG-4df63817b601",
+    "horseName": "ジョイフルニュース",
+    "sourceIndex": 3,
+    "original": {
+      "linkVerification": {
+        "officialDate": "2026/3/15",
+        "source": "jra-official-history",
+        "officialFinish": 2,
+        "verifiedAt": "2026-11-27T00:17:28.193Z",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105369/7F",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFieldSize": 16
+      },
+      "raceRef": {
+        "date": "2026/3/15",
+        "dayId": "day-2026-03-15",
+        "r": 10,
+        "name": "東風S",
+        "surface": "芝",
+        "track": "芝1600",
+        "trackCondition": "良",
+        "raceNumber": 10,
+        "venue": "中山",
+        "distance": 1600,
+        "raceName": "東風S",
+        "grade": "g3"
+      },
+      "eval": "F",
+      "track": "中山芝1600",
+      "name": "東風S",
+      "raceId": "race_day-2026-03-15_%E4%B8%AD%E5%B1%B1_10",
+      "comment": "スタート悪くなく中団から伸びて2着。スムーズな競馬で展開向いたが勝ち馬に届かず。差はないが長期休養明けの馬に競り負けた。"
+    },
+    "decision": "prior-decision-preserved",
+    "reason": "能力評価が難しい回顧としてFを保持。"
+  },
+  {
+    "id": "RG-202cd288a650",
+    "horseName": "ジョイフルニュース",
+    "sourceIndex": 4,
+    "original": {
+      "eval": "S",
+      "name": "2025ファイナルS",
+      "track": "中山芝1600",
+      "comment": "スタート悪くなく中団前目から伸びて1着。スムーズな競馬で展開向いたが加速ラップで完勝。OPでも通用するか。"
+    },
+    "decision": "prior-decision-preserved",
+    "reason": "既承認/保留の履歴を保持し再提案しない。"
+  },
+  {
+    "id": "RG-1c355847553b",
+    "horseName": "ジョイフルニュース",
+    "sourceIndex": 5,
+    "original": {
+      "name": "甲斐路S",
+      "track": "東京芝1800",
+      "comment": "スタート良かったが控えて中断前目から伸びて2着。折り合い欠いて直線進路切り替えるロスもいい足は使えた。勝ち馬がスムーズだった。折り合ってスムーズならチャンスあり。",
+      "linkVerification": {
+        "officialFieldSize": 18,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "source": "jra-official-history",
+        "officialFinish": 2,
+        "verifiedAt": "2026-11-27T00:17:28.193Z",
+        "officialDate": "2025/10/19",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105369/7F"
+      },
+      "eval": "A",
+      "raceRef": {
+        "dayId": "day-2025-10-19",
+        "r": 12,
+        "date": "2025/10/19",
+        "raceName": "甲斐路S",
+        "grade": "g3",
+        "track": "芝1800",
+        "raceNumber": 12,
+        "name": "甲斐路S",
+        "trackCondition": "良",
+        "distance": 1800,
+        "venue": "東京",
+        "surface": "芝"
+      },
+      "raceId": "race_day-2025-10-19_%E6%9D%B1%E4%BA%AC_12"
+    },
+    "decision": "prior-decision-preserved",
+    "reason": "既承認/保留の履歴を保持し再提案しない。"
+  },
+  {
+    "id": "RG-9d7a399266e5",
+    "horseName": "ジョイフルニュース",
+    "sourceIndex": 6,
+    "original": {
+      "raceRef": {
+        "name": "かもめ島特別",
+        "trackCondition": "良",
+        "date": "2025/7/19",
+        "surface": "芝",
+        "dayId": "day-2025-07-19",
+        "venue": "函館",
+        "track": "芝1800",
+        "distance": 1800,
+        "grade": "op",
+        "raceName": "かもめ島特別",
+        "r": 10,
+        "raceNumber": 10
+      },
+      "eval": "S",
+      "raceId": "race_day-2025-07-19_%E5%87%BD%E9%A4%A8_10",
+      "comment": "スタートよく先行して伸びて1着。4コーナー前が壁になったが進路見つけてからいい足で突き抜けた。ロスなく走れて足ためることはできた。休み明け",
+      "track": "函館芝1800",
+      "name": "かもめ島特別",
+      "linkVerification": {
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "source": "jra-official-history",
+        "officialFieldSize": 14,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105369/7F",
+        "officialFinish": 1,
+        "verifiedAt": "2026-11-27T00:17:28.193Z",
+        "officialDate": "2025/7/19"
+      }
+    },
+    "decision": "prior-decision-preserved",
+    "reason": "既承認/保留の履歴を保持し再提案しない。"
+  },
+  {
+    "id": "RG-baf34f838add",
+    "horseName": "ジョイフルニュース",
+    "sourceIndex": 7,
+    "original": {
+      "comment": "スタート良かったが控えて3番手から伸びて1着。直線進路なく追い出し遅れるロスはあったが足ためることはできた。加速ラップも小頭数でメンバーレベル疑問。",
+      "track": "中山芝1600",
+      "name": "1勝クラス",
+      "eval": "S",
+      "linkVerification": {
+        "officialFinish": 1,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105369/7F",
+        "source": "jra-official-history",
+        "verifiedAt": "2026-11-27T00:17:28.193Z",
+        "officialDate": "2025/4/6",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialFieldSize": 9
+      },
+      "raceId": "race_day-2025-04-06_%E4%B8%AD%E5%B1%B1_7",
+      "raceRef": {
+        "surface": "芝",
+        "r": 7,
+        "grade": "1s",
+        "track": "芝1600",
+        "venue": "中山",
+        "distance": 1600,
+        "dayId": "day-2025-04-06",
+        "date": "2025/4/6",
+        "trackCondition": "良",
+        "raceName": "3歳1勝クラス",
+        "raceNumber": 7,
+        "name": "3歳1勝クラス"
+      }
+    },
+    "decision": "prior-decision-preserved",
+    "reason": "既承認/保留の履歴を保持し再提案しない。"
+  },
+  {
+    "id": "RG-50406a05c650",
+    "horseName": "ジョイフルニュース",
+    "sourceIndex": 8,
+    "original": {
+      "name": "2歳未勝利",
+      "comment": "逃げて1着。馬場向いたが絡まれながら勝ちきれた。時計悪くない",
+      "raceId": "race_day-2024-12-01_%E4%B8%AD%E5%B1%B1_3",
+      "raceRef": {
+        "r": 3,
+        "distance": 1600,
+        "dayId": "day-2024-12-01",
+        "surface": "芝",
+        "raceName": "2歳未勝利",
+        "grade": "un",
+        "raceNumber": 3,
+        "name": "2歳未勝利",
+        "venue": "中山",
+        "trackCondition": "良",
+        "date": "2024/12/1",
+        "track": "芝1600"
+      },
+      "track": "中山芝1600",
+      "linkVerification": {
+        "officialDate": "2024/12/1",
+        "officialFinish": 1,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105369/7F",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "source": "jra-official-history",
+        "verifiedAt": "2026-11-27T00:17:28.193Z",
+        "officialFieldSize": 15
+      },
+      "eval": "S"
+    },
+    "decision": "prior-decision-preserved",
+    "reason": "既承認/保留の履歴を保持し再提案しない。"
+  },
+  {
+    "id": "RG-76ea9b638ad1",
+    "horseName": "ジョイフルニュース",
+    "sourceIndex": 9,
+    "original": {
+      "raceId": "race_day-2024-11-09_%E6%9D%B1%E4%BA%AC_6",
+      "comment": "先行して伸びて2着。勝ち馬の展開だった。この馬もスムーズな競馬。最後まで止まっていない。",
+      "linkVerification": {
+        "officialDate": "2024/11/9",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "date-in-review"
+        ],
+        "officialGoing": "良",
+        "verifiedAt": "2026-11-27T00:17:28.193Z",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022105369/7F",
+        "officialFinish": 2,
+        "officialFieldSize": 11,
+        "source": "jra-official-history"
+      },
+      "eval": "B",
+      "name": "新馬2024/11/9",
+      "track": "東京芝1600",
+      "raceRef": {
+        "surface": "芝",
+        "distance": 1600,
+        "r": 6,
+        "grade": "new",
+        "raceNumber": 6,
+        "track": "芝1600",
+        "raceName": "2歳新馬",
+        "trackCondition": "良",
+        "venue": "東京",
+        "dayId": "day-2024-11-09",
+        "date": "2024/11/9",
+        "name": "2歳新馬"
+      }
+    },
+    "decision": "keep",
+    "reason": "最新重賞Sは5馬身差と楽な手応えの圧勝を評価し据置。福島牝馬Sの外ロス/タフな先行A、新馬の止まらない末脚Bを確認。既存のS保留/承認/候補は再提案しない。"
+  },
+  {
+    "id": "RG-2e5f9f58708d",
+    "horseName": "ソロイノシタク",
+    "sourceIndex": 0,
+    "original": {
+      "name": "2歳未勝利",
+      "comment": "中団から伸びず。伸びに欠ける。",
+      "track": "東京芝1800",
+      "eval": "C"
+    },
+    "decision": "keep",
+    "reason": "後方ままD、伸び不足Cと外枠/位置取り不利の留保を点検。短文から一律の変更を断定せず据置。"
+  },
+  {
+    "id": "RG-ec5c8712b8a2",
+    "horseName": "ソロイノシタク",
+    "sourceIndex": 1,
+    "original": {
+      "name": "新馬2025/9/13",
+      "track": "中山芝1600稍重",
+      "eval": "C",
+      "comment": "中団後ろから伸びきれず9着。外枠で位置取れず展開向かず。内枠でどうか。"
+    },
+    "decision": "keep",
+    "reason": "後方ままD、伸び不足Cと外枠/位置取り不利の留保を点検。短文から一律の変更を断定せず据置。"
+  }
+]
