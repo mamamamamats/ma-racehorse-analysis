@@ -8,4 +8,6 @@
 
 成功10件だけpublish-notion-grades.mjsで公開ZIPへ反映、追加読取0。公開配信確認はpublic-verification.json、Notion表示戻しはnotion-update-results.jsonへ保存する。表示更新失敗時もcompletedから修復しDB再適用しない。
 
-承認の初回・直前実応答は隣接check-2027-01-01T21-49-34-744Z等のcheck記録を参照（result/approval-evidenceが保存判断に用いた正本）。実際の実行フォルダ/時刻はresult.jsonを正とする。
+承認の初回・直前コネクタ実応答は隣接check-2027-01-01T21-49-32-833Z。approval-evidence.jsonは保存判断に用いた正本。Notion保存表示と公開確認はそれぞれ結果ファイルへ記録する。
+
+公開ZIPをHTTP200で取得しSHA256完全一致、保存10件すべての原文全体＋変更後評価が一意一致することを確認。Notion成功10行を保存済み/保存日時/レシートと公開確認へ更新、編集8件を再確認待ちへ更新済み。追加DB操作なし。
