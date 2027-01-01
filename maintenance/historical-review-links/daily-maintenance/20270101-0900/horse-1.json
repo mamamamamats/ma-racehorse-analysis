@@ -1,0 +1,258 @@
+{
+  "source": "sportsnavi",
+  "horseName": "イソダ",
+  "title": "競馬 - イソダ データベース - スポーツナビ",
+  "complete": false,
+  "status": "raw-extracted-requires-coverage-and-result-check",
+  "headers": [
+    {
+      "text": "日付",
+      "links": []
+    },
+    {
+      "text": "レース",
+      "links": []
+    },
+    {
+      "text": "着順",
+      "links": []
+    },
+    {
+      "text": "馬番",
+      "links": []
+    },
+    {
+      "text": "騎手(斤量)",
+      "links": []
+    },
+    {
+      "text": "人気(オッズ)",
+      "links": []
+    },
+    {
+      "text": "馬体重",
+      "links": []
+    },
+    {
+      "text": "タイム差",
+      "links": []
+    },
+    {
+      "text": "通過順位上3F",
+      "links": []
+    }
+  ],
+  "rows": [
+    [
+      {
+        "text": "2026/05/10",
+        "links": []
+      },
+      {
+        "text": "未勝利 新潟 芝1000m 16頭",
+        "links": [
+          "/keiba/race/index/2604010406"
+        ]
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "14",
+        "links": []
+      },
+      {
+        "text": "F.ゴンサルベス(55.0)",
+        "links": [
+          "/keiba/directory/jockey/05675/"
+        ]
+      },
+      {
+        "text": "6(16.4)",
+        "links": []
+      },
+      {
+        "text": "422(-2)",
+        "links": []
+      },
+      {
+        "text": "56.6(+0.8)",
+        "links": []
+      },
+      {
+        "text": "34.2",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/02/07",
+        "links": []
+      },
+      {
+        "text": "未勝利 小倉 芝1200m 18頭",
+        "links": [
+          "/keiba/race/index/2610010502"
+        ]
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "6",
+        "links": []
+      },
+      {
+        "text": "古川 奈穂(▲52.0)",
+        "links": [
+          "/keiba/directory/jockey/01190/"
+        ]
+      },
+      {
+        "text": "15(143.1)",
+        "links": []
+      },
+      {
+        "text": "424(-6)",
+        "links": []
+      },
+      {
+        "text": "1:10.0(+1.1)",
+        "links": []
+      },
+      {
+        "text": "02-0236.3",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/01/25",
+        "links": []
+      },
+      {
+        "text": "未勝利 小倉 芝1200m 18頭",
+        "links": [
+          "/keiba/race/index/2610010202"
+        ]
+      },
+      {
+        "text": "10",
+        "links": []
+      },
+      {
+        "text": "15",
+        "links": []
+      },
+      {
+        "text": "石田 拓郎(▲52.0)",
+        "links": [
+          "/keiba/directory/jockey/01203/"
+        ]
+      },
+      {
+        "text": "8(32.4)",
+        "links": []
+      },
+      {
+        "text": "430(+20)",
+        "links": []
+      },
+      {
+        "text": "1:09.6(+1.6)",
+        "links": []
+      },
+      {
+        "text": "11-1334.9",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/10/18",
+        "links": []
+      },
+      {
+        "text": "未勝利 新潟 芝1200m 18頭",
+        "links": [
+          "/keiba/race/index/2504040103"
+        ]
+      },
+      {
+        "text": "11",
+        "links": []
+      },
+      {
+        "text": "13",
+        "links": []
+      },
+      {
+        "text": "丹内 祐次(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01091/"
+        ]
+      },
+      {
+        "text": "10(33.1)",
+        "links": []
+      },
+      {
+        "text": "410(-4)",
+        "links": []
+      },
+      {
+        "text": "1:10.6(+1.1)",
+        "links": []
+      },
+      {
+        "text": "18-1834.7",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/09/20",
+        "links": []
+      },
+      {
+        "text": "新馬 中山 芝1200m 11頭",
+        "links": [
+          "/keiba/race/index/2506040604"
+        ]
+      },
+      {
+        "text": "4",
+        "links": []
+      },
+      {
+        "text": "8",
+        "links": []
+      },
+      {
+        "text": "小林 美駒(▲52.0)",
+        "links": [
+          "/keiba/directory/jockey/01206/"
+        ]
+      },
+      {
+        "text": "3(5.1)",
+        "links": []
+      },
+      {
+        "text": "414",
+        "links": []
+      },
+      {
+        "text": "1:10.3(+1.2)",
+        "links": []
+      },
+      {
+        "text": "02-0234.9",
+        "links": []
+      }
+    ]
+  ],
+  "rowCount": 5
+}

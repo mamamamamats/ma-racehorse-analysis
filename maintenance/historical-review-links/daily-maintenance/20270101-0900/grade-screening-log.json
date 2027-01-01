@@ -1,0 +1,381 @@
+[
+  {
+    "id": "RG-9a0b09818a29",
+    "horseName": "イソダ",
+    "sourceIndex": 0,
+    "original": {
+      "eval": "D",
+      "track": "新潟芝1200",
+      "name": "2歳未勝利",
+      "comment": "後方まま。直線時点で後ろすぎ。"
+    },
+    "decision": "keep",
+    "reason": "後方まま/直線時点の位置と、スロー先行で伸び負けの短文を点検。追加根拠なしで評価を断定変更せず据置。"
+  },
+  {
+    "id": "RG-6e9d64455e03",
+    "horseName": "イソダ",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "先行して伸びきれず4着。どスローペース向いて伸び負け。",
+      "eval": "C",
+      "track": "中山芝1200",
+      "name": "新馬2025/9/20"
+    },
+    "decision": "keep",
+    "reason": "後方まま/直線時点の位置と、スロー先行で伸び負けの短文を点検。追加根拠なしで評価を断定変更せず据置。"
+  },
+  {
+    "id": "RG-ab9673d695be",
+    "horseName": "イッツユー",
+    "sourceIndex": 0,
+    "original": {
+      "name": "2歳未勝利",
+      "track": "福島ダ1150",
+      "eval": "D",
+      "comment": "後方まま。"
+    },
+    "decision": "keep",
+    "reason": "後方まま/直線時点の位置と、スロー先行で伸び負けの短文を点検。追加根拠なしで評価を断定変更せず据置。"
+  },
+  {
+    "id": "RG-d6d7ceac352e",
+    "horseName": "イッツユー",
+    "sourceIndex": 1,
+    "original": {
+      "eval": "D",
+      "track": "中山芝1200",
+      "name": "新馬2025/9/20",
+      "comment": "後方まま。"
+    },
+    "decision": "keep",
+    "reason": "後方まま/直線時点の位置と、スロー先行で伸び負けの短文を点検。追加根拠なしで評価を断定変更せず据置。"
+  },
+  {
+    "id": "RG-0a99db6ad0ba",
+    "horseName": "エイズルブルーム",
+    "sourceIndex": 0,
+    "original": {
+      "name": "3歳以上1勝クラス",
+      "raceRef": {
+        "date": "2026/10/31",
+        "raceNumber": 12,
+        "name": "3歳以上1勝クラス",
+        "raceName": "3歳以上1勝クラス",
+        "distance": 1600,
+        "otherConditions": {
+          "grade": "1s",
+          "track": "芝1600",
+          "surface": "芝",
+          "trackCondition": "良"
+        },
+        "surface": "芝",
+        "dayId": "day-2026-10-31",
+        "r": 12,
+        "venue": "京都",
+        "grade": "1s",
+        "trackCondition": "良",
+        "track": "芝1600"
+      },
+      "comment": "中団から伸びきれず6着。進路は開いたが直線時点で前の馬が上位。止まってはいないが差は詰めれておらずハマる必要はあり。",
+      "eval": "C",
+      "raceId": "race_day-2026-10-31_%E4%BA%AC%E9%83%BD_12",
+      "track": "京都芝1600",
+      "linkedAt": "2026-10-31T09:51:41.058Z"
+    },
+    "decision": "keep",
+    "reason": "位置取り不利/足は使えたB、スムーズでも上位に及ばないC、距離/スタート留保のDを点検し据置。既存S保留と度外視のFは別判断として保持。"
+  },
+  {
+    "id": "RG-9d591bdce2df",
+    "horseName": "エイズルブルーム",
+    "sourceIndex": 1,
+    "original": {
+      "linkVerification": {
+        "officialGoing": "良",
+        "officialDate": "2026/10/17",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "verifiedAt": "2026-11-27T06:05:45.106Z",
+        "officialFieldSize": 16,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023102996/22",
+        "source": "jra-official-history",
+        "officialFinish": 3
+      },
+      "comment": "行き足ついて先行して粘って3着。前残りの展開が向いてスムーズな競馬。1,2着とは差をつけられて完敗。",
+      "raceRef": {
+        "dayId": "day-2026-10-17",
+        "surface": "芝",
+        "date": "2026/10/17",
+        "raceNumber": 4,
+        "venue": "新潟",
+        "grade": "1s",
+        "name": "3歳以上1勝クラス",
+        "r": 4,
+        "raceName": "3歳以上1勝クラス",
+        "distance": 1800,
+        "track": "芝1800",
+        "trackCondition": "良"
+      },
+      "raceId": "race_day-2026-10-17_%E6%96%B0%E6%BD%9F_4",
+      "eval": "C",
+      "track": "新潟芝1800",
+      "name": "3歳以上1勝クラス"
+    },
+    "decision": "keep",
+    "reason": "位置取り不利/足は使えたB、スムーズでも上位に及ばないC、距離/スタート留保のDを点検し据置。既存S保留と度外視のFは別判断として保持。"
+  },
+  {
+    "id": "RG-2735ec10397e",
+    "horseName": "エイズルブルーム",
+    "sourceIndex": 2,
+    "original": {
+      "linkVerification": {
+        "verifiedAt": "2026-11-27T06:05:45.106Z",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialDate": "2026/8/29",
+        "officialGoing": "良",
+        "officialFinish": 6,
+        "source": "jra-official-history",
+        "officialFieldSize": 13,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023102996/22"
+      },
+      "track": "中京芝1600",
+      "name": "3歳以上1勝クラス",
+      "raceId": "race_day-2026-08-29_%E4%B8%AD%E4%BA%AC_11",
+      "eval": "C",
+      "comment": "スタートよく先行して伸びきれず6着。位置取れてスムーズな競馬も上位には完敗。評価はできないがスタート安定できるようになれば幅は広がる。",
+      "raceRef": {
+        "distance": 1600,
+        "venue": "中京",
+        "grade": "1s",
+        "raceName": "3歳以上1勝クラス",
+        "trackCondition": "良",
+        "surface": "芝",
+        "dayId": "day-2026-08-29",
+        "r": 11,
+        "name": "3歳以上1勝クラス",
+        "track": "芝1600",
+        "date": "2026/8/29",
+        "raceNumber": 11
+      }
+    },
+    "decision": "keep",
+    "reason": "位置取り不利/足は使えたB、スムーズでも上位に及ばないC、距離/スタート留保のDを点検し据置。既存S保留と度外視のFは別判断として保持。"
+  },
+  {
+    "id": "RG-bfc864de2354",
+    "horseName": "エイズルブルーム",
+    "sourceIndex": 3,
+    "original": {
+      "raceId": "race_day-2026-07-26_%E4%B8%AD%E4%BA%AC_11",
+      "name": "3歳以上1勝クラス",
+      "comment": "行き足つかず後方から伸びきれず10着。直線時点で後ろすぎた。休み明けもノーチャンスの位置。スタート課題",
+      "raceRef": {
+        "dayId": "day-2026-07-26",
+        "date": "2026/7/26",
+        "grade": "1s",
+        "venue": "中京",
+        "name": "3歳以上1勝クラス",
+        "distance": 1600,
+        "raceName": "3歳以上1勝クラス",
+        "trackCondition": "良",
+        "surface": "芝",
+        "track": "芝1600",
+        "r": 11,
+        "raceNumber": 11
+      },
+      "eval": "F",
+      "track": "中京芝1600",
+      "linkVerification": {
+        "officialDate": "2026/7/26",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023102996/22",
+        "officialFieldSize": 16,
+        "officialFinish": 10,
+        "verifiedAt": "2026-11-27T06:05:45.106Z",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialGoing": "良",
+        "source": "jra-official-history"
+      }
+    },
+    "decision": "keep",
+    "reason": "能力評価が難しい回顧としてFを保持。"
+  },
+  {
+    "id": "RG-28b22b211d79",
+    "horseName": "エイズルブルーム",
+    "sourceIndex": 4,
+    "original": {
+      "track": "京都芝2200",
+      "linkVerification": {
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "officialGoing": "良",
+        "verifiedAt": "2026-11-27T06:05:45.106Z",
+        "officialDate": "2026/5/2",
+        "officialFieldSize": 9,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023102996/22",
+        "source": "jra-official-history",
+        "officialFinish": 5
+      },
+      "raceRef": {
+        "surface": "芝",
+        "venue": "京都",
+        "grade": "g3",
+        "r": 9,
+        "dayId": "day-2026-05-02",
+        "name": "矢車賞",
+        "trackCondition": "良",
+        "raceName": "矢車賞",
+        "raceNumber": 9,
+        "distance": 2200,
+        "track": "芝2200",
+        "date": "2026/5/2"
+      },
+      "comment": "出遅れて後方から伸び切れず5着。うまく内をついたが上位と差を詰めれず。距離若干長いか？スタート課題",
+      "raceId": "race_day-2026-05-02_%E4%BA%AC%E9%83%BD_9",
+      "name": "矢車賞",
+      "eval": "D"
+    },
+    "decision": "keep",
+    "reason": "位置取り不利/足は使えたB、スムーズでも上位に及ばないC、距離/スタート留保のDを点検し据置。既存S保留と度外視のFは別判断として保持。"
+  },
+  {
+    "id": "RG-6c8bb112dab8",
+    "horseName": "エイズルブルーム",
+    "sourceIndex": 5,
+    "original": {
+      "name": "チューリップ賞",
+      "comment": "後方から伸びきれず10着。足は使っているがどスローペースで後ろすぎた。マイナス14キロ",
+      "track": "阪神芝1600",
+      "eval": "B"
+    },
+    "decision": "keep",
+    "reason": "位置取り不利/足は使えたB、スムーズでも上位に及ばないC、距離/スタート留保のDを点検し据置。既存S保留と度外視のFは別判断として保持。"
+  },
+  {
+    "id": "RG-2b5b6a3a7f85",
+    "horseName": "エイズルブルーム",
+    "sourceIndex": 6,
+    "original": {
+      "track": "京都芝1600",
+      "name": "シンザン記念",
+      "eval": "B",
+      "comment": "行き足つかず後方から伸びきれず6着。最後足は使えているが後ろすぎた。スタート改善しないと展開待ち"
+    },
+    "decision": "keep",
+    "reason": "位置取り不利/足は使えたB、スムーズでも上位に及ばないC、距離/スタート留保のDを点検し据置。既存S保留と度外視のFは別判断として保持。"
+  },
+  {
+    "id": "RG-6857e5fb90f0",
+    "horseName": "エイズルブルーム",
+    "sourceIndex": 7,
+    "original": {
+      "comment": "スタートイマイチで中団後方から伸びて1着。大外出すロスもいい足で差しきれた。差しの届く展開は向いた。スタート課題で高速馬場どうか。",
+      "raceRef": {
+        "dayId": "day-2025-12-21",
+        "date": "2025/12/21",
+        "grade": "un",
+        "venue": "阪神",
+        "distance": 1800,
+        "r": 3,
+        "name": "2歳未勝利",
+        "raceName": "2歳未勝利",
+        "surface": "芝",
+        "raceNumber": 3,
+        "track": "芝1800",
+        "trackCondition": "稍重"
+      },
+      "track": "阪神芝1800稍重",
+      "name": "2歳未勝利",
+      "raceId": "race_day-2025-12-21_%E9%98%AA%E7%A5%9E_3",
+      "linkVerification": {
+        "officialGoing": "稍重",
+        "source": "jra-official-history",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "going"
+        ],
+        "officialDate": "2025/12/21",
+        "officialFinish": 1,
+        "officialFieldSize": 18,
+        "verifiedAt": "2026-11-27T06:05:45.106Z",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023102996/22"
+      },
+      "eval": "S"
+    },
+    "decision": "prior-decision-preserved",
+    "reason": "既承認/保留の履歴を保持し再提案しない。"
+  },
+  {
+    "id": "RG-1da43367760a",
+    "horseName": "エイズルブルーム",
+    "sourceIndex": 8,
+    "original": {
+      "comment": "中団後ろから伸びて3着。着差はあるがスローペースで前有利の展開がむかず。位置取れれば。",
+      "raceRef": {
+        "track": "芝1600",
+        "venue": "京都",
+        "grade": "new",
+        "trackCondition": "良",
+        "date": "2025/10/25",
+        "surface": "芝",
+        "raceName": "2歳新馬",
+        "r": 5,
+        "name": "2歳新馬",
+        "dayId": "day-2025-10-25",
+        "raceNumber": 5,
+        "distance": 1600
+      },
+      "eval": "B",
+      "name": "新馬2025/10/25",
+      "raceId": "race_day-2025-10-25_%E4%BA%AC%E9%83%BD_5",
+      "linkVerification": {
+        "officialFinish": 3,
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023102996/22",
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish",
+          "date-in-review"
+        ],
+        "officialFieldSize": 14,
+        "officialDate": "2025/10/25",
+        "verifiedAt": "2026-11-27T06:05:45.106Z",
+        "officialGoing": "良",
+        "source": "jra-official-history"
+      },
+      "track": "京都芝1600"
+    },
+    "decision": "keep",
+    "reason": "位置取り不利/足は使えたB、スムーズでも上位に及ばないC、距離/スタート留保のDを点検し据置。既存S保留と度外視のFは別判断として保持。"
+  }
+]

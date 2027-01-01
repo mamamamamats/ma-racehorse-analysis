@@ -1,0 +1,250 @@
+[
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+    "record": {
+      "horseName": "エイズルブルーム",
+      "sourceIndex": 7,
+      "original": {
+        "comment": "スタートイマイチで中団後方から伸びて1着。大外出すロスもいい足で差しきれた。差しの届く展開は向いた。スタート課題で高速馬場どうか。",
+        "eval": "S",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "officialDate": "2025/12/21",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "officialFinish": 1,
+          "verifiedAt": "2026-11-27T06:05:45.106Z",
+          "officialFieldSize": 18,
+          "officialGoing": "稍重",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023102996/22"
+        },
+        "raceId": "race_day-2025-12-21_%E9%98%AA%E7%A5%9E_3",
+        "track": "阪神芝1800稍重",
+        "raceRef": {
+          "grade": "un",
+          "track": "芝1800",
+          "r": 3,
+          "dayId": "day-2025-12-21",
+          "raceNumber": 3,
+          "venue": "阪神",
+          "raceName": "2歳未勝利",
+          "name": "2歳未勝利",
+          "date": "2025/12/21",
+          "surface": "芝",
+          "distance": 1800,
+          "trackCondition": "稍重"
+        },
+        "name": "2歳未勝利"
+      },
+      "reason": "1着。今回の直接変更条件なし。S維持の例外根拠は追加確認対象。",
+      "id": "RG-6857e5fb90f0"
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+    "record": {
+      "id": "RG-6857e5fb90f0",
+      "horseName": "エイズルブルーム",
+      "sourceIndices": [
+        7
+      ],
+      "original": {
+        "comment": "スタートイマイチで中団後方から伸びて1着。大外出すロスもいい足で差しきれた。差しの届く展開は向いた。スタート課題で高速馬場どうか。",
+        "raceId": "race_day-2025-12-21_%E9%98%AA%E7%A5%9E_3",
+        "track": "阪神芝1800稍重",
+        "raceRef": {
+          "grade": "un",
+          "dayId": "day-2025-12-21",
+          "track": "芝1800",
+          "venue": "阪神",
+          "raceNumber": 3,
+          "name": "2歳未勝利",
+          "trackCondition": "稍重",
+          "surface": "芝",
+          "raceName": "2歳未勝利",
+          "date": "2025/12/21",
+          "r": 3,
+          "distance": 1800
+        },
+        "name": "2歳未勝利",
+        "linkVerification": {
+          "officialFinish": 1,
+          "officialFieldSize": 18,
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "verifiedAt": "2026-11-27T06:05:45.106Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023102996/22",
+          "officialGoing": "稍重",
+          "officialDate": "2025/12/21"
+        },
+        "eval": "S"
+      },
+      "originals": [
+        {
+          "comment": "スタートイマイチで中団後方から伸びて1着。大外出すロスもいい足で差しきれた。差しの届く展開は向いた。スタート課題で高速馬場どうか。",
+          "raceId": "race_day-2025-12-21_%E9%98%AA%E7%A5%9E_3",
+          "track": "阪神芝1800稍重",
+          "raceRef": {
+            "grade": "un",
+            "dayId": "day-2025-12-21",
+            "track": "芝1800",
+            "venue": "阪神",
+            "raceNumber": 3,
+            "name": "2歳未勝利",
+            "trackCondition": "稍重",
+            "surface": "芝",
+            "raceName": "2歳未勝利",
+            "date": "2025/12/21",
+            "r": 3,
+            "distance": 1800
+          },
+          "name": "2歳未勝利",
+          "linkVerification": {
+            "officialFinish": 1,
+            "officialFieldSize": 18,
+            "source": "jra-official-history",
+            "evidence": [
+              "official-horse-history",
+              "app-starting-list",
+              "race-name",
+              "course",
+              "own-finish",
+              "going"
+            ],
+            "verifiedAt": "2026-11-27T06:05:45.106Z",
+            "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023102996/22",
+            "officialGoing": "稍重",
+            "officialDate": "2025/12/21"
+          },
+          "eval": "S"
+        }
+      ],
+      "proposedGrade": null,
+      "reviewDirection": "原則A以下で再検討。例外的Sを残すには具体的根拠を確認。",
+      "status": "extracted-awaiting-review-not-approved",
+      "classification": "未勝利表記",
+      "screeningGroup": "不利・時計・ラップ等の記述あり",
+      "matchedFavorablePhrases": [],
+      "matchedStrongPhrases": [
+        "大外"
+      ],
+      "screeningIsGradeDecision": false,
+      "date": "2025/12/21",
+      "previousDecisions": []
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+    "record": {
+      "id": "RG-6857e5fb90f0",
+      "horseName": "エイズルブルーム",
+      "sourceIndices": [
+        7
+      ],
+      "original": {
+        "comment": "スタートイマイチで中団後方から伸びて1着。大外出すロスもいい足で差しきれた。差しの届く展開は向いた。スタート課題で高速馬場どうか。",
+        "raceId": "race_day-2025-12-21_%E9%98%AA%E7%A5%9E_3",
+        "track": "阪神芝1800稍重",
+        "raceRef": {
+          "grade": "un",
+          "dayId": "day-2025-12-21",
+          "track": "芝1800",
+          "venue": "阪神",
+          "raceNumber": 3,
+          "name": "2歳未勝利",
+          "trackCondition": "稍重",
+          "surface": "芝",
+          "raceName": "2歳未勝利",
+          "date": "2025/12/21",
+          "r": 3,
+          "distance": 1800
+        },
+        "name": "2歳未勝利",
+        "linkVerification": {
+          "officialFinish": 1,
+          "officialFieldSize": 18,
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "verifiedAt": "2026-11-27T06:05:45.106Z",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023102996/22",
+          "officialGoing": "稍重",
+          "officialDate": "2025/12/21"
+        },
+        "eval": "S"
+      },
+      "originals": [
+        {
+          "comment": "スタートイマイチで中団後方から伸びて1着。大外出すロスもいい足で差しきれた。差しの届く展開は向いた。スタート課題で高速馬場どうか。",
+          "raceId": "race_day-2025-12-21_%E9%98%AA%E7%A5%9E_3",
+          "track": "阪神芝1800稍重",
+          "raceRef": {
+            "grade": "un",
+            "dayId": "day-2025-12-21",
+            "track": "芝1800",
+            "venue": "阪神",
+            "raceNumber": 3,
+            "name": "2歳未勝利",
+            "trackCondition": "稍重",
+            "surface": "芝",
+            "raceName": "2歳未勝利",
+            "date": "2025/12/21",
+            "r": 3,
+            "distance": 1800
+          },
+          "name": "2歳未勝利",
+          "linkVerification": {
+            "officialFinish": 1,
+            "officialFieldSize": 18,
+            "source": "jra-official-history",
+            "evidence": [
+              "official-horse-history",
+              "app-starting-list",
+              "race-name",
+              "course",
+              "own-finish",
+              "going"
+            ],
+            "verifiedAt": "2026-11-27T06:05:45.106Z",
+            "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023102996/22",
+            "officialGoing": "稍重",
+            "officialDate": "2025/12/21"
+          },
+          "eval": "S"
+        }
+      ],
+      "proposedGrade": null,
+      "reviewDirection": "原則A以下で再検討。例外的Sを残すには具体的根拠を確認。",
+      "status": "extracted-awaiting-review-not-approved",
+      "classification": "未勝利表記",
+      "screeningGroup": "不利・時計・ラップ等の記述あり",
+      "matchedFavorablePhrases": [],
+      "matchedStrongPhrases": [
+        "大外"
+      ],
+      "screeningIsGradeDecision": false,
+      "date": "2025/12/21",
+      "previousDecisions": [],
+      "holdReason": "強さ・不利・他馬記述等の混在で要確認：スタートイマイチ"
+    }
+  }
+]

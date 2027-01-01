@@ -1,0 +1,35 @@
+{
+  "report": {
+    "masterExportedAt": "2026-12-31T05:53:50.940Z",
+    "officialHorses": 1,
+    "updates": 0,
+    "counts": {
+      "official-history-not-current": 2
+    }
+  },
+  "updates": [],
+  "cases": [
+    {
+      "horse": "エイズルブルーム",
+      "index": 5,
+      "run": {
+        "name": "チューリップ賞",
+        "comment": "後方から伸びきれず10着。足は使っているがどスローペースで後ろすぎた。マイナス14キロ",
+        "track": "阪神芝1600",
+        "eval": "B"
+      },
+      "status": "official-history-not-current"
+    },
+    {
+      "horse": "エイズルブルーム",
+      "index": 6,
+      "run": {
+        "track": "京都芝1600",
+        "name": "シンザン記念",
+        "eval": "B",
+        "comment": "行き足つかず後方から伸びきれず6着。最後足は使えているが後ろすぎた。スタート改善しないと展開待ち"
+      },
+      "status": "official-history-not-current"
+    }
+  ]
+}

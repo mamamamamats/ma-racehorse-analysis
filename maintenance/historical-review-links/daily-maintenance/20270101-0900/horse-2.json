@@ -1,0 +1,132 @@
+{
+  "source": "sportsnavi",
+  "horseName": "イッツユー",
+  "title": "競馬 - イッツユー データベース - スポーツナビ",
+  "complete": false,
+  "status": "raw-extracted-requires-coverage-and-result-check",
+  "headers": [
+    {
+      "text": "日付",
+      "links": []
+    },
+    {
+      "text": "レース",
+      "links": []
+    },
+    {
+      "text": "着順",
+      "links": []
+    },
+    {
+      "text": "馬番",
+      "links": []
+    },
+    {
+      "text": "騎手(斤量)",
+      "links": []
+    },
+    {
+      "text": "人気(オッズ)",
+      "links": []
+    },
+    {
+      "text": "馬体重",
+      "links": []
+    },
+    {
+      "text": "タイム差",
+      "links": []
+    },
+    {
+      "text": "通過順位上3F",
+      "links": []
+    }
+  ],
+  "rows": [
+    [
+      {
+        "text": "2025/11/24",
+        "links": []
+      },
+      {
+        "text": "未勝利 福島 ダ1150m 16頭",
+        "links": [
+          "/keiba/race/index/2503030601"
+        ]
+      },
+      {
+        "text": "16",
+        "links": []
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "古川 奈穂(▲52.0)",
+        "links": [
+          "/keiba/directory/jockey/01190/"
+        ]
+      },
+      {
+        "text": "12(254.3)",
+        "links": []
+      },
+      {
+        "text": "424(-6)",
+        "links": []
+      },
+      {
+        "text": "1:13.4(+4.1)",
+        "links": []
+      },
+      {
+        "text": "16-1639.5",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/09/20",
+        "links": []
+      },
+      {
+        "text": "新馬 中山 芝1200m 11頭",
+        "links": [
+          "/keiba/race/index/2506040604"
+        ]
+      },
+      {
+        "text": "11",
+        "links": []
+      },
+      {
+        "text": "7",
+        "links": []
+      },
+      {
+        "text": "小林 凌大(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01177/"
+        ]
+      },
+      {
+        "text": "9(104.2)",
+        "links": []
+      },
+      {
+        "text": "430",
+        "links": []
+      },
+      {
+        "text": "1:12.6(+3.5)",
+        "links": []
+      },
+      {
+        "text": "09-0836.0",
+        "links": []
+      }
+    ]
+  ],
+  "rowCount": 2
+}
