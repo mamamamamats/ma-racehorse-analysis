@@ -1,0 +1,225 @@
+{
+  "updates": [
+    {
+      "id": "RG-9b874b598dd3",
+      "horseName": "ノーブルアイガー",
+      "original": {
+        "comment": "先行してズルズル後退",
+        "eval": "C",
+        "track": "東京ダ1600",
+        "name": "新馬11/17"
+      },
+      "proposedGrade": "D",
+      "reason": "先行してズルズル後退と明記。具体的な不利や能力評価困難の記述がないため、Cより失速を反映するDを提案。短文から着順を補わず承認待ち。",
+      "confidence": "中",
+      "approval": {
+        "type": "user-notion-checkbox",
+        "pageUrl": "https://app.notion.com/p/448814ebf369810ea995f87815d99326",
+        "observedAt": "2027-01-01T21:49:51.712Z",
+        "contentSha256": "f050ed8a8ca911e6583238e2c1885445d107c75e3f323706b4f7de40e5bdf55e"
+      }
+    },
+    {
+      "id": "RG-6ff083abec7a",
+      "horseName": "ディアファニス",
+      "original": {
+        "track": "東京ダ1600",
+        "name": "2歳未勝利",
+        "eval": "C",
+        "comment": "先行して伸びず。大差負け。"
+      },
+      "proposedGrade": "D",
+      "reason": "先行して伸びず、大差負けと本文に明記。能力を評価しにくい具体的な不利や参考外の記載はなく、Cより大敗を反映するDを提案。短文のため承認待ち。",
+      "confidence": "中",
+      "approval": {
+        "type": "user-notion-checkbox",
+        "pageUrl": "https://app.notion.com/p/448814ebf36981c7b3ddcc618aafc3b6",
+        "observedAt": "2027-01-01T21:49:51.712Z",
+        "contentSha256": "6071a1642739e81ff0a5f1c7637af6cce07a3d1738cbae571e1ba349e847a12e"
+      }
+    },
+    {
+      "id": "RG-6df26ab2b6ac",
+      "horseName": "アルヴェッター",
+      "original": {
+        "eval": "D",
+        "track": "東京ダ1600",
+        "comment": "スタート五分で中団につけたが馬群の中で動けず直線後方から伸びきれず9着。外から動く馬が多い展開がむかず。",
+        "name": "新馬11/17"
+      },
+      "proposedGrade": "F",
+      "reason": "馬群の中で動けず、外から動く馬が多い展開も向かなかったと明記。能力を発揮できたか評価しにくいため、単なる能力不足を表すDより評価困難のFを提案。着順だけで判断せず承認待ち。",
+      "confidence": "中",
+      "approval": {
+        "type": "user-notion-checkbox",
+        "pageUrl": "https://app.notion.com/p/447814ebf369815c949de2bed741b65f",
+        "observedAt": "2027-01-01T21:49:51.712Z",
+        "contentSha256": "56268ac0d1302f6c9a41c9dcde7dab86ddb440cbd12d41e389e46905cc0f760c"
+      }
+    },
+    {
+      "id": "RG-20b07c0c6f88",
+      "horseName": "ノーブルオーク",
+      "original": {
+        "comment": "スタート悪くなかったがズルズル後退。",
+        "name": "新馬11/17",
+        "track": "東京ダ1600",
+        "eval": "C"
+      },
+      "proposedGrade": "D",
+      "reason": "スタートは悪くなかったがズルズル後退と明記。具体的な不利や能力を評価しにくい事情の記述がなく、Cより失速を反映するDを提案。短文のため断定せず承認待ち。",
+      "confidence": "中",
+      "approval": {
+        "type": "user-notion-checkbox",
+        "pageUrl": "https://app.notion.com/p/447814ebf3698170b0cdec833a880959",
+        "observedAt": "2027-01-01T21:49:51.712Z",
+        "contentSha256": "b4b20a3ae89806732541fc56c30b73df24f7fc0f9dc29cab51b64ebb525f3938"
+      }
+    },
+    {
+      "id": "RG-d51c6cad0291",
+      "horseName": "ダンシングドール",
+      "original": {
+        "raceId": "race_day-2026-02-01_%E4%BA%AC%E9%83%BD_6",
+        "name": "1勝クラス",
+        "track": "京都ダ1400",
+        "raceRef": {
+          "raceNumber": 6,
+          "date": "2026/2/1",
+          "grade": "1s",
+          "track": "ダート1400",
+          "name": "3歳1勝クラス",
+          "r": 6,
+          "raceName": "3歳1勝クラス",
+          "distance": 1400,
+          "dayId": "day-2026-02-01",
+          "venue": "京都",
+          "surface": "ダート",
+          "trackCondition": "良"
+        },
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 4,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023106127/59",
+          "officialDate": "2026/2/1",
+          "officialFieldSize": 16,
+          "source": "jra-official-history",
+          "verifiedAt": "2026-11-27T05:08:57.516Z",
+          "officialGoing": "良"
+        },
+        "comment": "後方から伸びきれず4着。直線時点で流石に後ろすぎた。足使えているが展開待ち",
+        "eval": "C"
+      },
+      "proposedGrade": "B",
+      "reason": "後方から4着で直線時点の位置が後ろすぎた一方、足は使えていると明記。展開待ちの課題は残すが、明確な伸び負けより位置取りの影響が中心と読めるためCよりBを提案。短文のため承認待ち。",
+      "confidence": "中",
+      "approval": {
+        "type": "user-notion-checkbox",
+        "pageUrl": "https://app.notion.com/p/446814ebf36981e1b259e039985ccc70",
+        "observedAt": "2027-01-01T21:49:51.712Z",
+        "contentSha256": "21961ada858ce474839b3ccf67582f39af5b88a5674b5ea6aaec03c94f8193b7"
+      }
+    },
+    {
+      "id": "RG-c765c86f8b97",
+      "horseName": "ルグランシャリオ",
+      "original": {
+        "name": "1勝クラス",
+        "track": "札幌ダ1700",
+        "comment": "先行してズルズル後退。伸びに欠ける",
+        "eval": "C"
+      },
+      "proposedGrade": "D",
+      "reason": "先行してズルズル後退、伸びに欠けると明記。位置取りの不利や能力を評価しにくい事情の記述はなく、Cより失速を反映するDを提案。短文のため断定せず承認待ち。",
+      "confidence": "中",
+      "approval": {
+        "type": "user-notion-checkbox",
+        "pageUrl": "https://app.notion.com/p/446814ebf36981dc8fc5fb81386e8426",
+        "observedAt": "2027-01-01T21:49:51.712Z",
+        "contentSha256": "d875d882e682528e4cab79fa8333f018865387fbf710069c9b1d3075fde0cfd0"
+      }
+    },
+    {
+      "id": "RG-1313ac68c20c",
+      "horseName": "ナデシコ",
+      "original": {
+        "eval": "B",
+        "name": "2歳未勝利",
+        "comment": "後方から伸びきれず。後ろすぎたがじり足。",
+        "track": "東京芝1800"
+      },
+      "proposedGrade": "C",
+      "reason": "後ろすぎたという留保はあるが、末脚はジリ足と明記。Bを支持する伸びや具体的な不利の根拠が乏しくCを提案。短文のため断定しない。",
+      "confidence": "中",
+      "approval": {
+        "type": "user-notion-checkbox",
+        "pageUrl": "https://app.notion.com/p/446814ebf3698104a48bf3db0d98b731",
+        "observedAt": "2027-01-01T21:49:51.712Z",
+        "contentSha256": "caa613136e5d022db702951ae96c22ce7894f65b02e6703c5eeec2302f3245bc"
+      }
+    },
+    {
+      "id": "RG-8cdb49e98a3b",
+      "horseName": "タナハシ",
+      "original": {
+        "track": "中京ダ1800",
+        "comment": "中団前目からズルズル後退。",
+        "name": "2歳未勝利",
+        "eval": "C"
+      },
+      "proposedGrade": "D",
+      "reason": "中団前目からズルズル後退と記され、位置取りの不利や能力を評価しにくい事情の記述がない。Cより失速を反映するDを提案。短文のため確信度は中として承認待ち。",
+      "confidence": "中",
+      "approval": {
+        "type": "user-notion-checkbox",
+        "pageUrl": "https://app.notion.com/p/446814ebf36981e9b7dee2990cb77670",
+        "observedAt": "2027-01-01T21:49:51.712Z",
+        "contentSha256": "4564bcafa5e29ebc15dab26f147e495bfc2fcd895ecb6544c53d7443bbc983a6"
+      }
+    },
+    {
+      "id": "RG-705ef7d004a5",
+      "horseName": "ショーモッシュ",
+      "original": {
+        "name": "1勝クラス",
+        "comment": "後方まま。追っていない。",
+        "eval": "D",
+        "track": "福島ダ1150"
+      },
+      "proposedGrade": "F",
+      "reason": "「後方まま。追っていない」と明記し、能力を出し切ったか評価しにくい。単純な能力不足を表すDより、能力評価困難としてFを提案。",
+      "confidence": "中",
+      "approval": {
+        "type": "user-notion-checkbox",
+        "pageUrl": "https://app.notion.com/p/445814ebf3698127b2d9c66af4c3f7c8",
+        "observedAt": "2027-01-01T21:49:51.712Z",
+        "contentSha256": "c2457a3d633875080076bf58048ef0ac71ff6af89ad7977feca871aa1e344e55"
+      }
+    },
+    {
+      "id": "RG-6fede79d4fd5",
+      "horseName": "ロッシニアーナ",
+      "original": {
+        "comment": "二の足で中団につけて伸びて2着。うまくうちに入れることができた。勝ち馬には完敗。スタートやや不安。",
+        "eval": "A",
+        "name": "鋸山特別",
+        "track": "中山ダ1800"
+      },
+      "proposedGrade": "B",
+      "reason": "2着でも内へうまく入れた競馬で、勝ち馬には完敗と明記。スタート不安は残るが、Aを支える不利や勝ち馬に迫る根拠は薄くB案。着順だけで変更せず本文を根拠とする。",
+      "confidence": "中",
+      "approval": {
+        "type": "user-notion-checkbox",
+        "pageUrl": "https://app.notion.com/p/445814ebf369812b8e50c46a9954883b",
+        "observedAt": "2027-01-01T21:49:51.712Z",
+        "contentSha256": "4aede1a13e9cdc14d0ced48bc07367cbce164752d95fed3e5e3171e433bfb21c"
+      }
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "run": "20270101-1500",
   "report": "maintenance/historical-review-links/daily-maintenance/20270101-1500/README.md",
-  "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20270101-1500/grade-candidates.json",
-  "pendingGradeCandidates": 32,
+  "gradeCandidates": "maintenance/review-grade-audit/notion-approvals/run-0yoXCi/pending-candidates.json",
+  "pendingGradeCandidates": 22,
   "newPreparedReviews": 0,
   "nextBatch": "batch-108",
   "dbReads": 0,
@@ -144,22 +144,7 @@
   "lastGradeApprovalDbErrors": 0,
   "lastPublicJsonRefreshReport": "maintenance/historical-review-links/daily-maintenance/20261218-manual-dec19/README.md",
   "pendingGradeCandidateFiles": [
-    "maintenance/review-grade-audit/notion-approvals/run-KUX6xr/pending-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261229-0900/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261229-1100/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261229-1500/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261230-0900/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261230-1100/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261230-1300/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261230-1612/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261231-0900/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261231-1100/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261231-1300/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20261231-1500/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20270101-0900/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20270101-1100/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20270101-1300/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20270101-1500/grade-candidates.json"
+    "maintenance/review-grade-audit/notion-approvals/run-0yoXCi/pending-candidates.json"
   ],
   "lastPublicScheduleRefresh": {
     "date": "2026/12/13",
@@ -226,7 +211,7 @@
   "lastApplyFinishedAt": "2027-01-01T07:33:42.453624+00:00",
   "applyPublicVerifiedAt": "2026-12-28T07:36:17.202328+00:00",
   "applyPublicVerification": "maintenance/historical-review-links/daily-maintenance/20261228-1630/public-verification.json",
-  "lastNotionGradeApprovalReport": "maintenance/review-grade-audit/notion-approvals/run-KUX6xr/README.md",
+  "lastNotionGradeApprovalReport": "maintenance/review-grade-audit/notion-approvals/run-0yoXCi/README.md",
   "gradeRecheckHolds": [
     "RG-e9afeb8e08fd",
     "RG-5e029451c094"
