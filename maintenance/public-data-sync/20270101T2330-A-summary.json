@@ -1,0 +1,41 @@
+{
+  "at": "2027-01-01T14:26:25.758425+00:00",
+  "phase": "A",
+  "slot": "23:30 JST",
+  "status": "held-existing-stop",
+  "reason": "Prior A missing-document error stop remains active; no DB or Notion mutations resumed",
+  "body": {
+    "rowsRead": 665,
+    "targets": 662,
+    "baselineSynced": 568,
+    "publishedExact": 568,
+    "excluded": 3,
+    "baselinePending": 94,
+    "unreflected": 94,
+    "missingRun": 94,
+    "saved": 0,
+    "liveEqual": null,
+    "liveConflicts": null
+  },
+  "check": {
+    "rowsRead": 1865,
+    "bothConfirmed": 116,
+    "needsLiveVerification": 7,
+    "rosterMismatch": 1,
+    "saved": 0
+  },
+  "db": {
+    "readRequests": 0,
+    "writes": 0
+  },
+  "notionWrites": 0,
+  "publicVerification": {
+    "zipCRC": true,
+    "exact": 568,
+    "unreflected": 94
+  },
+  "B": {
+    "executed": false,
+    "reason": "A-only scheduled slot"
+  }
+}
