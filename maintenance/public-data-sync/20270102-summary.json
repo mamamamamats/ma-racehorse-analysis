@@ -1,0 +1,28 @@
+{
+  "at": "2027-01-01T14:56:56.399332+00:00",
+  "A": {
+    "status": "held-existing-stop",
+    "saved": 0,
+    "dbReads": 0,
+    "dbWrites": 0,
+    "targets": 662,
+    "exact": 568,
+    "unreflected": 94
+  },
+  "B": {
+    "status": "success",
+    "dataChanges": 0,
+    "dbWrites": 0
+  },
+  "C": {
+    "publicZipMatch": true,
+    "targets": 662,
+    "exact": 568,
+    "unreflected": 94,
+    "holdReason": "target run missing; existing A stop prevents restoration"
+  },
+  "validation": {
+    "zipCRC": true,
+    "manifestFiles": 119
+  }
+}
