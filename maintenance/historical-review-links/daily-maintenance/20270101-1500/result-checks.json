@@ -1,0 +1,98 @@
+[
+  {
+    "horseName": "ソーマッチ",
+    "source": "sportsnavi",
+    "date": "2025/09/13",
+    "venue": "中山",
+    "r": 5,
+    "formalRaceName": "サラ系2歳新馬",
+    "surface": "芝",
+    "distance": 1600,
+    "going": "稍重",
+    "num": 8,
+    "finish": 12,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "2歳新馬",
+        "track": "芝1600",
+        "matchingHorseRows": [
+          {
+            "name": "ソーマッチ",
+            "frame": 4,
+            "num": 8
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-1.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2506040305",
+    "rawSha256": "1f3c91a3f464f9b8520a3500238f10fbdec75f9375669671c399333be7f5b2dd",
+    "status": "third-party-held-not-apply-ready"
+  },
+  {
+    "horseName": "ディアファニス",
+    "source": "sportsnavi",
+    "date": "2025/09/13",
+    "venue": "中山",
+    "r": 5,
+    "formalRaceName": "サラ系2歳新馬",
+    "surface": "芝",
+    "distance": 1600,
+    "going": "稍重",
+    "num": 10,
+    "finish": 7,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "2歳新馬",
+        "track": "芝1600",
+        "matchingHorseRows": [
+          {
+            "name": "ディアファニス",
+            "num": 10,
+            "frame": 5
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-1.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2506040305",
+    "rawSha256": "1f3c91a3f464f9b8520a3500238f10fbdec75f9375669671c399333be7f5b2dd",
+    "status": "third-party-held-not-apply-ready"
+  },
+  {
+    "horseName": "ノーブルアイガー",
+    "source": "sportsnavi",
+    "date": "2024/11/17",
+    "venue": "東京",
+    "r": 4,
+    "formalRaceName": "サラ系2歳新馬",
+    "surface": "ダート",
+    "distance": 1600,
+    "going": "良",
+    "num": 5,
+    "finish": 14,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "2歳新馬",
+        "track": "ダート1600",
+        "matchingHorseRows": [
+          {
+            "frame": 3,
+            "name": "ノーブルアイガー",
+            "num": 5
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-3.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2405050604",
+    "rawSha256": "a86bbc926b96aa179e789771a0c510c73dae5c0db887c69f3c44751e0343f19d",
+    "status": "third-party-held-not-apply-ready"
+  }
+]

@@ -1566,6 +1566,36 @@
       "confidence": "中",
       "contentSha256": "56268ac0d1302f6c9a41c9dcde7dab86ddb440cbd12d41e389e46905cc0f760c",
       "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261231-1500/grade-candidates.json"
+    },
+    {
+      "id": "RG-6ff083abec7a",
+      "horseName": "ディアファニス",
+      "original": {
+        "track": "東京ダ1600",
+        "name": "2歳未勝利",
+        "eval": "C",
+        "comment": "先行して伸びず。大差負け。"
+      },
+      "proposedGrade": "D",
+      "reason": "先行して伸びず、大差負けと本文に明記。能力を評価しにくい具体的な不利や参考外の記載はなく、Cより大敗を反映するDを提案。短文のため承認待ち。",
+      "confidence": "中",
+      "contentSha256": "6071a1642739e81ff0a5f1c7637af6cce07a3d1738cbae571e1ba349e847a12e",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20270101-1500/grade-candidates.json"
+    },
+    {
+      "id": "RG-9b874b598dd3",
+      "horseName": "ノーブルアイガー",
+      "original": {
+        "comment": "先行してズルズル後退",
+        "eval": "C",
+        "track": "東京ダ1600",
+        "name": "新馬11/17"
+      },
+      "proposedGrade": "D",
+      "reason": "先行してズルズル後退と明記。具体的な不利や能力評価困難の記述がないため、Cより失速を反映するDを提案。短文から着順を補わず承認待ち。",
+      "confidence": "中",
+      "contentSha256": "f050ed8a8ca911e6583238e2c1885445d107c75e3f323706b4f7de40e5bdf55e",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20270101-1500/grade-candidates.json"
     }
   ]
 }

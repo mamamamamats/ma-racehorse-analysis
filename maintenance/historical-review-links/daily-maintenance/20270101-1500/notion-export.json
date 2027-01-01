@@ -1,0 +1,79 @@
+{
+  "candidatesToRegister": [
+    {
+      "id": "RG-6ff083abec7a",
+      "horseName": "ディアファニス",
+      "original": {
+        "track": "東京ダ1600",
+        "name": "2歳未勝利",
+        "eval": "C",
+        "comment": "先行して伸びず。大差負け。"
+      },
+      "proposedGrade": "D",
+      "reason": "先行して伸びず、大差負けと本文に明記。能力を評価しにくい具体的な不利や参考外の記載はなく、Cより大敗を反映するDを提案。短文のため承認待ち。",
+      "confidence": "中",
+      "contentSha256": "6071a1642739e81ff0a5f1c7637af6cce07a3d1738cbae571e1ba349e847a12e",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20270101-1500/grade-candidates.json"
+    },
+    {
+      "id": "RG-9b874b598dd3",
+      "horseName": "ノーブルアイガー",
+      "original": {
+        "comment": "先行してズルズル後退",
+        "eval": "C",
+        "track": "東京ダ1600",
+        "name": "新馬11/17"
+      },
+      "proposedGrade": "D",
+      "reason": "先行してズルズル後退と明記。具体的な不利や能力評価困難の記述がないため、Cより失速を反映するDを提案。短文から着順を補わず承認待ち。",
+      "confidence": "中",
+      "contentSha256": "f050ed8a8ca911e6583238e2c1885445d107c75e3f323706b4f7de40e5bdf55e",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20270101-1500/grade-candidates.json"
+    }
+  ],
+  "createPages": {
+    "parent": {
+      "data_source_id": "collection://443814eb-f369-81ad-b7c2-000b2dc60ad6"
+    },
+    "pages": [
+      {
+        "properties": {
+          "候補": "ディアファニス｜2歳未勝利 C→D",
+          "候補ID": "RG-6ff083abec7a",
+          "馬名": "ディアファニス",
+          "対象レース": "2歳未勝利",
+          "コース": "東京ダ1600",
+          "現在評価": "C",
+          "提案評価": "D",
+          "回顧原文": "先行して伸びず。大差負け。",
+          "理由": "先行して伸びず、大差負けと本文に明記。能力を評価しにくい具体的な不利や参考外の記載はなく、Cより大敗を反映するDを提案。短文のため承認待ち。",
+          "確信度": "中",
+          "内容SHA256": "6071a1642739e81ff0a5f1c7637af6cce07a3d1738cbae571e1ba349e847a12e",
+          "承認してDB更新": "__NO__",
+          "反映状態": "承認待ち",
+          "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20270101-1500/grade-candidates.json"
+        },
+        "content": "## 回顧原文\n\n先行して伸びず。大差負け。\n\n## 提案\n\nC → D\n\n先行して伸びず、大差負けと本文に明記。能力を評価しにくい具体的な不利や参考外の記載はなく、Cより大敗を反映するDを提案。短文のため承認待ち。"
+      },
+      {
+        "properties": {
+          "候補": "ノーブルアイガー｜新馬11/17 C→D",
+          "候補ID": "RG-9b874b598dd3",
+          "馬名": "ノーブルアイガー",
+          "対象レース": "新馬11/17",
+          "コース": "東京ダ1600",
+          "現在評価": "C",
+          "提案評価": "D",
+          "回顧原文": "先行してズルズル後退",
+          "理由": "先行してズルズル後退と明記。具体的な不利や能力評価困難の記述がないため、Cより失速を反映するDを提案。短文から着順を補わず承認待ち。",
+          "確信度": "中",
+          "内容SHA256": "f050ed8a8ca911e6583238e2c1885445d107c75e3f323706b4f7de40e5bdf55e",
+          "承認してDB更新": "__NO__",
+          "反映状態": "承認待ち",
+          "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20270101-1500/grade-candidates.json"
+        },
+        "content": "## 回顧原文\n\n先行してズルズル後退\n\n## 提案\n\nC → D\n\n先行してズルズル後退と明記。具体的な不利や能力評価困難の記述がないため、Cより失速を反映するDを提案。短文から着順を補わず承認待ち。"
+      }
+    ]
+  }
+}

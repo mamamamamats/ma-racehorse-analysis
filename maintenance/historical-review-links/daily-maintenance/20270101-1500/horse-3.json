@@ -1,0 +1,132 @@
+{
+  "source": "sportsnavi",
+  "horseName": "ノーブルアイガー",
+  "title": "競馬 - ノーブルアイガー データベース - スポーツナビ",
+  "complete": false,
+  "status": "raw-extracted-requires-coverage-and-result-check",
+  "headers": [
+    {
+      "text": "日付",
+      "links": []
+    },
+    {
+      "text": "レース",
+      "links": []
+    },
+    {
+      "text": "着順",
+      "links": []
+    },
+    {
+      "text": "馬番",
+      "links": []
+    },
+    {
+      "text": "騎手(斤量)",
+      "links": []
+    },
+    {
+      "text": "人気(オッズ)",
+      "links": []
+    },
+    {
+      "text": "馬体重",
+      "links": []
+    },
+    {
+      "text": "タイム差",
+      "links": []
+    },
+    {
+      "text": "通過順位上3F",
+      "links": []
+    }
+  ],
+  "rows": [
+    [
+      {
+        "text": "2025/01/11",
+        "links": []
+      },
+      {
+        "text": "未勝利 中山 ダ1200m 16頭",
+        "links": [
+          "/keiba/race/index/2506010301"
+        ]
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "10",
+        "links": []
+      },
+      {
+        "text": "武藤 雅(57.0)",
+        "links": [
+          "/keiba/directory/jockey/01169/"
+        ]
+      },
+      {
+        "text": "13(149.7)",
+        "links": []
+      },
+      {
+        "text": "484(+8)",
+        "links": []
+      },
+      {
+        "text": "1:14.0(+1.5)",
+        "links": []
+      },
+      {
+        "text": "13-1338.7",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2024/11/17",
+        "links": []
+      },
+      {
+        "text": "新馬 東京 ダ1600m 16頭",
+        "links": [
+          "/keiba/race/index/2405050604"
+        ]
+      },
+      {
+        "text": "14",
+        "links": []
+      },
+      {
+        "text": "5",
+        "links": []
+      },
+      {
+        "text": "石橋 脩(56.0)",
+        "links": [
+          "/keiba/directory/jockey/01077/"
+        ]
+      },
+      {
+        "text": "14(110.1)",
+        "links": []
+      },
+      {
+        "text": "476",
+        "links": []
+      },
+      {
+        "text": "1:43.2(+3.8)",
+        "links": []
+      },
+      {
+        "text": "03-0540.2",
+        "links": []
+      }
+    ]
+  ],
+  "rowCount": 2
+}

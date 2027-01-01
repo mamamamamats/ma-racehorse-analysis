@@ -1,0 +1,80 @@
+[
+  {
+    "id": "RG-407a75acb616",
+    "horseName": "ソーマッチ",
+    "sourceIndex": 0,
+    "original": {
+      "track": "東京ダ1600",
+      "name": "2歳未勝利",
+      "comment": "後方まま。",
+      "eval": "D"
+    },
+    "decision": "keep",
+    "reason": "本文の展開・不利・能力記述を点検し今回の変更案なし。"
+  },
+  {
+    "id": "RG-e793017064aa",
+    "horseName": "ソーマッチ",
+    "sourceIndex": 1,
+    "original": {
+      "name": "新馬2025/9/13",
+      "comment": "出遅れて後方から伸びきれず12着。後ろすぎた。",
+      "track": "中山芝1600稍重",
+      "eval": "B"
+    },
+    "decision": "keep",
+    "reason": "本文の展開・不利・能力記述を点検し今回の変更案なし。"
+  },
+  {
+    "id": "RG-6ff083abec7a",
+    "horseName": "ディアファニス",
+    "sourceIndex": 0,
+    "original": {
+      "track": "東京ダ1600",
+      "name": "2歳未勝利",
+      "eval": "C",
+      "comment": "先行して伸びず。大差負け。"
+    },
+    "decision": "propose",
+    "reason": "先行して伸びず、大差負けと本文に明記。能力を評価しにくい具体的な不利や参考外の記載はなく、Cより大敗を反映するDを提案。短文のため承認待ち。"
+  },
+  {
+    "id": "RG-818dddcfc515",
+    "horseName": "ディアファニス",
+    "sourceIndex": 1,
+    "original": {
+      "track": "中山芝1600稍重",
+      "name": "新馬2025/9/13",
+      "comment": "先行して伸びきれず7着。スローペースの展開が向いて評価できない。",
+      "eval": "D"
+    },
+    "decision": "keep",
+    "reason": "本文の展開・不利・能力記述を点検し今回の変更案なし。"
+  },
+  {
+    "id": "RG-0e790715d1e3",
+    "horseName": "ノーブルアイガー",
+    "sourceIndex": 0,
+    "original": {
+      "comment": "後方から伸びきれず。後ろすぎた。",
+      "eval": "B",
+      "name": "未勝利",
+      "track": "中山ダ1200"
+    },
+    "decision": "keep",
+    "reason": "本文の展開・不利・能力記述を点検し今回の変更案なし。"
+  },
+  {
+    "id": "RG-9b874b598dd3",
+    "horseName": "ノーブルアイガー",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "先行してズルズル後退",
+      "eval": "C",
+      "track": "東京ダ1600",
+      "name": "新馬11/17"
+    },
+    "decision": "propose",
+    "reason": "先行してズルズル後退と明記。具体的な不利や能力評価困難の記述がないため、Cより失速を反映するDを提案。短文から着順を補わず承認待ち。"
+  }
+]

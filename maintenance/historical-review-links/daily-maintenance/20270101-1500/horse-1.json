@@ -1,0 +1,258 @@
+{
+  "source": "sportsnavi",
+  "horseName": "ソーマッチ",
+  "title": "競馬 - ソーマッチ データベース - スポーツナビ",
+  "complete": false,
+  "status": "raw-extracted-requires-coverage-and-result-check",
+  "headers": [
+    {
+      "text": "日付",
+      "links": []
+    },
+    {
+      "text": "レース",
+      "links": []
+    },
+    {
+      "text": "着順",
+      "links": []
+    },
+    {
+      "text": "馬番",
+      "links": []
+    },
+    {
+      "text": "騎手(斤量)",
+      "links": []
+    },
+    {
+      "text": "人気(オッズ)",
+      "links": []
+    },
+    {
+      "text": "馬体重",
+      "links": []
+    },
+    {
+      "text": "タイム差",
+      "links": []
+    },
+    {
+      "text": "通過順位上3F",
+      "links": []
+    }
+  ],
+  "rows": [
+    [
+      {
+        "text": "2026/06/20",
+        "links": []
+      },
+      {
+        "text": "未勝利 東京 ダ1400m 16頭",
+        "links": [
+          "/keiba/race/index/2605030502"
+        ]
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "木幡 育也(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01167/"
+        ]
+      },
+      {
+        "text": "16(474.8)",
+        "links": []
+      },
+      {
+        "text": "430(+4)",
+        "links": []
+      },
+      {
+        "text": "1:26.3(+2.2)",
+        "links": []
+      },
+      {
+        "text": "13-1437.0",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/05/24",
+        "links": []
+      },
+      {
+        "text": "未勝利 東京 ダ1300m 16頭",
+        "links": [
+          "/keiba/race/index/2605021003"
+        ]
+      },
+      {
+        "text": "9",
+        "links": []
+      },
+      {
+        "text": "3",
+        "links": []
+      },
+      {
+        "text": "木幡 育也(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01167/"
+        ]
+      },
+      {
+        "text": "14(498.5)",
+        "links": []
+      },
+      {
+        "text": "426(-2)",
+        "links": []
+      },
+      {
+        "text": "1:20.6(+1.6)",
+        "links": []
+      },
+      {
+        "text": "15-1637.4",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2026/04/04",
+        "links": []
+      },
+      {
+        "text": "未勝利 中山 ダ1200m 16頭",
+        "links": [
+          "/keiba/race/index/2606030303"
+        ]
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "7",
+        "links": []
+      },
+      {
+        "text": "遠藤 汰月(▲52.0)",
+        "links": [
+          "/keiba/directory/jockey/01218/"
+        ]
+      },
+      {
+        "text": "16(432.4)",
+        "links": []
+      },
+      {
+        "text": "428(+5)",
+        "links": []
+      },
+      {
+        "text": "1:14.3(+2.3)",
+        "links": []
+      },
+      {
+        "text": "13-1438.6",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/10/13",
+        "links": []
+      },
+      {
+        "text": "未勝利 東京 ダ1600m 15頭",
+        "links": [
+          "/keiba/race/index/2505040501"
+        ]
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "6",
+        "links": []
+      },
+      {
+        "text": "遠藤 汰月(▲52.0)",
+        "links": [
+          "/keiba/directory/jockey/01218/"
+        ]
+      },
+      {
+        "text": "11(114.3)",
+        "links": []
+      },
+      {
+        "text": "430(+4)",
+        "links": []
+      },
+      {
+        "text": "1:43.9(+3.9)",
+        "links": []
+      },
+      {
+        "text": "13-1341.3",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/09/13",
+        "links": []
+      },
+      {
+        "text": "新馬 中山 芝1600m 16頭",
+        "links": [
+          "/keiba/race/index/2506040305"
+        ]
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "8",
+        "links": []
+      },
+      {
+        "text": "小林 美駒(▲52.0)",
+        "links": [
+          "/keiba/directory/jockey/01206/"
+        ]
+      },
+      {
+        "text": "8(53.2)",
+        "links": []
+      },
+      {
+        "text": "426",
+        "links": []
+      },
+      {
+        "text": "1:37.7(+1.7)",
+        "links": []
+      },
+      {
+        "text": "15-15-1434.7",
+        "links": []
+      }
+    ]
+  ],
+  "rowCount": 5
+}
