@@ -1,0 +1,101 @@
+[
+  {
+    "horseName": "エーデルハイ",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023103047/",
+    "unlinkedReviews": 2,
+    "status": 200,
+    "discoveredFrom": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-1.html.gz",
+    "anchorText": "エーデルハイ",
+    "discoveryFileSha256": "60ae72a3bafe18167eccede726bd889fc91fd5f4113199ba1ed8054ad6d4131e",
+    "source": "sportsnavi",
+    "fetchedAt": "2027-01-01T01:59:01.816953+00:00",
+    "finalUrl": "https://sports.yahoo.co.jp/keiba/directory/horse/2023103047/",
+    "contentType": "text/html;charset=UTF-8",
+    "file": "horse-1.html.gz",
+    "sha256": "fe887592e968b55a992ba9fcd72b2a0d2ff7bedee427871e8f8bd799cd065296"
+  },
+  {
+    "horseName": "コニーアイランド",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023107283/",
+    "unlinkedReviews": 2,
+    "status": 200,
+    "discoveredFrom": "maintenance/historical-review-links/daily-maintenance/20261222-0900/tulip-index.html.gz",
+    "anchorText": "コニーアイランド",
+    "discoveryFileSha256": "d09507ea14c311d3ca225002a6c76b93a7898c3ef2755b2eab662aae5b7eb091",
+    "source": "sportsnavi",
+    "fetchedAt": "2027-01-01T01:59:03.097350+00:00",
+    "finalUrl": "https://sports.yahoo.co.jp/keiba/directory/horse/2023107283/",
+    "contentType": "text/html;charset=UTF-8",
+    "file": "horse-2.html.gz",
+    "sha256": "6d4d3330f16cb90e5eb6fc19a78d1a4f88a7ec35f12d03611a3a995bd4c98143"
+  },
+  {
+    "horseName": "サンセリテ",
+    "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023107068/",
+    "unlinkedReviews": 2,
+    "status": 200,
+    "discoveredFrom": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-1.html.gz",
+    "anchorText": "サンセリテ",
+    "discoveryFileSha256": "60ae72a3bafe18167eccede726bd889fc91fd5f4113199ba1ed8054ad6d4131e",
+    "source": "sportsnavi",
+    "fetchedAt": "2027-01-01T01:59:04.488195+00:00",
+    "finalUrl": "https://sports.yahoo.co.jp/keiba/directory/horse/2023107068/",
+    "contentType": "text/html;charset=UTF-8",
+    "file": "horse-3.html.gz",
+    "sha256": "4f48475efa1042df292edfae29d13cdfb17c48b1aea590a6f027268251e885de"
+  },
+  {
+    "source": "sportsnavi",
+    "horseName": "コニーアイランド",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2507030302",
+    "historyFile": "horse-2.json",
+    "historyRow": [
+      {
+        "text": "2025/08/02",
+        "links": []
+      },
+      {
+        "text": "新馬 中京 芝1600m 7頭",
+        "links": [
+          "/keiba/race/index/2507030302"
+        ]
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "5",
+        "links": []
+      },
+      {
+        "text": "川田 将雅(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01088/"
+        ]
+      },
+      {
+        "text": "1(1.9)",
+        "links": []
+      },
+      {
+        "text": "470",
+        "links": []
+      },
+      {
+        "text": "1:35.4(-0.2)",
+        "links": []
+      },
+      {
+        "text": "07-04-0333.9",
+        "links": []
+      }
+    ],
+    "observedAt": "2027-01-01T01:59:20.703324+00:00",
+    "status": 200,
+    "finalUrl": "https://sports.yahoo.co.jp/keiba/race/result/2507030302",
+    "file": "result-2.html.gz",
+    "sha256": "39c1364a45a339b94f787094383c7cf02a849e09448880eb2fcdf6329c7a18c7",
+    "fetchedAt": "2027-01-01T01:59:20.703324+00:00"
+  }
+]

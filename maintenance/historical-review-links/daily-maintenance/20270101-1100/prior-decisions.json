@@ -1,0 +1,30 @@
+[
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/plan.json",
+    "record": {
+      "id": "RG-20c6c492d201",
+      "horseName": "サンセリテ",
+      "sourceIndex": 1,
+      "original": {
+        "name": "新馬2025/9/13",
+        "eval": "S",
+        "track": "中山芝1600稍重",
+        "comment": "二の足で中団後ろにつけて早めに仕掛けて伸びて2着。終始外を回すロスがありながらいい足使えた。勝ち馬ラップ失速していない中伸びておりスタートと展開が向けば。"
+      },
+      "status": "apply",
+      "proposedGrade": "A",
+      "rule": "nonwinner-cap-A",
+      "reason": "本人が1着ではないことを確認。S禁止の指示に従い、追加のB条件が確定しないものは上限Aへ抑える。A評価の根拠を新たに認定したという意味ではない。",
+      "finishEvidence": {
+        "fromText": 2,
+        "fromSavedOfficial": null,
+        "used": 2
+      },
+      "approval": {
+        "type": "user-explicit",
+        "dateJST": "2026-12-16",
+        "scope": "着差以上に評価できないはB。非勝利で悲観不要はA、スムーズ記載ならB。非勝利Sは原則禁止。"
+      }
+    }
+  }
+]

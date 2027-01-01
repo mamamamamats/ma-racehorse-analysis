@@ -1,0 +1,182 @@
+[
+  {
+    "id": "RG-5e808585b158",
+    "horseName": "エーデルハイ",
+    "sourceIndex": 0,
+    "original": {
+      "eval": "D",
+      "comment": "中団から伸びきれず6着。上位にはキレ負けしており着差ある。",
+      "name": "2歳未勝利",
+      "track": "東京芝1600"
+    },
+    "decision": "keep",
+    "reason": "上位への切れ負け/着差のあるDを維持。新馬の進路狭い可能性は断定できないため一律に評価を上げない。"
+  },
+  {
+    "id": "RG-346b677443d7",
+    "horseName": "エーデルハイ",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "中団から伸びきれず8着。ロスなく走れたが進路狭かったか。着差はある。",
+      "name": "新馬2025/9/13",
+      "track": "中山芝1600稍重",
+      "eval": "D"
+    },
+    "decision": "keep",
+    "reason": "上位への切れ負け/着差のあるDを維持。新馬の進路狭い可能性は断定できないため一律に評価を上げない。"
+  },
+  {
+    "id": "RG-e688c006f1e7",
+    "horseName": "コニーアイランド",
+    "sourceIndex": 0,
+    "original": {
+      "comment": "1着。4角3番手から上がり33.6秒。勝ち時計1:46.5。通過順位は3-3。4角から2つ順位を上げた。残り800mで11秒台が続く流れを3番手で運び、上がり33.0秒の2着馬を1馬身1/4差で退けた。近走の同じ芝・距離差400m以内の3着内2走は4角先行。今回も4角は先行。",
+      "name": "3歳以上2勝クラス",
+      "eval": "B",
+      "raceId": "race_day-2026-12-12_%E9%98%AA%E7%A5%9E_12",
+      "track": "阪神芝1800良"
+    },
+    "decision": "keep",
+    "reason": "既承認Aと、外を回すロス/上位は内を走った白菊賞Aを保持。展開恩恵も差し切った勝利B、スローで後方のCは併記された留保を確認し据置。"
+  },
+  {
+    "id": "RG-945163383303",
+    "horseName": "コニーアイランド",
+    "sourceIndex": 1,
+    "original": {
+      "linkVerification": {
+        "officialDate": "2026/9/27",
+        "verifiedAt": "2026-12-11T11:04:59.853Z",
+        "officialFinish": 1,
+        "officialGoing": "良",
+        "officialFieldSize": 12,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ],
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002023107283/26",
+        "source": "jra-official-history"
+      },
+      "comment": "行き足ついて先行して伸びて1着。折り合いギリギリもスローペースで前残りの展開が向いた。外から逃げ馬を差しきれたのは評価",
+      "name": "3歳以上1勝クラス",
+      "raceRef": {
+        "date": "2026/9/27",
+        "track": "芝1800",
+        "r": 8,
+        "venue": "阪神",
+        "name": "3歳以上1勝クラス",
+        "grade": "1s",
+        "trackCondition": "良",
+        "distance": 1800,
+        "dayId": "day-2026-09-27",
+        "raceName": "3歳以上1勝クラス",
+        "raceNumber": 8,
+        "surface": "芝"
+      },
+      "eval": "B",
+      "raceId": "race_day-2026-09-27_%E9%98%AA%E7%A5%9E_8",
+      "track": "阪神芝1800"
+    },
+    "decision": "keep",
+    "reason": "既承認Aと、外を回すロス/上位は内を走った白菊賞Aを保持。展開恩恵も差し切った勝利B、スローで後方のCは併記された留保を確認し据置。"
+  },
+  {
+    "id": "RG-18a0487c4562",
+    "horseName": "コニーアイランド",
+    "sourceIndex": 2,
+    "original": {
+      "comment": "スタートイマイチで後方から伸びきれず13着。スローペースの展開が向かず後ろすぎた。現状出直し",
+      "eval": "C",
+      "track": "阪神芝1600",
+      "name": "チューリップ賞"
+    },
+    "decision": "keep",
+    "reason": "既承認Aと、外を回すロス/上位は内を走った白菊賞Aを保持。展開恩恵も差し切った勝利B、スローで後方のCは併記された留保を確認し据置。"
+  },
+  {
+    "id": "RG-4576056c8653",
+    "horseName": "コニーアイランド",
+    "sourceIndex": 3,
+    "original": {
+      "track": "京都芝1600",
+      "eval": "A",
+      "comment": "スタート五分で中団から早めに動いて伸びきれず4着。4コーナー外を回すロスがあり評価下げず。上位は内を走った馬。小頭数",
+      "linkVerification": {
+        "officialFinish": 4,
+        "officialDate": "2025/11/30",
+        "officialGoing": "良",
+        "verifiedAt": "2026-12-11T11:04:59.853Z",
+        "source": "jra-official-history",
+        "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002023107283/26",
+        "officialFieldSize": 11,
+        "evidence": [
+          "official-horse-history",
+          "app-starting-list",
+          "race-name",
+          "course",
+          "own-finish"
+        ]
+      },
+      "name": "白菊賞",
+      "raceId": "race_day-2025-11-30_%E4%BA%AC%E9%83%BD_9",
+      "raceRef": {
+        "raceName": "白菊賞",
+        "track": "芝1600",
+        "date": "2025/11/30",
+        "venue": "京都",
+        "name": "白菊賞",
+        "distance": 1600,
+        "grade": "g3",
+        "r": 9,
+        "raceNumber": 9,
+        "dayId": "day-2025-11-30",
+        "surface": "芝",
+        "trackCondition": "良"
+      }
+    },
+    "decision": "keep",
+    "reason": "既承認Aと、外を回すロス/上位は内を走った白菊賞Aを保持。展開恩恵も差し切った勝利B、スローで後方のCは併記された留保を確認し据置。"
+  },
+  {
+    "id": "RG-aaee95d75256",
+    "horseName": "コニーアイランド",
+    "sourceIndex": 4,
+    "original": {
+      "comment": "出遅れて後方から伸びて1着。スローペースの展開で早めに仕掛けながら差しきれた。小頭数のためスタート課題。",
+      "eval": "A",
+      "track": "中京芝1600",
+      "name": "新馬2025/8/2"
+    },
+    "decision": "keep",
+    "reason": "既承認Aと、外を回すロス/上位は内を走った白菊賞Aを保持。展開恩恵も差し切った勝利B、スローで後方のCは併記された留保を確認し据置。"
+  },
+  {
+    "id": "RG-6dcde7446b40",
+    "horseName": "サンセリテ",
+    "sourceIndex": 0,
+    "original": {
+      "comment": "先行して伸びきれず6着。スムーズな競馬で伸び負け。東京が合わなかった？時計通りの走りしかできず。",
+      "name": "2歳未勝利",
+      "track": "東京芝1600",
+      "eval": "D"
+    },
+    "decision": "keep",
+    "reason": "終始外のロスを伴い勝ち馬の失速しないラップ中で伸びた新馬A、スムーズで伸び負けのDを確認し据置。"
+  },
+  {
+    "id": "RG-20c6c492d201",
+    "horseName": "サンセリテ",
+    "sourceIndex": 1,
+    "original": {
+      "comment": "二の足で中団後ろにつけて早めに仕掛けて伸びて2着。終始外を回すロスがありながらいい足使えた。勝ち馬ラップ失速していない中伸びておりスタートと展開が向けば。",
+      "eval": "A",
+      "track": "中山芝1600稍重",
+      "name": "新馬2025/9/13"
+    },
+    "decision": "prior-decision-preserved",
+    "reason": "既承認/保留の履歴を保持し再提案しない。"
+  }
+]
