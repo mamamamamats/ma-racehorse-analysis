@@ -15,7 +15,11 @@
     "targets": 680,
     "exact": 568,
     "unreflected": 112,
-    "reason": "A stop remains active; missing or differing published run held"
+    "reason": "A stop remains active; missing or differing published run held",
+    "checkedAt": "2027-01-02T15:08:27.010612+00:00",
+    "all119PublicFilesMatch": true,
+    "browserFirestoreBlocked": true,
+    "pagesDeployment": "success"
   },
   "B": {
     "status": "success",
