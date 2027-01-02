@@ -1,0 +1,50 @@
+{
+  "report": {
+    "masterExportedAt": "2026-12-31T05:53:50.940Z",
+    "officialHorses": 2,
+    "updates": 0,
+    "counts": {
+      "official-history-not-current": 2,
+      "generic-without-own-finish": 1
+    }
+  },
+  "updates": [],
+  "cases": [
+    {
+      "horse": "ヒルノハンブルク",
+      "index": 13,
+      "run": {
+        "name": "1勝クラス",
+        "track": "中京ダ1800",
+        "eval": "D",
+        "comment": "出遅れて後方まま。"
+      },
+      "status": "official-history-not-current"
+    },
+    {
+      "horse": "ヒルノハンブルク",
+      "index": 14,
+      "run": {
+        "eval": "S",
+        "comment": "先行して伸びて1着。内からうまく抜けてきた。完勝だった。",
+        "track": "京都ダ1800",
+        "name": "2歳未勝利"
+      },
+      "status": "official-history-not-current"
+    },
+    {
+      "horse": "ベイビーベリッシモ",
+      "index": 4,
+      "run": {
+        "eval": "D",
+        "comment": "後方まま",
+        "name": "2歳未勝利",
+        "track": "中山ダ1800"
+      },
+      "status": "generic-without-own-finish",
+      "candidateDates": [
+        "2024/12/1"
+      ]
+    }
+  ]
+}

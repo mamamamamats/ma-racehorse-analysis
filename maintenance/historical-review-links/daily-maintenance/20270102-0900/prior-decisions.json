@@ -1,0 +1,131 @@
+[
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+    "record": {
+      "horseName": "ヒルノハンブルク",
+      "sourceIndex": 11,
+      "original": {
+        "raceRef": {
+          "dayId": "day-2025-04-12",
+          "raceName": "3歳1勝クラス",
+          "venue": "阪神",
+          "date": "2025/4/12",
+          "r": 5,
+          "surface": "ダート",
+          "name": "3歳1勝クラス",
+          "grade": "1s",
+          "trackCondition": "良",
+          "raceNumber": 5,
+          "distance": 1800,
+          "track": "ダート1800"
+        },
+        "comment": "スタート早くなく後方から伸びて1着。いい足も息の入らないややタフなラップではあったか。スタート改善必須。",
+        "linkVerification": {
+          "verifiedAt": "2026-11-27T00:05:15.381Z",
+          "officialDate": "2025/4/12",
+          "officialFinish": 1,
+          "officialFieldSize": 11,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022103614/8C",
+          "source": "jra-official-history",
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ]
+        },
+        "track": "阪神ダ1800",
+        "eval": "S",
+        "name": "1勝クラス",
+        "raceId": "race_day-2025-04-12_%E9%98%AA%E7%A5%9E_5"
+      },
+      "reason": "1着。今回の直接変更条件なし。S維持の例外根拠は追加確認対象。",
+      "id": "RG-0507edb8a0cf"
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+    "record": {
+      "horseName": "ヒルノハンブルク",
+      "sourceIndex": 14,
+      "original": {
+        "track": "京都ダ1800",
+        "eval": "S",
+        "comment": "先行して伸びて1着。内からうまく抜けてきた。完勝だった。",
+        "name": "2歳未勝利"
+      },
+      "reason": "1着。今回の直接変更条件なし。S維持の例外根拠は追加確認対象。",
+      "id": "RG-e9ba3638ac61"
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+    "record": {
+      "id": "RG-e9ba3638ac61",
+      "horseName": "ヒルノハンブルク",
+      "sourceIndices": [
+        14
+      ],
+      "original": {
+        "track": "京都ダ1800",
+        "comment": "先行して伸びて1着。内からうまく抜けてきた。完勝だった。",
+        "name": "2歳未勝利",
+        "eval": "S"
+      },
+      "originals": [
+        {
+          "track": "京都ダ1800",
+          "comment": "先行して伸びて1着。内からうまく抜けてきた。完勝だった。",
+          "name": "2歳未勝利",
+          "eval": "S"
+        }
+      ],
+      "proposedGrade": null,
+      "reviewDirection": "原則A以下で再検討。例外的Sを残すには具体的根拠を確認。",
+      "status": "extracted-awaiting-review-not-approved",
+      "classification": "未勝利表記",
+      "screeningGroup": "原文の個別確認",
+      "matchedFavorablePhrases": [],
+      "matchedStrongPhrases": [],
+      "screeningIsGradeDecision": false,
+      "date": "",
+      "previousDecisions": []
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+    "record": {
+      "id": "RG-e9ba3638ac61",
+      "horseName": "ヒルノハンブルク",
+      "sourceIndices": [
+        14
+      ],
+      "original": {
+        "track": "京都ダ1800",
+        "comment": "先行して伸びて1着。内からうまく抜けてきた。完勝だった。",
+        "name": "2歳未勝利",
+        "eval": "S"
+      },
+      "originals": [
+        {
+          "track": "京都ダ1800",
+          "comment": "先行して伸びて1着。内からうまく抜けてきた。完勝だった。",
+          "name": "2歳未勝利",
+          "eval": "S"
+        }
+      ],
+      "proposedGrade": null,
+      "reviewDirection": "原則A以下で再検討。例外的Sを残すには具体的根拠を確認。",
+      "status": "extracted-awaiting-review-not-approved",
+      "classification": "未勝利表記",
+      "screeningGroup": "原文の個別確認",
+      "matchedFavorablePhrases": [],
+      "matchedStrongPhrases": [],
+      "screeningIsGradeDecision": false,
+      "date": "",
+      "previousDecisions": [],
+      "holdReason": "対象馬の有利展開等の明記が不足"
+    }
+  }
+]

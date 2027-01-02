@@ -1,0 +1,132 @@
+{
+  "source": "sportsnavi",
+  "horseName": "ビッグチャン",
+  "title": "競馬 - ビッグチャン データベース - スポーツナビ",
+  "complete": false,
+  "status": "raw-extracted-requires-coverage-and-result-check",
+  "headers": [
+    {
+      "text": "日付",
+      "links": []
+    },
+    {
+      "text": "レース",
+      "links": []
+    },
+    {
+      "text": "着順",
+      "links": []
+    },
+    {
+      "text": "馬番",
+      "links": []
+    },
+    {
+      "text": "騎手(斤量)",
+      "links": []
+    },
+    {
+      "text": "人気(オッズ)",
+      "links": []
+    },
+    {
+      "text": "馬体重",
+      "links": []
+    },
+    {
+      "text": "タイム差",
+      "links": []
+    },
+    {
+      "text": "通過順位上3F",
+      "links": []
+    }
+  ],
+  "rows": [
+    [
+      {
+        "text": "2025/11/23",
+        "links": []
+      },
+      {
+        "text": "未勝利 東京 ダ1300m 16頭",
+        "links": [
+          "/keiba/race/index/2505050501"
+        ]
+      },
+      {
+        "text": "16",
+        "links": []
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "石橋 脩(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01077/"
+        ]
+      },
+      {
+        "text": "11(76.5)",
+        "links": []
+      },
+      {
+        "text": "480(+6)",
+        "links": []
+      },
+      {
+        "text": "1:22.8(+2.5)",
+        "links": []
+      },
+      {
+        "text": "08-0939.1",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2025/09/13",
+        "links": []
+      },
+      {
+        "text": "新馬 中山 芝1600m 16頭",
+        "links": [
+          "/keiba/race/index/2506040305"
+        ]
+      },
+      {
+        "text": "15",
+        "links": []
+      },
+      {
+        "text": "5",
+        "links": []
+      },
+      {
+        "text": "丹内 祐次(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01091/"
+        ]
+      },
+      {
+        "text": "5(14.1)",
+        "links": []
+      },
+      {
+        "text": "474",
+        "links": []
+      },
+      {
+        "text": "1:38.5(+2.5)",
+        "links": []
+      },
+      {
+        "text": "02-02-0237.1",
+        "links": []
+      }
+    ]
+  ],
+  "rowCount": 2
+}

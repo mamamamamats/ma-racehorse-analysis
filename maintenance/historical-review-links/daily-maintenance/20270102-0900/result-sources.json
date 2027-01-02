@@ -1,0 +1,170 @@
+[
+  {
+    "source": "sportsnavi",
+    "horseName": "ヒルノハンブルク",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2606050410",
+    "historyFile": "horse-1.json",
+    "historyRow": [
+      {
+        "text": "2026/12/13",
+        "links": []
+      },
+      {
+        "text": "師走S L 中山 ダ1800m 16頭",
+        "links": [
+          "/keiba/race/index/2606050410"
+        ]
+      },
+      {
+        "text": "16",
+        "links": []
+      },
+      {
+        "text": "14",
+        "links": []
+      },
+      {
+        "text": "A.プーシャン(56.0)",
+        "links": [
+          "/keiba/directory/jockey/05678/"
+        ]
+      },
+      {
+        "text": "7(27.8)",
+        "links": []
+      },
+      {
+        "text": "476(-2)",
+        "links": []
+      },
+      {
+        "text": "1:57.4(+6.3)",
+        "links": []
+      },
+      {
+        "text": "07-09-13-1543.8",
+        "links": []
+      }
+    ],
+    "observedAt": "2027-01-02T00:05:49.053956+00:00",
+    "status": 200,
+    "finalUrl": "https://sports.yahoo.co.jp/keiba/race/result/2606050410",
+    "file": "result-1.html.gz",
+    "sha256": "53f2a623400cd2022dee1ca0a0a63f9c6633278ab9c22075a38d54a499d06094",
+    "fetchedAt": "2027-01-02T00:05:49.053956+00:00"
+  },
+  {
+    "source": "sportsnavi",
+    "horseName": "ビッグチャン",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2506040305",
+    "historyFile": "horse-2.json",
+    "historyRow": [
+      {
+        "text": "2025/09/13",
+        "links": []
+      },
+      {
+        "text": "新馬 中山 芝1600m 16頭",
+        "links": [
+          "/keiba/race/index/2506040305"
+        ]
+      },
+      {
+        "text": "15",
+        "links": []
+      },
+      {
+        "text": "5",
+        "links": []
+      },
+      {
+        "text": "丹内 祐次(55.0)",
+        "links": [
+          "/keiba/directory/jockey/01091/"
+        ]
+      },
+      {
+        "text": "5(14.1)",
+        "links": []
+      },
+      {
+        "text": "474",
+        "links": []
+      },
+      {
+        "text": "1:38.5(+2.5)",
+        "links": []
+      },
+      {
+        "text": "02-02-0237.1",
+        "links": []
+      }
+    ],
+    "observedAt": "2027-01-02T00:05:50.053033+00:00",
+    "reused": {
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-1.html.gz",
+      "sourceRequestRecord": "maintenance/historical-review-links/daily-maintenance/20261229-0900/requests.json",
+      "url": "https://sports.yahoo.co.jp/keiba/race/index/2506040305",
+      "sha256": "1f3c91a3f464f9b8520a3500238f10fbdec75f9375669671c399333be7f5b2dd"
+    },
+    "status": 200,
+    "file": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-1.html.gz"
+  },
+  {
+    "source": "sportsnavi",
+    "horseName": "ベイビーベリッシモ",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2405050604",
+    "historyFile": "horse-3.json",
+    "historyRow": [
+      {
+        "text": "2024/11/17",
+        "links": []
+      },
+      {
+        "text": "新馬 東京 ダ1600m 16頭",
+        "links": [
+          "/keiba/race/index/2405050604"
+        ]
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "4",
+        "links": []
+      },
+      {
+        "text": "北村 宏司(56.0)",
+        "links": [
+          "/keiba/directory/jockey/01043/"
+        ]
+      },
+      {
+        "text": "8(24.3)",
+        "links": []
+      },
+      {
+        "text": "496",
+        "links": []
+      },
+      {
+        "text": "1:42.5(+3.1)",
+        "links": []
+      },
+      {
+        "text": "16-1538.5",
+        "links": []
+      }
+    ],
+    "observedAt": "2027-01-02T00:05:50.059669+00:00",
+    "reused": {
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-3.html.gz",
+      "sourceRequestRecord": "maintenance/historical-review-links/daily-maintenance/20261229-0900/requests.json",
+      "url": "https://sports.yahoo.co.jp/keiba/race/index/2405050604",
+      "sha256": "a86bbc926b96aa179e789771a0c510c73dae5c0db887c69f3c44751e0343f19d"
+    },
+    "status": 200,
+    "file": "maintenance/historical-review-links/daily-maintenance/20261229-0900/race-3.html.gz"
+  }
+]

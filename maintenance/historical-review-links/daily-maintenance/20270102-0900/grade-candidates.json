@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "mode": "preparation-only",
+  "candidates": [
+    {
+      "id": "RG-6e15d0911f2d",
+      "horseName": "ベイビーベリッシモ",
+      "sourceIndex": 2,
+      "original": {
+        "linkVerification": {
+          "officialFieldSize": 13,
+          "officialFinish": 6,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish",
+            "going"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102022102728/AA",
+          "verifiedAt": "2026-11-27T04:00:48.543Z",
+          "officialDate": "2025/3/16",
+          "source": "jra-official-history",
+          "officialGoing": "重"
+        },
+        "raceId": "race_day-2025-03-16_%E4%B8%AD%E4%BA%AC_2",
+        "raceRef": {
+          "raceName": "3歳未勝利",
+          "r": 2,
+          "name": "3歳未勝利",
+          "venue": "中京",
+          "track": "ダート1900",
+          "surface": "ダート",
+          "distance": 1900,
+          "grade": "un",
+          "date": "2025/3/16",
+          "raceNumber": 2,
+          "dayId": "day-2025-03-16",
+          "trackCondition": "重"
+        },
+        "track": "中京ダ1900重",
+        "name": "未勝利",
+        "comment": "先行して伸びきれず6着。止まってはいないが展開向いて上位に伸び負け。",
+        "eval": "D"
+      },
+      "proposedGrade": "C",
+      "reason": "展開は向いた一方、6着でも止まってはいないと明記。上位への伸び負けは反映しつつ、明確な大崩れ/失速を示すDよりCを提案。着順だけでは判断せず、本文の留保を残して承認待ち。",
+      "confidence": "中"
+    }
+  ]
+}
