@@ -1,0 +1,41 @@
+{
+  "at": "2027-01-02T14:33:10.600130+00:00",
+  "phase": "A",
+  "slot": "23:30 JST",
+  "status": "held-existing-stop",
+  "reason": "Prior A stop remains active; no DB or Notion mutations resumed",
+  "body": {
+    "rowsRead": 754,
+    "targets": 680,
+    "baselineSynced": 568,
+    "publishedExact": 568,
+    "excluded": 74,
+    "baselinePending": 112,
+    "unreflected": 112,
+    "missingRun": 112,
+    "saved": 0,
+    "liveEqual": null,
+    "liveConflicts": null
+  },
+  "check": {
+    "rowsRead": 2108,
+    "bothConfirmed": 117,
+    "needsLiveVerification": 22,
+    "rosterMismatch": 16,
+    "saved": 0
+  },
+  "db": {
+    "readRequests": 0,
+    "writes": 0
+  },
+  "notionWrites": 0,
+  "publicVerification": {
+    "zipCRC": true,
+    "exact": 568,
+    "unreflected": 112
+  },
+  "B": {
+    "executed": false,
+    "reason": "A-only scheduled slot"
+  }
+}
