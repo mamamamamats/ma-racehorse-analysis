@@ -1,0 +1,39 @@
+{
+  "at": "2027-01-02T15:04:09.311098+00:00",
+  "A": {
+    "status": "held-existing-stop",
+    "saved": 0,
+    "dbReads": 0,
+    "dbWrites": 0,
+    "targets": 680,
+    "exact": 568,
+    "unreflected": 112
+  },
+  "C": {
+    "source": "public ZIP",
+    "zipCRC": true,
+    "targets": 680,
+    "exact": 568,
+    "unreflected": 112,
+    "reason": "A stop remains active; missing or differing published run held"
+  },
+  "B": {
+    "status": "success",
+    "diff": {
+      "horses": {
+        "added": 0,
+        "updated": 19,
+        "removed": 0
+      },
+      "raceDays": {
+        "added": 0,
+        "updated": 0,
+        "removed": 0
+      }
+    },
+    "zipCRC": true,
+    "manifestFiles": 119,
+    "previousGenerationRetained": true,
+    "dbWrites": 0
+  }
+}
