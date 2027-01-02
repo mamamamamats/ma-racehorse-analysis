@@ -1,0 +1,43 @@
+{
+  "report": {
+    "masterExportedAt": "2026-12-31T05:53:50.940Z",
+    "officialHorses": 1,
+    "updates": 0,
+    "counts": {
+      "ambiguous-official-races": 1,
+      "generic-without-own-finish": 1
+    }
+  },
+  "updates": [],
+  "cases": [
+    {
+      "horse": "リリードリーマー",
+      "index": 4,
+      "run": {
+        "name": "2歳未勝利",
+        "track": "中京ダ1400",
+        "eval": "C",
+        "comment": "先行して失速。メンタル？"
+      },
+      "status": "ambiguous-official-races",
+      "candidateDates": [
+        "2024/11/30",
+        "2024/9/16"
+      ]
+    },
+    {
+      "horse": "リリードリーマー",
+      "index": 5,
+      "run": {
+        "track": "京都ダ1400",
+        "name": "2歳未勝利",
+        "comment": "スタートよく先行したが失速。負けすぎ。前走はなんだったか。",
+        "eval": "D"
+      },
+      "status": "generic-without-own-finish",
+      "candidateDates": [
+        "2024/10/6"
+      ]
+    }
+  ]
+}

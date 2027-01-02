@@ -1,0 +1,331 @@
+[
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/held.json",
+    "record": {
+      "horseName": "レイクストライプス",
+      "sourceIndex": 1,
+      "original": {
+        "track": "東京ダ1600",
+        "comment": "スタート早くなかったが二の足で中断外につけて早めに仕掛けて伸びて1着。スムーズな競馬だったが終始外を回して足を使いながら完勝。2着馬の次走に注目",
+        "eval": "S",
+        "name": "新馬11/17"
+      },
+      "reason": "1着。今回の直接変更条件なし。S維持の例外根拠は追加確認対象。",
+      "id": "RG-97bc9f576ae6"
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-grade-rules-approved/plan.json",
+    "record": {
+      "id": "RG-2617e8ccc329",
+      "horseName": "リリードリーマー",
+      "sourceIndex": 2,
+      "original": {
+        "track": "中京ダ1200",
+        "eval": "S",
+        "raceRef": {
+          "name": "3歳未勝利",
+          "r": 1,
+          "raceName": "3歳未勝利",
+          "surface": "ダート",
+          "dayId": "day-2025-03-23",
+          "venue": "中京",
+          "track": "ダート1200",
+          "trackCondition": "良",
+          "date": "2025/3/23",
+          "grade": "un",
+          "raceNumber": 1,
+          "distance": 1200
+        },
+        "name": "未勝利",
+        "linkVerification": {
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106007/95",
+          "verifiedAt": "2026-11-27T06:19:40.309Z",
+          "officialFieldSize": 16,
+          "officialGoing": "良",
+          "source": "jra-official-history",
+          "officialDate": "2025/3/23",
+          "officialFinish": 2
+        },
+        "raceId": "race_day-2025-03-23_%E4%B8%AD%E4%BA%AC_1",
+        "comment": "中団後ろから伸びて2着。進路切り替えながら伸びてきた。前有利で伸びてきた。いい足使えた。スタート。復調"
+      },
+      "status": "apply",
+      "proposedGrade": "A",
+      "rule": "nonwinner-cap-A",
+      "reason": "本人が1着ではないことを確認。S禁止の指示に従い、追加のB条件が確定しないものは上限Aへ抑える。A評価の根拠を新たに認定したという意味ではない。",
+      "finishEvidence": {
+        "fromText": 2,
+        "fromSavedOfficial": 2,
+        "used": 2
+      },
+      "approval": {
+        "type": "user-explicit",
+        "dateJST": "2026-12-16",
+        "scope": "着差以上に評価できないはB。非勝利で悲観不要はA、スムーズ記載ならB。非勝利Sは原則禁止。"
+      }
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/notion-approvals/candidates.json",
+    "record": {
+      "id": "RG-e9afeb8e08fd",
+      "horseName": "リリードリーマー",
+      "original": {
+        "eval": "D",
+        "comment": "スタート五分で中団から伸びきれず8着。外を回すロスがあったため評価を下げる必要はないが評価はできない。",
+        "name": "新馬2024/6/22",
+        "track": "東京芝1400稍重"
+      },
+      "proposedGrade": "C",
+      "reason": "8着でも外を回すロスがあり「評価を下げる必要はない」と本文に明記。高評価はしないという留保も尊重し、DからCで見直す案。紐付けの準備と評価の承認は別扱い。",
+      "confidence": "中",
+      "contentSha256": "3ceeeb459e2902977c93c13686fddb6450b1d322fbd08172e516583730567b6b",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20261228-1100/grade-candidates.json"
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261215-maiden-s/candidates.json",
+    "record": {
+      "id": "RG-2617e8ccc329",
+      "horseName": "リリードリーマー",
+      "sourceIndices": [
+        2
+      ],
+      "original": {
+        "eval": "S",
+        "name": "未勝利",
+        "raceId": "race_day-2025-03-23_%E4%B8%AD%E4%BA%AC_1",
+        "comment": "中団後ろから伸びて2着。進路切り替えながら伸びてきた。前有利で伸びてきた。いい足使えた。スタート。復調",
+        "linkVerification": {
+          "officialFinish": 2,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFieldSize": 16,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106007/95",
+          "verifiedAt": "2026-11-27T06:19:40.309Z",
+          "officialDate": "2025/3/23",
+          "source": "jra-official-history",
+          "officialGoing": "良"
+        },
+        "track": "中京ダ1200",
+        "raceRef": {
+          "raceNumber": 1,
+          "trackCondition": "良",
+          "r": 1,
+          "dayId": "day-2025-03-23",
+          "date": "2025/3/23",
+          "grade": "un",
+          "name": "3歳未勝利",
+          "raceName": "3歳未勝利",
+          "distance": 1200,
+          "surface": "ダート",
+          "venue": "中京",
+          "track": "ダート1200"
+        }
+      },
+      "originals": [
+        {
+          "eval": "S",
+          "name": "未勝利",
+          "raceId": "race_day-2025-03-23_%E4%B8%AD%E4%BA%AC_1",
+          "comment": "中団後ろから伸びて2着。進路切り替えながら伸びてきた。前有利で伸びてきた。いい足使えた。スタート。復調",
+          "linkVerification": {
+            "officialFinish": 2,
+            "evidence": [
+              "official-horse-history",
+              "app-starting-list",
+              "race-name",
+              "course",
+              "own-finish"
+            ],
+            "officialFieldSize": 16,
+            "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106007/95",
+            "verifiedAt": "2026-11-27T06:19:40.309Z",
+            "officialDate": "2025/3/23",
+            "source": "jra-official-history",
+            "officialGoing": "良"
+          },
+          "track": "中京ダ1200",
+          "raceRef": {
+            "raceNumber": 1,
+            "trackCondition": "良",
+            "r": 1,
+            "dayId": "day-2025-03-23",
+            "date": "2025/3/23",
+            "grade": "un",
+            "name": "3歳未勝利",
+            "raceName": "3歳未勝利",
+            "distance": 1200,
+            "surface": "ダート",
+            "venue": "中京",
+            "track": "ダート1200"
+          }
+        }
+      ],
+      "proposedGrade": null,
+      "reviewDirection": "原則A以下で再検討。例外的Sを残すには具体的根拠を確認。",
+      "status": "extracted-awaiting-review-not-approved",
+      "classification": "未勝利表記",
+      "screeningGroup": "有利条件・時計の記述あり",
+      "matchedFavorablePhrases": [
+        "前有利"
+      ],
+      "matchedStrongPhrases": [],
+      "screeningIsGradeDecision": false,
+      "date": "2025/3/23",
+      "previousDecisions": []
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/20261216-favorable-s-approved/held.json",
+    "record": {
+      "id": "RG-2617e8ccc329",
+      "horseName": "リリードリーマー",
+      "sourceIndices": [
+        2
+      ],
+      "original": {
+        "eval": "S",
+        "name": "未勝利",
+        "raceId": "race_day-2025-03-23_%E4%B8%AD%E4%BA%AC_1",
+        "comment": "中団後ろから伸びて2着。進路切り替えながら伸びてきた。前有利で伸びてきた。いい足使えた。スタート。復調",
+        "linkVerification": {
+          "officialFinish": 2,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFieldSize": 16,
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106007/95",
+          "verifiedAt": "2026-11-27T06:19:40.309Z",
+          "officialDate": "2025/3/23",
+          "source": "jra-official-history",
+          "officialGoing": "良"
+        },
+        "track": "中京ダ1200",
+        "raceRef": {
+          "raceNumber": 1,
+          "trackCondition": "良",
+          "r": 1,
+          "dayId": "day-2025-03-23",
+          "date": "2025/3/23",
+          "grade": "un",
+          "name": "3歳未勝利",
+          "raceName": "3歳未勝利",
+          "distance": 1200,
+          "surface": "ダート",
+          "venue": "中京",
+          "track": "ダート1200"
+        }
+      },
+      "originals": [
+        {
+          "eval": "S",
+          "name": "未勝利",
+          "raceId": "race_day-2025-03-23_%E4%B8%AD%E4%BA%AC_1",
+          "comment": "中団後ろから伸びて2着。進路切り替えながら伸びてきた。前有利で伸びてきた。いい足使えた。スタート。復調",
+          "linkVerification": {
+            "officialFinish": 2,
+            "evidence": [
+              "official-horse-history",
+              "app-starting-list",
+              "race-name",
+              "course",
+              "own-finish"
+            ],
+            "officialFieldSize": 16,
+            "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002022106007/95",
+            "verifiedAt": "2026-11-27T06:19:40.309Z",
+            "officialDate": "2025/3/23",
+            "source": "jra-official-history",
+            "officialGoing": "良"
+          },
+          "track": "中京ダ1200",
+          "raceRef": {
+            "raceNumber": 1,
+            "trackCondition": "良",
+            "r": 1,
+            "dayId": "day-2025-03-23",
+            "date": "2025/3/23",
+            "grade": "un",
+            "name": "3歳未勝利",
+            "raceName": "3歳未勝利",
+            "distance": 1200,
+            "surface": "ダート",
+            "venue": "中京",
+            "track": "ダート1200"
+          }
+        }
+      ],
+      "proposedGrade": null,
+      "reviewDirection": "原則A以下で再検討。例外的Sを残すには具体的根拠を確認。",
+      "status": "extracted-awaiting-review-not-approved",
+      "classification": "未勝利表記",
+      "screeningGroup": "有利条件・時計の記述あり",
+      "matchedFavorablePhrases": [
+        "前有利"
+      ],
+      "matchedStrongPhrases": [],
+      "screeningIsGradeDecision": false,
+      "date": "2025/3/23",
+      "previousDecisions": [],
+      "holdReason": "対象馬の有利展開等の明記が不足"
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/notion-approvals/run-0yoXCi/pending-candidates.json",
+    "record": {
+      "id": "RG-e9afeb8e08fd",
+      "horseName": "リリードリーマー",
+      "sourceIndex": 7,
+      "original": {
+        "eval": "D",
+        "comment": "スタート五分で中団から伸びきれず8着。外を回すロスがあったため評価を下げる必要はないが評価はできない。",
+        "name": "新馬2024/6/22",
+        "track": "東京芝1400稍重"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "8着でも外を回すロスがあり「評価を下げる必要はない」と本文に明記。高評価はしないという留保も尊重し、DからCで見直す案。紐付けの準備と評価の承認は別扱い。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-28",
+      "previousDecisions": []
+    }
+  },
+  {
+    "file": "maintenance/review-grade-audit/notion-approvals/run-KUX6xr/pending-candidates.json",
+    "record": {
+      "id": "RG-e9afeb8e08fd",
+      "horseName": "リリードリーマー",
+      "sourceIndex": 7,
+      "original": {
+        "eval": "D",
+        "comment": "スタート五分で中団から伸びきれず8着。外を回すロスがあったため評価を下げる必要はないが評価はできない。",
+        "name": "新馬2024/6/22",
+        "track": "東京芝1400稍重"
+      },
+      "proposedGrade": "C",
+      "confidence": "中",
+      "reason": "8着でも外を回すロスがあり「評価を下げる必要はない」と本文に明記。高評価はしないという留保も尊重し、DからCで見直す案。紐付けの準備と評価の承認は別扱い。",
+      "status": "awaiting-user-approval",
+      "firstProposedOn": "2026-12-28",
+      "previousDecisions": []
+    }
+  }
+]

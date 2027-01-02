@@ -1,0 +1,132 @@
+{
+  "source": "sportsnavi",
+  "horseName": "レイクストライプス",
+  "title": "競馬 - レイクストライプス データベース - スポーツナビ",
+  "complete": false,
+  "status": "raw-extracted-requires-coverage-and-result-check",
+  "headers": [
+    {
+      "text": "日付",
+      "links": []
+    },
+    {
+      "text": "レース",
+      "links": []
+    },
+    {
+      "text": "着順",
+      "links": []
+    },
+    {
+      "text": "馬番",
+      "links": []
+    },
+    {
+      "text": "騎手(斤量)",
+      "links": []
+    },
+    {
+      "text": "人気(オッズ)",
+      "links": []
+    },
+    {
+      "text": "馬体重",
+      "links": []
+    },
+    {
+      "text": "タイム差",
+      "links": []
+    },
+    {
+      "text": "通過順位上3F",
+      "links": []
+    }
+  ],
+  "rows": [
+    [
+      {
+        "text": "2026/05/31",
+        "links": []
+      },
+      {
+        "text": "4歳上 東京 ダ1400m 16頭",
+        "links": [
+          "/keiba/race/index/2605021207"
+        ]
+      },
+      {
+        "text": "12",
+        "links": []
+      },
+      {
+        "text": "15",
+        "links": []
+      },
+      {
+        "text": "M.ディー(58.0)",
+        "links": [
+          "/keiba/directory/jockey/05674/"
+        ]
+      },
+      {
+        "text": "4(7.5)",
+        "links": []
+      },
+      {
+        "text": "492(+8)",
+        "links": []
+      },
+      {
+        "text": "1:26.6(+1.7)",
+        "links": []
+      },
+      {
+        "text": "11-1137.3",
+        "links": []
+      }
+    ],
+    [
+      {
+        "text": "2024/11/17",
+        "links": []
+      },
+      {
+        "text": "新馬 東京 ダ1600m 16頭",
+        "links": [
+          "/keiba/race/index/2405050604"
+        ]
+      },
+      {
+        "text": "1",
+        "links": []
+      },
+      {
+        "text": "13",
+        "links": []
+      },
+      {
+        "text": "T.マーカンド(56.0)",
+        "links": [
+          "/keiba/directory/jockey/05626/"
+        ]
+      },
+      {
+        "text": "4(10.8)",
+        "links": []
+      },
+      {
+        "text": "484",
+        "links": []
+      },
+      {
+        "text": "1:39.4(-0.3)",
+        "links": []
+      },
+      {
+        "text": "03-0336.6",
+        "links": []
+      }
+    ]
+  ],
+  "rowCount": 2
+}
