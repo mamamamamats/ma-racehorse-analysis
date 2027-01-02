@@ -1,0 +1,98 @@
+[
+  {
+    "horseName": "レディーゴール",
+    "source": "sportsnavi",
+    "date": "2026/11/08",
+    "venue": "京都",
+    "r": 7,
+    "formalRaceName": "サラ系3歳上1000万円以下",
+    "surface": "ダート",
+    "distance": 1800,
+    "going": "良",
+    "num": 11,
+    "finish": 6,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "3歳以上2勝クラス",
+        "track": "ダ1800良",
+        "matchingHorseRows": [
+          {
+            "name": "レディーゴール",
+            "num": 11,
+            "frame": 7
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20270102-1500/result-1.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2608050207",
+    "rawSha256": "be6ce8223adf8af2037da131aab24cbab879d219fe0097aa10ae91c34a4a54a4",
+    "status": "third-party-held-not-apply-ready"
+  },
+  {
+    "horseName": "ゴールデンオスカー",
+    "source": "sportsnavi",
+    "date": "2026/10/11",
+    "venue": "東京",
+    "r": 10,
+    "formalRaceName": "テレビ静岡賞",
+    "surface": "ダート",
+    "distance": 1400,
+    "going": "良",
+    "num": 9,
+    "finish": 12,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "テレビ静岡賞",
+        "track": "ダート1400",
+        "matchingHorseRows": [
+          {
+            "num": 9,
+            "name": "ゴールデンオスカー",
+            "frame": 5
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20270102-1500/result-2.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2605040410",
+    "rawSha256": "e4d3ac3131711228b86ba231c0e8c82e770a8a73d050bdb02a845c29bc4d9ab7",
+    "status": "third-party-held-not-apply-ready"
+  },
+  {
+    "horseName": "ドリームコア",
+    "source": "sportsnavi",
+    "date": "2026/10/18",
+    "venue": "京都",
+    "r": 11,
+    "formalRaceName": "秋華賞 GI",
+    "surface": "芝",
+    "distance": 2000,
+    "going": "良",
+    "num": 13,
+    "finish": 3,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "秋華賞",
+        "track": "芝2000",
+        "matchingHorseRows": [
+          {
+            "frame": 7,
+            "num": 13,
+            "name": "ドリームコア"
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20270102-1500/result-3.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2608040711",
+    "rawSha256": "8568d2548255f908c68ef594f9c6aeac41d48dd570c8aaff9af6160036ed7a8c",
+    "status": "third-party-held-not-apply-ready"
+  }
+]

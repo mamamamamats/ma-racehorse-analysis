@@ -1119,6 +1119,26 @@
         "反映状態": "承認待ち",
         "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20270102-1100/grade-candidates.json"
       }
+    },
+    {
+      "id": "449814eb-f369-813d-bbd7-debe385c4f73",
+      "url": "https://app.notion.com/p/449814ebf369813dbbd7debe385c4f73?pvs=204",
+      "properties": {
+        "候補": "ゴールデンオスカー｜富嶽賞 C→F",
+        "候補ID": "RG-1e7995bfb69e",
+        "馬名": "ゴールデンオスカー",
+        "対象レース": "富嶽賞",
+        "コース": "東京ダ1400不良",
+        "現在評価": "C",
+        "提案評価": "F",
+        "回顧原文": "レース中止",
+        "理由": "本文はレース中止のみで、能力を評価できる走りの根拠が記されていない。能力評価困難として、CよりFを提案。中止を能力不足のDに置換せず承認待ち。",
+        "確信度": "中",
+        "内容SHA256": "702e3278a1903054ac1fd49b6c7458ee11c074bfb44c15cb0e26aa16d01a04f7",
+        "承認してDB更新": "__NO__",
+        "反映状態": "承認待ち",
+        "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20270102-1500/grade-candidates.json"
+      }
     }
   ]
 }

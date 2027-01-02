@@ -1,0 +1,61 @@
+{
+  "report": {
+    "masterExportedAt": "2026-12-31T05:53:50.940Z",
+    "officialHorses": 3,
+    "updates": 0,
+    "counts": {
+      "no-official-match": 4
+    }
+  },
+  "updates": [],
+  "cases": [
+    {
+      "horse": "ゴールデンオスカー",
+      "index": 6,
+      "run": {
+        "track": "東京ダ1400不良",
+        "comment": "レース中止",
+        "name": "富嶽賞",
+        "eval": "C"
+      },
+      "status": "no-official-match",
+      "candidateDates": []
+    },
+    {
+      "horse": "ドリームコア",
+      "index": 2,
+      "run": {
+        "eval": "A",
+        "name": "オークス",
+        "track": "東京芝2400",
+        "comment": "行き足ついて中団前目から伸びて2着。スローペースの展開が向いてスムーズな競馬。ほぼ完璧に走れたが勝ち馬にややキレ負け。東京あっている"
+      },
+      "status": "no-official-match",
+      "candidateDates": []
+    },
+    {
+      "horse": "レディーゴール",
+      "index": 2,
+      "run": {
+        "track": "東京芝1800",
+        "comment": "中団後ろまま。",
+        "name": "カーネーションC",
+        "eval": "C"
+      },
+      "status": "no-official-match",
+      "candidateDates": []
+    },
+    {
+      "horse": "レディーゴール",
+      "index": 3,
+      "run": {
+        "track": "東京芝1800",
+        "name": "スイートピーS",
+        "comment": "出遅れて後方まま。位置悪かったがジリ足。出直し",
+        "eval": "D"
+      },
+      "status": "no-official-match",
+      "candidateDates": []
+    }
+  ]
+}
