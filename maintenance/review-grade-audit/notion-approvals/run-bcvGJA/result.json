@@ -1,0 +1,77 @@
+{
+  "mode": "apply",
+  "dbReadAttempts": 1,
+  "dbReads": 1,
+  "dbWriteAttempts": 1,
+  "dbWrites": 1,
+  "dbErrors": 0,
+  "changedReviews": 1,
+  "selectedHorses": 1,
+  "deferredHorses": 0,
+  "skipped": [
+    {
+      "id": "RG-01b665cd679b",
+      "pageUrl": "https://app.notion.com/p/447814ebf3698110870bf7c69ff91d89",
+      "reason": "Displayed proposal differs from registered original"
+    },
+    {
+      "id": "RG-c2b3e82c9d65",
+      "pageUrl": "https://app.notion.com/p/446814ebf36981bdbf00dc981046ac06",
+      "reason": "Displayed proposal differs from registered original"
+    },
+    {
+      "id": "RG-e5b968436999",
+      "pageUrl": "https://app.notion.com/p/445814ebf36981c1a930d17b9055be07",
+      "reason": "Displayed proposal differs from registered original"
+    },
+    {
+      "id": "RG-fe0c7d52bf3b",
+      "pageUrl": "https://app.notion.com/p/445814ebf369819bbd1ef9d0bd373ba9",
+      "reason": "Displayed proposal differs from registered original"
+    },
+    {
+      "id": "RG-fb69277f4f49",
+      "pageUrl": "https://app.notion.com/p/445814ebf369811fac1bd8ff8bb79d56",
+      "reason": "Displayed proposal differs from registered original"
+    },
+    {
+      "id": "RG-137d920102f5",
+      "pageUrl": "https://app.notion.com/p/444814ebf36981c28fc9c605839a8ee0",
+      "reason": "Displayed proposal differs from registered original"
+    },
+    {
+      "id": "RG-5e029451c094",
+      "pageUrl": "https://app.notion.com/p/444814ebf36981dc9347f949051b7848",
+      "reason": "Needs renewed review"
+    },
+    {
+      "id": "RG-e9afeb8e08fd",
+      "pageUrl": "https://app.notion.com/p/444814ebf36981dba1a2cb9f0ab6df6c",
+      "reason": "Needs renewed review"
+    },
+    {
+      "id": "RG-52dd728205d4",
+      "pageUrl": "https://app.notion.com/p/444814ebf36981f0a201f5efd638cb8f",
+      "reason": "Displayed proposal differs from registered original"
+    },
+    {
+      "id": "RG-3dc1e72c1551",
+      "pageUrl": "https://app.notion.com/p/444814ebf36981fca208dbb603c750b6",
+      "reason": "Displayed proposal differs from registered original"
+    }
+  ],
+  "saved": [
+    {
+      "id": "RG-d57b075466af",
+      "horseName": "ジッピーチューン",
+      "proposedGrade": "B",
+      "pageUrl": "https://app.notion.com/p/444814ebf36981f8b65cfeebdcd17b47",
+      "commitTime": "2027-01-02T21:49:46.778412Z",
+      "receipt": "maintenance/review-grade-audit/notion-approvals/run-bcvGJA/%E3%82%B8%E3%83%83%E3%83%94%E3%83%BC%E3%83%81%E3%83%A5%E3%83%BC%E3%83%B3.commit.json.gz"
+    }
+  ],
+  "stopped": null,
+  "run": "maintenance/review-grade-audit/notion-approvals/run-bcvGJA",
+  "startedAt": "2027-01-02T21:49:44.750Z",
+  "finishedAt": "2027-01-02T21:49:46.888Z"
+}
