@@ -2,7 +2,7 @@
   "run": "20270102-1500",
   "report": "maintenance/historical-review-links/daily-maintenance/20270102-1500/README.md",
   "gradeCandidates": "maintenance/historical-review-links/daily-maintenance/20270102-1500/grade-candidates.json",
-  "pendingGradeCandidates": 25,
+  "pendingGradeCandidates": 14,
   "newPreparedReviews": 0,
   "nextBatch": "batch-108",
   "dbReads": 0,
@@ -144,11 +144,7 @@
   "lastGradeApprovalDbErrors": 0,
   "lastPublicJsonRefreshReport": "maintenance/historical-review-links/daily-maintenance/20261218-manual-dec19/README.md",
   "pendingGradeCandidateFiles": [
-    "maintenance/review-grade-audit/notion-approvals/run-0yoXCi/pending-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20270102-0900/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20270102-1100/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20270102-1300/grade-candidates.json",
-    "maintenance/historical-review-links/daily-maintenance/20270102-1500/grade-candidates.json"
+    "maintenance/review-grade-audit/notion-approvals/run-WHgmY9/pending.json"
   ],
   "lastPublicScheduleRefresh": {
     "date": "2026/12/13",
@@ -223,5 +219,6 @@
   "stagedUnlinkedReviewsCumulative": 571,
   "sportsnaviLastAccessStatus": "6 HTTP200 GETs: 3 profiles and 3 results; no retries",
   "officialAccessPreviousStatus": "HTTP403-this-run-additional-fetches-stopped",
-  "lastApplyReport": "maintenance/historical-review-links/daily-maintenance/20270101-1630/README.md"
+  "lastApplyReport": "maintenance/historical-review-links/daily-maintenance/20270101-1630/README.md",
+  "lastNotionGradeApprovalRun": "maintenance/review-grade-audit/notion-approvals/run-WHgmY9"
 }

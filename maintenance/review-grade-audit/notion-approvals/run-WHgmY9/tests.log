@@ -1,0 +1,17 @@
+✔ all registered hashes agree with canonical originals (19.411794ms)
+✔ unchecked, completed, unknown, duplicated, and stale approvals cannot update (10.3152ms)
+✔ only grade changes, native Firestore fields and updateTime guard retained (8.958147ms)
+✔ manual link moves, edited comments and duplicates are held (5.517209ms)
+✔ scheduled link window protected (0.259784ms)
+✔ unchecked observation performs zero DB calls even with apply (75.639166ms)
+✔ successful conditional commit records approval, backup, receipt and skips repeat (53.766139ms)
+✔ first DB error stops all subsequent reads/writes and sets pause without retry (42.057909ms)
+✔ public receipt patch preserves unrelated horses, races and manual links; conflicts held (556.099807ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1399.031859

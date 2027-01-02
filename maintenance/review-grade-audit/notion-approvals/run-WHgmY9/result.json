@@ -1,0 +1,155 @@
+{
+  "mode": "apply",
+  "dbReadAttempts": 10,
+  "dbReads": 10,
+  "dbWriteAttempts": 9,
+  "dbWrites": 9,
+  "dbErrors": 0,
+  "changedReviews": 11,
+  "selectedHorses": 10,
+  "deferredHorses": 1,
+  "skipped": [
+    {
+      "id": "RG-01b665cd679b",
+      "pageUrl": "https://app.notion.com/p/447814ebf3698110870bf7c69ff91d89",
+      "reason": "Displayed proposal differs from registered original"
+    },
+    {
+      "id": "RG-c2b3e82c9d65",
+      "pageUrl": "https://app.notion.com/p/446814ebf36981bdbf00dc981046ac06",
+      "reason": "Displayed proposal differs from registered original"
+    },
+    {
+      "id": "RG-e5b968436999",
+      "pageUrl": "https://app.notion.com/p/445814ebf36981c1a930d17b9055be07",
+      "reason": "Displayed proposal differs from registered original"
+    },
+    {
+      "id": "RG-fe0c7d52bf3b",
+      "pageUrl": "https://app.notion.com/p/445814ebf369819bbd1ef9d0bd373ba9",
+      "reason": "Displayed proposal differs from registered original"
+    },
+    {
+      "id": "RG-fb69277f4f49",
+      "pageUrl": "https://app.notion.com/p/445814ebf369811fac1bd8ff8bb79d56",
+      "reason": "Displayed proposal differs from registered original"
+    },
+    {
+      "id": "RG-137d920102f5",
+      "pageUrl": "https://app.notion.com/p/444814ebf36981c28fc9c605839a8ee0",
+      "reason": "Displayed proposal differs from registered original"
+    },
+    {
+      "id": "RG-52dd728205d4",
+      "pageUrl": "https://app.notion.com/p/444814ebf36981f0a201f5efd638cb8f",
+      "reason": "Displayed proposal differs from registered original"
+    },
+    {
+      "id": "RG-3dc1e72c1551",
+      "pageUrl": "https://app.notion.com/p/444814ebf36981fca208dbb603c750b6",
+      "reason": "Displayed proposal differs from registered original"
+    },
+    {
+      "id": "RG-5e029451c094",
+      "reason": "Latest full original changed, linked/moved, or duplicated"
+    },
+    {
+      "id": "RG-e9afeb8e08fd",
+      "reason": "Latest full original changed, linked/moved, or duplicated"
+    }
+  ],
+  "saved": [
+    {
+      "id": "RG-ec4f51ebfb30",
+      "horseName": "ヴァンドーム",
+      "proposedGrade": "B",
+      "pageUrl": "https://app.notion.com/p/445814ebf36981778eb1d859f3cb51e9",
+      "commitTime": "2027-01-02T09:49:51.857716Z",
+      "receipt": "maintenance/review-grade-audit/notion-approvals/run-WHgmY9/%E3%83%B4%E3%82%A1%E3%83%B3%E3%83%89%E3%83%BC%E3%83%A0.commit.json.gz"
+    },
+    {
+      "id": "RG-af3e7dae1a16",
+      "horseName": "ワイドラトゥール",
+      "proposedGrade": "B",
+      "pageUrl": "https://app.notion.com/p/445814ebf36981a19820d7dd79c4535b",
+      "commitTime": "2027-01-02T09:49:54.231688Z",
+      "receipt": "maintenance/review-grade-audit/notion-approvals/run-WHgmY9/%E3%83%AF%E3%82%A4%E3%83%89%E3%83%A9%E3%83%88%E3%82%A5%E3%83%BC%E3%83%AB.commit.json.gz"
+    },
+    {
+      "id": "RG-8f8c000bdbee",
+      "horseName": "モルニケ",
+      "proposedGrade": "B",
+      "pageUrl": "https://app.notion.com/p/445814ebf36981c0a264d6c6a55a07a2",
+      "commitTime": "2027-01-02T09:49:55.918499Z",
+      "receipt": "maintenance/review-grade-audit/notion-approvals/run-WHgmY9/%E3%83%A2%E3%83%AB%E3%83%8B%E3%82%B1.commit.json.gz"
+    },
+    {
+      "id": "RG-4df63817b601",
+      "horseName": "ジョイフルニュース",
+      "proposedGrade": "B",
+      "pageUrl": "https://app.notion.com/p/444814ebf369811ca614ffdd4a01d3f5",
+      "commitTime": "2027-01-02T09:49:57.311633Z",
+      "receipt": "maintenance/review-grade-audit/notion-approvals/run-WHgmY9/%E3%82%B8%E3%83%A7%E3%82%A4%E3%83%95%E3%83%AB%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9.commit.json.gz"
+    },
+    {
+      "id": "RG-d7de8ea682a8",
+      "horseName": "ファリーザ",
+      "proposedGrade": "B",
+      "pageUrl": "https://app.notion.com/p/444814ebf369811ebd70ea673c2b3b89",
+      "commitTime": "2027-01-02T09:49:58.835506Z",
+      "receipt": "maintenance/review-grade-audit/notion-approvals/run-WHgmY9/%E3%83%95%E3%82%A1%E3%83%AA%E3%83%BC%E3%82%B6.commit.json.gz"
+    },
+    {
+      "id": "RG-0cee4e79d5aa",
+      "horseName": "ファリーザ",
+      "proposedGrade": "B",
+      "pageUrl": "https://app.notion.com/p/444814ebf3698157829fd2edcbada850",
+      "commitTime": "2027-01-02T09:49:58.835506Z",
+      "receipt": "maintenance/review-grade-audit/notion-approvals/run-WHgmY9/%E3%83%95%E3%82%A1%E3%83%AA%E3%83%BC%E3%82%B6.commit.json.gz"
+    },
+    {
+      "id": "RG-5d727f24a968",
+      "horseName": "ドリームコア",
+      "proposedGrade": "B",
+      "pageUrl": "https://app.notion.com/p/444814ebf3698124aa29f5dcf879488a",
+      "commitTime": "2027-01-02T09:49:59.656256Z",
+      "receipt": "maintenance/review-grade-audit/notion-approvals/run-WHgmY9/%E3%83%89%E3%83%AA%E3%83%BC%E3%83%A0%E3%82%B3%E3%82%A2.commit.json.gz"
+    },
+    {
+      "id": "RG-5a4b88f9508e",
+      "horseName": "ヒズマスターピース",
+      "proposedGrade": "C",
+      "pageUrl": "https://app.notion.com/p/444814ebf3698154af53f243d8314285",
+      "commitTime": "2027-01-02T09:50:01.173127Z",
+      "receipt": "maintenance/review-grade-audit/notion-approvals/run-WHgmY9/%E3%83%92%E3%82%BA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%94%E3%83%BC%E3%82%B9.commit.json.gz"
+    },
+    {
+      "id": "RG-2033f08c9a66",
+      "horseName": "ヒズマスターピース",
+      "proposedGrade": "B",
+      "pageUrl": "https://app.notion.com/p/444814ebf369818f893bf238cf278a2b",
+      "commitTime": "2027-01-02T09:50:01.173127Z",
+      "receipt": "maintenance/review-grade-audit/notion-approvals/run-WHgmY9/%E3%83%92%E3%82%BA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%94%E3%83%BC%E3%82%B9.commit.json.gz"
+    },
+    {
+      "id": "RG-49e54638b22e",
+      "horseName": "フェーダーローター",
+      "proposedGrade": "B",
+      "pageUrl": "https://app.notion.com/p/444814ebf369816d9857d8953d0e7ec5",
+      "commitTime": "2027-01-02T09:50:02.035158Z",
+      "receipt": "maintenance/review-grade-audit/notion-approvals/run-WHgmY9/%E3%83%95%E3%82%A7%E3%83%BC%E3%83%80%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%BF%E3%83%BC.commit.json.gz"
+    },
+    {
+      "id": "RG-15ae63b854ae",
+      "horseName": "ミツカネベネラ",
+      "proposedGrade": "B",
+      "pageUrl": "https://app.notion.com/p/444814ebf36981b5b044c8daea0c697c",
+      "commitTime": "2027-01-02T09:50:02.930315Z",
+      "receipt": "maintenance/review-grade-audit/notion-approvals/run-WHgmY9/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%8D%E3%83%99%E3%83%8D%E3%83%A9.commit.json.gz"
+    }
+  ],
+  "stopped": null,
+  "run": "maintenance/review-grade-audit/notion-approvals/run-WHgmY9",
+  "startedAt": "2027-01-02T09:49:49.512Z",
+  "finishedAt": "2027-01-02T09:50:04.065Z"
+}
