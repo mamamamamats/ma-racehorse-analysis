@@ -1,0 +1,75 @@
+{
+  "candidatesToRegister": [
+    {
+      "id": "RG-4e99062740ee",
+      "horseName": "ベルダイナフェロー",
+      "original": {
+        "eval": "C",
+        "raceRef": {
+          "trackCondition": "良",
+          "date": "2026/1/31",
+          "dayId": "day-2026-01-31",
+          "venue": "東京",
+          "r": 9,
+          "name": "白嶺S",
+          "raceNumber": 9,
+          "distance": 1600,
+          "raceName": "白嶺S",
+          "track": "ダート1600",
+          "grade": "g3",
+          "surface": "ダート"
+        },
+        "comment": "逃げて粘りきれず11着。ペース早くなく斤量も軽かったがジリ足",
+        "name": "白嶺S",
+        "track": "東京ダ1600",
+        "raceId": "race_day-2026-01-31_%E6%9D%B1%E4%BA%AC_9",
+        "linkVerification": {
+          "source": "jra-official-history",
+          "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002021102982/47",
+          "officialFieldSize": 16,
+          "evidence": [
+            "official-horse-history",
+            "app-starting-list",
+            "race-name",
+            "course",
+            "own-finish"
+          ],
+          "officialFinish": 11,
+          "officialDate": "2026/1/31",
+          "verifiedAt": "2026-11-26T10:27:08.720Z"
+        }
+      },
+      "proposedGrade": "D",
+      "reason": "逃げて11着、ペースは早くなく斤量も軽かったがジリ足と明記。展開/斤量の条件が揃っても伸びを欠いた内容を反映し、CよりDを提案。着順だけでは判断せず承認待ち。",
+      "confidence": "中",
+      "contentSha256": "b40039f9082c6bae9e191708bf391090b2447ec9b9ac6d34c643cc28795ffe7c",
+      "sourceFile": "maintenance/historical-review-links/daily-maintenance/20270102-1100/grade-candidates.json"
+    }
+  ],
+  "createPages": {
+    "parent": {
+      "data_source_id": "collection://443814eb-f369-81ad-b7c2-000b2dc60ad6"
+    },
+    "pages": [
+      {
+        "properties": {
+          "候補": "ベルダイナフェロー｜白嶺S C→D",
+          "候補ID": "RG-4e99062740ee",
+          "馬名": "ベルダイナフェロー",
+          "対象レース": "白嶺S",
+          "コース": "東京ダ1600",
+          "現在評価": "C",
+          "提案評価": "D",
+          "回顧原文": "逃げて粘りきれず11着。ペース早くなく斤量も軽かったがジリ足",
+          "理由": "逃げて11着、ペースは早くなく斤量も軽かったがジリ足と明記。展開/斤量の条件が揃っても伸びを欠いた内容を反映し、CよりDを提案。着順だけでは判断せず承認待ち。",
+          "確信度": "中",
+          "内容SHA256": "b40039f9082c6bae9e191708bf391090b2447ec9b9ac6d34c643cc28795ffe7c",
+          "承認してDB更新": "__NO__",
+          "反映状態": "承認待ち",
+          "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20270102-1100/grade-candidates.json"
+        },
+        "content": "## 回顧原文\n\n逃げて粘りきれず11着。ペース早くなく斤量も軽かったがジリ足\n\n## 提案\n\nC → D\n\n逃げて11着、ペースは早くなく斤量も軽かったがジリ足と明記。展開/斤量の条件が揃っても伸びを欠いた内容を反映し、CよりDを提案。着順だけでは判断せず承認待ち。"
+      }
+    ]
+  }
+}

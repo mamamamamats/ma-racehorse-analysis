@@ -1,0 +1,98 @@
+[
+  {
+    "horseName": "ベルダイナフェロー",
+    "source": "sportsnavi",
+    "date": "2026/11/14",
+    "venue": "京都",
+    "r": 9,
+    "formalRaceName": "天橋立ステークス",
+    "surface": "ダート",
+    "distance": 1800,
+    "going": "良",
+    "num": 3,
+    "finish": 5,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "天橋立ステークス",
+        "track": "ダ1800",
+        "matchingHorseRows": [
+          {
+            "name": "ベルダイナフェロー",
+            "frame": 3,
+            "num": 3
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20270102-1100/result-1.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2608050309",
+    "rawSha256": "eb07619802f7a40907c912c8949400afd59ca1b9e84ff941d257e7069d4cf0f3",
+    "status": "third-party-held-not-apply-ready"
+  },
+  {
+    "horseName": "ホワイトオーキッド",
+    "source": "sportsnavi",
+    "date": "2026/12/13",
+    "venue": "中京",
+    "r": 12,
+    "formalRaceName": "サラ系3歳上500万円以下",
+    "surface": "芝",
+    "distance": 1600,
+    "going": "良",
+    "num": 2,
+    "finish": 3,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "3歳以上1勝クラス",
+        "track": "芝1600良",
+        "matchingHorseRows": [
+          {
+            "num": 2,
+            "frame": 2,
+            "name": "ホワイトオーキッド"
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20270102-1100/result-2.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2607040412",
+    "rawSha256": "26ad93ccda9bc966d126032f51da59cb2a02f84d290e680e13930f590b79e8a2",
+    "status": "third-party-held-not-apply-ready"
+  },
+  {
+    "horseName": "ミッキージャンプ",
+    "source": "sportsnavi",
+    "date": "2026/12/20",
+    "venue": "中京",
+    "r": 10,
+    "formalRaceName": "名古屋日刊スポーツ杯",
+    "surface": "芝",
+    "distance": 2000,
+    "going": "重",
+    "num": 3,
+    "finish": 2,
+    "historyResultFinishMatch": true,
+    "appCardMatches": true,
+    "appCardCandidates": [
+      {
+        "name": "名古屋日刊スポーツ杯",
+        "track": "芝2000重",
+        "matchingHorseRows": [
+          {
+            "num": 3,
+            "frame": 3,
+            "name": "ミッキージャンプ"
+          }
+        ]
+      }
+    ],
+    "resultFile": "maintenance/historical-review-links/daily-maintenance/20270102-1100/result-3.html.gz",
+    "url": "https://sports.yahoo.co.jp/keiba/race/index/2607040610",
+    "rawSha256": "53b9d07fb565fa17be89035f11fcd878f0d962de1ac17859babc8dd8a54bf075",
+    "status": "third-party-held-not-apply-ready"
+  }
+]

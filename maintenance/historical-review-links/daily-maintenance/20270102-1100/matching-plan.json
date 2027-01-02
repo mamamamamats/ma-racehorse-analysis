@@ -1,0 +1,88 @@
+{
+  "report": {
+    "masterExportedAt": "2026-12-31T05:53:50.940Z",
+    "officialHorses": 3,
+    "updates": 0,
+    "counts": {
+      "ambiguous-official-races": 1,
+      "generic-without-own-finish": 1,
+      "official-history-not-current": 4
+    }
+  },
+  "updates": [],
+  "cases": [
+    {
+      "horse": "ベルダイナフェロー",
+      "index": 11,
+      "run": {
+        "name": "1勝クラス",
+        "track": "京都ダ1400",
+        "comment": "後方まま。大外ぶんまわし",
+        "eval": "D"
+      },
+      "status": "ambiguous-official-races",
+      "candidateDates": [
+        "2024/12/21",
+        "2024/10/27"
+      ]
+    },
+    {
+      "horse": "ベルダイナフェロー",
+      "index": 12,
+      "run": {
+        "eval": "C",
+        "track": "福島ダ1700",
+        "name": "1勝クラス",
+        "comment": "スタート五分で中団から伸びず。伸びに欠ける。距離？"
+      },
+      "status": "generic-without-own-finish",
+      "candidateDates": [
+        "2024/11/10"
+      ]
+    },
+    {
+      "horse": "ホワイトオーキッド",
+      "index": 1,
+      "run": {
+        "comment": "行き足ついて逃げてズルズル後退。まくられたが早々に後退しすぎ。",
+        "name": "3歳以上1勝クラス",
+        "track": "札幌ダ1700",
+        "eval": "D"
+      },
+      "status": "official-history-not-current"
+    },
+    {
+      "horse": "ホワイトオーキッド",
+      "index": 3,
+      "run": {
+        "eval": "F",
+        "comment": "スタート五分で中団から伸びず。折り合い全くつかず4コーナー外回すロス。度外視可能も出直し",
+        "track": "阪神芝1600",
+        "name": "チューリップ賞"
+      },
+      "status": "official-history-not-current"
+    },
+    {
+      "horse": "ミッキージャンプ",
+      "index": 4,
+      "run": {
+        "name": "プリンシパルS",
+        "comment": "行き足ついて先行して伸びきれず7着。大外枠から足使ってしまったがスムーズな競馬で伸び負け。内枠なら違ったか。条件戦から出直し。",
+        "track": "東京芝2000",
+        "eval": "D"
+      },
+      "status": "official-history-not-current"
+    },
+    {
+      "horse": "ミッキージャンプ",
+      "index": 7,
+      "run": {
+        "track": "中京芝1400",
+        "name": "新馬2025/8/23",
+        "comment": "先行して伸びきれず5着。ロスなく走れており評価はできない。。",
+        "eval": "D"
+      },
+      "status": "official-history-not-current"
+    }
+  ]
+}

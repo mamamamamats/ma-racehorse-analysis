@@ -1099,6 +1099,26 @@
         "反映状態": "承認待ち",
         "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20270102-0900/grade-candidates.json"
       }
+    },
+    {
+      "id": "449814eb-f369-8112-8ee6-f7c566d1f639",
+      "url": "https://app.notion.com/p/449814ebf36981128ee6f7c566d1f639?pvs=204",
+      "properties": {
+        "候補": "ベルダイナフェロー｜白嶺S C→D",
+        "候補ID": "RG-4e99062740ee",
+        "馬名": "ベルダイナフェロー",
+        "対象レース": "白嶺S",
+        "コース": "東京ダ1600",
+        "現在評価": "C",
+        "提案評価": "D",
+        "回顧原文": "逃げて粘りきれず11着。ペース早くなく斤量も軽かったがジリ足",
+        "理由": "逃げて11着、ペースは早くなく斤量も軽かったがジリ足と明記。展開/斤量の条件が揃っても伸びを欠いた内容を反映し、CよりDを提案。着順だけでは判断せず承認待ち。",
+        "確信度": "中",
+        "内容SHA256": "b40039f9082c6bae9e191708bf391090b2447ec9b9ac6d34c643cc28795ffe7c",
+        "承認してDB更新": "__NO__",
+        "反映状態": "承認待ち",
+        "根拠": "https://github.com/mamamamamats/ma-racehorse-analysis/blob/main/maintenance/historical-review-links/daily-maintenance/20270102-1100/grade-candidates.json"
+      }
     }
   ]
 }
